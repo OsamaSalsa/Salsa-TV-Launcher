@@ -2,7 +2,7 @@
   "versionCode": 18,
   "versionName": "3.4",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk",
-  "sha256": "4f8a25c3b27c23ef01e320fd782709a6c620725e1c90c176fb166efe6f560da2",
-  "changelog": "Salsa TV Launcher v3.4 - Full Arabic Playpen Sans Arabic Kids Mode font, new SalsaTV glowing mobile icon & HD TV banner/splash, restored Settings selection menus & Control Center wallpaper/screensaver option panels, Cricket removed from Sports Hub, and full security & mobile/TV compatibility hardening",
+  "sha256": "4da6510827fcb5b02409aba559182de5e3cb25e2d0f8c9c7c6b9c9465343a710",
+  "changelog": "Salsa TV Launcher v3.4 - Compact 5.4 MB WebP-optimized APK, smoother 60fps voice & list performance, compact Quick Control Center without long inline sub-panels, full Arabic Playpen Sans Arabic Kids Mode font, new SalsaTV glowing mobile icon & HD TV banner/splash, and security hardening",
   "mandatory": false
 }
