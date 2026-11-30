@@ -2,7 +2,7 @@
   "versionCode": 18,
   "versionName": "3.4",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk",
-  "sha256": "4da6510827fcb5b02409aba559182de5e3cb25e2d0f8c9c7c6b9c9465343a710",
-  "changelog": "Salsa TV Launcher v3.4 - Compact 5.4 MB WebP-optimized APK, smoother 60fps voice & list performance, compact Quick Control Center without long inline sub-panels, full Arabic Playpen Sans Arabic Kids Mode font, new SalsaTV glowing mobile icon & HD TV banner/splash, and security hardening",
+  "sha256": "6a45e2131d13a19e8e6c16fdba49b703efe84a3eff341c1d5c0d18a4f7addceb",
+  "changelog": "Salsa TV Launcher v3.4 - Kids Mode configurable Apps Start Position (default 450dp matching Standard Mode), compact 5.4 MB WebP-optimized APK, smoother 60fps voice & list performance, compact Quick Control Center, full Arabic Playpen Sans Arabic Kids Mode font, new SalsaTV glowing mobile icon & HD TV banner/splash, and security hardening",
   "mandatory": false
 }
