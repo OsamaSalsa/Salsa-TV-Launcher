@@ -2,7 +2,7 @@
   "versionCode": 18,
   "versionName": "3.4",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk",
-  "sha256": "d96ef49bf705bc2966237e90e3dfd4ff331285589c23eb4c7ccbd61f583460ef",
-  "changelog": "Salsa TV Launcher v3.4 - Kids Mode configurable Apps Start Position (default 450dp matching Standard Mode), compact 5.4 MB WebP-optimized APK, smoother 60fps voice & list performance, compact Quick Control Center, full Arabic Playpen Sans Arabic Kids Mode font, new SalsaTV glowing mobile icon & HD TV banner/splash, and security hardening",
+  "sha256": "d087295b2386886dddd6778f364bb89082e196906f93091767278f58bc31dcfa",
+  "changelog": "Salsa TV Launcher v3.4 - Smooth in-place News scrolling on D-pad Down (photo & headline rise smoothly to reveal full article without image-zoom buttons), Android TV YouTube screensaver black-screen fix on m.youtube.com, Kids Mode configurable Apps Start Position, compact 5.3 MB WebP-optimized APK, and OTA/WebView security hardening",
   "mandatory": false
 }
