@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v3.2
+# 📺 Salsa TV Launcher v3.4
 
 ![홈 화면](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *기기에 설치된 수십 개의 개별 앱을 하나로 대체하는 올인원 TV 솔루션입니다.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-3.2-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-3.4-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -39,7 +39,14 @@
 
 ## 🌟 새로운 기능 및 최신 개선 사항
 
-### 🆕 버전 3.2 새로운 기능
+### 🆕 버전 3.4 새로운 기능
+* **🎨 새로운 네온 SalsaTV 모바일 아이콘 및 HD TV 배너 / 스플래시**: 모바일용 적응형 발광 SalsaTV 아이콘과 Android TV 및 시작 화면용 선명한 16:9 HD 배너 적용.
+* **🧸 키즈 모드 완전 아랍어 폰트 (`Playpen Sans Arabic`) 및 앱 시작 위치 조절**: 키즈 모드 아랍어 글꼴을 완전한 가변 **Playpen Sans Arabic**으로 업그레이드하고, 기본 앱 시작 여백을 표준 모드(`450dp`)와 동일하게 맞추어 스크롤 시 상단 바가 부드럽게 축소되며, 키즈 Live UI 설정에서 시작 위치를 직접 조절 가능.
+* **🎛️ 간결해진 빠른 제어 센터**: 화면이 길어지는 인라인 색상/테마 하위 패널을 제거하여 제어 센터를 짧고 깔끔하게 유지하면서 원클릭 배경화면/화면 보호기 전환 기능 유지.
+* **🏆 9개 핵심 종목 라이브 스포츠 허브**: 축구, 농구, 테니스, 핸드볼, 배구, 미식축구, 아이스하키, 야구, 럭비 **9개 종목** 중심으로 정리.
+* **⚡ 더 가벼워진 ~5.4 MB APK, 부드러운 60fps 및 보안 강화**: 고화질 WebP 최적화와 미사용 문자열 2,100여 개 및 불필요 코드 삭제로 APK 크기를 **~5.4 MB**로 축소; 음성 검색 애니메이션 드로우 단계 최적화, WebView·백업 검증(PIN 제외, 5 MB 제한) 및 TV·모바일 호환성 강화.
+
+### 📦 버전 3.2 주요 내용
 * **🕒 8가지 테마 통합 시계 화면보호기 (키즈 카와이 알람 4종 포함)**: 모든 시계를 **시계** 모드로 통합했습니다: **클래식 미니멀**, **에메랄드 오로라 반사** (실제 시계 및 초 숫자의 기준선 바로 아래에 **실시간으로 연동되어 상하 반전되는 진짜 거울 반사**가 아래로 자연스럽게 사라짐), **테크 액티비티 링** (실시간 RAM/저장공간/CPU 게이지), **로열 골드 크로노그래프** (부드러운 아날로그 시침/분침/초침, 실시간 TEMP/RAM/DISK 보조 다이얼, 다이얼 바늘 뒤 및 전체 화면 15% 반투명 워터마크로 적용된 골드 **Salsa TV 왕관 엠블럼**), 키즈 모드 배경과 자동 매칭되는 **키즈 카와이 알람 시계 4종**.
 * **🔐 프로필별 설정 및 라이브 외관(`Live UI`) 세부 권한**: 각 프로필에서 **설정 및 제어 센터**(메뉴, 상단 바, 제어 센터 포함)와 **라이브 외관 설정**을 각각 **열림**, **PIN 잠금**, **숨김**으로 독립 설정할 수 있습니다.
 * **🎛️ 전체 화면 제어 센터 및 기본 애니메이션 오로라**: **애니메이션 다이내믹 오로라**와 **설정 + 제어 센터** 아이콘이 기본 활성화되며, **TV 입력 전환(HDMI / 튜너 / AV)**, **블루투스 및 페어링된 기기**, **필수 앱 설정**을 21개 언어 100% 번역으로 제공합니다.

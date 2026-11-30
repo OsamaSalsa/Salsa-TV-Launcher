@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v3.2
+# 📺 Salsa TV Launcher v3.4
 
 ![ホーム画面](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *テレビ上の数十もの個別アプリをひとつに統合するオールインワン TV ソリューション。*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-3.2-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-3.4-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -39,7 +39,14 @@
 
 ## 🌟 新機能と最新の強化点
 
-### 🆕 バージョン 3.2 の新機能
+### 🆕 バージョン 3.4 の新機能
+* **🎨 新しい発光デザインの SalsaTV モバイルアイコン & HD TV バナー / スプラッシュ**: モバイル向けの新しいアダプティブ発光アイコンと、Android TV および起動画面用の鮮明な 16:9 HD バナーを採用。
+* **🧸 キッズモード完全アラビア語フォント (`Playpen Sans Arabic`) & アプリ開始位置の調整**: キッズモードのアラビア語フォントを完全版バリアブル **Playpen Sans Arabic** へ刷新し、アプリ初期表示位置のデフォルトを標準モードと同じ `450dp` に統一（スクロール時に上部バーを滑らかに縮小）、さらにキッズ用 Live UI 設定から開始位置を直接調整可能に。
+* **🎛️ コンパクトなクイックコントロールセンター**: ページが長くなる色・テーマのインライン展開パネルを廃止し、ワンクリックでの壁紙・スクリーンセーバー切替を維持しつつ簡潔で高速な画面構成に整理。
+* **🏆 9競技に厳選したライブスポーツハブ**: サッカー、バスケットボール、テニス、ハンドボール、バレーボール、アメリカンフットボール、アイスホッケー、野球、ラグビーの **9競技** に最適化。
+* **⚡ 約 5.4 MB への軽量化・60fps 動作改善・セキュリティ強化**: 高画質 WebP 変換および 2,100 件以上の未使用文字列・不要コード削除で APK を **約 5.4 MB** に縮小。音声検索アニメーションの描画最適化、WebView・バックアップ検証（PIN 除外・上限 5 MB）および TV/モバイル互換性を強化。
+
+### 📦 バージョン 3.2 のハイライト
 * **🕒 8テーマ統合時計スクリーンセーバー（キッズ向けカワイイ目覚まし4テーマ含む）**: すべての時計を**時計**モードに統合。**クラシックミニマル**、**エメラルドオーロラ反射**（時刻と秒のリアルタイム数字を**ベースライン直下で正確に上下反転ミラー表示**し、時刻とともにリアルタイム更新しながら下方向へ自然にフェードアウト）、**テック・アクティビティリング**（RAM/ストレージ/CPU ライブ計測）、**ロイヤルゴールド・クロノグラフ**（滑らかなアナログ針、TEMP/RAM/DISK サブダイヤル、文字盤の針の背面および全画面背景15%透過のゴールド **Salsa TV クラウンロゴ**）、およびキッズモード背景と自動連動する **4種のキッズ・カワイイ目覚まし時計** を搭載。
 * **🔐 プロフィール別の設定・ライブ外観 (`Live UI`) 権限管理**: 各プロフィールごとに**設定＆コントロールセンター**（メニュー・トップバー・コントロールセンター）と**ライブ外観設定**を個別に **オープン** / **PINロック** / **非表示** に設定可能。
 * **🎛️ フルスクリーン・コントロールセンター＆標準動的オーロラ**: **アニメーション動的オーロラ**と**設定＋コントロールセンター**両アイコンがデフォルトで有効。**TV入力切替（HDMI / チューナー / AV）**、**Bluetooth 切替・ペア済み機器**、**基本設定**を全21言語完全対応で提供。

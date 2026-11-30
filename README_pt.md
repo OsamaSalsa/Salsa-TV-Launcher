@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v3.2
+# 📺 Salsa TV Launcher v3.4
 
 **Experimente o futuro do entretenimento doméstico com uma interface de TV moderna, ultrarrápida e cinematográfica.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-3.2-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-3.4-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -35,7 +35,14 @@ Projetado especificamente para controles remotos de TV (navegação D-Pad), cada
 
 ## 🚀 Principais Recursos
 
-### 🆕 Novidades na Versão 3.2
+### 🆕 Novidades na Versão 3.4
+* **🎨 Novo ícone móvel luminoso SalsaTV e banner HD TV / tela inicial**: Visual renovado com ícone adaptativo brilhante do SalsaTV para celulares e banner HD 16:9 nítido para Android TV e tela de inicialização.
+* **🧸 Fonte árabe completa no Modo Infantil (`Playpen Sans Arabic`) e posição inicial ajustável**: Tipografia árabe infantil atualizada para a fonte variável completa **Playpen Sans Arabic**, espaçamento inicial padrão alinhado ao Modo Padrão (`450dp`) com redução suave da barra superior ao rolar e controle ao vivo da **Posição inicial dos apps** no Kids Live UI.
+* **🎛️ Centro de Controle Rápido compacto**: Removidos subpainéis longos de cores e temas para manter a tela curta, limpa e instantânea, preservando a alternância em um clique de papel de parede e protetor de tela.
+* **🏆 Hub Esportivo ao vivo focado em 9 esportes**: Concentrado em **9 esportes principais** (Futebol, Basquete, Tênis, Handebol, Vôlei, Futebol Americano, Hóquei no Gelo, Beisebol e Rugby).
+* **⚡ APK mais leve (~5,4 MB), motor 60fps mais fluido e segurança reforçada**: APK reduzido para **~5,4 MB** com compressão WebP de alta qualidade e remoção de mais de 2.100 strings e códigos sem uso; animações de busca por voz na fase de desenho, WebViews protegidas, validação segura de backup (sem PINs, limite de 5 MB) e compatibilidade total para TV e celular.
+
+### 📦 Destaques da Versão 3.2
 * **🕒 Proteção de Tela de Relógio Unificada com 8 Temas (Incluindo 4 Temas Kawaii Infantis)**: Todos os relógios reunidos no modo **Relógio**: **Clássico Minimalista**, **Aurora Esmeralda com Reflexo** (com **reflexo espelhado vertical real ao vivo dos dígitos de hora e segundos** alinhado sob a base dos números, atualizando em tempo real e desaparecendo suavemente para baixo), **Anéis de Atividade Tech** (medidores de RAM/Armazenamento/CPU ao vivo), **Cronógrafo Real Dourado** (ponteiros fluidos, mostradores TEMP/RAM/DISK ao vivo e o **emblema dourado com coroa Salsa TV** no mostrador atrás dos ponteiros e como marca d'água translúcida de 15% em tela cheia) e **4 Temas de Despertador Kawaii Infantil** combinados automaticamente com o Modo Infantil.
 * **🔐 Permissões Granulares por Perfil para Configurações e Aparência ao Vivo (`Live UI`)**: Configure separadamente por perfil **Configurações e Central de Controle** (Menu, barra superior e Central de Controle) e **Configurações de Aparência ao Vivo** como **Aberto**, **Bloqueado por PIN** ou **Oculto**.
 * **🎛️ Central de Controle em Tela Cheia e Aurora Dinâmica Padrão**: **Aurora dinâmica animada** e os dois ícones (**Configurações + Central de Controle**) ativos por padrão, com **seletor de entradas de TV (HDMI / Sintonizador / AV)**, **Bluetooth e dispositivos pareados** e **Configurações essenciais** 100% traduzidos em 21 idiomas.

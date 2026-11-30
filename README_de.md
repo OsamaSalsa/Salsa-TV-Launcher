@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v3.2
+# 📺 Salsa TV Launcher v3.4
 
 ![Startbildschirm](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *Die All-in-One-TV-Lösung, die Dutzende einzelner Apps auf Ihrem Gerät ersetzt.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-3.2-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-3.4-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -39,7 +39,14 @@ Die meisten Smart-TV-Launcher sind heute mit erzwungener Werbung, schweren Video
 
 ## 🌟 Neue Funktionen & aktuelle Verbesserungen
 
-### 🆕 Neu in Version 3.2
+### 🆕 Neu in Version 3.4
+* **🎨 Neues leuchtendes SalsaTV-Mobil-Icon & HD-TV-Banner / Startbildschirm**: Frisches Branding mit neuem adaptivem SalsaTV-Symbol für Mobilgeräte sowie einem scharfen 16:9-HD-Banner für Android TV und den Startbildschirm.
+* **🧸 Vollständige arabische Kids-Mode-Schrift (`Playpen Sans Arabic`) & anpassbarer App-Startabstand**: Aufwertung der arabischen Kids-Mode-Typografie auf die vollständige variable Schrift **Playpen Sans Arabic**, Angleichung des Standard-Startabstands im Kids Mode an den Standardmodus (`450dp`) mit sanftem Verkleinern der oberen Leiste beim Scrollen sowie Live-Steuerung der **App-Startposition** in den Kids-Live-UI-Einstellungen.
+* **🎛️ Kompaktes Quick Control Center & überarbeitete Auswahlmenüs**: Das Quick Control Center bleibt kurz, übersichtlich und schnell ohne lange eingebettete Farb-/Design-Untermenüs, bei gleichzeitigem Ein-Klick-Wechsel für Hintergrund- und Bildschirmschoner-Modus.
+* **🏆 Fokussierter 9-Sportarten-Live-Hub**: Konzentration des Sport-Hubs auf **9 Kernsportarten** (Fußball, Basketball, Tennis, Handball, Volleyball, American Football, Eishockey, Baseball und Rugby).
+* **⚡ Leichtere ~5,4 MB APK, flüssigere 60fps-Engine & Sicherheitshärtung**: Verkleinerung der APK auf **~5,4 MB** durch hochwertige WebP-Komprimierung und das Entfernen von über 2.100 ungenutzten Texten und totem Code; flüssigere Sprachsuche-Animationen in der Zeichenphase, gehärtete WebViews, sichere Backup-Validierung (ohne PINs, 5-MB-Limit) sowie volle TV- & Mobil-Kompatibilität.
+
+### 📦 Highlights aus Version 3.2
 * **🕒 Einheitlicher Uhr-Bildschirmschoner mit 8 Designs (inkl. 4 Kids-Kawaii-Wecker-Designs)**: Alle Uhren sind unter dem Modus **Uhr** vereint: **Klassisch Minimalistisch**, **Smaragd-Aurora-Reflexion** (mit **echter, an der Grundlinie ausgerichteter und vertikal gespiegelter Live-Reflexion** der echten Uhr- und Sekundenziffern, die sich live aktualisiert und sanft nach unten verblasst, plus Begrüßung und Wetter/Stadt-Karten), **Tech-Aktivitätsringe** (Live-RAM/Speicher/CPU-Anzeigen), **Royal Gold Chronograph** (fließende Zeiger, Live-TEMP/RAM/DISK-Hilfszifferblätter und das goldene **Salsa-TV-Kronenlogo** auf dem Zifferblatt hinter den Zeigern sowie als dezentes 15%-Wasserzeichen im Vollbild-Hintergrund) und **4 Kids-Kawaii-Wecker-Designs**, die automatisch zu den 4 Kindermodus-Hintergründen passen.
 * **🔐 Profilspezifische Berechtigungen für Einstellungen & Live-Design**: In den Einstellungen jedes Profils lassen sich **Einstellungen & Kontrollzentrum** (inkl. Menü-Taste, obere Leiste und Kontrollzentrum) sowie **Live-Erscheinungsbild (`Live UI`)** unabhängig als **Offen**, **PIN-geschützt** oder **Versteckt** festlegen — durchgängig angewendet in oberer Leiste, Kindermodus, Fernbedienungstasten, Universalsuche, Live-UI und IPTV.
 * **🎛️ Vollbild-Kontrollzentrum & Standard-Aurora-Hintergrund**: **Animierte dynamische Aurora** sowie beide Symbole (**Einstellungen + Kontrollzentrum**) sind standardmäßig aktiv; das Vollbild-Kontrollzentrum bietet **TV-Eingangswechsel (HDMI / Tuner / AV)**, **Bluetooth-Schalter & gekoppelte Geräte** sowie **Wichtige App-Einstellungen** in allen 21 Sprachen.

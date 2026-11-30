@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v3.2
+# 📺 Salsa TV Launcher v3.4
 
 **Ervaar de toekomst van home-entertainment met een moderne, razendsnelle en filmische tv-interface.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-3.2-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-3.4-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -35,7 +35,14 @@ Speciaal ontworpen voor tv-afstandsbedieningen (D-Pad-navigatie), waarbij elke a
 
 ## 🚀 Belangrijkste Functies
 
-### 🆕 Nieuw in Versie 3.2
+### 🆕 Nieuw in Versie 3.4
+* **🎨 Nieuw gloeiend SalsaTV mobiel icoon & HD TV-banner / opstartscherm**: Vernieuwde uitstraling met een adaptief gloeiend SalsaTV-icoon voor mobiel en een scherpe 16:9 HD-banner voor Android TV en het opstartscherm.
+* **🧸 Volledig Arabisch Kids Mode-lettertype (`Playpen Sans Arabic`) & instelbare app-startpositie**: Kids Mode gebruikt nu het volledige variabele **Playpen Sans Arabic**-lettertype; de standaard startpositie van apps sluit aan bij de standaardmodus (`450dp`) met soepel verkleinende bovenbalk bij scrollen, plus live bediening van de **App-startpositie** in Kids Live UI.
+* **🎛️ Compact Snelbedieningscentrum**: Lange inline kleur- en themasubpanelen verwijderd zodat het bedieningscentrum kort, overzichtelijk en razendsnel blijft met één-klik wisselen van achtergrond- en screensavermodus.
+* **🏆 Gefocuste Live Sporthub met 9 sporten**: Gericht op **9 kernsporten** (Voetbal, Basketbal, Tennis, Handbal, Volleybal, American Football, IJshockey, Honkbal en Rugby).
+* **⚡ Lichtere ~5,4 MB APK, vloeiendere 60fps-engine & aangescherpte beveiliging**: APK verkleind naar **~5,4 MB** via hoogwaardige WebP-compressie en het verwijderen van 2.100+ ongebruikte teksten en dode code; vloeiendere spraakzoek-animaties, geharde WebViews, veilige back-upvalidatie (zonder pincodes, 5 MB limiet) en brede TV- & mobiele compatibiliteit.
+
+### 📦 Hoogtepunten van Versie 3.2
 * **🕒 Geünificeerde Klok-screensaver met 8 Thema's (incl. 4 Kawaii-kinderwekkers)**: Alle klokken zijn samengebracht in één **Klok**-modus: **Klassiek Minimalistisch**, **Smaragd Aurora Reflectie** (met een **echte verticaal gespiegelde live-reflectie van de klok- en secondencijfers** direct onder de basislijn, die live meebeweegt en vloeiend naar beneden vervaagt), **Tech Activiteitsringen** (live RAM/Opslag/CPU-meters), **Royal Gold Chronograaf** (vloeiende analoge wijzers, live TEMP/RAM/DISK-subwijzerplaten en het gouden **Salsa TV-kroonembleem** zowel op de wijzerplaat achter de wijzers als als subtiel 15% transparant watermerk op het hele scherm) en **4 Kawaii-kinderwekkerthema's** die automatisch aansluiten op de Kindermodus-achtergronden.
 * **🔐 Gedetailleerde Profielrechten voor Instellingen & Live Weergave (`Live UI`)**: Stel per profiel afzonderlijk **Instellingen & Controlecentrum** (Menu, bovenbalk en Controlecentrum) en **Live Weergave-instellingen** in als **Open**, **PIN-vergrendeld** of **Verborgen** in de hele app.
 * **🎛️ Volledig Scherm Controlecentrum & Standaard Dynamische Aurora**: **Geanimeerde dynamische aurora** en beide pictogrammen (**Instellingen + Controlecentrum**) zijn standaard actief, met **TV-ingangsschakelaar (HDMI / Tuner / AV)**, **Bluetooth & gekoppelde apparaten** en **Essentiële app-instellingen** volledig vertaald in 21 talen.

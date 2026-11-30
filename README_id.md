@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v3.2
+# 📺 Salsa TV Launcher v3.4
 
 **Rasakan masa depan hiburan rumah dengan antarmuka TV yang modern, super cepat, dan sinematik.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-3.2-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-3.4-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -35,7 +35,14 @@ Dirancang khusus untuk remote TV (navigasi D-Pad), setiap animasi, efek fokus, d
 
 ## 🚀 Fitur Utama
 
-### 🆕 Yang Baru di Versi 3.2
+### 🆕 Yang Baru di Versi 3.4
+* **🎨 Ikon Seluler SalsaTV Bercahaya Baru & Banner TV HD / Splash**: Tampilan baru dengan ikon adaptif SalsaTV bercahaya untuk ponsel dan banner HD 16:9 tajam untuk Android TV serta layar splash pembuka.
+* **🧸 Font Arab Kids Mode Lengkap (`Playpen Sans Arabic`) & Posisi Awal Aplikasi yang Dapat Diatur**: Pembaruan font Arab Kids Mode ke **Playpen Sans Arabic** penuh, menyamakan jarak awal aplikasi default dengan Mode Standar (`450dp`) dengan pengecilan bilah atas yang mulus saat digulir, serta kontrol langsung **Posisi Awal Aplikasi** di Kids Live UI.
+* **🎛️ Pusat Kontrol Cepat Lebih Ringkas**: Menghapus sub-panel warna/tema panjang di dalam halaman Pusat Kontrol agar tetap ringkas, rapi, dan cepat dibuka, dengan tetap mempertahankan penggantian gaya wallpaper & screensaver sekali klik.
+* **🏆 Hub Olahraga Langsung 9 Cabang Utama**: Memfokuskan Hub Olahraga pada **9 olahraga utama** (Sepak Bola, Bola Basket, Tenis, Bola Tangan, Bola Voli, Sepak Bola Amerika, Hoki Es, Bisbol, dan Rugbi).
+* **⚡ APK Lebih Ringan ~5,4 MB, Performa 60fps Lebih Mulus & Penguatan Keamanan**: Ukuran APK menyusut menjadi **~5,4 MB** berkat kompresi WebP berkualitas tinggi serta penghapusan 2.100+ string dan kode tak terpakai; animasi pencarian suara lebih ringan, WebView diperkuat, validasi cadangan lebih aman (tanpa PIN, batas 5 MB), serta kompatibilitas penuh TV & ponsel.
+
+### 📦 Sorotan dari Versi 3.2
 * **🕒 Screensaver Jam Terpadu dengan 8 Tema (Termasuk 4 Tema Alarm Kawaii Anak)**: Semua jam disatukan dalam mode **Jam**: **Klasik Minimalis**, **Refleksi Aurora Zamrud** (dilengkapi **refleksi cermin vertikal nyata dari angka jam dan detik langsung** yang sejajar di bawah dasar angka, berubah secara real-time, dan memudar lembut ke bawah), **Cincin Aktivitas Tech** (indikator RAM/Penyimpanan/CPU langsung), **Kronograf Emas Kerajaan** (jarum analog halus, sub-dial TEMP/RAM/DISK langsung, serta **emblem mahkota emas Salsa TV** di belakang jarum jam dan sebagai watermark latar layar penuh transparan 15%), serta **4 Tema Jam Alarm Kawaii Anak** yang cocok otomatis dengan latar Mode Anak.
 * **🔐 Izin Profil Terperinci untuk Pengaturan & Tampilan Langsung (`Live UI`)**: Atur akses **Pengaturan & Pusat Kontrol** (termasuk Menu, bilah atas, dan Pusat Kontrol) serta **Pengaturan Tampilan Langsung** secara terpisah per profil sebagai **Terbuka**, **Terkunci PIN**, atau **Tersembunyi** di seluruh aplikasi.
 * **🎛️ Pusat Kontrol Layar Penuh & Aurora Dinamis Default**: **Aurora Dinamis Beranimasi** serta ikon **Pengaturan + Pusat Kontrol** aktif secara default; dilengkapi **Pengalih Input TV (HDMI / Tuner / AV)**, **Bluetooth & perangkat dipasangkan**, dan **Pengaturan Utama** yang diterjemahkan 100% dalam 21 bahasa.

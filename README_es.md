@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v3.2
+# 📺 Salsa TV Launcher v3.4
 
 ![Pantalla Principal](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *La solución todo en uno que reemplaza docenas de aplicaciones independientes en tu televisor.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-3.2-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-3.4-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -39,7 +39,14 @@ La mayoría de los lanzadores de Smart TV actuales están llenos de anuncios for
 
 ## 🌟 Novedades y últimas mejoras destacadas
 
-### 🆕 Novedades en la Versión 3.2
+### 🆕 Novedades en la Versión 3.4
+* **🎨 Nuevo icono luminoso SalsaTV para móviles y banner HD / pantalla de inicio**: Identidad renovada con un icono adaptativo brillante de SalsaTV para móviles y un banner HD 16:9 nítido para Android TV y la pantalla de carga.
+* **🧸 Fuente árabe completa para Modo Niños (`Playpen Sans Arabic`) y posición inicial ajustable**: Actualización de la tipografía árabe infantil a la fuente variable completa **Playpen Sans Arabic**, alineando el desplazamiento inicial predeterminado con el Modo Estándar (`450dp`) con reducción suave de la barra superior al desplazarse, más control en vivo de la **Posición inicial de apps** en Kids Live UI.
+* **🎛️ Centro de Control rápido compacto y menús optimizados**: Centro de Control más corto, limpio y veloz sin largos subpaneles integrados de colores o temas, manteniendo el cambio con un toque de fondo y protector de pantalla.
+* **🏆 Centro Deportivo en vivo enfocado en 9 deportes**: Centrado en **9 deportes principales** (Fútbol, Baloncesto, Tenis, Balonmano, Voleibol, Fútbol Americano, Hockey sobre hielo, Béisbol y Rugby).
+* **⚡ APK más ligero (~5,4 MB), motor 60fps más fluido y refuerzo de seguridad**: Tamaño reducido a **~5,4 MB** mediante compresión WebP de alta calidad y eliminación de más de 2.100 textos y código sin uso; animaciones de búsqueda por voz en fase de dibujo, WebViews reforzados, validación segura de copias de seguridad (sin PIN, límite de 5 MB) y compatibilidad completa para TV y móvil.
+
+### 📦 Destacados de la Versión 3.2
 * **🕒 Protector de Pantalla de Reloj Unificado con 8 Temas (Incluidos 4 Temas Kawaii Infantiles)**: Todos los relojes se unifican bajo **Reloj**: **Clásico Minimalista**, **Aurora Esmeralda con Reflejo** (con un **reflejo espejo vertical real de los dígitos en vivo** de hora y segundos alineado exactamente bajo la base de los números que cambia en tiempo real y se desvanece suavemente hacia abajo), **Anillos de Actividad Tech** (medidores en vivo de RAM/Almacenamiento/CPU), **Cronógrafo Real Dorado** (manecillas fluidas, subesferas en vivo de TEMP/RAM/DISK y el **emblema dorado de Salsa TV** tanto en la esfera detrás de las agujas como en una marca de agua translúcida al 15 % a pantalla completa) y **4 Temas de Reloj Despertador Infantil Kawaii** emparejados automáticamente con los 4 fondos del Modo Infantil.
 * **🔐 Permisos Granulares por Perfil para Ajustes y Apariencia en Vivo (`Live UI`)**: Configura de forma independiente en cada perfil el acceso a **Ajustes y Centro de Control** (Menú, barra superior y Centro de Control) y a **Ajustes de Apariencia en Vivo** como **Abierto**, **Bloqueado con PIN** u **Oculto**, aplicado en toda la app.
 * **🎛️ Centro de Control a Pantalla Completa y Aurora Dinámica por Defecto**: **Aurora dinámica animada** y ambos iconos (**Ajustes + Centro de Control**) están activos por defecto; incluye **selector de entradas de TV (HDMI / Sintonizador / AV)**, **Bluetooth y dispositivos vinculados** y **Ajustes esenciales**, traducidos al 100 % en los 21 idiomas.

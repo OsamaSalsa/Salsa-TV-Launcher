@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v3.2
+# 📺 Salsa TV Launcher v3.4
 
 **Trải nghiệm tương lai của giải trí gia đình với giao diện TV hiện đại, siêu mượt và đậm chất điện ảnh.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-3.2-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-3.4-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)
@@ -34,7 +34,14 @@
 
 ## 🚀 Tính Năng Nổi Bật
 
-### 🆕 Tính Năng Mới ở Phiên Bản 3.2
+### 🆕 Tính Năng Mới ở Phiên Bản 3.4
+* **🎨 Biểu tượng di động SalsaTV phát sáng mới & Banner TV HD / Màn hình khởi động**: Làm mới nhận diện với biểu tượng thích ứng SalsaTV phát sáng cho điện thoại và banner HD 16:9 sắc nét cho Android TV cùng màn hình khởi động.
+* **🧸 Phông chữ Ả Rập Chế độ Trẻ em đầy đủ (`Playpen Sans Arabic`) & Tùy chỉnh vị trí bắt đầu ứng dụng**: Nâng cấp phông chữ Ả Rập cho Chế độ Trẻ em lên bản **Playpen Sans Arabic** đầy đủ, đồng bộ khoảng cách bắt đầu ứng dụng mặc định với Chế độ Tiêu chuẩn (`450dp`) kèm thu gọn thanh trên mượt mà khi cuộn, và thêm tùy chỉnh trực tiếp **Vị trí bắt đầu ứng dụng** trong Kids Live UI.
+* **🎛️ Trung tâm Điều khiển Nhanh gọn gàng hơn**: Loại bỏ các bảng con màu sắc/chủ đề dài dòng bên trong Trung tâm Điều khiển để trang ngắn gọn, thoáng và mở tức thì, vẫn giữ chuyển nhanh hình nền & trình bảo vệ màn hình chỉ bằng một chạm.
+* **🏆 Trung tâm Thể thao Trực tiếp 9 môn trọng tâm**: Tinh gọn còn **9 môn thể thao chính** (Bóng đá, Bóng rổ, Quần vợt, Bóng ném, Bóng chuyền, Bóng bầu dục Mỹ, Khúc côn cầu trên băng, Bóng chày và Bóng bầu dục).
+* **⚡ APK nhẹ hơn (~5,4 MB), 60fps mượt mà hơn & Tăng cường bảo mật**: Giảm dung lượng APK xuống **~5,4 MB** nhờ nén ảnh WebP chất lượng cao và xóa hơn 2.100 chuỗi cùng mã thừa; tối ưu hoạt ảnh tìm kiếm giọng nói và danh sách, gia cố WebView, kiểm tra sao lưu an toàn (không xuất mã PIN, giới hạn 5 MB) và tương thích rộng cho TV & di động.
+
+### 📦 Điểm nổi bật của Phiên Bản 3.2
 * **🕒 Trình Bảo Vệ Màn Hình Đồng Hồ Thống Nhất với 8 Chủ Đề (Gồm 4 Chủ Đề Kawaii Trẻ Em)**: Tất cả đồng hồ được hợp nhất trong chế độ **Đồng hồ**: **Cổ điển Tối giản**, **Cực quang Ngọc lục bảo Phản chiếu** (với **hình phản chiếu gương lật dọc thực tế theo thời gian thực của chữ số giờ và giây** căn chuẩn ngay dưới chân chữ số, tự cập nhật theo giờ và mờ dần xuống dưới), **Vòng Hoạt động Tech** (đồng hồ RAM/Lưu trữ/CPU trực tiếp), **Đồng hồ Bấm giờ Vàng Hoàng gia** (kim analog mượt mà, mặt số phụ TEMP/RAM/DISK trực tiếp cùng **biểu tượng vương miện vàng Salsa TV** trên mặt số sau kim và làm hình nền mờ 15% toàn màn hình) và **4 chủ đề Đồng hồ báo thức Kawaii Trẻ em** tự động khớp với nền Chế độ Trẻ em.
 * **🔐 Quyền Riêng Theo Hồ Sơ cho Cài Đặt & Giao Diện Trực Tiếp (`Live UI`)**: Cấu hình độc lập cho từng hồ sơ quyền truy cập **Cài đặt & Trung tâm Điều khiển** (Menu, thanh trên, Trung tâm Điều khiển) và **Cài đặt Giao diện Trực tiếp** ở mức **Mở**, **Khóa PIN** hoặc **Ẩn hoàn toàn**.
 * **🎛️ Trung Tâm Điều Khiển Toàn Màn Hình & Cực Quang Động Mặc Định**: **Cực quang động mượt mà** cùng cả hai biểu tượng (**Cài đặt + Trung tâm Điều khiển**) được bật mặc định; hỗ trợ **chuyển ngõ vào TV (HDMI / Truyền hình / AV)**, **Bluetooth & thiết bị đã ghép nối** và **Cài đặt chính** được dịch 100% sang đủ 21 ngôn ngữ.

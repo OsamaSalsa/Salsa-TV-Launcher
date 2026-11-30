@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v3.2
+# 📺 Salsa TV Launcher v3.4
 
 ![主屏幕](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *一体化的电视解决方案，取代设备上数十个独立的应用程序。*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-3.2-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-3.4-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -39,7 +39,14 @@
 
 ## 🌟 新特性与最新优化
 
-### 🆕 3.2 版本全新特性
+### 🆕 3.4 版本全新特性
+* **🎨 全新发光 SalsaTV 移动端图标与高清 TV 横幅 / 启动画面**: 焕新品牌视觉，带来全新自适应发光 SalsaTV 手机图标以及清晰锐利的 16:9 高清 Android TV 横幅与启动画面。
+* **🧸 儿童模式完整阿拉伯语字体 (`Playpen Sans Arabic`) 与可调应用起始位置**: 将儿童模式阿拉伯语字体升级为完整可变字重 **Playpen Sans Arabic**，默认应用起始间距与标准模式保持一致（`450dp`），滚动时顶部栏平滑缩小，并在儿童实时界面设置中新增**应用起始位置**调节。
+* **🎛️ 更精简的快捷控制中心**: 移除页面内冗长的颜色与主题子面板，让控制中心保持短小整洁、瞬时打开，同时保留一键切换壁纸样式与屏保模式。
+* **🏆 聚焦 9 大核心项目的实时体育中心**: 精简为 **9 项核心体育赛事**（足球、篮球、网球、手球、排球、美式橄榄球、冰球、棒球与橄榄球）。
+* **⚡ 更轻量的 ~5.4 MB APK、更流畅的 60fps 引擎与全面安全加固**: 通过高清 WebP 压缩并清理 2,100+ 条无用文本与冗余代码，将安装包缩小至 **~5.4 MB**；优化语音搜索动画与列表流畅度，加固 WebView、备份校验（不导出 PIN、上限 5 MB）以及电视与手机兼容性。
+
+### 📦 3.2 版本亮点
 * **🕒 8 大主题统一时钟屏保（含 4 款儿童萌趣闹钟主题）**：所有时钟整合进统一**时钟**模式：**经典极简**、**翡翠极光倒影**（在真实时钟和秒数基线正下方呈现**实时同步的垂直镜像数字倒影**，随时间实时变化并向下平滑渐隐，搭配问候语与天气卡片）、**科技活力环**（实时 RAM/存储/CPU 仪表盘）、**皇家金表计时码表**（顺滑模拟指针、实时温度/RAM/磁盘子表盘，并在表盘指针后方及全屏背景以 15% 透明度点缀金色 **Salsa TV 皇冠徽标**），以及与 4 套儿童模式壁纸自动匹配的 **4 款儿童萌趣闹钟**。
 * **🔐 分用户独立权限：设置与实时外观 (`Live UI`)**：在每个用户配置中，可分别将**设置与控制中心**（涵盖菜单键、顶部栏及控制中心）和**实时外观设置**设为**开放**、**PIN 锁定**或**完全隐藏**，全应用统一生效。
 * **🎛️ 全屏控制中心与默认动态极光**：默认启用**动态极光背景**及**设置 + 控制中心**双图标；全屏控制中心集成 **TV 信号源切换（HDMI / 调谐器 / AV）**、**蓝牙开关与已配对设备**及**核心应用设置**，21 种语言 100% 完整翻译。

@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v3.2
+# 📺 Salsa TV Launcher v3.4
 
 **Modern, ultra hızlı ve sinematik bir TV arayüzü ile ev eğlencesinin geleceğini deneyimleyin.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-3.2-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-3.4-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)
@@ -34,7 +34,14 @@ TV uzaktan kumandaları (D-Pad navigasyonu) için özel olarak optimize edilmiş
 
 ## 🚀 Temel Özellikler
 
-### 🆕 Sürüm 3.2 Yenilikleri
+### 🆕 Sürüm 3.4 Yenilikleri
+* **🎨 Yeni Parlayan SalsaTV Mobil Simgesi ve HD TV Afişi / Açılış Ekranı**: Mobil cihazlar için yeni uyarlanabilir parlayan SalsaTV simgesi ve Android TV ile açılış ekranı için keskin 16:9 HD afiş.
+* **🧸 Tam Arapça Çocuk Modu Yazı Tipi (`Playpen Sans Arabic`) ve Ayarlanabilir Uygulama Başlangıç Konumu**: Çocuk Modu Arapça yazı tipi tam değişken **Playpen Sans Arabic** sürümüne yükseltildi; varsayılan uygulama başlangıç boşluğu Standart Mod (`450dp`) ile eşitlendi, kaydırmada üst çubuk akıcı biçimde küçülür ve Çocuk Canlı Arayüz Ayarlarına **Uygulama Başlangıç Konumu** kontrolü eklendi.
+* **🎛️ Kompakt Hızlı Kontrol Merkezi**: Sayfayı uzatan satır içi renk/tema alt panelleri kaldırılarak Kontrol Merkezi kısa, sade ve hızlı hale getirildi; duvar kağıdı ve ekran koruyucu tek tıkla değiştirilebilir.
+* **🏆 9 Ana Spora Odaklı Canlı Spor Merkezi**: **9 temel spor** (Futbol, Basketbol, Tenis, Hentbol, Voleybol, Amerikan Futbolu, Buz Hokeyi, Beyzbol ve Ragbi) etrafında sadeleştirildi.
+* **⚡ Daha Hafif ~5,4 MB APK, Daha Akıcı 60fps Motor ve Güvenlik Güçlendirmesi**: Yüksek kaliteli WebP sıkıştırması ve 2.100+ kullanılmayan metin ile gereksiz kodun silinmesi sayesinde APK **~5,4 MB** boyutuna indi; sesli arama animasyonları ve listeler hızlandırıldı, WebView ve yedek doğrulaması (PIN hariç, 5 MB sınır) ile TV + mobil uyumluluğu güçlendirildi.
+
+### 📦 Sürüm 3.2 Öne Çıkanları
 * **🕒 8 Temalı Birleşik Saat Ekran Koruyucu (4 Çocuk Kawaii Alarm Teması Dahil)**: Tüm saatler tek bir **Saat** modunda birleştirildi: **Klasik Minimalist**, **Zümrüt Aurora Yansıması** (gerçek saat ve saniye rakamlarının taban çizgisinin hemen altında **canlı güncellenen ve aşağı doğru yumuşakça kaybolan gerçek dikey ayna yansıması**), **Tech Aktivite Halkaları** (canlı RAM/Depolama/CPU göstergeleri), **Kraliyet Altın Kronograf** (akıcı analog ibreler, canlı TEMP/RAM/DISK alt kadranları ve hem kadran üzerinde ibrelerin arkasında hem de tam ekran %15 şeffaf arka plan filigranı olarak altın **Salsa TV taç logosu**) ve Çocuk Modu arka planlarıyla otomatik eşleşen **4 Çocuk Kawaii Alarm Saati** teması.
 * **🔐 Profil Bazlı Ayarlar ve Canlı Görünüm (`Live UI`) İzinleri**: Her profilde **Ayarlar ve Kontrol Merkezi** (Menü, üst çubuk ve Kontrol Merkezi) ile **Canlı Görünüm Ayarları** erişimini ayrı ayrı **Açık**, **PIN Kilitli** veya **Gizli** olarak ayarlayın.
 * **🎛️ Tam Ekran Kontrol Merkezi ve Varsayılan Dinamik Aurora**: **Hareketli Dinamik Aurora** ve her iki üst simge (**Ayarlar + Kontrol Merkezi**) varsayılan olarak etkindir; **TV Girişleri (HDMI / Tuner / AV)**, **Bluetooth ve eşleşen cihazlar** ve **Temel Uygulama Ayarları** 21 dilde %100 çeviriyle sunulur.

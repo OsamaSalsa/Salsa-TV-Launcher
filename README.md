@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v3.2
+# 📺 Salsa TV Launcher v3.4
 
 ![Home Screen](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *The All-in-One TV solution that replaces dozens of separate apps on your device.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-3.2-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-3.4-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -39,7 +39,14 @@ Most smart TV launchers today are cluttered with forced ads, heavy video preview
 
 ## 🌟 New Features & Latest Enhancements
 
-### 🆕 What's New in Version 3.2
+### 🆕 What's New in Version 3.4
+* **🎨 New Glowing SalsaTV Mobile Icon & HD TV Banner / Splash**: Refreshed app branding with a new glowing adaptive SalsaTV icon for mobile devices and a crisp 16:9 HD banner used for both the Android TV Leanback tile and startup splash screen.
+* **🧸 Full Arabic Kids Mode Font (`Playpen Sans Arabic`) & Adjustable Apps Start Position**: Upgraded Kids Mode Arabic typography to the full variable-weight **Playpen Sans Arabic** font, aligned the default Kids Mode apps starting offset with Standard Mode (`450dp`) with smooth top-bar shrinking on scroll, and added live **Apps Start Position** control inside Kids Live UI Settings.
+* **🎛️ Compact Quick Control Center & Polished Selection Menus**: Streamlined Quick Control Center into a clean, compact single-screen layout without long inline color/theme sub-panels while keeping instant one-click Wallpaper Style and Screensaver Mode cycling.
+* **🏆 Focused 9-Sport Live Sports Hub**: Streamlined the live Sports Hub to **9 core sports** (Football, Basketball, Tennis, Handball, Volleyball, American Football, Ice Hockey, Baseball, and Rugby).
+* **⚡ Lighter ~5.4 MB APK, Smoother 60fps Engine & Security Hardening**: Shrunk the APK to **~5.4 MB** through high-quality WebP asset compression and removing 2,100+ unused strings and dead code; moved Voice Search animations to the draw phase and keyed lists for zero-jank scrolling; hardened WebViews, backup validation (PINs excluded, 5 MB limit), installer checks, and broad Android TV + mobile compatibility.
+
+### 📦 Highlights from Version 3.2
 * **🕒 Unified Clock Screensaver with 8 Themes (Including 4 Kids Kawaii Alarm Themes)**: All clocks are unified under a single **Clock** mode featuring **Classic Minimalist**, **Emerald Aurora Reflection** (with a **true baseline-aligned, vertically mirrored live reflection** of the real clock & seconds digits that updates dynamically and fades smoothly downward, plus live greeting & glass weather/city pills), **Tech Activity Rings** (live RAM/Storage/CPU gauges & telemetry), **Royal Gold Chronograph** (mechanical sweeping hands, live TEMP/RAM/DISK sub-dials, and the golden **Salsa TV crown emblem** both behind the watch hands on the dial and as a refined 15% translucent full-screen background watermark), and **4 Kids Kawaii Alarm Clock** themes matched 1-to-1 with each Kids Mode background (auto-applied for Kids profiles and seamlessly restoring each user's screensaver on exit).
 * **🔐 Granular Per-Profile Settings & Live Appearance Permissions**: Inside each profile's permissions, independently configure **Settings & Control Center** (covers Menu, Top Bar, and Control Center access) and **Live Appearance Settings** (Home visual customization HUD) as **Open**, **PIN-Locked**, or **Hidden** — enforced consistently across Top Bar, Kids Mode, remote keys, Universal Search, Live UI Overlay, and IPTV quick settings.
 * **🎛️ Full-Screen Control Center & Default Animated Aurora**: **Dynamic Animated Aurora** and both **Settings + Control Center** top bar icons are active by default; Control Center opens full-screen with a **TV Inputs Switcher (HDMI / Tuner / AV)**, **Bluetooth toggle & paired devices**, and **Essential App Settings**, fully localized across all 21 languages.

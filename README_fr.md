@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v3.2
+# 📺 Salsa TV Launcher v3.4
 
 ![Écran d'accueil](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *La solution tout-en-un qui remplace des dizaines d'applications séparées sur votre téléviseur.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-3.2-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-3.4-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -39,7 +39,14 @@ La plupart des lanceurs Android TV actuels sont saturés de publicités imposée
 
 ## 🌟 Nouvelles fonctionnalités et améliorations récentes
 
-### 🆕 Nouveautés de la version 3.2
+### 🆕 Nouveautés de la version 3.4
+* **🎨 Nouvelle icône mobile lumineuse SalsaTV & bannière TV HD / écran de démarrage**: Identité visuelle modernisée avec une icône adaptative lumineuse pour mobile et une bannière HD 16:9 nette pour Android TV et l'écran de lancement.
+* **🧸 Police arabe complète Mode Enfants (`Playpen Sans Arabic`) & position de départ réglable**: Mise à niveau de la police arabe Mode Enfants vers la version variable complète **Playpen Sans Arabic**, alignement de l'espacement initial sur le mode standard (`450dp`) avec réduction fluide de la barre supérieure au défilement, et ajout du réglage en direct de la **Position des applications** dans Kids Live UI.
+* **🎛️ Centre de Contrôle compact et menus de sélection améliorés**: Centre de Contrôle raccourci, clair et rapide sans longs sous-panneaux intégrés de couleurs/thèmes, tout en conservant le changement rapide du fond d'écran et de l'écran de veille.
+* **🏆 Hub Sportif en direct recentré sur 9 sports**: Centré sur **9 sports essentiels** (Football, Basketball, Tennis, Handball, Volleyball, Football américain, Hockey sur glace, Baseball et Rugby).
+* **⚡ APK allégé (~5,4 Mo), moteur 60fps plus fluide & sécurité renforcée**: Réduction de l'APK à **~5,4 Mo** grâce à la compression WebP haute qualité et à la suppression de plus de 2 100 chaînes et fichiers inutilisés ; animations de recherche vocale sans recomposition, WebViews durcies, sauvegardes sécurisées (sans codes PIN, limite 5 Mo) et compatibilité TV + mobile.
+
+### 📦 Points forts de la version 3.2
 * **🕒 Écran de veille Horloge unifié avec 8 thèmes (dont 4 thèmes Kawaii Enfants)** : Toutes les horloges sont réunies sous **Horloge** : **Classique Minimaliste**, **Aurore Émeraude avec Reflet** (dotée d'un **véritable reflet miroir vertical en temps réel des chiffres de l'heure et des secondes**, aligné sur la ligne de base et s'estompant doucement vers le bas), **Anneaux d'Activité Tech** (jauges RAM/Stockage/CPU en direct), **Chronographe Or Royal** (aiguilles fluides, sous-cadrans TEMP/RAM/DISK en direct et l'**emblème doré Salsa TV** sur le cadran derrière les aiguilles ainsi qu'en filigrane plein écran translucide à 15 %) et **4 thèmes Réveil Kawaii Enfants** associés automatiquement aux 4 fonds du Mode Enfants.
 * **🔐 Permissions par profil pour Paramètres & Apparence en direct (`Live UI`)** : Configurez séparément pour chaque profil **Paramètres & Centre de contrôle** (Menu, barre supérieure et Centre de contrôle) ainsi que **Paramètres d'apparence en direct** en mode **Ouvert**, **Verrouillé par PIN** ou **Masqué**, appliqué partout dans l'application.
 * **🎛️ Centre de contrôle plein écran & Aurore dynamique par défaut** : **Aurore dynamique animée** et les deux icônes (**Paramètres + Centre de contrôle**) sont actifs par défaut, avec **sélecteur d'entrées TV (HDMI / Tuner / AV)**, **Bluetooth & appareils appairés** et **Paramètres essentiels** traduits dans les 21 langues.

@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v3.2
+# 📺 Salsa TV Launcher v3.4
 
 **Odkryj przyszłość domowej rozrywki dzięki nowoczesnemu, ultraszybkiemu i kinowemu interfejsowi TV.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-3.2-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-3.4-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -35,7 +35,14 @@ Zaprojektowany specjalnie pod obsługę pilotem telewizyjnym (nawigacja D-Pad), 
 
 ## 🚀 Główne Funkcje
 
-### 🆕 Nowości w wersji 3.2
+### 🆕 Nowości w wersji 3.4
+* **🎨 Nowa świecąca ikona mobilna SalsaTV oraz baner HD TV / ekran startowy**: Odświeżony wygląd z nową adaptacyjną ikoną SalsaTV dla urządzeń mobilnych oraz ostrym banerem 16:9 HD dla Android TV i ekranu startowego.
+* **🧸 Pełna arabska czcionka Kids Mode (`Playpen Sans Arabic`) i regulowana pozycja startowa aplikacji**: Pełna zmienna czcionka **Playpen Sans Arabic** dla arabskiego Kids Mode, domyślny odstęp startowy aplikacji dopasowany do trybu standardowego (`450dp`) z płynnym zwijaniem górnego paska podczas przewijania oraz regulacja **Pozycji startowej aplikacji** na żywo w Kids Live UI.
+* **🎛️ Kompaktowe Centrum Sterowania**: Usunięto długie wbudowane panele podrzędne kolorów i motywów, dzięki czemu Centrum Sterowania jest krótkie, przejrzyste i błyskawiczne przy zachowaniu szybkiej zmiany stylu tapety i wygaszacza.
+* **🏆 Centrum Sportowe na żywo z 9 dyscyplinami**: Skoncentrowane na **9 głównych sportach** (Piłka nożna, Koszykówka, Tenis, Piłka ręczna, Siatkówka, Futbol amerykański, Hokej na lodzie, Baseball i Rugby).
+* **⚡ Lżejszy plik APK (~5,4 MB), płynniejsze 60fps i wzmocnione bezpieczeństwo**: Zmniejszono rozmiar APK do **~5,4 MB** dzięki kompresji WebP i usunięciu ponad 2 100 nieużywanych napisów oraz zbędnego kodu; zoptymalizowano animacje wyszukiwania głosowego i listy, wzmocniono WebView, walidację kopii zapasowych (bez PIN-ów, limit 5 MB) oraz zgodność TV i mobile.
+
+### 📦 Najważniejsze funkcje wersji 3.2
 * **🕒 Zunifikowany Wygaszacz Zegara z 8 Motywami (w tym 4 Dziecięce Motywy Kawaii)**: Wszystkie zegary połączone w jednym trybie **Zegar**: **Klasyczny Minimalistyczny**, **Szmaragdowa Zorza z Odbiciem** (z **prawdziwym pionowym odbiciem lustrzanym na żywo cyfr godziny i sekund** wyrównanym tuż pod linią bazową, które zmienia się z czasem i płynnie zanika w dół), **Pierścienie Aktywności Tech** (wskaźniki RAM/Pamięci/CPU na żywo), **Królewski Złoty Chronograf** (płynne wskazówki analogowe, podtarcze TEMP/RAM/DISK na żywo oraz złoty **emblemat z koroną Salsa TV** na tarczy za wskazówkami i jako subtelny półprzezroczysty znak wodny 15% na całym ekranie) oraz **4 motywy budzika Kawaii dla dzieci** automatycznie dopasowane do tła Trybu Dziecka.
 * **🔐 Uprawnienia Profilu dla Ustawień i Wyglądu na Żywo (`Live UI`)**: Niezależnie ustaw dla każdego profilu dostęp do **Ustawień i Centrum Sterowania** (Menu, górny pasek, Centrum Sterowania) oraz **Ustawień Wyglądu na Żywo** jako **Otwarte**, **Zablokowane PIN-em** lub **Ukryte**.
 * **🎛️ Pełnoekranowe Centrum Sterowania i Domyślna Dynamiczna Zorza**: **Animowana dynamiczna zorza** oraz obie ikony (**Ustawienia + Centrum Sterowania**) są aktywne domyślnie; zawiera **przełącznik wejść TV (HDMI / Tuner / AV)**, **Bluetooth i sparowane urządzenia** oraz **Podstawowe ustawienia** w 21 językach.
