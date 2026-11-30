@@ -1,0 +1,28 @@
+# ==============================================================================
+# GitHub Showcase & OTA Distribution Whitelist (NO Source Code Published)
+# ==============================================================================
+# Only publishes:
+#   - Multilingual README showcase pages (README.md, README_*.md)
+#   - Screenshots used by README pages (docs/screenshots/**)
+#   - Kids Mode remote theme wallpapers (kids_themes/**)
+#   - Pre-built APK in root directory (salsa-tv-launcher.apk)
+#   - Auto-updater manifest for devices (version.json)
+# All Kotlin source code, Gradle build scripts, workflows, secrets, and caches
+# remain strictly private and ignored from GitHub.
+# ==============================================================================
+
+# Ignore everything in the repository by default
+/*
+
+# Explicitly allow only public showcase, Kids Mode themes, APK, and OTA files
+!.gitignore
+!README.md
+!README_*.md
+!docs/
+docs/*
+!docs/screenshots/
+!docs/screenshots/**
+!kids_themes/
+!kids_themes/**
+!salsa-tv-launcher.apk
+!version.json
