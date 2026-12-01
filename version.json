@@ -2,7 +2,7 @@
   "versionCode": 19,
   "versionName": "3.5",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk",
-  "sha256": "740307d9d6728879de9d42076b6a608304b37aaea5a704aaa3809d779ff4585d",
-  "changelog": "Salsa TV Launcher v3.5 - Unified Screensaver snow & rain particle effects on the Weather screen, WebView renderer stability fix against LMK/fullscreen kills, strict HTTPS & origin-scoped WebView bridges, scrubbed parental PIN backups, and full v3.5 OTA auto-update support",
+  "sha256": "92d0b4d576b5e5296ac0cc6d813ab4bbade66bccdf8ae30d98e5244596c1de5a",
+  "changelog": "Salsa TV Launcher v3.5 - Dual-source Salsa Store merge with 703061.rafiqtech.com as primary source, unified Screensaver snow & rain particle effects on Weather screen, WebView stability fixes, HTTP browser support, and Internet ADB setup step",
   "mandatory": false
 }
