@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.0
+# 📺 Salsa TV Launcher v5.01
 
 ![홈 화면](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *기기에 설치된 수십 개의 개별 앱을 하나로 대체하는 올인원 TV 솔루션입니다.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.0-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -38,6 +38,11 @@
 ---
 
 ## 🌟 새로운 기능 및 최신 개선 사항
+
+### 🆕 버전 5.01의 새로운 기능
+* **🏠 시작 시 깔끔한 기본 런처 설정 안내 (ADB는 설정에서만 제공)**: 앱 시작 시에는 표준 Android 시스템 창으로 **기본 런처 설정**만 안내하며 부팅 시 ADB 팝업을 띄우지 않습니다. 내장 로컬 ADB **런처 관리자**는 **설정 > 시스템 및 TV 바로가기**에서만 사용할 수 있습니다.
+* **🧸 키즈 모드 두 번 누르기(`Double-tap`) 보호 및 리모컨 가이드 업데이트**: 키즈 모드에서 설정, 메뉴(`☰`), 계정 전환, IPTV 또는 `OK` 길게 누르기를 한 번 누르면 차분한 **2초 안내 메시지**가 나타나며, 2초 이내에 두 번 누르면(`Double-tap`) PIN 창이 열립니다 — 21개 언어 **리모컨 가이드**에도 반영되었습니다.
+* **📁 파일 및 저장소 권한, 사용자 지정 배경화면 및 일반 다운로드**: **설정**과 **빠른 제어 센터** 모두에서 **파일 및 저장소 권한**을 관리하고 기기 파일에서 **사용자 지정 배경화면**을 선택할 수 있으며, **Mini Downloader**로 일반 파일을 `Downloads` 폴더에 저장합니다.
 
 ### 🆕 버전 3.4 새로운 기능
 * **🎨 새로운 네온 SalsaTV 모바일 아이콘 및 HD TV 배너 / 스플래시**: 모바일용 적응형 발광 SalsaTV 아이콘과 Android TV 및 시작 화면용 선명한 16:9 HD 배너 적용.
@@ -136,7 +141,7 @@
 * **기본 HTTPS 통신 (`network_security_config.xml`)**: 암호화되지 않은 HTTP 트래픽을 전역 차단(`cleartextTrafficPermitted="false"`)하고 필요한 최소 예외만 허용합니다.
 * **WebView 세이프 브라우징 활성화**: 모든 내장 WebView에 Google Safe Browsing이 활성화(`EnableSafeBrowsing=true`)되며 원격 측정은 비활성화(`MetricsOptOut=true`)됩니다.
 * **검증된 OTA 자동 업데이트**: GitHub에서 내려받은 업데이트 APK 설치 전 **SHA-256 해시**(`version.json`), **패키지 이름**, **APK 서명 인증서**를 검증합니다.
-* **광범위한 저장소 권한 미사용 (`MANAGE_EXTERNAL_STORAGE` 없음)**: 모든 로컬 배경화면, 동영상, MP3, 사진 및 백업은 권한 없는 **Storage Access Framework(SAF)** 선택기를 사용합니다.
+* **광범위한 전체 파일 권한 미사용 (`MANAGE_EXTERNAL_STORAGE` 없음)**: `MANAGE_EXTERNAL_STORAGE`를 요청하지 않으며, 안전한 **SAF** 선택기와 함께 **설정** 및 **제어 센터**에서 관리할 수 있는 선택적 미디어/저장소 권한(`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`, `READ_EXTERNAL_STORAGE` ≤ API 32, `WRITE_EXTERNAL_STORAGE` ≤ API 29)으로 배경화면 선택 및 다운로드를 지원합니다.
 * **권한 사용 목적**: `INTERNET`/`ACCESS_NETWORK_STATE`(IPTV, 대시보드, 스토어, OTA), 선택형 `ACCESS_COARSE_LOCATION`(도시 수준 날씨), 선택형 `RECORD_AUDIO`(음성 검색 `🎤` 전용), `REQUEST_INSTALL_PACKAGES`/`REQUEST_DELETE_PACKAGES`(사용자 직접 설치/삭제 시), `BIND_VPN_SERVICE`(로컬 AdGuard DNS 보호), `RECEIVE_BOOT_COMPLETED`.
 
 ---
@@ -198,6 +203,7 @@ adb install -r salsa-tv-launcher.apk
 | **메뉴 버튼 (`☰` 세 줄 버튼)** | 화면별 맞춤 동작: **홈 화면**에서는 **설정** 열기, **IPTV**(목록 및 플레이어)에서는 **IPTV 설정** 열기(`INFO`/`GUIDE`는 채널 정보 표시줄 전환), **웹 포털 및 게임**에서는 **가상 마우스 모드** 전환. |
 | **음성 / Google 어시스턴트 버튼 (`🎤`)** | 앱 내 음성 검색을 열어 앱, IPTV 채널 또는 웹 검색 실행. |
 | **뒤로 가기 버튼** | 이전 화면으로 돌아가거나 앱을 종료하지 않고 안전하게 홈으로 복귀. |
+| **두 번 누르기 (`Double-tap • 2×`)** | **키즈 모드 보호**: 키즈 모드에서 설정, 메뉴(`☰`), 프로필, IPTV 또는 `OK` 길게 누르기를 1회 누르면 2초 안내가 뜨며, 2초 이내 2회 누르면 보호 PIN 창이 열립니다. |
 
 ---
 

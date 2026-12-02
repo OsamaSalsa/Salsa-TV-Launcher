@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.0
+# 📺 Salsa TV Launcher v5.01
 
 **Trải nghiệm tương lai của giải trí gia đình với giao diện TV hiện đại, siêu mượt và đậm chất điện ảnh.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.0-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)
@@ -33,6 +33,11 @@
 ---
 
 ## 🚀 Tính Năng Nổi Bật
+
+### 🆕 Có gì mới ở Phiên bản 5.01
+* **🏠 Hỏi đặt làm Launcher Mặc định gọn gàng khi mở app (ADB chỉ trong Cài đặt)**: Khi khởi động, ứng dụng chỉ yêu cầu đặt làm **Launcher Mặc định** qua hộp thoại hệ thống Android chuẩn — không hiển thị cửa sổ ADB lúc mở app; **Quản lý Launcher (ADB cục bộ)** chỉ nằm riêng trong **Cài đặt > Hệ thống & Lối tắt TV**.
+* **🧸 Bảo vệ Nhấn đúp (`Double-tap`) Chế độ Trẻ em & Cập nhật Hướng dẫn Remote**: Trong Chế độ Trẻ em, nhấn 1 lần vào Cài đặt, Menu (`☰`), Đổi tài khoản, IPTV hoặc nhấn giữ `OK` sẽ hiện nhắc nhở nhẹ nhàng **2 giây**; nhấn đúp (`Double-tap`) trong 2 giây để mở hộp thoại PIN — đã được bổ sung vào **Hướng dẫn Điều khiển TV** ở tất cả 21 ngôn ngữ.
+* **📁 Quyền Tệp & Bộ nhớ, Hình nền Tùy chỉnh & Tải tệp Chung**: Quản lý **Quyền tệp & bộ nhớ** và chọn **Hình nền tùy chỉnh** từ tệp thiết bị ngay trong **Cài đặt** và **Trung tâm Điều khiển Nhanh**, hỗ trợ **Mini Downloader** lưu các tệp thông thường trực tiếp vào thư mục `Downloads`.
 
 ### 🆕 Tính Năng Mới ở Phiên Bản 3.4
 * **🎨 Biểu tượng di động SalsaTV phát sáng mới & Banner TV HD / Màn hình khởi động**: Làm mới nhận diện với biểu tượng thích ứng SalsaTV phát sáng cho điện thoại và banner HD 16:9 sắc nét cho Android TV cùng màn hình khởi động.
@@ -158,6 +163,7 @@ Salsa TV Launcher được thiết kế để điều khiển dễ dàng bằng 
 | **Phím Điều Hướng (D-Pad)** | Trên toàn bộ ứng dụng | Di chuyển mượt mà giữa các danh mục, ứng dụng, kênh và nút điều khiển phát. |
 | **Phím Số (`0–9`)** | Danh sách kênh / Trình phát IPTV | **Chuyển Kênh Nhanh (Quick Zap)** nhảy trực tiếp tới bất kỳ số kênh nào. |
 | **Nút Quay Lại (Back)** | Trong cửa sổ / trình phát | Đóng các menu đang mở, thoát toàn màn hình hoặc quay lại đầu màn hình chính. |
+| **Nhấn đúp (`Double-tap • 2×`)** | Chế độ Trẻ em • Cài đặt • Hồ sơ • Menu | Nhấn lần 1 hiện thông báo nhẹ 2 giây; nhấn đúp (`Double-tap`) trong vòng 2 giây để mở hộp thoại mã PIN bảo vệ. |
 
 > 💡 **Mẹo:** Bạn cũng có thể xem toàn bộ hướng dẫn nút bấm này ngay trong ứng dụng tại mục **Cài đặt > Hướng dẫn điều khiển**.
 
@@ -167,7 +173,7 @@ Salsa TV Launcher được thiết kế để điều khiển dễ dàng bằng 
 
 * **HTTPS Mặc Định & WebView Duyệt Web An Toàn:** Toàn bộ kết nối mạng áp dụng HTTPS qua `network_security_config.xml` (`cleartextTrafficPermitted="false"`); WebView tích hợp bật **Safe Browsing** (`EnableSafeBrowsing=true`) và tắt đo lường (`MetricsOptOut=true`).
 * **Cập Nhật OTA Có Xác Thực:** Trước khi cài đặt bản cập nhật, ứng dụng luôn kiểm tra mã băm **SHA-256** trong `version.json`, tên gói và **chứng chỉ ký số APK**.
-* **Không Yêu Cầu Quyền Bộ Nhớ Rộng (`Không dùng MANAGE_EXTERNAL_STORAGE`):** Mọi thao tác chọn hình nền, trình chiếu ảnh, tệp MP3 hoặc video cục bộ đều sử dụng **Storage Access Framework (SAF)** không cần quyền truy cập toàn bộ bộ nhớ.
+* **Không yêu cầu quyền truy cập toàn bộ tệp (`Không dùng MANAGE_EXTERNAL_STORAGE`):** Không bao giờ yêu cầu `MANAGE_EXTERNAL_STORAGE`; kết hợp bộ chọn **SAF** an toàn cùng quyền phương tiện/bộ nhớ tùy chọn (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`, `READ_EXTERNAL_STORAGE` ≤ API 32, `WRITE_EXTERNAL_STORAGE` ≤ API 29) quản lý trong **Cài đặt** và **Trung tâm Điều khiển** cho hình nền tùy chỉnh và tải xuống.
 * **Giải Thích Từng Quyền:**
   * `INTERNET` & `ACCESS_NETWORK_STATE`: Dùng cho thời tiết, bảng thông tin trực tiếp, phát IPTV, cổng web và cập nhật OTA.
   * `ACCESS_COARSE_LOCATION` *(Tùy chọn)*: Chỉ dùng để tự động xác định thời tiết địa phương (có thể chọn thành phố thủ công).

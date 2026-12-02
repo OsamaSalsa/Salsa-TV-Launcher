@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.0
+# 📺 Salsa TV Launcher v5.01
 
 ![الشاشة الرئيسية](docs/screenshots/home_ar.png)
 
@@ -10,7 +10,7 @@
 *الحل الشامل الذي يغنيك عن عشرات التطبيقات المنفصلة على تلفازك الذكي.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.0-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -40,6 +40,11 @@
 ---
 
 ## 🌟 أحدث الميزات والإضافات المطوّرة
+
+### 🆕 أبرز إضافات وتحديثات الإصدار 5.01
+* **🏠 طلب تعيين اللانشر كافتراضي فقط عند البداية (ADB في الإعدادات فقط)**: عند بدء التشغيل، يطلب التطبيق تعيين **Salsa TV** كمشغل افتراضي عبر نافذة النظام القياسية فقط دون إظهار نافذة ADB عند الإقلاع؛ بينما يظل **Launcher Manager (ADB المحلي)** متاحاً حصرياً داخل **الإعدادات > النظام واختصارات التلفاز**.
+* **🧸 حماية وضع الأطفال بالضغط المزدوج (`Double-tap`) وتحديث دليل الريموت**: داخل وضع الأطفال، الضغطة الواحدة على الإعدادات أو زر القائمة (`☰`) أو تبديل الحسابات أو IPTV أو الضغط المطوّل على `OK` تُظهر رسالة تنبيهية هادئة لمدة **ثانيتين** فقط؛ والضغط مرتين (**Double-tap**) خلال ثانيتين يفتح نافذة رمز PIN — مع إضافة شرح **الضغط المزدوج** داخل **دليل أزرار الريموت** بجميع اللغات الـ 21.
+* **📁 صلاحيات الملفات والتخزين، خلفيات مخصصة وحفظ التنزيلات**: إدارة **صلاحيات الملفات والتخزين** واختيار **خلفية مخصصة** من ملفات الجهاز مباشرة عبر كل من **الإعدادات** و**مركز التحكم السريع**، مع دعم حفظ الملفات العامة عبر **Mini Downloader** مباشرة في مجلد `Downloads`.
 
 ### 🆕 أبرز إضافات وتحديثات الإصدار 3.4
 * **🎨 أيقونة SalsaTV المضيئة الجديدة للموبايل وبانر التلفاز وشاشة البداية HD**: تحديث الهوية البصرية بأيقونة SalsaTV مضيئة متكيفة للهواتف وبانر عالي الدقة بنسبة 16:9 لشاشة Android TV وشاشة البداية.
@@ -143,7 +148,7 @@
 * **تشفير الاتصالات (`network_security_config.xml`)**: تم تعطيل الاتصالات غير المشفرة افتراضياً (`usesCleartextTraffic="false"`) مع حصر الاستثناءات في النطاقات الضرورية التي لا تدعم HTTPS فقط.
 * **تفعيل التصفح الآمن (`WebView Safe Browsing`)**: تم تفعيل `EnableSafeBrowsing=true` في جميع نوافذ الويب المدمجة لحماية المستخدم من المواقع الضارة، مع تعطيل إرسال إحصائيات الاستخدام (`MetricsOptOut=true`).
 * **التحقق المزدوج من التحديث التلقائي (`SHA-256 + Signature Verification`)**: قبل تثبيت أي تحديث يتم تحميله من GitHub، يتحقق `AppUpdateManager` من تطابق بصمة الملف **`SHA-256`** (الموجودة في `version.json`)، وتطابق **اسم الحزمة (`packageName`)**، وتطابق **شهادة التوقيع الرقمي (`Signing Certificate`)** مع النسخة المثبتة على الجهاز.
-* **بدون صلاحية الوصول الشامل للملفات (`No MANAGE_EXTERNAL_STORAGE`)**: تم الاستغناء تماماً عن صلاحيات التخزين الواسعة (`MANAGE_EXTERNAL_STORAGE` و `READ/WRITE_EXTERNAL_STORAGE`) والاعتماد على منتقي ملفات النظام الآمن (`Storage Access Framework / SAF`) لاختيار الخلفيات أو الفيديوهات أو ملفات MP3 أو النسخ الاحتياطية.
+* **بدون صلاحية الوصول الشامل لجميع الملفات (`No MANAGE_EXTERNAL_STORAGE`)**: لا يطلب التطبيق صلاحية `MANAGE_EXTERNAL_STORAGE`، ويعتمد على منتقي النظام الآمن (`SAF`) مع صلاحيات الوسائط والتخزين الاختيارية (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO` و`READ_EXTERNAL_STORAGE` / `WRITE_EXTERNAL_STORAGE` للإصدارات الأقدم) القابلة للمنح والإدارة من **الإعدادات** و**مركز التحكم السريع** للخلفيات المخصصة وحفظ التنزيلات.
 
 | الصلاحية | سبب الاستخدام في التطبيق |
 | :--- | :--- |
@@ -222,6 +227,7 @@ adb install -r salsa-tv-launcher.apk
 | **زر الأوامر الصوتية (`🎤 Google Assistant`)** | فتح البحث الصوتي المدمج للبحث الفوري عن التطبيقات والقنوات أو البحث في الإنترنت. |
 | **زر الإعدادات في الريموت (`Settings`)** | يفتح مركز التحكم السريع أو يذهب للإعدادات مباشرة (حسب اختيارك في إعدادات أيقونة الشريط العلوي). |
 | **زر الرجوع (Back)** | العودة للشاشة السابقة أو الرجوع للشاشة الرئيسية بأمان دون إغلاق اللانشر. |
+| **الضغط المزدوج (`Double-tap • 2×`)** | **حماية وضع الأطفال**: داخل وضع الأطفال، الضغطة الواحدة على الإعدادات أو القائمة (`☰`) أو الحسابات أو IPTV أو المطوّلة على `OK` تعرض تنبيهاً هادئاً لمدة ثانيتين؛ والضغطة الثانية خلال ثانيتين تفتح رمز الحماية `PIN`. |
 
 ---
 

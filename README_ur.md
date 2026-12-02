@@ -4,12 +4,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.0
+# 📺 Salsa TV Launcher v5.01
 
 **جدید، تیز رفتار اور سنیما طرز کے ٹی وی انٹرفیس کے ساتھ گھریلو تفریح کے مستقبل کا تجربہ کریں۔**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.0-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)
@@ -35,6 +35,11 @@
 ---
 
 ## 🚀 نمایاں خصوصیات
+
+### 🆕 ورژن 5.01 کی نئی خصوصیات
+* **🏠 آغاز پر صرف ڈیفالٹ لانچر کی درخواست (ADB صرف ترتیبات میں):** ایپ کے آغاز پر صرف معیاری Android سسٹم ڈائیلاگ کے ذریعے **ڈیفالٹ لانچر** مقرر کرنے کی درخواست کی جاتی ہے — شروع میں کوئی ADB ونڈو نہیں آتی؛ مقامی ADB **لانچر مینیجر** خصوصی طور پر **ترتیبات > سسٹم اور TV شارٹ کٹس** میں موجود ہے۔
+* **🧸 کڈز موڈ ڈبل ٹیپ (`Double-tap`) تحفظ اور ریموٹ گائیڈ اپ ڈیٹ:** کڈز موڈ میں ترتیبات، مینو (`☰`)، اکاؤنٹ تبدیلی، IPTV یا طویل `OK` پر ایک بار دبانے سے **2 سیکنڈ** کا پرسکون انتباہ دکھائی دیتا ہے؛ 2 سیکنڈ میں دو بار دبانے (`Double-tap`) سے PIN باکس کھلتا ہے — جو اب تمام 21 زبانوں کی **ریموٹ کنٹرول گائیڈ** میں شامل ہے۔
+* **📁 فائلیں اور اسٹوریج اجازتیں، حسبِ منشا وال پیپرز اور عمومی ڈاؤن لوڈز:** **ترتیبات** اور **فوری کنٹرول سینٹر** دونوں میں **فائل و اسٹوریج اجازت** کا انتظام کریں اور ڈیوائس کی فائلوں سے **اپنا وال پیپر** منتخب کریں، نیز **Mini Downloader** کے ذریعے عمومی فائلیں براہِ راست `Downloads` میں محفوظ کریں۔
 
 ### 🆕 ورژن 3.4 کی نئی خصوصیات
 * **🎨 نیا چمکدار SalsaTV موبائل آئیکن اور HD ٹی وی بینر / اسپلیش اسکرین**: موبائل کے لیے نیا روشن اڈاپٹیو SalsaTV آئیکن اور Android TV و اسٹارٹ اپ اسکرین کے لیے واضح 16:9 HD بینر۔
@@ -160,6 +165,7 @@ Salsa TV Launcher کو کسی بھی معیاری Android TV ریموٹ کے س�
 | **سمت کے بٹن (D-Pad)** | پوری ایپلیکیشن میں | زمرہ جات، ایپس، چینلز اور پلیئر کنٹرولز کے درمیان ہموار نیویگیشن۔ |
 | **عددی بٹن (`0–9`)** | IPTV چینل فہرست / پلیئر | کسی بھی چینل نمبر پر فوراً جانے کے لیے **فوری عددی تبدیلی (Quick Zap)** استعمال کرتا ہے۔ |
 | **واپسی کا بٹن (Back)** | ونڈوز یا پلیئر کے اندر | کھلے مینو بند کرتا ہے، فل اسکرین پلیئر سے باہر نکلتا ہے یا ہوم اسکرین کے آغاز پر واپس لے جاتا ہے۔ |
+| **ڈبل ٹیپ (`Double-tap • 2×`)** | کڈز موڈ • ترتیبات • پروفائلز • مینوز | پہلی بار دبانے پر 2 سیکنڈ کا پرسکون پیغام ظاہر ہوتا ہے؛ حفاظتی PIN کھولنے کے لیے 2 سیکنڈ کے اندر دو بار (`Double-tap`) دبائیں۔ |
 
 > 💡 **مشورہ:** آپ یہ مکمل گائیڈ ایپ کے اندر **ترتیبات (Settings) > ریموٹ کنٹرول گائیڈ** میں بھی کسی بھی وقت دیکھ سکتے ہیں۔
 
@@ -169,7 +175,7 @@ Salsa TV Launcher کو کسی بھی معیاری Android TV ریموٹ کے س�
 
 * **بنیادی HTTPS اور WebView Safe Browsing:** تمام نیٹ ورک کنکشنز `network_security_config.xml` (`cleartextTrafficPermitted="false"`) کے تحت HTTPS پر مبنی ہیں، اور اندرونی WebView میں **Safe Browsing** (`EnableSafeBrowsing=true`) فعال جبکہ ٹیلی میٹری (`MetricsOptOut=true`) غیر فعال ہے۔
 * **تصدیق شدہ OTA خودکار اپ ڈیٹس:** کسی بھی اپ ڈیٹ APK کو انسٹال کرنے سے پہلے `version.json` میں موجود **SHA-256 ہیش**، پیکج کے نام اور **APK سائننگ سرٹیفکیٹ** کی مکمل جانچ کی جاتی ہے۔
-* **کوئی وسیع اسٹوریج اجازت نہیں (`MANAGE_EXTERNAL_STORAGE` کے بغیر):** وال پیپرز، فوٹو سلائیڈ شو، مقامی MP3 اور مقامی ویڈیوز کا انتخاب بغیر اضافی اجازت کے Android **Storage Access Framework (SAF)** کے ذریعے کیا جاتا ہے۔
+* **تمام فائلوں کی وسیع اجازت نہیں (`MANAGE_EXTERNAL_STORAGE` کے بغیر):** کبھی `MANAGE_EXTERNAL_STORAGE` طلب نہیں کرتا؛ محفوظ **SAF** چنندہ کے ساتھ **ترتیبات** اور **کنٹرول سینٹر** سے کنٹرول کی جانے والی اختیاری میڈیا/اسٹوریج اجازتیں (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`، `READ_EXTERNAL_STORAGE` ≤ API 32، `WRITE_EXTERNAL_STORAGE` ≤ API 29) حسبِ منشا وال پیپرز اور ڈاؤن لوڈز کے لیے استعمال کرتا ہے۔
 * **اجازتوں کی وضاحت:**
   * `INTERNET` اور `ACCESS_NETWORK_STATE`: موسم، لائیو ڈیش بورڈز، IPTV اسٹریمنگ، ویب پورٹلز اور OTA اپ ڈیٹس کے لیے۔
   * `ACCESS_COARSE_LOCATION` *(اختیاری)*: صرف خودکار مقامی موسم کے لیے (شہر کا دستی انتخاب بھی دستیاب ہے)۔

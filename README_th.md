@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.0
+# 📺 Salsa TV Launcher v5.01
 
 **สัมผัสอนาคตแห่งความบันเทิงภายในบ้านด้วยอินเทอร์เฟซทีวีที่ทันสมัย รวดเร็วเป็นพิเศษ และงดงามระดับภาพยนตร์**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.0-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -34,6 +34,11 @@
 ---
 
 ## 🚀 คุณสมบัติหลัก
+
+### 🆕 มีอะไรใหม่ในเวอร์ชัน 5.01
+* **🏠 ถามตั้งเป็น Launcher เริ่มต้นอย่างเรียบง่ายตอนเปิดแอป (ADB อยู่ในตั้งค่าเท่านั้น)**: ตอนเริ่มใช้งาน แอปจะขอให้ตั้งเป็น **Launcher เริ่มต้น** ผ่านหน้าต่างระบบ Android เท่านั้น โดยไม่แสดงหน้าต่าง ADB ตอนเปิดเครื่อง ส่วน **Launcher Manager (Local ADB)** จะอยู่ใน **การตั้งค่า > ระบบและทางลัดทีวี** เท่านั้น
+* **🧸 ป้องกันโหมดเด็กด้วยการกดสองครั้ง (`Double-tap`) และอัปเดตคู่มือรีโมท**: ในโหมดเด็ก การกดปุ่มการตั้งค่า เมนู (`☰`) สลับบัญชี IPTV หรือกด `OK` ค้าง 1 ครั้ง จะแสดงข้อความแจ้งเตือนแบบนุ่มนวลนาน **2 วินาที** และการกดสองครั้ง (`Double-tap`) ภายใน 2 วินาทีจะเปิดหน้าต่าง PIN — พร้อมเพิ่มคำแนะนำใน **คู่มือรีโมททีวี** ครบทั้ง 21 ภาษา
+* **📁 สิทธิ์ไฟล์และพื้นที่เก็บข้อมูล, วอลเปเปอร์กำหนดเอง & การดาวน์โหลดทั่วไป**: จัดการ **สิทธิ์ไฟล์และพื้นที่เก็บข้อมูล** และเลือก **วอลเปเปอร์กำหนดเอง** จากไฟล์ในเครื่องได้ทั้งใน **การตั้งค่า** และ **ศูนย์ควบคุมด่วน** พร้อมรองรับการบันทึกไฟล์ทั่วไปลงโฟลเดอร์ `Downloads` ผ่าน **Mini Downloader**
 
 ### 🆕 มีอะไรใหม่ในเวอร์ชัน 3.4
 * **🎨 ไอคอนมือถือ SalsaTV เรืองแสงใหม่ & แบนเนอร์ทีวี HD / หน้าจอเริ่มต้น**: ปรับโฉมใหม่ด้วยไอคอนแบบปรับตัวเรืองแสงสำหรับมือถือ และแบนเนอร์ HD 16:9 คมชัดสำหรับ Android TV และหน้าจอเริ่มแอป
@@ -153,7 +158,7 @@
 * **HTTPS เป็นค่าเริ่มต้น (`network_security_config.xml`)**: ปิดการรับส่ง HTTP แบบไม่เข้ารหัสทั่วทั้งแอป (`cleartextTrafficPermitted="false"`) ยกเว้นเฉพาะบริการที่จำเป็นเท่านั้น
 * **เปิดใช้งาน WebView Safe Browsing**: เปิดการป้องกัน Google Safe Browsing (`EnableSafeBrowsing=true`) โดยปิดการส่งข้อมูลสถิติ (`MetricsOptOut=true`)
 * **การอัปเดต OTA ที่ตรวจสอบความถูกต้อง**: ก่อนติดตั้งไฟล์อัปเดตจาก GitHub ระบบ `AppUpdateManager` จะตรวจสอบค่า **SHA-256** (`version.json`), **ชื่อแพ็กเกจ** และ **ใบรับรองลายเซ็น APK**
-* **ไม่ขอสิทธิ์เข้าถึงที่เก็บข้อมูลกว้าง (`ไม่มี MANAGE_EXTERNAL_STORAGE`)**: การเลือกไฟล์ทั้งหมดใช้ระบบปลอดภัย **Storage Access Framework (SAF)**
+* **ไม่ขอสิทธิ์เข้าถึงไฟล์ทั้งหมด (`ไม่มี MANAGE_EXTERNAL_STORAGE`)**: แอปไม่ขอสิทธิ์ `MANAGE_EXTERNAL_STORAGE` แต่ใช้ตัวเลือกไฟล์ **SAF** ที่ปลอดภัยร่วมกับสิทธิ์สื่อ/ที่เก็บข้อมูลแบบเลือกอนุญาต (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`, `READ_EXTERNAL_STORAGE` ≤ API 32, `WRITE_EXTERNAL_STORAGE` ≤ API 29) ที่จัดการได้ใน **การตั้งค่า** และ **ศูนย์ควบคุม** สำหรับวอลเปเปอร์กำหนดเองและการดาวน์โหลด
 * **คำอธิบายสิทธิ์**: `INTERNET`/`ACCESS_NETWORK_STATE` (IPTV, แดชบอร์ด, Store, OTA), `ACCESS_COARSE_LOCATION` แบบเลือกได้ (สภาพอากาศระดับเมือง), `RECORD_AUDIO` แบบเลือกได้ (ใช้เฉพาะการค้นหาด้วยเสียง `🎤`), `REQUEST_INSTALL_PACKAGES`/`REQUEST_DELETE_PACKAGES` (เฉพาะเมื่อผู้ใช้สั่งติดตั้ง/ลบ), `BIND_VPN_SERVICE` (เกราะป้องกัน AdGuard DNS ในเครื่อง) และ `RECEIVE_BOOT_COMPLETED`
 
 ---
@@ -171,6 +176,7 @@ Salsa TV Launcher ออกแบบมาให้ควบคุมได้�
 | **ปุ่มสั่งงานด้วยเสียง / Google Assistant (🎤)** | ทุกที่ในลอนเชอร์ | เปิด **การค้นหาด้วยเสียงอัจฉริยะ** ของ Salsa เพื่อค้นหาแอป ช่อง IPTV หรือสั่งงานด้วยเสียง |
 | **ปุ่มทิศทาง (D-Pad)** | ทั่วทั้งแอปพลิเคชัน | เลื่อนนำทางระหว่างหมวดหมู่ แอป ช่องทีวี และปุ่มควบคุมการเล่นอย่างลื่นไหล |
 | **ปุ่มย้อนกลับ (Back)** | ในหน้าต่างเมนู / เครื่องเล่น | ปิดเมนูที่เปิดอยู่ ออกจากโหมดเต็มจอ หรือกลับไปยังด้านบนสุดของหน้าจอหลัก |
+| **กดสองครั้ง (`Double-tap • 2×`)** | โหมดเด็ก • การตั้งค่า • โปรไฟล์ • เมนู | กดครั้งแรกแสดงคำแนะนำนุ่มนวล 2 วินาที กดซ้ำอีกครั้ง (`Double-tap`) ภายใน 2 วินาทีเพื่อเปิดหน้าต่างรหัส PIN |
 
 > 💡 **เคล็ดลับ:** คุณสามารถเปิดดูคู่มือปุ่มรีโมทฉบับเต็มได้ภายในแอปที่เมนู **การตั้งค่า > คู่มือการใช้รีโมท**
 

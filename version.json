@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "5.0",
+  "versionCode": 26,
+  "versionName": "5.01",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk",
-  "sha256": "b1eb9dcd8bdc1997c77d2bcd745b88265138a224c59694613715c63aba820538",
-  "changelog": "Salsa TV Launcher v5.0 - Kids Mode double-tap security guard with non-intrusive 2-second alert toast, file storage & media permissions for downloads and custom wallpaper images, and latest stability improvements",
+  "sha256": "6005a149409e7b20338af084a627aec5e1fbc09d5154ea5c2ffde8613c1ecc98",
+  "changelog": "Salsa TV Launcher v5.01 - Clean Default Launcher startup prompt (ADB in Settings only), Kids Mode Double-Tap (2x) protection with calm 2-second alert & 21-language Remote Guide, storage permissions & custom wallpapers in Settings and Control Center, plus universal OTA auto-update enabled for all builds.",
   "mandatory": false
 }

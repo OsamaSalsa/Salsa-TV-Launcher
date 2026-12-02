@@ -4,12 +4,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.0
+# 📺 Salsa TV Launcher v5.01
 
 **آینده سرگرمی‌های خانگی را با یک رابط کاربری مدرن، فوق‌سریع و سینمایی برای تلویزیون تجربه کنید.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.0-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,6 +36,11 @@
 ---
 
 ## 🚀 ویژگی‌های کلیدی
+
+### 🆕 ویژگی‌های جدید در نسخه 5.01
+* **🏠 درخواست ساده لانچر پیش‌فرض هنگام شروع (ADB فقط در تنظیمات)**: هنگام راه‌اندازی اولیه، برنامه تنها تنظیم به‌عنوان **لانچر پیش‌فرض** را از طریق پنجره استاندارد سیستم اندروید درخواست می‌کند و در شروع کار پنجره ADB نمایش نمی‌دهد؛ بخش **Launcher Manager (ADB محلی)** منحصراً داخل **تنظیمات > سیستم و میانبرهای تلویزیون** قرار دارد.
+* **🧸 محافظت حالت کودک با دوبار فشار (`Double-tap`) و به‌روزرسانی راهنمای ریموت**: در حالت کودک، یک‌بار فشار دادن تنظیمات، منو (`☰`)، تغییر حساب، IPTV یا نگه داشتن `OK` تنها یک پیام آرام **۲ ثانیه‌ای** نمایش می‌دهد و فشار دوم (`Double-tap`) ظرف ۲ ثانیه پنجره رمز PIN را باز می‌کند — همراه با افزودن راهنمای **Double-tap** به **راهنمای دکمه‌های ریموت** در هر ۲۱ زبان.
+* **📁 مجوزهای فایل و حافظه، پس‌زمینه سفارشی و ذخیره دانلودها**: مدیریت **مجوز فایل‌ها و حافظه** و انتخاب **پس‌زمینه سفارشی** از فایل‌های دستگاه مستقیماً از **تنظیمات** و **مرکز کنترل سریع**، همراه با ذخیره فایل‌های عمومی دانلودشده با **Mini Downloader** در پوشه `Downloads`.
 
 ### 🆕 ویژگی‌های جدید در نسخه 3.4
 * **🎨 آیکون درخشان جدید SalsaTV برای موبایل و بنر HD تلویزیون / صفحه شروع**: ظاهر تازه با آیکون تطبیقی درخشان SalsaTV برای گوشی‌ها و بنر HD با نسبت 16:9 برای Android TV و صفحه راه‌اندازی.
@@ -155,7 +160,7 @@
 * **رمزنگاری HTTPS پیش‌فرض (`network_security_config.xml`)**: ترافیک HTTP غیررمزنگاری‌شده به‌صورت سراسری غیرفعال است (`cleartextTrafficPermitted="false"`) به جز استثناهای ضروری.
 * **مرور ایمن وب فعال (`WebView Safe Browsing`)**: محافظت Google Safe Browsing در تمام WebViewها فعال (`EnableSafeBrowsing=true`) و ارسال آمار غیرفعال (`MetricsOptOut=true`) است.
 * **بروزرسانی OTA تاییدشده**: پیش از نصب هر بروزرسانی از GitHub، هش **SHA-256** (`version.json`)، **نام بسته** و **گواهی امضای APK** بررسی و تطبیق داده می‌شوند.
-* **بدون دسترسی گسترده حافظه (`بدون MANAGE_EXTERNAL_STORAGE`)**: تمامی فایل‌های محلی از طریق انتخابگر ایمن **Storage Access Framework (SAF)** انتخاب می‌شوند.
+* **بدون دسترسی گسترده به همه فایل‌ها (`بدون MANAGE_EXTERNAL_STORAGE`)**: برنامه هرگز `MANAGE_EXTERNAL_STORAGE` را درخواست نمی‌کند؛ از انتخابگر ایمن **SAF** و مجوزهای اختیاری رسانه/حافظه (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO` و `READ_EXTERNAL_STORAGE` / `WRITE_EXTERNAL_STORAGE`) قابل مدیریت در **تنظیمات** و **مرکز کنترل** برای تصاویر پس‌زمینه و دانلودها استفاده می‌کند.
 * **دلیل هر دسترسی**: `INTERNET`/`ACCESS_NETWORK_STATE` (IPTV، پنل‌ها، فروشگاه و OTA)، `ACCESS_COARSE_LOCATION` اختیاری (آب‌وهوای تقریبی شهر)، `RECORD_AUDIO` اختیاری (فقط برای جستجوی صوتی `🎤`)، `REQUEST_INSTALL_PACKAGES`/`REQUEST_DELETE_PACKAGES` (فقط هنگام نصب/حذف مستقیم توسط کاربر)، `BIND_VPN_SERVICE` (سپر محلی AdGuard DNS) و `RECEIVE_BOOT_COMPLETED`.
 
 ---
@@ -173,6 +178,7 @@ Salsa TV Launcher به گونه‌ای طراحی شده که با هر ریمو
 | **دکمه صوتی / Google Assistant (🎤)** | در هر جای لانچر | **جستجوی صوتی جامع** Salsa را برای یافتن برنامه‌ها، کانال‌های IPTV یا اجرای فرمان‌های صوتی باز می‌کند. |
 | **دکمه‌های جهت‌نما (D-Pad)** | در سراسر برنامه | حرکت روان بین دسته‌بندی‌ها، برنامه‌ها، کانال‌ها و کنترل‌های پخش‌کننده. |
 | **دکمه بازگشت (Back)** | داخل پنجره‌ها / پخش‌کننده | منوهای باز را می‌بندد، از حالت تمام‌صفحه خارج می‌شود یا به بالای صفحه اصلی بازمی‌گردد. |
+| **دوبار فشار (`Double-tap • 2×`)** | حالت کودک • تنظیمات • پروفایل‌ها • منوها | بار اول یک پیام آرام ۲ ثانیه‌ای نمایش داده می‌شود؛ با دوبار فشار (`Double-tap`) ظرف ۲ ثانیه پنجره رمز PIN باز می‌شود. |
 
 > 💡 **نکته:** شما می‌توانید این راهنمای کامل دکمه‌ها را در هر زمان مستقیماً داخل برنامه از بخش **تنظیمات > راهنمای ریموت کنترل** مشاهده کنید.
 

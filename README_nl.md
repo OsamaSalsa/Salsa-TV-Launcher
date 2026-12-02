@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.0
+# 📺 Salsa TV Launcher v5.01
 
 **Ervaar de toekomst van home-entertainment met een moderne, razendsnelle en filmische tv-interface.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.0-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -34,6 +34,11 @@ Speciaal ontworpen voor tv-afstandsbedieningen (D-Pad-navigatie), waarbij elke a
 ---
 
 ## 🚀 Belangrijkste Functies
+
+### 🆕 Nieuw in Versie 5.01
+* **🏠 Schone Standaard-Launcher-melding bij opstarten (ADB alleen in Instellingen)**: Bij het opstarten vraagt Salsa TV alleen via de standaard Android-systeemvensters om de app als **Standaard Launcher** in te stellen — zonder ADB-pop-up bij het starten. De lokale ADB **Launcher Manager** staat uitsluitend in **Instellingen > Systeem & TV-snelkoppelingen**.
+* **🧸 Kindermodus-beveiliging met Dubbeltikken (`Double-tap`) & Afstandsbedieningsgids**: In de Kindermodus toont één keer drukken op Instellingen, Menu (`☰`), Account wisselen, IPTV of lang `OK` een rustige melding van **2 seconden**; twee keer drukken (`Double-tap`) binnen 2 seconden opent het pincodevenster — nu gedocumenteerd in de **Afstandsbedieningsgids** in alle 21 talen.
+* **📁 Bestands- & opslagmachtigingen, eigen achtergronden & algemene downloads**: Beheer **Bestands- & opslagmachtigingen** en kies een **Aangepaste achtergrond** uit apparaatbestanden vanuit zowel **Instellingen** als het **Snelle Controlecentrum**, met ondersteuning om algemene bestanden via **Mini Downloader** direct op te slaan in `Downloads`.
 
 ### 🆕 Nieuw in Versie 3.4
 * **🎨 Nieuw gloeiend SalsaTV mobiel icoon & HD TV-banner / opstartscherm**: Vernieuwde uitstraling met een adaptief gloeiend SalsaTV-icoon voor mobiel en een scherpe 16:9 HD-banner voor Android TV en het opstartscherm.
@@ -152,7 +157,7 @@ Speciaal ontworpen voor tv-afstandsbedieningen (D-Pad-navigatie), waarbij elke a
 * **Standaard HTTPS (`network_security_config.xml`)**: Niet-versleuteld HTTP-verkeer is globaal uitgeschakeld (`cleartextTrafficPermitted="false"`), met gerichte uitzonderingen alleen waar nodig.
 * **WebView Safe Browsing Actief**: Google Safe Browsing is ingeschakeld (`EnableSafeBrowsing=true`) zonder telemetrie (`MetricsOptOut=true`).
 * **Geverifieerde OTA-updates**: Vóór installatie controleert `AppUpdateManager` de **SHA-256-hash** (`version.json`), de **pakketnaam** en het **APK-handtekeningcertificaat**.
-* **Geen brede opslagmachtigingen (`Geen MANAGE_EXTERNAL_STORAGE`)**: Alle lokale bestanden worden veilig geselecteerd via **Storage Access Framework (SAF)**.
+* **Geen brede toegang tot alle bestanden (`Geen MANAGE_EXTERNAL_STORAGE`)**: Vraagt nooit `MANAGE_EXTERNAL_STORAGE` aan; combineert veilige **SAF**-kiezers met optionele media-/opslagmachtigingen (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`, `READ_EXTERNAL_STORAGE` ≤ API 32, `WRITE_EXTERNAL_STORAGE` ≤ API 29) in **Instellingen** en het **Controlecentrum** voor eigen achtergronden en downloads.
 * **Uitleg van machtigingen**: `INTERNET`/`ACCESS_NETWORK_STATE` (IPTV, dashboards, Store, OTA), optioneel `ACCESS_COARSE_LOCATION` (grof stadsweer), optioneel `RECORD_AUDIO` (alleen voor Spraakzoeken `🎤`), `REQUEST_INSTALL_PACKAGES`/`REQUEST_DELETE_PACKAGES` (alleen op directe gebruikersactie), `BIND_VPN_SERVICE` (lokaal AdGuard DNS-schild) en `RECEIVE_BOOT_COMPLETED`.
 
 ---
@@ -170,6 +175,7 @@ Salsa TV Launcher is ontworpen om moeiteloos te worden bediend met elke standaar
 | **Spraak / Google Assistent-knop (🎤)** | Overal in de Launcher | Opent **Universeel Spraakzoeken** van Salsa om apps en IPTV-zenders te zoeken of spraakopdrachten uit te voeren. |
 | **Navigatietoetsen (D-Pad)** | Door de hele app | Navigeert soepel tussen categorieën, apps, zenders en afspeelknoppen. |
 | **Terug-knop (Back)** | Binnen vensters/spelers | Sluit geopende menu's, verlaat de volledig scherm-speler of keert terug naar de bovenkant van het startscherm. |
+| **Dubbeltikken (`Double-tap • 2×`)** | Kindermodus • Instellingen • Profielen • Menu's | 1e druk toont een rustige melding van 2 seconden; druk binnen 2 seconden opnieuw (`Double-tap`) om het pincodevenster te openen. |
 
 > 💡 **Tip:** U kunt deze volledige knoppengids ook altijd direct in de app bekijken via **Instellingen > Afstandsbedieningsgids**.
 

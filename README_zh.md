@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.0
+# 📺 Salsa TV Launcher v5.01
 
 ![主屏幕](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *一体化的电视解决方案，取代设备上数十个独立的应用程序。*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.0-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -38,6 +38,11 @@
 ---
 
 ## 🌟 新特性与最新优化
+
+### 🆕 版本 5.01 全新亮点
+* **🏠 启动时仅简洁请求设为默认桌面（ADB 仅保留在设置中）**：启动应用时仅通过 Android 标准系统弹窗请求设为**默认桌面**，开机不再弹出 ADB 界面；本地 ADB **桌面管理器**专属于**设置 > 系统与电视快捷方式**。
+* **🧸 儿童模式双击保护（`Double-tap`）与遥控器指南更新**：在儿童模式下，单按设置、菜单（`☰`）、切换账户、IPTV 或长按 `OK` 仅显示柔和的 **2 秒** 提示；2 秒内连按两次（`Double-tap`）才会打开 PIN 码窗口——现已同步更新至全部 21 种语言的**遥控器操作指南**。
+* **📁 文件与存储权限、自定义壁纸与通用文件下载**：支持在**设置**与**快捷控制中心**直接管理**文件与存储权限**并从设备文件中挑选**自定义壁纸**，同时 **Mini Downloader** 支持将通用文件直接保存至系统 `Downloads` 目录。
 
 ### 🆕 3.4 版本全新特性
 * **🎨 全新发光 SalsaTV 移动端图标与高清 TV 横幅 / 启动画面**: 焕新品牌视觉，带来全新自适应发光 SalsaTV 手机图标以及清晰锐利的 16:9 高清 Android TV 横幅与启动画面。
@@ -184,6 +189,7 @@ adb install -r salsa-tv-launcher.apk
 | **语音 / Google 助理键 (`🎤`)** | 打开内置语音搜索，快速查找应用、IPTV 频道或网页。 |
 | **数字键 (`0–9`)** | 在 IPTV 频道列表或全屏播放器中使用 **数字快速切台（Quick Zap）**，直接跳转到对应频道编号。 |
 | **返回键 (Back)** | 返回上一页，或在主屏安全回到顶部而不退出应用。 |
+| **双击保护（`Double-tap • 2×`）** | **儿童模式保护**：在儿童模式下，首次单按设置、菜单（`☰`）、账户切换、IPTV 或长按 `OK` 显示 2 秒柔和提示；2 秒内第二次按键打开保护 PIN 框。 |
 
 ---
 
@@ -191,7 +197,7 @@ adb install -r salsa-tv-launcher.apk
 
 * **默认强制 HTTPS 与 WebView 安全浏览**：通过 `network_security_config.xml`（`cleartextTrafficPermitted="false"`）默认启用 HTTPS；内置 WebView 已开启 **Safe Browsing**（`EnableSafeBrowsing=true`）并关闭遥测统计（`MetricsOptOut=true`）。
 * **可验证的 OTA 自动更新**：每次安装更新前均会校验 `version.json` 中的 **SHA-256 哈希值**、应用包名及 **APK 签名证书**，确保安装包完整可信。
-* **零宽泛存储权限（不使用 `MANAGE_EXTERNAL_STORAGE`）**：壁纸、照片幻灯片、本地 MP3 与本地视频选择全部通过零权限的 Android **存储访问框架（SAF）** 完成。
+* **零全盘存储权限（不使用 `MANAGE_EXTERNAL_STORAGE`）**：绝不申请 `MANAGE_EXTERNAL_STORAGE`；通过安全的 **SAF** 系统选择器以及可在**设置**与**控制中心**自主授予的媒体/存储权限（`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`、`READ_EXTERNAL_STORAGE` ≤ API 32、`WRITE_EXTERNAL_STORAGE` ≤ API 29）来支持自定义壁纸与下载保存。
 * **各项权限用途说明**：
   * `INTERNET` 与 `ACCESS_NETWORK_STATE`：用于天气、实时信息看板、IPTV 播放、网页门户及 OTA 更新检测。
   * `ACCESS_COARSE_LOCATION` *（可选）*：仅用于自动获取本地天气（也支持手动选择城市）。

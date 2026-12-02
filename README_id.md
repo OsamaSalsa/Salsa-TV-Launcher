@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.0
+# 📺 Salsa TV Launcher v5.01
 
 **Rasakan masa depan hiburan rumah dengan antarmuka TV yang modern, super cepat, dan sinematik.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.0-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -34,6 +34,11 @@ Dirancang khusus untuk remote TV (navigasi D-Pad), setiap animasi, efek fokus, d
 ---
 
 ## 🚀 Fitur Utama
+
+### 🆕 Yang Baru di Versi 5.01
+* **🏠 Permintaan Peluncur Default yang Bersih saat Mulai (ADB Hanya di Pengaturan)**: Saat pertama dijalankan, aplikasi hanya meminta pengaturan **Peluncur Default** melalui dialog sistem standar tanpa dialog ADB di awal; **Pengelola Peluncur (ADB Lokal)** tersedia khusus di dalam **Pengaturan > Sistem & Pintasan TV**.
+* **🧸 Perlindungan Ketuk Ganda (`Double-tap`) Mode Anak & Panduan Remote**: Di Mode Anak, menekan sekali Pengaturan, Menu (`☰`), Ganti Akun, IPTV, atau menahan `OK` menampilkan pesan tenang **2 detik**; menekan dua kali (`Double-tap`) dalam 2 detik membuka dialog PIN — kini didokumentasikan dalam **Panduan Remote TV** di semua 21 bahasa.
+* **📁 Izin File & Penyimpanan, Wallpaper Kustom & Unduhan Umum**: Kelola **Izin File & Penyimpanan** dan pilih **Wallpaper Kustom** langsung dari file perangkat di **Pengaturan** maupun **Pusat Kontrol Cepat**, ditambah penyimpanan file umum ke folder `Downloads` melalui **Mini Downloader**.
 
 ### 🆕 Yang Baru di Versi 3.4
 * **🎨 Ikon Seluler SalsaTV Bercahaya Baru & Banner TV HD / Splash**: Tampilan baru dengan ikon adaptif SalsaTV bercahaya untuk ponsel dan banner HD 16:9 tajam untuk Android TV serta layar splash pembuka.
@@ -153,7 +158,7 @@ Dirancang khusus untuk remote TV (navigasi D-Pad), setiap animasi, efek fokus, d
 * **HTTPS Secara Default (`network_security_config.xml`)**: Lalu lintas HTTP tidak terenkripsi dinonaktifkan secara global (`cleartextTrafficPermitted="false"`), dengan pengecualian terbatas hanya bila diperlukan.
 * **WebView Safe Browsing Aktif**: Google Safe Browsing diaktifkan (`EnableSafeBrowsing=true`) tanpa pelaporan telemetri (`MetricsOptOut=true`).
 * **Pembaruan OTA Terverifikasi**: Sebelum memasang pembaruan dari GitHub, `AppUpdateManager` memverifikasi hash **SHA-256** (`version.json`), **nama paket**, serta **sertifikat tanda tangan APK**.
-* **Tanpa Izin Penyimpanan Luas (`Tanpa MANAGE_EXTERNAL_STORAGE`)**: Semua file lokal dipilih melalui **Storage Access Framework (SAF)** tanpa izin luas.
+* **Tanpa Izin Semua File Luas (`Tanpa MANAGE_EXTERNAL_STORAGE`)**: Tidak pernah meminta `MANAGE_EXTERNAL_STORAGE`; memakai pemilih aman **SAF** serta izin media/penyimpanan opsional (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`, `READ_EXTERNAL_STORAGE` ≤ API 32, `WRITE_EXTERNAL_STORAGE` ≤ API 29) yang dikelola dari **Pengaturan** & **Pusat Kontrol** untuk wallpaper kustom dan unduhan.
 * **Penjelasan Izin**: `INTERNET`/`ACCESS_NETWORK_STATE` (IPTV, dasbor, toko, OTA), `ACCESS_COARSE_LOCATION` opsional (cuaca kota), `RECORD_AUDIO` opsional (khusus Pencarian Suara `🎤`), `REQUEST_INSTALL_PACKAGES`/`REQUEST_DELETE_PACKAGES` (hanya atas tindakan langsung pengguna), `BIND_VPN_SERVICE` (perisai DNS lokal AdGuard), dan `RECEIVE_BOOT_COMPLETED`.
 
 ---
@@ -171,6 +176,7 @@ Salsa TV Launcher dirancang agar mudah dikendalikan dengan remote standar Androi
 | **Tombol Suara / Google Assistant (🎤)** | Di mana saja dalam Launcher | Membuka **Pencarian Suara Universal** Salsa untuk mencari aplikasi, saluran IPTV, atau menjalankan perintah suara. |
 | **Tombol Arah (D-Pad)** | Di seluruh aplikasi | Navigasi mulus antar kategori, aplikasi, saluran, dan kontrol pemutar. |
 | **Tombol Kembali (Back)** | Di dalam jendela / pemutar | Menutup menu yang terbuka, keluar dari pemutar layar penuh, atau kembali ke bagian atas layar beranda. |
+| **Ketuk Ganda (`Double-tap • 2×`)** | Mode Anak • Pengaturan • Profil • Menu | Tekan sekali menampilkan pesan tenang 2 detik; tekan dua kali (`Double-tap`) dalam 2 detik untuk membuka dialog PIN perlindungan. |
 
 > 💡 **Tips:** Anda juga dapat melihat panduan tombol lengkap ini langsung di dalam aplikasi melalui **Pengaturan > Panduan Remote**.
 

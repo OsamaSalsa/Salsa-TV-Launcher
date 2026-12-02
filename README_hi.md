@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.0
+# 📺 Salsa TV Launcher v5.01
 
 ![होम स्क्रीन](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *एक ऑल-इन-वन टीवी समाधान जो आपके डिवाइस पर दर्जनों अलग-अलग ऐप्स की जगह लेता है।*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.0-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -38,6 +38,11 @@
 ---
 
 ## 🌟 नई सुविधाएँ और नवीनतम सुधार
+
+### 🆕 संस्करण 5.01 में नया क्या है
+* **🏠 स्टार्टअप पर केवल डिफ़ॉल्ट लॉन्चर अनुरोध (ADB केवल सेटिंग्स में)**: ऐप खुलने पर केवल मानक Android सिस्टम संवाद द्वारा **डिफ़ॉल्ट लॉन्चर** सेट करने का अनुरोध दिखाया जाता है — स्टार्टअप पर कोई ADB पॉपअप नहीं। स्थानीय ADB **लॉन्चर मैनेजर** केवल **सेटिंग्स > सिस्टम और TV शॉर्टकट** के भीतर उपलब्ध है।
+* **🧸 किड्स मोड डबल-टैप (`Double-tap`) सुरक्षा और रिमोट गाइड अपडेट**: किड्स मोड में सेटिंग्स, मेनू (`☰`), खाता स्विचर, IPTV या लंबे `OK` पर एक बार दबाने से **2 सेकंड** की शांत सूचना दिखती है; 2 सेकंड के भीतर दो बार दबाने (`Double-tap`) पर PIN संवाद खुलता है — जिसे सभी 21 भाषाओं की **TV रिमोट नियंत्रण गाइड** में जोड़ा गया है।
+* **📁 फ़ाइल और स्टोरेज अनुमतियाँ, कस्टम वॉलपेपर और सामान्य डाउनलोड**: **सेटिंग्स** और **क्विक कंट्रोल सेंटर** दोनों में **फ़ाइल और स्टोरेज अनुमति** प्रबंधित करें, डिवाइस फ़ाइलों से **कस्टम वॉलपेपर** चुनें, और **Mini Downloader** से सामान्य फ़ाइलें सीधे `Downloads` में सहेजें।
 
 ### 🆕 संस्करण 3.4 की नई विशेषताएँ
 * **🎨 नया चमकदार SalsaTV मोबाइल आइकन और HD टीवी बैनर / स्प्लैश**: मोबाइल के लिए नया अडैप्टिव चमकदार SalsaTV आइकन और Android TV व स्टार्टअप स्प्लैश स्क्रीन के लिए स्पष्ट 16:9 HD बैनर।
@@ -136,7 +141,7 @@
 * **डिफ़ॉल्ट HTTPS (`network_security_config.xml`)**: अनएन्क्रिप्टेड HTTP ट्रैफ़िक ग्लोबल स्तर पर बंद (`cleartextTrafficPermitted="false"`) है, केवल आवश्यक सेवाओं के सीमित अपवादों के साथ।
 * **WebView Safe Browsing सक्रिय**: सभी एम्बेडेड WebViews में Google Safe Browsing सक्रिय (`EnableSafeBrowsing=true`) और टेलीमेट्री बंद (`MetricsOptOut=true`) है।
 * **सत्यापित OTA ऑटो-अपडेट**: किसी भी GitHub अपडेट APK को इंस्टॉल करने से पहले **SHA-256 हैश** (`version.json`), **पैकेज नाम** और **APK सिग्नेचर प्रमाणपत्र** सत्यापित किए जाते हैं।
-* **कोई व्यापक स्टोरेज अनुमति नहीं (`कोई MANAGE_EXTERNAL_STORAGE नहीं`)**: सभी लोकल वॉलपेपर, वीडियो, MP3 और बैकअप सुरक्षित **Storage Access Framework (SAF)** से चुने जाते हैं।
+* **कोई व्यापक ऑल-फ़ाइल अनुमति नहीं (`कोई MANAGE_EXTERNAL_STORAGE नहीं`)**: कभी `MANAGE_EXTERNAL_STORAGE` नहीं मांगता; सुरक्षित **SAF** पिकर के साथ **सेटिंग्स** व **कंट्रोल सेंटर** में वैकल्पिक मीडिया/स्टोरेज अनुमतियों (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`, `READ_EXTERNAL_STORAGE` ≤ API 32, `WRITE_EXTERNAL_STORAGE` ≤ API 29) का उपयोग कस्टम वॉलपेपर और डाउनलोड सहेजने के लिए करता है।
 * **अनुमतियों का कारण**: `INTERNET`/`ACCESS_NETWORK_STATE` (IPTV, डैशबोर्ड, स्टोर, OTA), वैकल्पिक `ACCESS_COARSE_LOCATION` (शहर स्तर का मौसम), वैकल्पिक `RECORD_AUDIO` (केवल वॉइस सर्च `🎤` हेतु), `REQUEST_INSTALL_PACKAGES`/`REQUEST_DELETE_PACKAGES` (केवल उपयोगकर्ता की सीधी क्रिया पर), `BIND_VPN_SERVICE` (लोकल AdGuard DNS शील्ड) और `RECEIVE_BOOT_COMPLETED`।
 
 ---
@@ -196,6 +201,7 @@ adb install -r salsa-tv-launcher.apk
 | **OK को देर तक दबाएँ** | ऐप/चैनल प्रबंधन मेनू खोलें (क्रम बदलें, PIN लॉक, छिपाएँ, गेम श्रेणी, ऐप जानकारी/अनइंस्टॉल)। |
 | **नंबर कुंजियाँ (`0–9`)** | **त्वरित चैनल ज़ैप**: होम स्क्रीन, IPTV सूची या लाइव प्लेयर से सीधे चैनल नंबर टाइप करके उस चैनल पर जाएँ (`OK` पुष्टि के लिए, `Back` सुधार के लिए)। |
 | **मेनू बटन (`☰` तीन रेखाएँ)** | स्क्रीन के अनुसार काम करता है: **होम स्क्रीन** पर **सेटिंग्स** खोलता है, **IPTV** (चैनल सूची और प्लेयर) में **IPTV सेटिंग्स** खोलता है (`INFO`/`GUIDE` से चैनल बार दिखती है), और **वेब पोर्टल व गेम्स** में **वर्चुअल माउस** टॉगल करता है। |
+| **डबल-टैप (`Double-tap • 2×`)** | **किड्स मोड सुरक्षा**: किड्स मोड में सेटिंग्स, मेनू (`☰`), प्रोफ़ाइल, IPTV या लंबे `OK` पर पहली बार दबाने पर 2 सेकंड की शांत सूचना दिखती है; 2 सेकंड के भीतर दूसरी बार दबाने पर PIN खुलता है। |
 | **वॉइस / Google असिस्टेंट बटन (`🎤`)** | ऐप्स और IPTV चैनल खोजने के लिए इन-ऐप वॉइस सर्च खोलता है। |
 | **बैक बटन** | पिछली स्क्रीन पर लौटें या OS पर बाहर निकले बिना सुरक्षित रूप से होम पर जाएँ। |
 

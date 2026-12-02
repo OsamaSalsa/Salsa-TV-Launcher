@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.0
+# 📺 Salsa TV Launcher v5.01
 
 ![Главный экран](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *Универсальное решение «Всё в одном», заменяющее десятки отдельных приложений на вашем телевизоре.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.0-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -38,6 +38,11 @@
 ---
 
 ## 🌟 Новые возможности и последние улучшения
+
+### 🆕 Новое в версии 5.01
+* **🏠 Чистый запрос основного лаунчера при запуске (ADB только в Настройках)**: При старте приложение запрашивает только установку в качестве **Главного лаунчера** через стандартные системные диалоги Android — без всплывающих окон ADB при запуске. Локальный ADB **Менеджер лаунчера** находится исключительно в **Настройки > Система и ярлыки ТВ**.
+* **🧸 Защита Детского режима двойным нажатием (`Double-tap`) и руководство пульта**: В Детском режиме однократное нажатие Настроек, Меню (`☰`), смены профиля, IPTV или удержание `OK` показывает спокойную **2-секундную** подсказку; двойное нажатие (`Double-tap`) в течение 2 секунд открывает окно PIN — добавлено в **Руководство по пульту** на всех 21 языках.
+* **📁 Доступ к файлам и памяти, свои обои и загрузки**: Управляйте **разрешением к файлам и памяти** и выбирайте **свои обои** из памяти устройства прямо в **Настройках** и **Быстром центре управления**, а **Mini Downloader** сохраняет общие файлы напрямую в папку `Downloads`.
 
 ### 🆕 Что нового в версии 3.4
 * **🎨 Новая светящаяся иконка SalsaTV для смартфонов и HD-баннер TV / экран запуска**: Обновлённый фирменный стиль с адаптивной светящейся иконкой для мобильных устройств и чётким HD-баннером 16:9 для Android TV и заставки запуска.
@@ -136,7 +141,7 @@
 * **HTTPS по умолчанию (`network_security_config.xml`)**: Незашифрованный HTTP-трафик отключён глобально (`cleartextTrafficPermitted="false"`), с минимальными исключениями только там, где это необходимо.
 * **Безопасный просмотр WebView включён**: Google Safe Browsing активен (`EnableSafeBrowsing=true`) без отправки телеметрии (`MetricsOptOut=true`).
 * **Проверяемые OTA-обновления**: Перед установкой любого обновления с GitHub `AppUpdateManager` сверяет хэш **SHA-256** (`version.json`), **имя пакета** и **сертификат подписи APK**.
-* **Без широких разрешений к памяти (`Без MANAGE_EXTERNAL_STORAGE`)**: Все локальные обои, видео, MP3, фото и резервные копии выбираются через безопасный **Storage Access Framework (SAF)**.
+* **Без широких разрешений ко всем файлам (`Без MANAGE_EXTERNAL_STORAGE`)**: Никогда не запрашивает `MANAGE_EXTERNAL_STORAGE`; использует безопасный системный выбор **SAF** и необязательные разрешения медиа/памяти (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`, `READ_EXTERNAL_STORAGE` ≤ API 32, `WRITE_EXTERNAL_STORAGE` ≤ API 29), управляемые из **Настроек** и **Центра управления**, для своих обоев и сохранения загрузок.
 * **Назначение разрешений**: `INTERNET`/`ACCESS_NETWORK_STATE` (IPTV, панели, магазин, OTA), опциональное `ACCESS_COARSE_LOCATION` (примерная погода города), опциональное `RECORD_AUDIO` (только для Голосового поиска `🎤`), `REQUEST_INSTALL_PACKAGES`/`REQUEST_DELETE_PACKAGES` (только по прямому действию пользователя), `BIND_VPN_SERVICE` (локальный щит AdGuard DNS) и `RECEIVE_BOOT_COMPLETED`.
 
 ---
@@ -168,6 +173,7 @@ adb install -r salsa-tv-launcher.apk
 | **Долгое нажатие OK** | Меню управления приложением/каналом (Перемещение, Блокировка PIN, Скрытие, Игры, Инфо/Удаление). |
 | **Цифровые клавиши (`0–9`)** | **Быстрый переход по номеру канала**: введите номер канала на Главном экране, в списке IPTV или плеере (`OK` — подтвердить, `Назад` — исправить). |
 | **Кнопка Menu (`☰` Три линии)** | Зависит от экрана: на **Главном экране** открывает **Настройки**, в **IPTV** (список и плеер) открывает **Настройки IPTV** (`INFO`/`GUIDE` переключает панель канала), а в **Веб-порталах и Играх** переключает **Виртуальную мышь**. |
+| **Двойное нажатие (`Double-tap • 2×`)** | **Защита Детского режима**: в Детском режиме 1-е нажатие Настроек, Меню (`☰`), Профилей, IPTV или долгого `OK` показывает спокойную подсказку на 2 сек; 2-е нажатие в течение 2 сек открывает ввод PIN. |
 | **Кнопка Голос / Google Assistant (`🎤`)** | Открывает встроенный голосовой поиск приложений и IPTV-каналов. |
 | **Кнопка «Назад»** | Безопасный возврат на предыдущий экран или на домашнюю страницу. |
 

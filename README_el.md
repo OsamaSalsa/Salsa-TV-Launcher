@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.0
+# 📺 Salsa TV Launcher v5.01
 
 **Ζήστε το μέλλον της οικιακής ψυχαγωγίας με ένα σύγχρονο, εξαιρετικά γρήγορο και κινηματογραφικό περιβάλλον τηλεόρασης.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.0-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -34,6 +34,11 @@
 ---
 
 ## 🚀 Κύρια Χαρακτηριστικά
+
+### 🆕 Νέα στην Έκδοση 5.01
+* **🏠 Καθαρή προτροπή Προεπιλεγμένου Launcher στην εκκίνηση (ADB μόνο στις Ρυθμίσεις)**: Κατά την εκκίνηση, το Salsa TV ζητά μόνο τον ορισμό ως προεπιλεγμένου launcher μέσω των τυπικών διαλόγων συστήματος Android — χωρίς παράθυρο ADB στην εκκίνηση. Ο ενσωματωμένος τοπικός ADB **Launcher Manager** βρίσκεται αποκλειστικά στις **Ρυθμίσεις > Σύστημα & Συντομεύσεις TV**.
+* **🧸 Προστασία Παιδικής Λειτουργίας με Διπλό Πάτημα (`Double-tap`) & Οδηγός Τηλεχειριστηρίου**: Στην Παιδική λειτουργία, ένα μονό πάτημα σε Ρυθμίσεις, Μενού (`☰`), Εναλλαγή προφίλ, IPTV ή παρατεταμένο `OK` εμφανίζει μια ήρεμη ειδοποίηση **2 δευτερολέπτων**· το διπλό πάτημα (`Double-tap`) εντός 2 δευτερολέπτων ανοίγει το παράθυρο PIN — με πλήρη καταγραφή στον **Οδηγό Τηλεχειριστηρίου** και στις 21 γλώσσες.
+* **📁 Άδειες αρχείων & αποθήκευσης, προσαρμοσμένες ταπετσαρίες & λήψεις αρχείων**: Διαχειριστείτε την **Άδεια αρχείων & αποθήκευσης** και επιλέξτε **Προσαρμοσμένη ταπετσαρία** από τα αρχεία της συσκευής τόσο στις **Ρυθμίσεις** όσο και στο **Κέντρο Ελέγχου**, με υποστήριξη αποθήκευσης γενικών αρχείων στις `Λήψεις` μέσω **Mini Downloader**.
 
 ### 🆕 Νέα στην Έκδοση 3.4
 * **🎨 Νέο φωτεινό εικονίδιο SalsaTV για κινητά & HD TV Banner / Οθόνη εκκίνησης**: Ανανεωμένη εμφάνιση με νέο προσαρμοστικό φωτεινό εικονίδιο SalsaTV για κινητά και ευκρινές HD banner 16:9 για Android TV και την οθόνη εκκίνησης.
@@ -152,7 +157,7 @@
 * **HTTPS από προεπιλογή (`network_security_config.xml`)**: Απενεργοποιημένη μη κρυπτογραφημένη κίνηση (`cleartextTrafficPermitted="false"`) με στοχευμένες εξαιρέσεις μόνο όπου απαιτείται.
 * **WebView Safe Browsing Ενεργό**: Ενεργοποιημένη προστασία Google Safe Browsing (`EnableSafeBrowsing=true`) με απενεργοποιημένη τηλεμετρία (`MetricsOptOut=true`).
 * **Επαληθευμένες Ενημερώσεις OTA**: Πριν την εγκατάσταση κάθε ενημέρωσης από GitHub, ελέγχονται η υπογραφή **SHA-256** (`version.json`), το **package name** και το **πιστοποιητικό υπογραφής APK**.
-* **Χωρίς ευρεία δικαιώματα αποθήκευσης (`Όχι MANAGE_EXTERNAL_STORAGE`)**: Όλα τα τοπικά αρχεία επιλέγονται με ασφάλεια μέσω **Storage Access Framework (SAF)**.
+* **Χωρίς ευρεία άδεια όλων των αρχείων (`Όχι MANAGE_EXTERNAL_STORAGE`)**: Δεν ζητά ποτέ `MANAGE_EXTERNAL_STORAGE`· χρησιμοποιεί ασφαλείς επιλογείς **SAF** και προαιρετικές άδειες πολυμέσων/αποθήκευσης (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`, `READ_EXTERNAL_STORAGE` ≤ API 32, `WRITE_EXTERNAL_STORAGE` ≤ API 29) από τις **Ρυθμίσεις** και το **Κέντρο Ελέγχου** για προσαρμοσμένες ταπετσαρίες και λήψεις.
 * **Επεξήγηση Δικαιωμάτων**: `INTERNET`/`ACCESS_NETWORK_STATE` (IPTV, πίνακες, Store, OTA), προαιρετικό `ACCESS_COARSE_LOCATION` (περιοχή καιρού), προαιρετικό `RECORD_AUDIO` (μόνο για Φωνητική Αναζήτηση `🎤`), `REQUEST_INSTALL_PACKAGES`/`REQUEST_DELETE_PACKAGES` (μόνο κατόπιν ενέργειας χρήστη), `BIND_VPN_SERVICE` (τοπική ασπίδα AdGuard DNS) και `RECEIVE_BOOT_COMPLETED`.
 
 ---
@@ -170,6 +175,7 @@
 | **Κουμπί Φωνής / Google Assistant (🎤)** | Οπουδήποτε στον Launcher | Ανοίγει την **Καθολική Φωνητική Αναζήτηση** για εύρεση εφαρμογών, καναλιών IPTV ή εκτέλεση φωνητικών εντολών. |
 | **Πλήκτρα Κατεύθυνσης (D-Pad)** | Σε όλη την εφαρμογή | Ομαλή πλοήγηση μεταξύ κατηγοριών, εφαρμογών, καναλιών και χειριστηρίων αναπαραγωγής. |
 | **Κουμπί Πίσω (Back)** | Μέσα σε παράθυρα / player | Κλείνει ανοιχτά μενού, βγαίνει από την πλήρη οθόνη ή επιστρέφει στην κορυφή της αρχικής οθόνης. |
+| **Διπλό πάτημα (`Double-tap • 2×`)** | Παιδική λειτουργία • Ρυθμίσεις • Προφίλ • Μενού | Το 1ο πάτημα εμφανίζει ήρεμη ειδοποίηση 2 δευτερολέπτων· πατήστε ξανά (`Double-tap`) εντός 2 δευτ. για άνοιγμα του PIN προστασίας. |
 
 > 💡 **Συμβουλή:** Μπορείτε επίσης να δείτε αυτόν τον πλήρη οδηγό κουμπιών απευθείας μέσα στην εφαρμογή από τις **Ρυθμίσεις > Οδηγός Τηλεχειριστηρίου**.
 

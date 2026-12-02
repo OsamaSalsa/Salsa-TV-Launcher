@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.0
+# 📺 Salsa TV Launcher v5.01
 
 **Experimente o futuro do entretenimento doméstico com uma interface de TV moderna, ultrarrápida e cinematográfica.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.0-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -34,6 +34,11 @@ Projetado especificamente para controles remotos de TV (navegação D-Pad), cada
 ---
 
 ## 🚀 Principais Recursos
+
+### 🆕 Novidades da Versão 5.01
+* **🏠 Solicitação limpa de Launcher Padrão na inicialização (ADB apenas nas Configurações)**: Ao iniciar, o aplicativo solicita apenas a definição como **Launcher Padrão** pelas janelas padrão do Android — sem diálogo ADB na inicialização. O **Gerenciador do Launcher (ADB local)** fica exclusivamente em **Configurações > Sistema e atalhos da TV**.
+* **🧸 Proteção por Toque Duplo (`Double-tap`) no Modo Infantil e Guia do Controle**: No Modo Infantil, um toque único em Configurações, Menu (`☰`), Troca de conta, IPTV ou toque longo em `OK` exibe um aviso calmo de **2 segundos**; pressionar duas vezes (`Double-tap`) em 2 segundos abre o PIN — agora documentado no **Guia do Controle Remoto** em todos os 21 idiomas.
+* **📁 Permissões de arquivos e armazenamento, papéis de parede e downloads**: Gerencie **Permissões de arquivos e armazenamento** e escolha um **Papel de parede personalizado** dos arquivos do dispositivo tanto nas **Configurações** quanto no **Centro de Controle Rápido**, com salvamento de arquivos gerais em `Downloads` pelo **Mini Downloader**.
 
 ### 🆕 Novidades na Versão 3.4
 * **🎨 Novo ícone móvel luminoso SalsaTV e banner HD TV / tela inicial**: Visual renovado com ícone adaptativo brilhante do SalsaTV para celulares e banner HD 16:9 nítido para Android TV e tela de inicialização.
@@ -152,7 +157,7 @@ Projetado especificamente para controles remotos de TV (navegação D-Pad), cada
 * **HTTPS por Padrão (`network_security_config.xml`)**: O tráfego HTTP sem criptografia é desativado globalmente (`cleartextTrafficPermitted="false"`), com exceções restritas apenas onde necessário.
 * **Navegação Segura WebView Ativa**: Google Safe Browsing ativado (`EnableSafeBrowsing=true`) sem coleta de telemetria (`MetricsOptOut=true`).
 * **Atualizações OTA Verificadas**: Antes de instalar qualquer atualização do GitHub, o `AppUpdateManager` valida o hash **SHA-256** (`version.json`), o **nome do pacote** e o **certificado de assinatura do APK**.
-* **Sem Permissões Amplas de Armazenamento (`Sem MANAGE_EXTERNAL_STORAGE`)**: Todos os arquivos locais utilizam o seletor seguro **Storage Access Framework (SAF)**.
+* **Sem permissão ampla de todos os arquivos (`Sem MANAGE_EXTERNAL_STORAGE`)**: Nunca solicita `MANAGE_EXTERNAL_STORAGE`; usa seletores **SAF** junto com permissões opcionais de mídia/armazenamento (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`, `READ_EXTERNAL_STORAGE` ≤ API 32, `WRITE_EXTERNAL_STORAGE` ≤ API 29) gerenciáveis nas **Configurações** e no **Centro de Controle** para papéis de parede personalizados e downloads.
 * **Motivo de Cada Permissão**: `INTERNET`/`ACCESS_NETWORK_STATE` (IPTV, painéis, loja, OTA), `ACCESS_COARSE_LOCATION` opcional (clima aproximado da cidade), `RECORD_AUDIO` opcional (somente na Busca por Voz `🎤`), `REQUEST_INSTALL_PACKAGES`/`REQUEST_DELETE_PACKAGES` (somente por ação direta do usuário), `BIND_VPN_SERVICE` (escudo local AdGuard DNS) e `RECEIVE_BOOT_COMPLETED`.
 
 ---
@@ -170,6 +175,7 @@ O Salsa TV Launcher foi projetado para ser controlado sem esforço com qualquer 
 | **Botão de Voz / Google Assistant (🎤)** | Em qualquer lugar do Launcher | Abre a **Busca Universal por Voz** do Salsa para pesquisar aplicativos, canais IPTV ou executar comandos de voz. |
 | **Botões Direcionais (D-Pad)** | Em todo o aplicativo | Navega suavemente entre categorias, aplicativos, canais e controles de reprodução. |
 | **Botão Voltar (Back)** | Dentro de janelas/players | Fecha menus abertos, sai do player em tela cheia ou retorna ao topo da tela inicial. |
+| **Toque duplo (`Double-tap • 2×`)** | Modo Infantil • Configurações • Perfis • Menus | O 1º toque exibe um aviso calmo de 2 segundos; pressione duas vezes (`Double-tap`) em até 2s para abrir o PIN de proteção. |
 
 > 💡 **Dica:** Você também pode consultar este guia completo de botões diretamente dentro do aplicativo em **Configurações > Guia do Controle Remoto**.
 

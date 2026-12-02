@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.0
+# 📺 Salsa TV Launcher v5.01
 
 ![Home Screen](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *The All-in-One TV solution that replaces dozens of separate apps on your device.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.0-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -38,6 +38,11 @@ Most smart TV launchers today are cluttered with forced ads, heavy video preview
 ---
 
 ## 🌟 New Features & Latest Enhancements
+
+### 🆕 What's New in Version 5.01
+* **🏠 Clean Default Launcher Startup Prompt (ADB Strictly in Settings)**: On first launch, Salsa TV only asks to set it as your **Default Launcher** using standard Android system dialogs — with no ADB prompt on startup. The built-in local ADB **Launcher Manager** remains dedicated strictly inside **Settings > System & TV Shortcuts**.
+* **🧸 Kids Mode Double-Tap (`2×`) Protection & Remote Guide Update**: Inside Kids Mode, a single press on Settings, Menu (`☰`), Account Switcher, IPTV, or Long-Press `OK` shows a calm **2-second** parental lock hint without interrupting; double-tapping (`Double-tap`) within 2 seconds opens the PIN prompt, and the **TV Remote Controls Guide** now documents **Double-Tap (`2×`)** across all 21 languages.
+* **📁 File & Storage Permissions, Custom Wallpapers & General Downloads**: Manage **Files & Storage Permission** and pick a **Custom Wallpaper** directly from device files inside both **Settings** and **Quick Control Center**, plus expanded **Mini Downloader** support for saving general files directly to system `Downloads`.
 
 ### 🆕 What's New in Version 3.4
 * **🎨 New Glowing SalsaTV Mobile Icon & HD TV Banner / Splash**: Refreshed app branding with a new glowing adaptive SalsaTV icon for mobile devices and a crisp 16:9 HD banner used for both the Android TV Leanback tile and startup splash screen.
@@ -141,7 +146,7 @@ Salsa TV Launcher is built with a strict privacy-first, zero-telemetry architect
 * **HTTPS-By-Default (`network_security_config.xml`)**: Cleartext HTTP traffic is disabled globally (`cleartextTrafficPermitted="false"`), with scoped exceptions strictly for legacy services that do not support HTTPS.
 * **WebView Safe Browsing Enabled**: Google Safe Browsing is enabled across all embedded WebViews (`EnableSafeBrowsing=true`) with metrics opt-out (`MetricsOptOut=true`).
 * **Verified OTA Auto-Updates**: Before launching any downloaded update APK from GitHub, `AppUpdateManager` verifies the **SHA-256 hash** (from `version.json`), validates the **package name**, and verifies that the **APK signing certificate** matches the currently installed application signature.
-* **Zero Broad Storage Permissions (`No MANAGE_EXTERNAL_STORAGE`)**: All user-selected wallpapers, local videos, MP3 files, photo folders, and JSON backups use Android's zero-permission **Storage Access Framework (SAF)** document pickers.
+* **No Broad All-Files Permission (`No MANAGE_EXTERNAL_STORAGE`)**: Never requests `MANAGE_EXTERNAL_STORAGE`; uses Android's zero-permission **SAF** pickers alongside optional runtime media/storage permissions (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`, `READ_EXTERNAL_STORAGE` ≤ API 32, `WRITE_EXTERNAL_STORAGE` ≤ API 29) manageable from **Settings** and **Quick Control Center** for custom wallpapers and saving downloads.
 
 | Permission | Why It Is Needed |
 | :--- | :--- |
@@ -212,6 +217,7 @@ adb install -r salsa-tv-launcher.apk
 | **Voice / Google Assistant Button (`🎤`)** | Opens in-app Voice Search to find apps, IPTV channels, or launch web searches. |
 | **Settings Button (`KEYCODE_SETTINGS`)** | Opens the Quick Control Center or jumps directly to Settings (based on your Top Bar Icon preference). |
 | **Back Button** | Returns to previous screen or safely returns to Home without exiting to OS. |
+| **Double-Tap (`Double-tap • 2×`)** | **Kids Mode Protection**: inside Kids Mode, 1st press on Settings, Menu (`☰`), Profiles, IPTV, or Long-Press `OK` shows a calm 2-second hint; 2nd press within 2s opens the PIN dialog. |
 
 ---
 

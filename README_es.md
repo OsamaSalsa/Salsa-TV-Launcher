@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.0
+# 📺 Salsa TV Launcher v5.01
 
 ![Pantalla Principal](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *La solución todo en uno que reemplaza docenas de aplicaciones independientes en tu televisor.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.0-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -38,6 +38,11 @@ La mayoría de los lanzadores de Smart TV actuales están llenos de anuncios for
 ---
 
 ## 🌟 Novedades y últimas mejoras destacadas
+
+### 🆕 Novedades de la Versión 5.01
+* **🏠 Solicitud limpia de Lanzador Predeterminado al iniciar (ADB solo en Ajustes)**: Al abrir la app, Salsa TV solo solicita configurarse como **Lanzador Predeterminado** mediante los diálogos estándar del sistema Android, sin mostrar ADB al inicio. El **Gestor del Lanzador (ADB local)** permanece exclusivamente dentro de **Ajustes > Sistema y accesos directos de TV**.
+* **🧸 Protección por Doble Toque (`Double-tap`) en Modo Infantil y Guía del Mando**: En Modo Infantil, una pulsación simple en Ajustes, Menú (`☰`), Cambio de perfil, IPTV o pulsación larga de `OK` muestra un aviso tranquilo de **2 segundos**; pulsar dos veces (`Double-tap`) en menos de 2 segundos abre el PIN — documentado ahora en la **Guía del Mando a Distancia** en los 21 idiomas.
+* **📁 Permisos de archivos y almacenamiento, fondos personalizados y descargas**: Gestiona el **Permiso de archivos y almacenamiento** y elige un **Fondo personalizado** desde los archivos del dispositivo tanto en **Ajustes** como en el **Centro de Control Rápido**, además de guardar archivos generales en `Descargas` con **Mini Downloader**.
 
 ### 🆕 Novedades en la Versión 3.4
 * **🎨 Nuevo icono luminoso SalsaTV para móviles y banner HD / pantalla de inicio**: Identidad renovada con un icono adaptativo brillante de SalsaTV para móviles y un banner HD 16:9 nítido para Android TV y la pantalla de carga.
@@ -136,7 +141,7 @@ La mayoría de los lanzadores de Smart TV actuales están llenos de anuncios for
 * **HTTPS por defecto (`network_security_config.xml`)**: El tráfico HTTP sin cifrar está deshabilitado globalmente (`cleartextTrafficPermitted="false"`), salvo excepciones acotadas donde sea necesario.
 * **Navegación Segura de WebView activada**: Google Safe Browsing activo (`EnableSafeBrowsing=true`) con métricas desactivadas (`MetricsOptOut=true`).
 * **Actualizaciones OTA Verificadas**: Antes de instalar cualquier actualización de GitHub, `AppUpdateManager` comprueba la firma **SHA-256** (`version.json`), el **nombre del paquete** y el **certificado de firma del APK**.
-* **Sin permisos amplios de almacenamiento (`Sin MANAGE_EXTERNAL_STORAGE`)**: Todos los fondos, vídeos locales, MP3, fotos y copias usan el selector seguro sin permisos **Storage Access Framework (SAF)**.
+* **Sin permisos amplios de todos los archivos (`Sin MANAGE_EXTERNAL_STORAGE`)**: Nunca solicita `MANAGE_EXTERNAL_STORAGE`; combina selectores **SAF** sin permisos con accesos opcionales de medios/almacenamiento (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`, `READ_EXTERNAL_STORAGE` ≤ API 32, `WRITE_EXTERNAL_STORAGE` ≤ API 29) gestionables desde **Ajustes** y el **Centro de Control** para fondos personalizados y descargas.
 * **Uso de permisos**: `INTERNET`/`ACCESS_NETWORK_STATE` (IPTV, paneles, tienda, OTA), `ACCESS_COARSE_LOCATION` opcional (clima aproximado de ciudad), `RECORD_AUDIO` opcional (solo al abrir Búsqueda por Voz `🎤`), `REQUEST_INSTALL_PACKAGES`/`REQUEST_DELETE_PACKAGES` (solo cuando instalas/desinstalas manualmente), `BIND_VPN_SERVICE` (escudo local AdGuard DNS) y `RECEIVE_BOOT_COMPLETED`.
 
 ---
@@ -170,6 +175,7 @@ adb install -r salsa-tv-launcher.apk
 | **Tecla Menú (`☰` Tres líneas)** | Sensible al contexto: abre **Ajustes** en la pantalla de inicio, abre **Ajustes IPTV** en IPTV (`INFO`/`GUIDE` alternan la barra de info del reproductor) y activa/desactiva el **Ratón Virtual** en portales web y juegos. |
 | **Botón de Voz / Google Assistant (`🎤`)** | Abre la búsqueda por voz integrada para encontrar aplicaciones o canales IPTV. |
 | **Botón Atrás (Back)** | Vuelve a la pantalla anterior o a la principal de forma segura. |
+| **Doble toque (`Double-tap • 2×`)** | **Protección Modo Infantil**: en Modo Infantil, el 1.er toque en Ajustes, Menú (`☰`), Perfiles, IPTV o pulsación larga de `OK` muestra un aviso tranquilo de 2s; el 2.º toque dentro de 2s abre el diálogo de PIN. |
 
 ---
 

@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.0
+# 📺 Salsa TV Launcher v5.01
 
 ![ホーム画面](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *テレビ上の数十もの個別アプリをひとつに統合するオールインワン TV ソリューション。*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.0-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -38,6 +38,11 @@
 ---
 
 ## 🌟 新機能と最新の強化点
+
+### 🆕 バージョン 5.01 の新機能
+* **🏠 起動時のシンプルなデフォルトランチャー設定案内（ADB は設定内のみ）**: 起動時は標準の Android システム画面による**デフォルトランチャー**設定のみを案内し、起動時に ADB ダイアログは表示されません。ローカル ADB の **ランチャー管理** は**設定 > システムと TV ショートカット**内に専用配置されています。
+* **🧸 キッズモードのダブルタップ（`Double-tap`）保護とリモコンガイド更新**: キッズモードでは、設定・メニュー（`☰`）・アカウント切替・IPTV・`OK`長押しを1回押すと穏やかな **2秒間** の案内のみが表示され、2秒以内の2回押し（`Double-tap`）で PIN 入力画面が開きます。全21言語の**リモコン操作ガイド**にも追記済みです。
+* **📁 ファイルとストレージ権限・カスタム壁紙・汎用ダウンロード**: **設定**と**クイックコントロールセンター**の両方から**ファイルとストレージ権限**を管理し、端末内画像から**カスタム壁紙**を設定できるほか、**Mini Downloader** で一般ファイルを `Downloads` フォルダへ保存できます。
 
 ### 🆕 バージョン 3.4 の新機能
 * **🎨 新しい発光デザインの SalsaTV モバイルアイコン & HD TV バナー / スプラッシュ**: モバイル向けの新しいアダプティブ発光アイコンと、Android TV および起動画面用の鮮明な 16:9 HD バナーを採用。
@@ -136,7 +141,7 @@
 * **デフォルト HTTPS 通信（`network_security_config.xml`）**：非暗号化 HTTP 通信を原則無効化（`cleartextTrafficPermitted="false"`）し、必要な例外のみ最小限に限定しています。
 * **WebView セーフブラウジング有効**：全 WebView で Google Safe Browsing を有効化（`EnableSafeBrowsing=true`）、統計送信を無効化（`MetricsOptOut=true`）。
 * **検証済み OTA 自動アップデート**：GitHub からの更新 APK をインストールする前に、**SHA-256 ハッシュ**（`version.json`）、**パッケージ名**、**APK 署名証明書**の一致を厳格に検証します。
-* **広範なストレージ権限不使用（`MANAGE_EXTERNAL_STORAGE` なし）**：壁紙・ローカル動画・MP3・写真・バックアップはすべて安全な **Storage Access Framework（SAF）** を使用します。
+* **全ファイルへの広範なアクセス権なし（`MANAGE_EXTERNAL_STORAGE` 不使用）**：`MANAGE_EXTERNAL_STORAGE` は一切要求せず、安全な **SAF** ピッカーに加え、**設定**および**コントロールセンター**から任意に許可できるメディア／ストレージ権限（`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`、`READ_EXTERNAL_STORAGE` ≤ API 32、`WRITE_EXTERNAL_STORAGE` ≤ API 29）をカスタム壁紙とダウンロード保存に使用します。
 * **権限の用途**：`INTERNET`/`ACCESS_NETWORK_STATE`（IPTV・情報ボード・ストア・OTA）、任意の `ACCESS_COARSE_LOCATION`（都市レベルの天気）、任意の `RECORD_AUDIO`（音声検索 `🎤` のみ）、`REQUEST_INSTALL_PACKAGES`/`REQUEST_DELETE_PACKAGES`（ユーザー操作時のAPK導入／削除）、`BIND_VPN_SERVICE`（ローカル AdGuard DNS 保護）、`RECEIVE_BOOT_COMPLETED`。
 
 ---
@@ -198,6 +203,7 @@ adb install -r salsa-tv-launcher.apk
 | **メニュー (`☰` 三本線)** | 画面に応じて動作：**ホーム画面**では **設定** を開き、**IPTV**（一覧＆プレーヤー）では **IPTV設定** を開き（`INFO`/`GUIDE` でチャンネル情報バー切替）、**Webポータル・ゲーム**では **仮想マウスモード** を切り替えます。 |
 | **音声 / Google アシスタント (`🎤`)** | アプリ内の音声検索を開き、アプリや IPTV チャンネルを素早く検索。 |
 | **戻るボタン** | 前の画面に戻る、またはホーム画面から終了せず安全に待機。 |
+| **ダブルタップ (`Double-tap • 2×`)** | **キッズモード保護**：キッズモードで設定・メニュー（`☰`）・プロフィール・IPTV・`OK`長押しを1回押すと2秒間の案内を表示、2秒以内の2回目で保護PIN入力を開きます。 |
 
 ---
 

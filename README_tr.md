@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.0
+# 📺 Salsa TV Launcher v5.01
 
 **Modern, ultra hızlı ve sinematik bir TV arayüzü ile ev eğlencesinin geleceğini deneyimleyin.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.0-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)
@@ -33,6 +33,11 @@ TV uzaktan kumandaları (D-Pad navigasyonu) için özel olarak optimize edilmiş
 ---
 
 ## 🚀 Temel Özellikler
+
+### 🆕 Sürüm 5.01 Yenilikleri
+* **🏠 Açılışta Yalın Varsayılan Başlatıcı İstemi (ADB Yalnızca Ayarlar'da)**: Uygulama açılışta yalnızca standart Android sistem pencereleri üzerinden **Varsayılan Başlatıcı** olmayı ister — açılışta ADB penceresi gösterilmez. Yerel ADB **Başlatıcı Yöneticisi** yalnızca **Ayarlar > Sistem ve TV Kısayolları** içinde yer alır.
+* **🧸 Çocuk Modu Çift Tıklama (`Double-tap`) Koruması & Kumanda Rehberi Güncellemesi**: Çocuk Modu'nda Ayarlar, Menü (`☰`), Profil Değiştirme, IPTV veya uzun `OK` basımına tek dokunuş sakin bir **2 saniyelik** uyarı gösterir; 2 saniye içinde çift tıklama (`Double-tap`) PIN ekranını açar — artık tüm 21 dilde **TV Kumanda Rehberi** içinde açıklanmaktadır.
+* **📁 Dosya ve Depolama İzinleri, Özel Duvar Kağıtları ve Genel İndirmeler**: Hem **Ayarlar** hem de **Hızlı Kontrol Merkezi** üzerinden **Dosya ve Depolama İzni**ni yönetin ve cihaz dosyalarından **Özel Duvar Kağıdı** seçin; ayrıca **Mini Downloader** ile genel dosyaları doğrudan `Downloads` klasörüne kaydedin.
 
 ### 🆕 Sürüm 3.4 Yenilikleri
 * **🎨 Yeni Parlayan SalsaTV Mobil Simgesi ve HD TV Afişi / Açılış Ekranı**: Mobil cihazlar için yeni uyarlanabilir parlayan SalsaTV simgesi ve Android TV ile açılış ekranı için keskin 16:9 HD afiş.
@@ -157,6 +162,7 @@ Salsa TV Launcher, standart herhangi bir Android TV kumandasıyla zahmetsizce ko
 | **Yön Tuşları (D-Pad)** | Tüm uygulama genelinde | Kategoriler, uygulamalar, kanallar ve oynatıcı kontrolleri arasında akıcı geçiş yapar. |
 | **0–9 Rakam Tuşları** | IPTV Kanal Listesi / Oynatıcı | Herhangi bir kanal numarasına anında atlamak için **Hızlı Sayısal Geçiş (Quick Zap)** özelliğini kullanır. |
 | **Geri Tuşu (Back)** | Pencereler / oynatıcı içinde | Açık menüleri kapatır, tam ekran oynatıcıdan çıkar veya ana ekranın en üstüne döner. |
+| **Çift Dokunma (`Double-tap • 2×`)** | Çocuk Modu • Ayarlar • Profiller • Menüler | İlk basışta 2 saniyelik sakin bir uyarı görünür; koruma PIN penceresini açmak için 2 saniye içinde iki kez (`Double-tap`) basın. |
 
 > 💡 **İpucu:** Bu kılavuzun tamamına uygulama içinden **Ayarlar > Kumanda Kılavuzu** bölümünden de istediğiniz zaman ulaşabilirsiniz.
 
@@ -166,7 +172,7 @@ Salsa TV Launcher, standart herhangi bir Android TV kumandasıyla zahmetsizce ko
 
 * **Varsayılan HTTPS & WebView Güvenli Tarama:** Tüm ağ bağlantıları `network_security_config.xml` (`cleartextTrafficPermitted="false"`) üzerinden HTTPS öncelikli çalışır; dahili WebView'de **Safe Browsing** (`EnableSafeBrowsing=true`) etkinleştirilmiş ve telemetri (`MetricsOptOut=true`) devre dışı bırakılmıştır.
 * **Doğrulanmış OTA Otomatik Güncellemeleri:** Kurulum başlatılmadan önce indirilen her APK; `version.json` içindeki **SHA-256 özeti**, paket adı ve **APK imza sertifikası** kontrol edilerek doğrulanır.
-* **Geniş Depolama İzni Yok (`MANAGE_EXTERNAL_STORAGE` Kullanılmaz):** Tüm duvar kağıdı, fotoğraf slayt gösterisi, yerel MP3 ve yerel video seçimleri sıfır izinli Android **Depolama Erişim Çerçevesi (SAF)** ile gerçekleştirilir.
+* **Geniş Tüm Dosyalara Erişim İzni Yok (`MANAGE_EXTERNAL_STORAGE` Kullanılmaz):** Hiçbir zaman `MANAGE_EXTERNAL_STORAGE` istemez; özel duvar kağıtları ve indirmeler için güvenli **SAF** seçicilerini ve **Ayarlar** ile **Kontrol Merkezi**'nden yönetilebilen isteğe bağlı medya/depolama izinlerini (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`, `READ_EXTERNAL_STORAGE` ≤ API 32, `WRITE_EXTERNAL_STORAGE` ≤ API 29) kullanır.
 * **İzinlerin Açıklaması:**
   * `INTERNET` & `ACCESS_NETWORK_STATE`: Hava durumu, canlı bilgi panelleri, IPTV yayınları, web portalları ve OTA güncellemeleri için gereklidir.
   * `ACCESS_COARSE_LOCATION` *(İsteğe bağlı)*: Yalnızca otomatik yerel hava durumu konumu için kullanılır (manuel şehir seçimi de desteklenir).
