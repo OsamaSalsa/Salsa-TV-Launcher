@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "5.02",
+  "versionCode": 29,
+  "versionName": "5.04",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk",
-  "sha256": "634612df029f611cb2d16a4a3abc75d5208d11f088e2dd0958e785a83c8420dc",
-  "changelog": "Salsa TV Launcher v5.02 - Strictly scoped profile-isolated IPTV channels (channels added in Kids Mode or any profile stay in that profile only and never leak to the main profile), verified 100% complete language string tables across all 21 supported languages, compact 5.4 MB R8-optimized build, Kids Mode Double-Tap protection, default launcher startup prompt, and universal OTA auto-update.",
+  "sha256": "366dd4e0173d1e8995965166730246bdd19ec6f92d93a5302c26549a9cfede46",
+  "changelog": "Salsa TV Launcher v5.04 - Strict per-profile channel isolation (new/custom channels stay only inside the active/open profile), complete 21-language string parity (760 keys each), comprehensive Sports screensaver cycling across sports sections, per-user App Filter (All Apps vs TV Apps Only) in Live Settings, and compact R8-optimized build.",
   "mandatory": false
 }
