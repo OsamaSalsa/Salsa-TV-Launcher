@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "5.04",
+  "versionCode": 30,
+  "versionName": "5.05",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk",
-  "sha256": "79c72575b700d1f58854f32cecb99bbd1ccf793677e5c943940a3032d7f96479",
-  "changelog": "Salsa TV Launcher v5.04 - Strict per-profile channel isolation, complete 21-language string parity, rotating Sports screensaver across sports sections, per-user App Filter in Live Settings, 4G/5G cellular detection, immediate storage permission prompts in Salsa Store & Mini Downloader, and device media scanner/search pickers for images, videos, and audio.",
+  "sha256": "037b49ae288bf27ac3d2bb4f1689f093745a693696e4d1e8133b63dbecc22a7d",
+  "changelog": "Salsa TV Launcher v5.05 - Fixed TV remote D-Pad focus and selection cursor inside the built-in device media/file manager and folder pickers, ensured 21-language string parity, and incremented version for OTA updates.",
   "mandatory": false
 }
