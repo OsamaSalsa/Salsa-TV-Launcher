@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "5.01",
+  "versionCode": 27,
+  "versionName": "5.02",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk",
-  "sha256": "9533a1c45883709ee179e7784149b83817f2d00cad4228b84f1be0a4450e09ae",
-  "changelog": "Salsa TV Launcher v5.01 - Clean Default Launcher startup prompt (ADB in Settings only), Kids Mode Double-Tap (2x) protection with calm 2-second alert & 21-language Remote Guide, storage permissions & custom wallpapers in Settings and Control Center, compact 5.4 MB R8 build, plus universal OTA auto-update enabled for all builds.",
+  "sha256": "153826502e015d98195a2141375e4dbab9ec8aec14aec31442a8f18d43d315d8",
+  "changelog": "Salsa TV Launcher v5.02 - Updated Sports Hub matches section title to 'آخر المباريات' (Latest Matches) across all 21 supported languages, compact 5.4 MB R8-optimized build, Kids Mode Double-Tap protection, default launcher startup prompt, and universal OTA auto-update.",
   "mandatory": false
 }
