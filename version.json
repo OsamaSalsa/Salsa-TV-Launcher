@@ -2,7 +2,7 @@
   "versionCode": 32,
   "versionName": "5.07",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk",
-  "sha256": "3968506ed3a99e98f1d37990a5ffdfc00fc15e7b7c84370bc5756a998e87d361",
-  "changelog": "Salsa TV Launcher v5.07 - Fixed Android 11+ Scoped Storage backup & restore discovery (handles salsa_tv_backup (1).json and older v5.05 backups via built-in chooser & file picker), strict per-profile isolation for Family DNS Mode, and instant non-blocking restore.",
+  "sha256": "3f462cfe77f92bc1b84afc87c6917941ca30ae56065066874fc9bc39fdd04243",
+  "changelog": "Salsa TV Launcher v5.07 - Fixed RTL horizontal mirroring so image and video wallpapers always render un-flipped while keeping RTL mirroring for dynamic Aurora backgrounds, removed all duplicate wallpapers across general and Kids categories, completed missing translations across all 21 languages, and kept Scoped Storage backup/restore.",
   "mandatory": false
 }
