@@ -2,7 +2,7 @@
   "versionCode": 32,
   "versionName": "5.07",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk",
-  "sha256": "3f462cfe77f92bc1b84afc87c6917941ca30ae56065066874fc9bc39fdd04243",
+  "sha256": "6768aba662db66f9b66fb83f853c5e428cabdf2cfe3f531ba90a21a1ed769625",
   "changelog": "Salsa TV Launcher v5.07 - Fixed RTL horizontal mirroring so image and video wallpapers always render un-flipped while keeping RTL mirroring for dynamic Aurora backgrounds, removed all duplicate wallpapers across general and Kids categories, completed missing translations across all 21 languages, and kept Scoped Storage backup/restore.",
   "mandatory": false
 }
