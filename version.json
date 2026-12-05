@@ -2,7 +2,7 @@
   "versionCode": 32,
   "versionName": "5.07",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk",
-  "sha256": "8940d7bee9e7c9e78591a67b2bed0d4181e8acb7dcfafd8720ae836f56ec3912",
-  "changelog": "Salsa TV Launcher v5.07 - Strict per-profile isolation for Family DNS Mode so Kids Mode protection never leaks into other profiles or newly created standard profiles, preserved per-profile settings and switch locks, and accurate full-profile backup & restore.",
+  "sha256": "3968506ed3a99e98f1d37990a5ffdfc00fc15e7b7c84370bc5756a998e87d361",
+  "changelog": "Salsa TV Launcher v5.07 - Fixed Android 11+ Scoped Storage backup & restore discovery (handles salsa_tv_backup (1).json and older v5.05 backups via built-in chooser & file picker), strict per-profile isolation for Family DNS Mode, and instant non-blocking restore.",
   "mandatory": false
 }
