@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.01
+# 📺 Salsa TV Launcher v5.10
 
 **Trải nghiệm tương lai của giải trí gia đình với giao diện TV hiện đại, siêu mượt và đậm chất điện ảnh.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
@@ -34,7 +34,7 @@
 
 ## 🚀 Tính Năng Nổi Bật
 
-### 🆕 Có gì mới ở Phiên bản 5.01
+### 🆕 Có gì mới ở Phiên bản 5.10
 * **🏠 Hỏi đặt làm Launcher Mặc định gọn gàng khi mở app (ADB chỉ trong Cài đặt)**: Khi khởi động, ứng dụng chỉ yêu cầu đặt làm **Launcher Mặc định** qua hộp thoại hệ thống Android chuẩn — không hiển thị cửa sổ ADB lúc mở app; **Quản lý Launcher (ADB cục bộ)** chỉ nằm riêng trong **Cài đặt > Hệ thống & Lối tắt TV**.
 * **🧸 Bảo vệ Nhấn đúp (`Double-tap`) Chế độ Trẻ em & Cập nhật Hướng dẫn Remote**: Trong Chế độ Trẻ em, nhấn 1 lần vào Cài đặt, Menu (`☰`), Đổi tài khoản, IPTV hoặc nhấn giữ `OK` sẽ hiện nhắc nhở nhẹ nhàng **2 giây**; nhấn đúp (`Double-tap`) trong 2 giây để mở hộp thoại PIN — đã được bổ sung vào **Hướng dẫn Điều khiển TV** ở tất cả 21 ngôn ngữ.
 * **📁 Quyền Tệp & Bộ nhớ, Hình nền Tùy chỉnh & Tải tệp Chung**: Quản lý **Quyền tệp & bộ nhớ** và chọn **Hình nền tùy chỉnh** từ tệp thiết bị ngay trong **Cài đặt** và **Trung tâm Điều khiển Nhanh**, hỗ trợ **Mini Downloader** lưu các tệp thông thường trực tiếp vào thư mục `Downloads`.
@@ -201,7 +201,7 @@ Salsa TV Launcher được thiết kế để điều khiển dễ dàng bằng 
 
 ### Cách 1: Tải Trực Tiếp Tệp APK (Khuyên dùng)
 1. Tải xuống tệp [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk) từ mục Releases.
-   👉 **[Mã rút gọn ứng dụng Downloader / Liên kết trực tiếp: aftv.news/5157967](http://aftv.news/5157967)**
+   👉 **[Mã rút gọn ứng dụng Downloader / Liên kết trực tiếp: aftv.news/8829018](http://aftv.news/8829018)**
 2. Chuyển tệp sang Android TV của bạn qua USB, ứng dụng *Send Files to TV* hoặc *Downloader*.
 3. Cài đặt APK và cấp các quyền được yêu cầu.
 4. Nhấn nút **Home** trên điều khiển và chọn **Salsa TV Launcher** làm màn hình chính mặc định (**"Luôn luôn"**).

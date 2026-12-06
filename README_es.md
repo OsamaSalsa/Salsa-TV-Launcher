@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.01
+# 📺 Salsa TV Launcher v5.10
 
 ![Pantalla Principal](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *La solución todo en uno que reemplaza docenas de aplicaciones independientes en tu televisor.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -39,7 +39,7 @@ La mayoría de los lanzadores de Smart TV actuales están llenos de anuncios for
 
 ## 🌟 Novedades y últimas mejoras destacadas
 
-### 🆕 Novedades de la Versión 5.01
+### 🆕 Novedades de la Versión 5.10
 * **🏠 Solicitud limpia de Lanzador Predeterminado al iniciar (ADB solo en Ajustes)**: Al abrir la app, Salsa TV solo solicita configurarse como **Lanzador Predeterminado** mediante los diálogos estándar del sistema Android, sin mostrar ADB al inicio. El **Gestor del Lanzador (ADB local)** permanece exclusivamente dentro de **Ajustes > Sistema y accesos directos de TV**.
 * **🧸 Protección por Doble Toque (`Double-tap`) en Modo Infantil y Guía del Mando**: En Modo Infantil, una pulsación simple en Ajustes, Menú (`☰`), Cambio de perfil, IPTV o pulsación larga de `OK` muestra un aviso tranquilo de **2 segundos**; pulsar dos veces (`Double-tap`) en menos de 2 segundos abre el PIN — documentado ahora en la **Guía del Mando a Distancia** en los 21 idiomas.
 * **📁 Permisos de archivos y almacenamiento, fondos personalizados y descargas**: Gestiona el **Permiso de archivos y almacenamiento** y elige un **Fondo personalizado** desde los archivos del dispositivo tanto en **Ajustes** como en el **Centro de Control Rápido**, además de guardar archivos generales en `Descargas` con **Mini Downloader**.
@@ -154,7 +154,7 @@ La mayoría de los lanzadores de Smart TV actuales están llenos de anuncios for
 Descarga el archivo APK oficial directamente en tu dispositivo Android TV:
 
 👉 **[Descargar la última versión de Salsa TV Launcher](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**  
-👉 **[Código corto para app Downloader: aftv.news/5157967](http://aftv.news/5157967)**
+👉 **[Código corto para app Downloader: aftv.news/8829018](http://aftv.news/8829018)**
 
 ### Opción 2: Instalación vía ADB
 ```bash

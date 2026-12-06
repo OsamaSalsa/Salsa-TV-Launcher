@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.01
+# 📺 Salsa TV Launcher v5.10
 
 **Ζήστε το μέλλον της οικιακής ψυχαγωγίας με ένα σύγχρονο, εξαιρετικά γρήγορο και κινηματογραφικό περιβάλλον τηλεόρασης.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -35,7 +35,7 @@
 
 ## 🚀 Κύρια Χαρακτηριστικά
 
-### 🆕 Νέα στην Έκδοση 5.01
+### 🆕 Νέα στην Έκδοση 5.10
 * **🏠 Καθαρή προτροπή Προεπιλεγμένου Launcher στην εκκίνηση (ADB μόνο στις Ρυθμίσεις)**: Κατά την εκκίνηση, το Salsa TV ζητά μόνο τον ορισμό ως προεπιλεγμένου launcher μέσω των τυπικών διαλόγων συστήματος Android — χωρίς παράθυρο ADB στην εκκίνηση. Ο ενσωματωμένος τοπικός ADB **Launcher Manager** βρίσκεται αποκλειστικά στις **Ρυθμίσεις > Σύστημα & Συντομεύσεις TV**.
 * **🧸 Προστασία Παιδικής Λειτουργίας με Διπλό Πάτημα (`Double-tap`) & Οδηγός Τηλεχειριστηρίου**: Στην Παιδική λειτουργία, ένα μονό πάτημα σε Ρυθμίσεις, Μενού (`☰`), Εναλλαγή προφίλ, IPTV ή παρατεταμένο `OK` εμφανίζει μια ήρεμη ειδοποίηση **2 δευτερολέπτων**· το διπλό πάτημα (`Double-tap`) εντός 2 δευτερολέπτων ανοίγει το παράθυρο PIN — με πλήρη καταγραφή στον **Οδηγό Τηλεχειριστηρίου** και στις 21 γλώσσες.
 * **📁 Άδειες αρχείων & αποθήκευσης, προσαρμοσμένες ταπετσαρίες & λήψεις αρχείων**: Διαχειριστείτε την **Άδεια αρχείων & αποθήκευσης** και επιλέξτε **Προσαρμοσμένη ταπετσαρία** από τα αρχεία της συσκευής τόσο στις **Ρυθμίσεις** όσο και στο **Κέντρο Ελέγχου**, με υποστήριξη αποθήκευσης γενικών αρχείων στις `Λήψεις` μέσω **Mini Downloader**.
@@ -198,7 +198,7 @@
 
 ### Μέθοδος 1: Άμεση Λήψη APK (Συνιστάται)
 1. Κατεβάστε το αρχείο [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk).
-   👉 **[Σύντομος κωδικός Downloader / Άμεσος σύνδεσμος: aftv.news/5157967](http://aftv.news/5157967)**
+   👉 **[Σύντομος κωδικός Downloader / Άμεσος σύνδεσμος: aftv.news/8829018](http://aftv.news/8829018)**
 2. Μεταφέρετέ το στην Android TV σας μέσω USB flash, της εφαρμογής *Send Files to TV* ή του *Downloader*.
 3. Εγκαταστήστε το APK και δώστε τα απαιτούμενα δικαιώματα.
 4. Πατήστε το κουμπί **Home** στο τηλεχειριστήριό σας και επιλέξτε το **Salsa TV Launcher** ως προεπιλεγμένη αρχική οθόνη (**«Πάντα»**).

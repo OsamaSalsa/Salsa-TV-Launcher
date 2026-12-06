@@ -4,12 +4,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.01
+# 📺 Salsa TV Launcher v5.10
 
 **آینده سرگرمی‌های خانگی را با یک رابط کاربری مدرن، فوق‌سریع و سینمایی برای تلویزیون تجربه کنید.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,7 +37,7 @@
 
 ## 🚀 ویژگی‌های کلیدی
 
-### 🆕 ویژگی‌های جدید در نسخه 5.01
+### 🆕 ویژگی‌های جدید در نسخه 5.10
 * **🏠 درخواست ساده لانچر پیش‌فرض هنگام شروع (ADB فقط در تنظیمات)**: هنگام راه‌اندازی اولیه، برنامه تنها تنظیم به‌عنوان **لانچر پیش‌فرض** را از طریق پنجره استاندارد سیستم اندروید درخواست می‌کند و در شروع کار پنجره ADB نمایش نمی‌دهد؛ بخش **Launcher Manager (ADB محلی)** منحصراً داخل **تنظیمات > سیستم و میانبرهای تلویزیون** قرار دارد.
 * **🧸 محافظت حالت کودک با دوبار فشار (`Double-tap`) و به‌روزرسانی راهنمای ریموت**: در حالت کودک، یک‌بار فشار دادن تنظیمات، منو (`☰`)، تغییر حساب، IPTV یا نگه داشتن `OK` تنها یک پیام آرام **۲ ثانیه‌ای** نمایش می‌دهد و فشار دوم (`Double-tap`) ظرف ۲ ثانیه پنجره رمز PIN را باز می‌کند — همراه با افزودن راهنمای **Double-tap** به **راهنمای دکمه‌های ریموت** در هر ۲۱ زبان.
 * **📁 مجوزهای فایل و حافظه، پس‌زمینه سفارشی و ذخیره دانلودها**: مدیریت **مجوز فایل‌ها و حافظه** و انتخاب **پس‌زمینه سفارشی** از فایل‌های دستگاه مستقیماً از **تنظیمات** و **مرکز کنترل سریع**، همراه با ذخیره فایل‌های عمومی دانلودشده با **Mini Downloader** در پوشه `Downloads`.
@@ -201,7 +201,7 @@ Salsa TV Launcher به گونه‌ای طراحی شده که با هر ریمو
 
 ### روش اول: دانلود مستقیم فایل APK (پیشنهادی)
 1. فایل [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk) را دانلود کنید.
-   👉 **[کد مستقیم برنامه Downloader: aftv.news/5157967](http://aftv.news/5157967)**
+   👉 **[کد مستقیم برنامه Downloader: aftv.news/8829018](http://aftv.news/8829018)**
 2. فایل را از طریق فلش USB، برنامه *Send Files to TV* یا برنامه *Downloader* به تلویزیون اندرویدی خود منتقل کنید.
 3. فایل APK را نصب کرده و دسترسی‌های مورد نیاز را تایید کنید.
 4. دکمه **Home** روی ریموت را فشار دهید و **Salsa TV Launcher** را به عنوان برنامه صفحه اصلی پیش‌فرض (**«همیشه / Always»**) انتخاب کنید.

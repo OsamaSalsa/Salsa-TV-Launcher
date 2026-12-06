@@ -40,7 +40,7 @@ Most smart TV launchers today are cluttered with forced ads, heavy video preview
 
 ## 🌟 New Features & Latest Enhancements
 
-### 🆕 What's New in Version 5.01
+### 🆕 What's New in Version 5.10
 * **🏠 Clean Default Launcher Startup Prompt (ADB Strictly in Settings)**: On first launch, Salsa TV only asks to set it as your **Default Launcher** using standard Android system dialogs — with no ADB prompt on startup. The built-in local ADB **Launcher Manager** remains dedicated strictly inside **Settings > System & TV Shortcuts**.
 * **🧸 Kids Mode Double-Tap (`2×`) Protection & Remote Guide Update**: Inside Kids Mode, a single press on Settings, Menu (`☰`), Account Switcher, IPTV, or Long-Press `OK` shows a calm **2-second** parental lock hint without interrupting; double-tapping (`Double-tap`) within 2 seconds opens the PIN prompt, and the **TV Remote Controls Guide** now documents **Double-Tap (`2×`)** across all 21 languages.
 * **📁 File & Storage Permissions, Custom Wallpapers & General Downloads**: Manage **Files & Storage Permission** and pick a **Custom Wallpaper** directly from device files inside both **Settings** and **Quick Control Center**, plus expanded **Mini Downloader** support for saving general files directly to system `Downloads`.
@@ -189,7 +189,7 @@ Salsa TV Launcher is built with a strict privacy-first, zero-telemetry architect
 Download the latest compiled release APK directly to your Android TV device:
 
 👉 **[Download Latest Salsa TV Launcher APK](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**  
-👉 **[Downloader Short Code / Direct Link: aftv.news/5157967](http://aftv.news/5157967)**
+👉 **[Downloader Short Code / Direct Link: aftv.news/8829018](http://aftv.news/8829018)**
 
 ### Option 2: Installation via ADB
 ```bash

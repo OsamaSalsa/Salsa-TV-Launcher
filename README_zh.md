@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.01
+# 📺 Salsa TV Launcher v5.10
 
 ![主屏幕](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *一体化的电视解决方案，取代设备上数十个独立的应用程序。*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -39,7 +39,7 @@
 
 ## 🌟 新特性与最新优化
 
-### 🆕 版本 5.01 全新亮点
+### 🆕 版本 5.10 全新亮点
 * **🏠 启动时仅简洁请求设为默认桌面（ADB 仅保留在设置中）**：启动应用时仅通过 Android 标准系统弹窗请求设为**默认桌面**，开机不再弹出 ADB 界面；本地 ADB **桌面管理器**专属于**设置 > 系统与电视快捷方式**。
 * **🧸 儿童模式双击保护（`Double-tap`）与遥控器指南更新**：在儿童模式下，单按设置、菜单（`☰`）、切换账户、IPTV 或长按 `OK` 仅显示柔和的 **2 秒** 提示；2 秒内连按两次（`Double-tap`）才会打开 PIN 码窗口——现已同步更新至全部 21 种语言的**遥控器操作指南**。
 * **📁 文件与存储权限、自定义壁纸与通用文件下载**：支持在**设置**与**快捷控制中心**直接管理**文件与存储权限**并从设备文件中挑选**自定义壁纸**，同时 **Mini Downloader** 支持将通用文件直接保存至系统 `Downloads` 目录。
@@ -160,7 +160,7 @@
 直接下载最新编译发布的 APK 到您的电视或手机：
 
 👉 **[下载最新版 Salsa TV Launcher APK](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**  
-👉 **[Downloader 短代码 / 直链：aftv.news/5157967](http://aftv.news/5157967)**
+👉 **[Downloader 短代码 / 直链：aftv.news/8829018](http://aftv.news/8829018)**
 
 ### 方式 2：通过 ADB 安装
 ```bash

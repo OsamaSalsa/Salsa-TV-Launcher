@@ -4,12 +4,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.01
+# 📺 Salsa TV Launcher v5.10
 
 **جدید، تیز رفتار اور سنیما طرز کے ٹی وی انٹرفیس کے ساتھ گھریلو تفریح کے مستقبل کا تجربہ کریں۔**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
@@ -36,7 +36,7 @@
 
 ## 🚀 نمایاں خصوصیات
 
-### 🆕 ورژن 5.01 کی نئی خصوصیات
+### 🆕 ورژن 5.10 کی نئی خصوصیات
 * **🏠 آغاز پر صرف ڈیفالٹ لانچر کی درخواست (ADB صرف ترتیبات میں):** ایپ کے آغاز پر صرف معیاری Android سسٹم ڈائیلاگ کے ذریعے **ڈیفالٹ لانچر** مقرر کرنے کی درخواست کی جاتی ہے — شروع میں کوئی ADB ونڈو نہیں آتی؛ مقامی ADB **لانچر مینیجر** خصوصی طور پر **ترتیبات > سسٹم اور TV شارٹ کٹس** میں موجود ہے۔
 * **🧸 کڈز موڈ ڈبل ٹیپ (`Double-tap`) تحفظ اور ریموٹ گائیڈ اپ ڈیٹ:** کڈز موڈ میں ترتیبات، مینو (`☰`)، اکاؤنٹ تبدیلی، IPTV یا طویل `OK` پر ایک بار دبانے سے **2 سیکنڈ** کا پرسکون انتباہ دکھائی دیتا ہے؛ 2 سیکنڈ میں دو بار دبانے (`Double-tap`) سے PIN باکس کھلتا ہے — جو اب تمام 21 زبانوں کی **ریموٹ کنٹرول گائیڈ** میں شامل ہے۔
 * **📁 فائلیں اور اسٹوریج اجازتیں، حسبِ منشا وال پیپرز اور عمومی ڈاؤن لوڈز:** **ترتیبات** اور **فوری کنٹرول سینٹر** دونوں میں **فائل و اسٹوریج اجازت** کا انتظام کریں اور ڈیوائس کی فائلوں سے **اپنا وال پیپر** منتخب کریں، نیز **Mini Downloader** کے ذریعے عمومی فائلیں براہِ راست `Downloads` میں محفوظ کریں۔
@@ -203,7 +203,7 @@ Salsa TV Launcher کو کسی بھی معیاری Android TV ریموٹ کے س�
 
 ### طریقہ 1: براہ راست APK ڈاؤن لوڈ کریں (تجویز کردہ)
 1. Releases سیکشن سے [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk) فائل ڈاؤن لوڈ کریں۔
-   👉 **[Downloader شارٹ کوڈ / براہِ راست لنک: aftv.news/5157967](http://aftv.news/5157967)**
+   👉 **[Downloader شارٹ کوڈ / براہِ راست لنک: aftv.news/8829018](http://aftv.news/8829018)**
 2. اسے USB فلیش ڈرائیو، *Send Files to TV* ایپ یا *Downloader* کے ذریعے اپنے Android TV میں منتقل کریں۔
 3. APK انسٹال کریں اور مطلوبہ اجازتیں (Permissions) دیں۔
 4. اپنے ریموٹ پر **Home** بٹن دبائیں اور **Salsa TV Launcher** کو بطور ڈیفالٹ لانچر (**"ہمیشہ / Always"**) منتخب کریں۔

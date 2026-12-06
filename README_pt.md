@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.01
+# 📺 Salsa TV Launcher v5.10
 
 **Experimente o futuro do entretenimento doméstico com uma interface de TV moderna, ultrarrápida e cinematográfica.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -35,7 +35,7 @@ Projetado especificamente para controles remotos de TV (navegação D-Pad), cada
 
 ## 🚀 Principais Recursos
 
-### 🆕 Novidades da Versão 5.01
+### 🆕 Novidades da Versão 5.10
 * **🏠 Solicitação limpa de Launcher Padrão na inicialização (ADB apenas nas Configurações)**: Ao iniciar, o aplicativo solicita apenas a definição como **Launcher Padrão** pelas janelas padrão do Android — sem diálogo ADB na inicialização. O **Gerenciador do Launcher (ADB local)** fica exclusivamente em **Configurações > Sistema e atalhos da TV**.
 * **🧸 Proteção por Toque Duplo (`Double-tap`) no Modo Infantil e Guia do Controle**: No Modo Infantil, um toque único em Configurações, Menu (`☰`), Troca de conta, IPTV ou toque longo em `OK` exibe um aviso calmo de **2 segundos**; pressionar duas vezes (`Double-tap`) em 2 segundos abre o PIN — agora documentado no **Guia do Controle Remoto** em todos os 21 idiomas.
 * **📁 Permissões de arquivos e armazenamento, papéis de parede e downloads**: Gerencie **Permissões de arquivos e armazenamento** e escolha um **Papel de parede personalizado** dos arquivos do dispositivo tanto nas **Configurações** quanto no **Centro de Controle Rápido**, com salvamento de arquivos gerais em `Downloads` pelo **Mini Downloader**.
@@ -198,7 +198,7 @@ O Salsa TV Launcher foi projetado para ser controlado sem esforço com qualquer 
 
 ### Método 1: Download Direto do APK (Recomendado)
 1. Baixe o arquivo [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk).
-   👉 **[Código Curto Downloader / Link Direto: aftv.news/5157967](http://aftv.news/5157967)**
+   👉 **[Código Curto Downloader / Link Direto: aftv.news/8829018](http://aftv.news/8829018)**
 2. Transfira para sua Android TV via pendrive USB, aplicativo *Send Files to TV* ou *Downloader*.
 3. Instale o APK e conceda as permissões solicitadas.
 4. Pressione o botão **Home** no seu controle remoto e selecione **Salsa TV Launcher** como seu aplicativo inicial padrão (**"Sempre"**).

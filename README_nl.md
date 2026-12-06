@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.01
+# 📺 Salsa TV Launcher v5.10
 
 **Ervaar de toekomst van home-entertainment met een moderne, razendsnelle en filmische tv-interface.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -35,7 +35,7 @@ Speciaal ontworpen voor tv-afstandsbedieningen (D-Pad-navigatie), waarbij elke a
 
 ## 🚀 Belangrijkste Functies
 
-### 🆕 Nieuw in Versie 5.01
+### 🆕 Nieuw in Versie 5.10
 * **🏠 Schone Standaard-Launcher-melding bij opstarten (ADB alleen in Instellingen)**: Bij het opstarten vraagt Salsa TV alleen via de standaard Android-systeemvensters om de app als **Standaard Launcher** in te stellen — zonder ADB-pop-up bij het starten. De lokale ADB **Launcher Manager** staat uitsluitend in **Instellingen > Systeem & TV-snelkoppelingen**.
 * **🧸 Kindermodus-beveiliging met Dubbeltikken (`Double-tap`) & Afstandsbedieningsgids**: In de Kindermodus toont één keer drukken op Instellingen, Menu (`☰`), Account wisselen, IPTV of lang `OK` een rustige melding van **2 seconden**; twee keer drukken (`Double-tap`) binnen 2 seconden opent het pincodevenster — nu gedocumenteerd in de **Afstandsbedieningsgids** in alle 21 talen.
 * **📁 Bestands- & opslagmachtigingen, eigen achtergronden & algemene downloads**: Beheer **Bestands- & opslagmachtigingen** en kies een **Aangepaste achtergrond** uit apparaatbestanden vanuit zowel **Instellingen** als het **Snelle Controlecentrum**, met ondersteuning om algemene bestanden via **Mini Downloader** direct op te slaan in `Downloads`.
@@ -198,7 +198,7 @@ Salsa TV Launcher is ontworpen om moeiteloos te worden bediend met elke standaar
 
 ### Methode 1: Directe APK Download (Aanbevolen)
 1. Download het bestand [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk).
-   👉 **[Downloader Korte Code / Directe Link: aftv.news/5157967](http://aftv.news/5157967)**
+   👉 **[Downloader Korte Code / Directe Link: aftv.news/8829018](http://aftv.news/8829018)**
 2. Zet het bestand over naar uw Android TV via een USB-stick, *Send Files to TV* of de *Downloader*-app.
 3. Installeer de APK en verleen de gevraagde machtigingen.
 4. Druk op de **Home-knop** op uw afstandsbediening en selecteer **Salsa TV Launcher** als uw standaard startscherm (**"Altijd"**).

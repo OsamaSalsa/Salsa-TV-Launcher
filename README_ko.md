@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.01
+# 📺 Salsa TV Launcher v5.10
 
 ![홈 화면](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *기기에 설치된 수십 개의 개별 앱을 하나로 대체하는 올인원 TV 솔루션입니다.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -39,7 +39,7 @@
 
 ## 🌟 새로운 기능 및 최신 개선 사항
 
-### 🆕 버전 5.01의 새로운 기능
+### 🆕 버전 5.10의 새로운 기능
 * **🏠 시작 시 깔끔한 기본 런처 설정 안내 (ADB는 설정에서만 제공)**: 앱 시작 시에는 표준 Android 시스템 창으로 **기본 런처 설정**만 안내하며 부팅 시 ADB 팝업을 띄우지 않습니다. 내장 로컬 ADB **런처 관리자**는 **설정 > 시스템 및 TV 바로가기**에서만 사용할 수 있습니다.
 * **🧸 키즈 모드 두 번 누르기(`Double-tap`) 보호 및 리모컨 가이드 업데이트**: 키즈 모드에서 설정, 메뉴(`☰`), 계정 전환, IPTV 또는 `OK` 길게 누르기를 한 번 누르면 차분한 **2초 안내 메시지**가 나타나며, 2초 이내에 두 번 누르면(`Double-tap`) PIN 창이 열립니다 — 21개 언어 **리모컨 가이드**에도 반영되었습니다.
 * **📁 파일 및 저장소 권한, 사용자 지정 배경화면 및 일반 다운로드**: **설정**과 **빠른 제어 센터** 모두에서 **파일 및 저장소 권한**을 관리하고 기기 파일에서 **사용자 지정 배경화면**을 선택할 수 있으며, **Mini Downloader**로 일반 파일을 `Downloads` 폴더에 저장합니다.
@@ -174,7 +174,7 @@
 최신 공식 릴리스 APK 파일을 Android TV 기기로 직접 다운로드하세요:
 
 👉 **[최신 Salsa TV Launcher APK 다운로드](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**  
-👉 **[Downloader 단축 코드 / 직링크: aftv.news/5157967](http://aftv.news/5157967)**
+👉 **[Downloader 단축 코드 / 직링크: aftv.news/8829018](http://aftv.news/8829018)**
 
 ### 방법 2: ADB를 통한 설치
 ```bash

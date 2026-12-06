@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.01
+# 📺 Salsa TV Launcher v5.10
 
 ![होम स्क्रीन](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *एक ऑल-इन-वन टीवी समाधान जो आपके डिवाइस पर दर्जनों अलग-अलग ऐप्स की जगह लेता है।*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -39,7 +39,7 @@
 
 ## 🌟 नई सुविधाएँ और नवीनतम सुधार
 
-### 🆕 संस्करण 5.01 में नया क्या है
+### 🆕 संस्करण 5.10 में नया क्या है
 * **🏠 स्टार्टअप पर केवल डिफ़ॉल्ट लॉन्चर अनुरोध (ADB केवल सेटिंग्स में)**: ऐप खुलने पर केवल मानक Android सिस्टम संवाद द्वारा **डिफ़ॉल्ट लॉन्चर** सेट करने का अनुरोध दिखाया जाता है — स्टार्टअप पर कोई ADB पॉपअप नहीं। स्थानीय ADB **लॉन्चर मैनेजर** केवल **सेटिंग्स > सिस्टम और TV शॉर्टकट** के भीतर उपलब्ध है।
 * **🧸 किड्स मोड डबल-टैप (`Double-tap`) सुरक्षा और रिमोट गाइड अपडेट**: किड्स मोड में सेटिंग्स, मेनू (`☰`), खाता स्विचर, IPTV या लंबे `OK` पर एक बार दबाने से **2 सेकंड** की शांत सूचना दिखती है; 2 सेकंड के भीतर दो बार दबाने (`Double-tap`) पर PIN संवाद खुलता है — जिसे सभी 21 भाषाओं की **TV रिमोट नियंत्रण गाइड** में जोड़ा गया है।
 * **📁 फ़ाइल और स्टोरेज अनुमतियाँ, कस्टम वॉलपेपर और सामान्य डाउनलोड**: **सेटिंग्स** और **क्विक कंट्रोल सेंटर** दोनों में **फ़ाइल और स्टोरेज अनुमति** प्रबंधित करें, डिवाइस फ़ाइलों से **कस्टम वॉलपेपर** चुनें, और **Mini Downloader** से सामान्य फ़ाइलें सीधे `Downloads` में सहेजें।
@@ -174,7 +174,7 @@
 नवीनतम आधिकारिक रिलीज़ APK सीधे अपने Android TV डिवाइस पर डाउनलोड करें:
 
 👉 **[नवीनतम Salsa TV Launcher APK डाउनलोड करें](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**  
-👉 **[Downloader शॉर्ट कोड / सीधा लिंक: aftv.news/5157967](http://aftv.news/5157967)**
+👉 **[Downloader शॉर्ट कोड / सीधा लिंक: aftv.news/8829018](http://aftv.news/8829018)**
 
 ### विकल्प 2: ADB के माध्यम से इंस्टॉलेशन
 ```bash

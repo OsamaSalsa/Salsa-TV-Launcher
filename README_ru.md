@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.01
+# 📺 Salsa TV Launcher v5.10
 
 ![Главный экран](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *Универсальное решение «Всё в одном», заменяющее десятки отдельных приложений на вашем телевизоре.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -39,7 +39,7 @@
 
 ## 🌟 Новые возможности и последние улучшения
 
-### 🆕 Новое в версии 5.01
+### 🆕 Новое в версии 5.10
 * **🏠 Чистый запрос основного лаунчера при запуске (ADB только в Настройках)**: При старте приложение запрашивает только установку в качестве **Главного лаунчера** через стандартные системные диалоги Android — без всплывающих окон ADB при запуске. Локальный ADB **Менеджер лаунчера** находится исключительно в **Настройки > Система и ярлыки ТВ**.
 * **🧸 Защита Детского режима двойным нажатием (`Double-tap`) и руководство пульта**: В Детском режиме однократное нажатие Настроек, Меню (`☰`), смены профиля, IPTV или удержание `OK` показывает спокойную **2-секундную** подсказку; двойное нажатие (`Double-tap`) в течение 2 секунд открывает окно PIN — добавлено в **Руководство по пульту** на всех 21 языках.
 * **📁 Доступ к файлам и памяти, свои обои и загрузки**: Управляйте **разрешением к файлам и памяти** и выбирайте **свои обои** из памяти устройства прямо в **Настройках** и **Быстром центре управления**, а **Mini Downloader** сохраняет общие файлы напрямую в папку `Downloads`.
@@ -154,7 +154,7 @@
 Загрузите официальный готовый файл APK прямо на ваш Android TV:
 
 👉 **[Скачать свежий APK Salsa TV Launcher](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**  
-👉 **[Код для приложения Downloader: aftv.news/5157967](http://aftv.news/5157967)**
+👉 **[Код для приложения Downloader: aftv.news/8829018](http://aftv.news/8829018)**
 
 ### Вариант 2: Установка через ADB
 ```bash

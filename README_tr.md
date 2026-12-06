@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.01
+# 📺 Salsa TV Launcher v5.10
 
 **Modern, ultra hızlı ve sinematik bir TV arayüzü ile ev eğlencesinin geleceğini deneyimleyin.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
@@ -34,7 +34,7 @@ TV uzaktan kumandaları (D-Pad navigasyonu) için özel olarak optimize edilmiş
 
 ## 🚀 Temel Özellikler
 
-### 🆕 Sürüm 5.01 Yenilikleri
+### 🆕 Sürüm 5.10 Yenilikleri
 * **🏠 Açılışta Yalın Varsayılan Başlatıcı İstemi (ADB Yalnızca Ayarlar'da)**: Uygulama açılışta yalnızca standart Android sistem pencereleri üzerinden **Varsayılan Başlatıcı** olmayı ister — açılışta ADB penceresi gösterilmez. Yerel ADB **Başlatıcı Yöneticisi** yalnızca **Ayarlar > Sistem ve TV Kısayolları** içinde yer alır.
 * **🧸 Çocuk Modu Çift Tıklama (`Double-tap`) Koruması & Kumanda Rehberi Güncellemesi**: Çocuk Modu'nda Ayarlar, Menü (`☰`), Profil Değiştirme, IPTV veya uzun `OK` basımına tek dokunuş sakin bir **2 saniyelik** uyarı gösterir; 2 saniye içinde çift tıklama (`Double-tap`) PIN ekranını açar — artık tüm 21 dilde **TV Kumanda Rehberi** içinde açıklanmaktadır.
 * **📁 Dosya ve Depolama İzinleri, Özel Duvar Kağıtları ve Genel İndirmeler**: Hem **Ayarlar** hem de **Hızlı Kontrol Merkezi** üzerinden **Dosya ve Depolama İzni**ni yönetin ve cihaz dosyalarından **Özel Duvar Kağıdı** seçin; ayrıca **Mini Downloader** ile genel dosyaları doğrudan `Downloads` klasörüne kaydedin.
@@ -200,7 +200,7 @@ Salsa TV Launcher, standart herhangi bir Android TV kumandasıyla zahmetsizce ko
 
 ### Yöntem 1: Doğrudan APK İndirme (Önerilen)
 1. Releases bölümünden [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk) dosyasını indirin.
-   👉 **[Downloader Kısa Kodu / Doğrudan Bağlantı: aftv.news/5157967](http://aftv.news/5157967)**
+   👉 **[Downloader Kısa Kodu / Doğrudan Bağlantı: aftv.news/8829018](http://aftv.news/8829018)**
 2. USB bellek, *Send Files to TV* veya *Downloader* uygulaması aracılığıyla Android TV'nize aktarın.
 3. APK dosyasını kurun ve istenen izinleri onaylayın.
 4. Kumandanızdaki **Home (Ana Ekran)** tuşuna basın ve varsayılan başlatıcı olarak **Salsa TV Launcher**'ı (**"Her Zaman"**) seçin.

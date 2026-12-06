@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.01
+# 📺 Salsa TV Launcher v5.10
 
 **Rasakan masa depan hiburan rumah dengan antarmuka TV yang modern, super cepat, dan sinematik.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -35,7 +35,7 @@ Dirancang khusus untuk remote TV (navigasi D-Pad), setiap animasi, efek fokus, d
 
 ## 🚀 Fitur Utama
 
-### 🆕 Yang Baru di Versi 5.01
+### 🆕 Yang Baru di Versi 5.10
 * **🏠 Permintaan Peluncur Default yang Bersih saat Mulai (ADB Hanya di Pengaturan)**: Saat pertama dijalankan, aplikasi hanya meminta pengaturan **Peluncur Default** melalui dialog sistem standar tanpa dialog ADB di awal; **Pengelola Peluncur (ADB Lokal)** tersedia khusus di dalam **Pengaturan > Sistem & Pintasan TV**.
 * **🧸 Perlindungan Ketuk Ganda (`Double-tap`) Mode Anak & Panduan Remote**: Di Mode Anak, menekan sekali Pengaturan, Menu (`☰`), Ganti Akun, IPTV, atau menahan `OK` menampilkan pesan tenang **2 detik**; menekan dua kali (`Double-tap`) dalam 2 detik membuka dialog PIN — kini didokumentasikan dalam **Panduan Remote TV** di semua 21 bahasa.
 * **📁 Izin File & Penyimpanan, Wallpaper Kustom & Unduhan Umum**: Kelola **Izin File & Penyimpanan** dan pilih **Wallpaper Kustom** langsung dari file perangkat di **Pengaturan** maupun **Pusat Kontrol Cepat**, ditambah penyimpanan file umum ke folder `Downloads` melalui **Mini Downloader**.
@@ -199,7 +199,7 @@ Salsa TV Launcher dirancang agar mudah dikendalikan dengan remote standar Androi
 
 ### Metode 1: Unduh APK Langsung (Disarankan)
 1. Unduh file [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk).
-   👉 **[Kode Singkat Downloader / Tautan Langsung: aftv.news/5157967](http://aftv.news/5157967)**
+   👉 **[Kode Singkat Downloader / Tautan Langsung: aftv.news/8829018](http://aftv.news/8829018)**
 2. Kirim ke Android TV Anda melalui flashdisk USB, aplikasi *Send Files to TV*, atau *Downloader*.
 3. Pasang APK dan berikan izin yang diminta.
 4. Tekan tombol **Home** pada remote Anda dan pilih **Salsa TV Launcher** sebagai aplikasi beranda bawaan (**"Selalu"**).
