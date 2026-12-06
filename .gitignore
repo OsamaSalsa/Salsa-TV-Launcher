@@ -26,3 +26,9 @@ docs/*
 !kids_themes/**
 !salsa-tv-launcher.apk
 !version.json
+!.github/
+.github/*
+!.github/workflows/
+.github/workflows/*
+!.github/workflows/build-apk.yml
+
