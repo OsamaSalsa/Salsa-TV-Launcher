@@ -2,7 +2,7 @@
   "versionCode": 33,
   "versionName": "5.10",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "a857d0231cff09fb0398070dfcf567022cf4827e53b7f609349f1d34fe744943",
+  "sha256": "422c46fbe9290a01b403575417747d9929503a478ed25f05454a440aee8ac66c",
   "changelog": "Salsa TV Launcher v5.10 - Enhanced IPTV multi-group category parsing, monogram logo fallbacks, video quality badges, TV overscan safe padding, edge fades, and refined 10-foot remote D-pad navigation.",
   "mandatory": false
 }
