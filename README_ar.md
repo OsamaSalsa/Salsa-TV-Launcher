@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.10
+# 📺 Salsa TV Launcher v5.12
 
 ![الشاشة الرئيسية](docs/screenshots/home_ar.png)
 
@@ -10,7 +10,7 @@
 *الحل الشامل الذي يغنيك عن عشرات التطبيقات المنفصلة على تلفازك الذكي.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.12-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -41,6 +41,11 @@
 ---
 
 ## 🌟 أحدث الميزات والإضافات المطوّرة
+
+### 🆕 أبرز إضافات وتحديثات الإصدار 5.12
+* **🔢 التنقل الرقمي الذكي للقنوات (`0–9` من الرئيسية و IPTV)**: اضغط على أرقام القنوات (رقم واحد أو رقمين مثل `12`) مباشرة من الشاشة الرئيسية أو داخل IPTV مع مهلة ذكية لمدة 1.1 ثانية للانتقال التلقائي (أو فوراً بزر `OK`).
+* **🌦️ حركات الطقس الحية والترجمة الكاملة**: استعادة حركة الغيوم والشمس والمطر والرياح بسلاسة مستمرة في صفحة الطقس مع ترجمة كاملة لحالات الطقس والمعلومات حسب لغة التطبيق.
+* **🔄 تحديث تلقائي موثّق عبر GitHub (`releases/latest`)**: يدعم التحديث المباشر من `version.json` و GitHub Releases مع التحقق الكامل من بصمة `SHA-256` وشهادة التوقيع الرقمي.
 
 ### 🆕 أبرز إضافات وتحديثات الإصدار 5.10
 * **🏠 طلب تعيين اللانشر كافتراضي فقط عند البداية (ADB في الإعدادات فقط)**: عند بدء التشغيل، يطلب التطبيق تعيين **Salsa TV** كمشغل افتراضي عبر نافذة النظام القياسية فقط دون إظهار نافذة ADB عند الإقلاع؛ بينما يظل **Launcher Manager (ADB المحلي)** متاحاً حصرياً داخل **الإعدادات > النظام واختصارات التلفاز**.

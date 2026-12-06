@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.10
+# 📺 Salsa TV Launcher v5.12
 
 ![Home Screen](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *The All-in-One TV solution that replaces dozens of separate apps on your device.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.12-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -39,6 +39,11 @@ Most smart TV launchers today are cluttered with forced ads, heavy video preview
 ---
 
 ## 🌟 New Features & Latest Enhancements
+
+### 🆕 What's New in Version 5.12
+* **🔢 Smart Numeric Channel Zap (`0–9` on Home & IPTV)**: Press single or multi-digit channel numbers (e.g., `12`) directly from the Home Screen or inside IPTV with a smooth 1.1-second auto-commit window (or instant `OK`).
+* **🌦️ Live Animated Weather Scenes & Full Localization**: Restored continuous sun, cloud, rain, snow, and wind animations across the Weather hub and fully translated weather metrics/descriptions into Arabic and all supported languages.
+* **🔄 Verified GitHub Auto-Update (`releases/latest`)**: Built-in OTA updater checks `version.json` and GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`) with SHA-256 and APK signature verification.
 
 ### 🆕 What's New in Version 5.10
 * **🏠 Clean Default Launcher Startup Prompt (ADB Strictly in Settings)**: On first launch, Salsa TV only asks to set it as your **Default Launcher** using standard Android system dialogs — with no ADB prompt on startup. The built-in local ADB **Launcher Manager** remains dedicated strictly inside **Settings > System & TV Shortcuts**.
