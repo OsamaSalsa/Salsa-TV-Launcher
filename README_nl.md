@@ -11,11 +11,11 @@
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
-[![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 
 <br>
 
-### 📥 [Klik hier om de nieuwste APK-versie te downloaden (Klaar voor installatie)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)
+### 📥 [Klik hier om de nieuwste APK-versie te downloaden (Klaar voor installatie)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 
 <br>
 
@@ -197,7 +197,7 @@ Salsa TV Launcher is ontworpen om moeiteloos te worden bediend met elke standaar
 > ℹ️ **Platformopmerking**: Salsa TV Launcher is primair ontworpen voor **Android TV, Google TV en TV Boxen** met afstandsbediening (`D-Pad`). *(Ondersteuning voor kleine mobiele/touchscreens is momenteel **experimenteel / in ontwikkeling**).*
 
 ### Methode 1: Directe APK Download (Aanbevolen)
-1. Download het bestand [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk).
+1. Download het bestand [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk).
    👉 **[Downloader Korte Code / Directe Link: aftv.news/5157967](http://aftv.news/5157967)**
 2. Zet het bestand over naar uw Android TV via een USB-stick, *Send Files to TV* of de *Downloader*-app.
 3. Installeer de APK en verleen de gevraagde machtigingen.

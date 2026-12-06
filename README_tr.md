@@ -10,11 +10,11 @@
 [![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
-[![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 
 <br>
 
-### 📥 [En Son APK Sürümünü İndirmek İçin Buraya Tıklayın (Kuruluma Hazır)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)
+### 📥 [En Son APK Sürümünü İndirmek İçin Buraya Tıklayın (Kuruluma Hazır)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 
 <br>
 
@@ -199,7 +199,7 @@ Salsa TV Launcher, standart herhangi bir Android TV kumandasıyla zahmetsizce ko
 ## 📦 Kurulum
 
 ### Yöntem 1: Doğrudan APK İndirme (Önerilen)
-1. Releases bölümünden [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk) dosyasını indirin.
+1. Releases bölümünden [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk) dosyasını indirin.
    👉 **[Downloader Kısa Kodu / Doğrudan Bağlantı: aftv.news/5157967](http://aftv.news/5157967)**
 2. USB bellek, *Send Files to TV* veya *Downloader* uygulaması aracılığıyla Android TV'nize aktarın.
 3. APK dosyasını kurun ve istenen izinleri onaylayın.

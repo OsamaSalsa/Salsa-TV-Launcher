@@ -11,11 +11,11 @@
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
-[![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 
 <br>
 
-### 📥 [Kliknij tutaj, aby pobrać najnowszą wersję APK (Gotową do instalacji)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)
+### 📥 [Kliknij tutaj, aby pobrać najnowszą wersję APK (Gotową do instalacji)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 
 <br>
 
@@ -197,7 +197,7 @@ Salsa TV Launcher został zaprojektowany do intuicyjnej obsługi dowolnym standa
 > ℹ️ **Uwaga o Platformie**: Salsa TV Launcher jest zaprojektowany przede wszystkim dla **Android TV, Google TV i TV Boxów** z pilotem (`D-Pad`). *(Obsługa małych ekranów mobilnych/dotykowych ma obecnie status **eksperymentalny / w trakcie rozwoju**).*
 
 ### Metoda 1: Bezpośrednie Pobranie APK (Zalecane)
-1. Pobierz plik [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk).
+1. Pobierz plik [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk).
    👉 **[Krótki kod aplikacji Downloader / Bezpośredni link: aftv.news/5157967](http://aftv.news/5157967)**
 2. Prześlij plik na swój telewizor Android TV za pomocą pamięci USB, aplikacji *Send Files to TV* lub *Downloader*.
 3. Zainstaluj plik APK i przyznaj wymagane uprawnienia.

@@ -11,11 +11,11 @@
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
-[![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 
 <br>
 
-### 📥 [Πατήστε εδώ για λήψη της τελευταίας έκδοσης APK (Έτοιμο για εγκατάσταση)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)
+### 📥 [Πατήστε εδώ για λήψη της τελευταίας έκδοσης APK (Έτοιμο για εγκατάσταση)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 
 <br>
 
@@ -197,7 +197,7 @@
 > ℹ️ **Σημείωση Πλατφόρμας**: Το Salsa TV Launcher σχεδιάστηκε κυρίως για **Android TV, Google TV και TV Boxes** με τηλεχειριστήριο (`D-Pad`). *(Η υποστήριξη για μικρές οθόνες κινητών/αφής είναι προς το παρόν **πειραματική / υπό ανάπτυξη**).*
 
 ### Μέθοδος 1: Άμεση Λήψη APK (Συνιστάται)
-1. Κατεβάστε το αρχείο [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk).
+1. Κατεβάστε το αρχείο [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk).
    👉 **[Σύντομος κωδικός Downloader / Άμεσος σύνδεσμος: aftv.news/5157967](http://aftv.news/5157967)**
 2. Μεταφέρετέ το στην Android TV σας μέσω USB flash, της εφαρμογής *Send Files to TV* ή του *Downloader*.
 3. Εγκαταστήστε το APK και δώστε τα απαιτούμενα δικαιώματα.

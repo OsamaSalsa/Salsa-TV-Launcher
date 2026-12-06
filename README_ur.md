@@ -12,11 +12,11 @@
 [![Version](https://img.shields.io/badge/Version-5.01-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
-[![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 
 <br>
 
-### 📥 [تازہ ترین APK ورژن ڈاؤن لوڈ کرنے کے لیے یہاں کلک کریں (انسٹالیشن کے لیے تیار)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)
+### 📥 [تازہ ترین APK ورژن ڈاؤن لوڈ کرنے کے لیے یہاں کلک کریں (انسٹالیشن کے لیے تیار)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 
 <br>
 
@@ -202,7 +202,7 @@ Salsa TV Launcher کو کسی بھی معیاری Android TV ریموٹ کے س�
 ## 📦 انسٹالیشن کا طریقہ
 
 ### طریقہ 1: براہ راست APK ڈاؤن لوڈ کریں (تجویز کردہ)
-1. Releases سیکشن سے [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk) فائل ڈاؤن لوڈ کریں۔
+1. Releases سیکشن سے [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk) فائل ڈاؤن لوڈ کریں۔
    👉 **[Downloader شارٹ کوڈ / براہِ راست لنک: aftv.news/5157967](http://aftv.news/5157967)**
 2. اسے USB فلیش ڈرائیو، *Send Files to TV* ایپ یا *Downloader* کے ذریعے اپنے Android TV میں منتقل کریں۔
 3. APK انسٹال کریں اور مطلوبہ اجازتیں (Permissions) دیں۔

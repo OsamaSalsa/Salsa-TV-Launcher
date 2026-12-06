@@ -173,7 +173,7 @@
 ### विकल्प 1: सीधा APK डाउनलोड
 नवीनतम आधिकारिक रिलीज़ APK सीधे अपने Android TV डिवाइस पर डाउनलोड करें:
 
-👉 **[नवीनतम Salsa TV Launcher APK डाउनलोड करें](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)**  
+👉 **[नवीनतम Salsa TV Launcher APK डाउनलोड करें](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**  
 👉 **[Downloader शॉर्ट कोड / सीधा लिंक: aftv.news/5157967](http://aftv.news/5157967)**
 
 ### विकल्प 2: ADB के माध्यम से इंस्टॉलेशन

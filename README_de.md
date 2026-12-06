@@ -178,7 +178,7 @@ Die meisten Smart-TV-Launcher sind heute mit erzwungener Werbung, schweren Video
 ### Option 1: Direkter APK-Download
 Laden Sie das aktuell kompilierte Release-APK direkt auf Ihr Android-TV-Gerät herunter:
 
-👉 **[Neuestes Salsa TV Launcher APK herunterladen](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)**  
+👉 **[Neuestes Salsa TV Launcher APK herunterladen](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**  
 👉 **[Downloader-Kurzcode / Direktlink: aftv.news/5157967](http://aftv.news/5157967)**
 
 ### Option 2: Installation über ADB

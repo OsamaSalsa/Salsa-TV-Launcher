@@ -11,11 +11,11 @@
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
-[![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 
 <br>
 
-### 📥 [คลิกที่นี่เพื่อดาวน์โหลดไฟล์ APK เวอร์ชันล่าสุด (พร้อมติดตั้งทันที)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)
+### 📥 [คลิกที่นี่เพื่อดาวน์โหลดไฟล์ APK เวอร์ชันล่าสุด (พร้อมติดตั้งทันที)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 
 <br>
 
@@ -198,7 +198,7 @@ Salsa TV Launcher ออกแบบมาให้ควบคุมได้�
 > ℹ️ **หมายเหตุแพลตฟอร์ม**: Salsa TV Launcher ออกแบบมาสำหรับ **Android TV, Google TV และกล่อง TV Box** ที่ควบคุมด้วยรีโมท (`D-Pad`) เป็นหลัก *(การรองรับหน้าจอขนาดเล็กบนมือถือ/ระบบสัมผัสขณะนี้อยู่ในสถานะ **ทดลอง / กำลังพัฒนา**)*
 
 ### วิธีที่ 1: ดาวน์โหลดไฟล์ APK โดยตรง (แนะนำ)
-1. ดาวน์โหลดไฟล์ [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)
+1. ดาวน์โหลดไฟล์ [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
    👉 **[รหัสย่อแอป Downloader / ลิงก์ตรง: aftv.news/5157967](http://aftv.news/5157967)**
 2. ส่งไฟล์ไปยัง Android TV ของคุณผ่านแฟลชไดรฟ์ USB, แอป *Send Files to TV* หรือ *Downloader*
 3. ติดตั้งไฟล์ APK และอนุญาตสิทธิ์ที่จำเป็น

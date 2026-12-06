@@ -173,7 +173,7 @@
 ### 方法 1：APK の直接ダウンロード
 最新の公式リリース APK を Android TV デバイスに直接ダウンロードします：
 
-👉 **[最新の Salsa TV Launcher APK をダウンロード](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)**  
+👉 **[最新の Salsa TV Launcher APK をダウンロード](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**  
 👉 **[Downloader 短縮コード / 直リンク：aftv.news/5157967](http://aftv.news/5157967)**
 
 ### 方法 2：ADB を使ったインストール

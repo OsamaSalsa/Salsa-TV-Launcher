@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "5.07",
-  "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk",
-  "sha256": "6768aba662db66f9b66fb83f853c5e428cabdf2cfe3f531ba90a21a1ed769625",
-  "changelog": "Salsa TV Launcher v5.07 - Fixed RTL horizontal mirroring so image and video wallpapers always render un-flipped while keeping RTL mirroring for dynamic Aurora backgrounds, removed all duplicate wallpapers across general and Kids categories, completed missing translations across all 21 languages, and kept Scoped Storage backup/restore.",
+  "versionCode": 33,
+  "versionName": "5.10",
+  "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
+  "sha256": "a857d0231cff09fb0398070dfcf567022cf4827e53b7f609349f1d34fe744943",
+  "changelog": "Salsa TV Launcher v5.10 - Enhanced IPTV multi-group category parsing, monogram logo fallbacks, video quality badges, TV overscan safe padding, edge fades, and refined 10-foot remote D-pad navigation.",
   "mandatory": false
 }

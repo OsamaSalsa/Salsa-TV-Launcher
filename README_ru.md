@@ -153,7 +153,7 @@
 ### Вариант 1: Прямая загрузка APK
 Загрузите официальный готовый файл APK прямо на ваш Android TV:
 
-👉 **[Скачать свежий APK Salsa TV Launcher](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)**  
+👉 **[Скачать свежий APK Salsa TV Launcher](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**  
 👉 **[Код для приложения Downloader: aftv.news/5157967](http://aftv.news/5157967)**
 
 ### Вариант 2: Установка через ADB

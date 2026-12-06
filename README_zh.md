@@ -159,7 +159,7 @@
 ### 方式 1：直接下载 APK
 直接下载最新编译发布的 APK 到您的电视或手机：
 
-👉 **[下载最新版 Salsa TV Launcher APK](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)**  
+👉 **[下载最新版 Salsa TV Launcher APK](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**  
 👉 **[Downloader 短代码 / 直链：aftv.news/5157967](http://aftv.news/5157967)**
 
 ### 方式 2：通过 ADB 安装

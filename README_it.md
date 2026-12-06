@@ -153,7 +153,7 @@ La maggior parte dei launcher TV attuali è piena di annunci forzati, pesanti an
 ### Opzione 1: Download diretto APK
 Scarica il file APK ufficiale pronto all'uso direttamente sul tuo dispositivo Android TV:
 
-👉 **[Scarica l'ultimo APK di Salsa TV Launcher](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)**  
+👉 **[Scarica l'ultimo APK di Salsa TV Launcher](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**  
 👉 **[Codice breve per app Downloader: aftv.news/5157967](http://aftv.news/5157967)**
 
 ### Opzione 2: Installazione via ADB

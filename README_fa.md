@@ -13,11 +13,11 @@
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
-[![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 
 <br>
 
-### 📥 [برای دانلود آخرین نسخه فایل APK اینجا کلیک کنید (آماده نصب)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk)
+### 📥 [برای دانلود آخرین نسخه فایل APK اینجا کلیک کنید (آماده نصب)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 
 <br>
 
@@ -200,7 +200,7 @@ Salsa TV Launcher به گونه‌ای طراحی شده که با هر ریمو
 > ℹ️ **نکته پلتفرم**: Salsa TV Launcher اساساً برای **Android TV، Google TV و تی‌وی باکس‌ها** با ریموت کنترل (`D-Pad`) طراحی شده است. *(پشتیبانی از صفحات کوچک موبایل و لمسی در حال حاضر **آزمایشی و در دست توسعه** است).*
 
 ### روش اول: دانلود مستقیم فایل APK (پیشنهادی)
-1. فایل [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/raw/refs/heads/main/salsa-tv-launcher.apk) را دانلود کنید.
+1. فایل [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk) را دانلود کنید.
    👉 **[کد مستقیم برنامه Downloader: aftv.news/5157967](http://aftv.news/5157967)**
 2. فایل را از طریق فلش USB، برنامه *Send Files to TV* یا برنامه *Downloader* به تلویزیون اندرویدی خود منتقل کنید.
 3. فایل APK را نصب کرده و دسترسی‌های مورد نیاز را تایید کنید.
