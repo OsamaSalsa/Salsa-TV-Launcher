@@ -4,7 +4,6 @@ on:
   push:
     branches: [ main ]
     paths:
-      - 'salsa-tv-launcher.apk'
       - 'version.json'
       - '.github/workflows/build-apk.yml'
   workflow_dispatch:
@@ -22,34 +21,37 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Publish pre-built or freshly built APK to GitHub Releases
+      - name: Sync GitHub Release asset and version.json
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if [ -f "salsa-tv-launcher.apk" ] && [ -s "salsa-tv-launcher.apk" ]; then
-            echo "Using pre-built salsa-tv-launcher.apk from repository root..."
-            RELEASE_TMP_APK="/tmp/salsa-tv-launcher.apk"
-            cp "salsa-tv-launcher.apk" "$RELEASE_TMP_APK"
-          else
-            echo "::error::salsa-tv-launcher.apk not found in root."
-            exit 1
-          fi
-
-          SHA256=$(sha256sum "$RELEASE_TMP_APK" | awk '{print $1}')
           VERSION_CODE=$(python3 -c "import json; print(json.load(open('version.json'))['versionCode'])")
           VERSION_NAME=$(python3 -c "import json; print(json.load(open('version.json'))['versionName'])")
           TAG="v${VERSION_NAME}"
           RELEASE_APK_URL="https://github.com/${{ github.repository }}/releases/latest/download/salsa-tv-launcher.apk"
-          RELEASE_NOTES=$(printf 'Salsa TV Launcher %s (versionCode %s)\nSHA-256: %s' "$TAG" "$VERSION_CODE" "$SHA256")
+          RELEASE_TMP_APK="/tmp/salsa-tv-launcher.apk"
 
-          if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" "$RELEASE_TMP_APK" --clobber
-            gh release edit "$TAG" --notes "$RELEASE_NOTES" --latest
+          if [ -f "salsa-tv-launcher.apk" ] && [ -s "salsa-tv-launcher.apk" ]; then
+            echo "Uploading salsa-tv-launcher.apk to Release $TAG..."
+            cp "salsa-tv-launcher.apk" "$RELEASE_TMP_APK"
+            SHA256=$(sha256sum "$RELEASE_TMP_APK" | awk '{print $1}')
+            RELEASE_NOTES=$(printf 'Salsa TV Launcher %s (versionCode %s)\nSHA-256: %s' "$TAG" "$VERSION_CODE" "$SHA256")
+            if gh release view "$TAG" >/dev/null 2>&1; then
+              gh release upload "$TAG" "$RELEASE_TMP_APK" --clobber
+              gh release edit "$TAG" --notes "$RELEASE_NOTES" --latest
+            else
+              gh release create "$TAG" "$RELEASE_TMP_APK" \
+                --title "Salsa TV Launcher $TAG" \
+                --notes "$RELEASE_NOTES" \
+                --latest
+            fi
+          elif gh release download "$TAG" -p "salsa-tv-launcher.apk" -O "$RELEASE_TMP_APK" >/dev/null 2>&1; then
+            echo "Found salsa-tv-launcher.apk already attached to Release $TAG; verifying SHA-256..."
+            SHA256=$(sha256sum "$RELEASE_TMP_APK" | awk '{print $1}')
+            gh release edit "$TAG" --latest
           else
-            gh release create "$TAG" "$RELEASE_TMP_APK" \
-              --title "Salsa TV Launcher $TAG" \
-              --notes "$RELEASE_NOTES" \
-              --latest
+            echo "No APK in repository root or Release $TAG yet; upload salsa-tv-launcher.apk directly to GitHub Releases ($TAG)."
+            exit 0
           fi
 
           python3 -c "

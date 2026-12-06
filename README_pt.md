@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.10
+# 📺 Salsa TV Launcher v5.13
 
 **Experimente o futuro do entretenimento doméstico com uma interface de TV moderna, ultrarrápida e cinematográfica.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.13-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -27,7 +27,7 @@
 
 ## ✨ Visão Geral
 
-O **Salsa TV Launcher** não é apenas mais uma tela inicial; é um ecossistema completo de entretenimento criado do zero para **Android TV e Smart Boxes**. Construído 100% com **Kotlin** e **Jetpack Compose**, o Salsa combina uma estética fluida e cinematográfica em estilo "Glassmorphism" com ferramentas poderosas integradas, como um reprodutor **IPTV / TV ao Vivo** nativo, um **Hub de Jogos na Nuvem**, a **Loja de Aplicativos Salsa** e um **Mini Downloader** para instalação direta de pacotes APK.
+O **Salsa TV Launcher** não é apenas mais uma tela inicial; é um ecossistema completo de entretenimento criado do zero para **Android TV e Smart Boxes**. Construído 100% com **Kotlin** e **Jetpack Compose**, o Salsa combina uma estética fluida e cinematográfica em estilo "Glassmorphism" com ferramentas poderosas integradas, como um reprodutor **IPTV / TV ao Vivo** nativo, um **Hub de Jogos na Nuvem**, a **Loja de Aplicativos Salsa** e um **Baixador (Downloader)** para instalação direta de pacotes APK.
 
 Projetado especificamente para controles remotos de TV (navegação D-Pad), cada animação, estado de foco e transição é ajustado para oferecer uma experiência suave a 60 FPS sem travamentos.
 
@@ -35,10 +35,15 @@ Projetado especificamente para controles remotos de TV (navegação D-Pad), cada
 
 ## 🚀 Principais Recursos
 
+### 🆕 Novidades da Versão 5.13
+* **🌍 Nomes e Blocos Dinâmicos em 21 Idiomas (YouTube, Baixador, TechnoBaldy)**: O `Baixador (Downloader)` passou a chamar-se oficialmente **Baixador (Downloader)** e adapta-se dinamicamente junto com **YouTube**, **TechnoBaldy** e os portais integrados nos 21 idiomas.
+* **🧠 Pesquisa Inteligente Multilíngue com Tolerância a Erros e Palavras Semelhantes**: Pesquisa nos 21 idiomas ao mesmo tempo, corrige erros de digitação (`yutube`, `downloder`) e encontra termos semelhantes em Apps, Voz, Loja Salsa e IPTV.
+* **📦 Distribuição Limpa via GitHub Releases**: Transferências de APK e atualizações OTA ocorrem diretamente pelo **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)**.
+
 ### 🆕 Novidades da Versão 5.10
 * **🏠 Solicitação limpa de Launcher Padrão na inicialização (ADB apenas nas Configurações)**: Ao iniciar, o aplicativo solicita apenas a definição como **Launcher Padrão** pelas janelas padrão do Android — sem diálogo ADB na inicialização. O **Gerenciador do Launcher (ADB local)** fica exclusivamente em **Configurações > Sistema e atalhos da TV**.
 * **🧸 Proteção por Toque Duplo (`Double-tap`) no Modo Infantil e Guia do Controle**: No Modo Infantil, um toque único em Configurações, Menu (`☰`), Troca de conta, IPTV ou toque longo em `OK` exibe um aviso calmo de **2 segundos**; pressionar duas vezes (`Double-tap`) em 2 segundos abre o PIN — agora documentado no **Guia do Controle Remoto** em todos os 21 idiomas.
-* **📁 Permissões de arquivos e armazenamento, papéis de parede e downloads**: Gerencie **Permissões de arquivos e armazenamento** e escolha um **Papel de parede personalizado** dos arquivos do dispositivo tanto nas **Configurações** quanto no **Centro de Controle Rápido**, com salvamento de arquivos gerais em `Downloads` pelo **Mini Downloader**.
+* **📁 Permissões de arquivos e armazenamento, papéis de parede e downloads**: Gerencie **Permissões de arquivos e armazenamento** e escolha um **Papel de parede personalizado** dos arquivos do dispositivo tanto nas **Configurações** quanto no **Centro de Controle Rápido**, com salvamento de arquivos gerais em `Downloads` pelo **Baixador (Downloader)**.
 
 ### 🆕 Novidades na Versão 3.4
 * **🎨 Novo ícone móvel luminoso SalsaTV e banner HD TV / tela inicial**: Visual renovado com ícone adaptativo brilhante do SalsaTV para celulares e banner HD 16:9 nítido para Android TV e tela de inicialização.
@@ -128,12 +133,12 @@ Projetado especificamente para controles remotos de TV (navegação D-Pad), cada
 
 ---
 
-### 📥 5. Mini Downloader e Sideloader por Código/URL
+### 📥 5. Baixador (Downloader) e Sideloader por Código/URL
 * **Download por URL ou Código Curto:** Digite qualquer link direto de arquivo `.apk` ou código numérico curto usando o teclado na tela amigável ao controle remoto.
 * **Histórico de Downloads:** Gerencie, reinstale ou exclua arquivos APK baixados anteriormente com facilidade.
 
 <div align="center">
-  <img src="docs/screenshots/mini_downloader.png" alt="Mini Downloader" width="750"/>
+  <img src="docs/screenshots/mini_downloader.png" alt="Baixador (Downloader)" width="750"/>
 </div>
 
 ---

@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.10
+# 📺 Salsa TV Launcher v5.13
 
 ![होम स्क्रीन](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *एक ऑल-इन-वन टीवी समाधान जो आपके डिवाइस पर दर्जनों अलग-अलग ऐप्स की जगह लेता है।*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.13-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -29,8 +29,8 @@
 ### ✨ मुख्य एकीकृत मॉड्यूल
 1. **🚀 अल्ट्रा-फ़ास्ट और हल्का लॉन्चर**: सेकंड से भी कम समय में ऐप स्टार्टअप, GPU-त्वरित फ़ोकस मूवमेंट, समानांतर आइकन प्रीलोडिंग और 0% CPU बोझ।
 2. **📺 बिल्ट-इन IPTV और पसंदीदा पंक्ति**: होम स्क्रीन से सीधे 1-क्लिक में पसंदीदा चैनलों के तुरंत प्लेबैक के साथ M3U प्लेलिस्ट प्लेयर।
-3. **🎥 MiniTube**: तेज़ गेस्ट प्लेबैक और पूर्ण टीवी रिमोट कंट्रोल के साथ हल्का YouTube TV Leanback अनुभव।
-4. **📥 Mini Downloader**: स्मार्ट 1-क्लिक पैकेज इंस्टॉलर के साथ हाई-स्पीड फ़ाइल और APK डाउनलोडर।
+3. **🎥 यूट्यूब (YouTube)**: तेज़ गेस्ट प्लेबैक और पूर्ण टीवी रिमोट कंट्रोल के साथ हल्का YouTube TV Leanback अनुभव।
+4. **📥 डाउनलोडर (Downloader)**: स्मार्ट 1-क्लिक पैकेज इंस्टॉलर के साथ हाई-स्पीड फ़ाइल और APK डाउनलोडर।
 5. **🛒 Salsa Store**: Android TV टूल और उपयोगिताओं को ब्राउज़ व इंस्टॉल करने के लिए स्वच्छ वेब ऐप मार्केटप्लेस।
 6. **🕹️ 4 गेमिंग पोर्टल**: बिना डाउनलोड के हज़ारों तुरंत चलने वाले ऑनलाइन HTML5 गेम (**CrazyGames**, **Poki**, **Playhop**, **EasyGames**)।
 7. **🛡️ सिस्टम-वाइड विज्ञापन और ट्रैकर ब्लॉकर**: बिल्ट-इन AdGuard DNS सुरक्षा आपके पूरे टीवी को पॉपअप, बैनर और ट्रैकिंग से बचाती है।
@@ -39,10 +39,15 @@
 
 ## 🌟 नई सुविधाएँ और नवीनतम सुधार
 
+### 🆕 संस्करण 5.13 में नया क्या है
+* **🌍 21 भाषाओं में गतिशील नाम और टाइलें (यूट्यूब, डाउनलोडर, टेक्नोबाल्डी)**: `डाउनलोडर (Downloader)` का आधिकारिक नाम अब **डाउनलोडर (Downloader)** है, और **यूट्यूब (YouTube)**, **डाउनलोडर**, **टेक्नोबाल्डी (TechnoBaldy)** व अंतर्निर्मित पोर्टल्स सभी 21 भाषाओं के अनुसार बदलते हैं।
+* **🧠 स्मार्ट बहुभाषी, वर्तनी-त्रुटि सहिष्णु व समान-शब्द खोज**: सभी 21 भाषाओं में एक साथ खोज, गलत वर्तनी (`yutube`, `downloder`) की समझ और मिलते-जुलते शब्दों की पहचान।
+* **📦 GitHub Releases के माध्यम से स्वच्छ वितरण**: APK डाउनलोड और OTA अपडेट सीधे **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** से होते हैं।
+
 ### 🆕 संस्करण 5.10 में नया क्या है
 * **🏠 स्टार्टअप पर केवल डिफ़ॉल्ट लॉन्चर अनुरोध (ADB केवल सेटिंग्स में)**: ऐप खुलने पर केवल मानक Android सिस्टम संवाद द्वारा **डिफ़ॉल्ट लॉन्चर** सेट करने का अनुरोध दिखाया जाता है — स्टार्टअप पर कोई ADB पॉपअप नहीं। स्थानीय ADB **लॉन्चर मैनेजर** केवल **सेटिंग्स > सिस्टम और TV शॉर्टकट** के भीतर उपलब्ध है।
 * **🧸 किड्स मोड डबल-टैप (`Double-tap`) सुरक्षा और रिमोट गाइड अपडेट**: किड्स मोड में सेटिंग्स, मेनू (`☰`), खाता स्विचर, IPTV या लंबे `OK` पर एक बार दबाने से **2 सेकंड** की शांत सूचना दिखती है; 2 सेकंड के भीतर दो बार दबाने (`Double-tap`) पर PIN संवाद खुलता है — जिसे सभी 21 भाषाओं की **TV रिमोट नियंत्रण गाइड** में जोड़ा गया है।
-* **📁 फ़ाइल और स्टोरेज अनुमतियाँ, कस्टम वॉलपेपर और सामान्य डाउनलोड**: **सेटिंग्स** और **क्विक कंट्रोल सेंटर** दोनों में **फ़ाइल और स्टोरेज अनुमति** प्रबंधित करें, डिवाइस फ़ाइलों से **कस्टम वॉलपेपर** चुनें, और **Mini Downloader** से सामान्य फ़ाइलें सीधे `Downloads` में सहेजें।
+* **📁 फ़ाइल और स्टोरेज अनुमतियाँ, कस्टम वॉलपेपर और सामान्य डाउनलोड**: **सेटिंग्स** और **क्विक कंट्रोल सेंटर** दोनों में **फ़ाइल और स्टोरेज अनुमति** प्रबंधित करें, डिवाइस फ़ाइलों से **कस्टम वॉलपेपर** चुनें, और **डाउनलोडर (Downloader)** से सामान्य फ़ाइलें सीधे `Downloads` में सहेजें।
 
 ### 🆕 संस्करण 3.4 की नई विशेषताएँ
 * **🎨 नया चमकदार SalsaTV मोबाइल आइकन और HD टीवी बैनर / स्प्लैश**: मोबाइल के लिए नया अडैप्टिव चमकदार SalsaTV आइकन और Android TV व स्टार्टअप स्प्लैश स्क्रीन के लिए स्पष्ट 16:9 HD बैनर।
@@ -158,9 +163,9 @@
 | :---: | :---: |
 | *![IPTV प्लेयर](docs/screenshots/iptv_player.png)* | *![Salsa Store](docs/screenshots/aura_store.png)* |
 
-| गेमिंग पोर्टल | Mini Downloader |
+| गेमिंग पोर्टल | डाउनलोडर (Downloader) |
 | :---: | :---: |
-| *![गेमिंग पोर्टल](docs/screenshots/gaming_portals.png)* | *![Mini Downloader](docs/screenshots/mini_downloader.png)* |
+| *![गेमिंग पोर्टल](docs/screenshots/gaming_portals.png)* | *![डाउनलोडर (Downloader)](docs/screenshots/mini_downloader.png)* |
 
 </div>
 

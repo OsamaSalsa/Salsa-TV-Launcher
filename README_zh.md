@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.10
+# 📺 Salsa TV Launcher v5.13
 
 ![主屏幕](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *一体化的电视解决方案，取代设备上数十个独立的应用程序。*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.13-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -29,8 +29,8 @@
 ### ✨ 核心集成模块
 1. **🚀 超快轻量级启动器**：亚秒级应用启动、GPU 加速焦点移动、多线程图标预加载与 0% 后台冗余负载。
 2. **📺 内置 IPTV 播放器与主屏收藏栏**：支持 M3U 播放列表，直接从主屏幕一键即时播放喜爱的频道。
-3. **🎥 MiniTube**：专为电视优化的轻量级 YouTube TV Leanback 体验，支持访客快速播放与完整遥控器控制。
-4. **📥 Mini Downloader**：高速文件与 APK 下载器，支持智能一键安装包。
+3. **🎥 油管 (YouTube)**：专为电视优化的轻量级 YouTube TV Leanback 体验，支持访客快速播放与完整遥控器控制。
+4. **📥 下载器 (Downloader)**：高速文件与 APK 下载器，支持智能一键安装包。
 5. **🛒 Salsa Store**：简洁的网页应用市场，轻松浏览和安装 Android TV 实用工具。
 6. **🕹️ 4 大在线游戏门户**：数千款无需下载即点即玩的 HTML5 在线游戏（**CrazyGames**、**Poki**、**Playhop**、**EasyGames**）。
 7. **🛡️ 系统级广告与追踪拦截器**：内置 AdGuard DNS 保护，为整台电视屏蔽弹窗、横幅广告和数据追踪。
@@ -39,10 +39,15 @@
 
 ## 🌟 新特性与最新优化
 
+### 🆕 版本 5.13 全新亮点
+* **🌍 21 种语言动态应用名称与磁贴（油管 YouTube、下载器、科技秃叔 TechnoBaldy）**：`下载器 (Downloader)` 正式更名为 **下载器（Downloader）**，并与 **油管 YouTube**、**科技秃叔 TechnoBaldy** 及内置门户一起随当前应用语言动态切换名称。
+* **🧠 智能多语言、容错拼写与相似词搜索**：同时支持 21 种语言名称检索、拼写纠错（`yutube`、`downloder`）及相似/关联词匹配，覆盖应用、语音搜索、Salsa 应用商店和 IPTV 频道。
+* **📦 通过 GitHub Releases 洁净分发**：APK 下载与 OTA 自动更新直接通过 **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** 获取。
+
 ### 🆕 版本 5.10 全新亮点
 * **🏠 启动时仅简洁请求设为默认桌面（ADB 仅保留在设置中）**：启动应用时仅通过 Android 标准系统弹窗请求设为**默认桌面**，开机不再弹出 ADB 界面；本地 ADB **桌面管理器**专属于**设置 > 系统与电视快捷方式**。
 * **🧸 儿童模式双击保护（`Double-tap`）与遥控器指南更新**：在儿童模式下，单按设置、菜单（`☰`）、切换账户、IPTV 或长按 `OK` 仅显示柔和的 **2 秒** 提示；2 秒内连按两次（`Double-tap`）才会打开 PIN 码窗口——现已同步更新至全部 21 种语言的**遥控器操作指南**。
-* **📁 文件与存储权限、自定义壁纸与通用文件下载**：支持在**设置**与**快捷控制中心**直接管理**文件与存储权限**并从设备文件中挑选**自定义壁纸**，同时 **Mini Downloader** 支持将通用文件直接保存至系统 `Downloads` 目录。
+* **📁 文件与存储权限、自定义壁纸与通用文件下载**：支持在**设置**与**快捷控制中心**直接管理**文件与存储权限**并从设备文件中挑选**自定义壁纸**，同时 **下载器 (Downloader)** 支持将通用文件直接保存至系统 `Downloads` 目录。
 
 ### 🆕 3.4 版本全新特性
 * **🎨 全新发光 SalsaTV 移动端图标与高清 TV 横幅 / 启动画面**: 焕新品牌视觉，带来全新自适应发光 SalsaTV 手机图标以及清晰锐利的 16:9 高清 Android TV 横幅与启动画面。
@@ -66,7 +71,7 @@
 * **🌤️ 3 阶段渐进式天气界面与清爽城市搜索**：流畅的 3 阶段垂直切换（实景天气与当前气温、7 日预报切换、逐小时与详细指标），配合纯净的直搜 + GPS 城市弹窗（移除杂乱的推荐城市列表）。
 * **📰 全尺寸新闻卡片扩展与屏保语音播报优化**：移除遮挡画面的“下一条新闻”浮窗与底部更新时间栏，让新闻大图与标题充分铺满视图并支持方向键切换；**新闻语音播报（TTS）**聚焦于新闻中心与新闻屏保（移除主设置中的重复开关）。
 * **🎬 YouTube 官方多语言标题与 5 个内置氛围视频**：内置环境流扩展至 **5 个**（支持 `m.youtube.com`、自定义链接及本地 USB/设备视频），自动缓存视频**原标题**及匹配应用语言的 **YouTube 官方作者译名** —— 零 AI 翻译，APK 内零内置 API 密钥。
-* **🌐 新增网页预设（`TechnoBaldy`、`YouTube Kids TV`）与零密钥安全机制**：新增 **TechnoBaldy** 与 **YouTube Kids TV** 快捷入口，并从 `BuildConfig` 与安装包中彻底排除所有 `API_KEY` / `GEMINI_API_KEY` 字段。
+* **🌐 新增网页预设（`科技秃叔 (TechnoBaldy)`、`YouTube Kids TV`）与零密钥安全机制**：新增 **科技秃叔 (TechnoBaldy)** 与 **YouTube Kids TV** 快捷入口，并从 `BuildConfig` 与安装包中彻底排除所有 `API_KEY` / `GEMINI_API_KEY` 字段。
 
 ### 📦 3.1 版本核心亮点
 * **🧸 儿童模式 (`Kids Mode`) 与 4 套 GitHub 托管主题 (`彩虹独角兽`、`奇幻花园`、`太空探险家`、`恐龙丛林`)**：创建专属儿童配置，并在创建时强制设置 **4 位 PIN 码**以保护“设置”和编辑菜单。顶部栏**仅保留设置入口**（仅显示时钟、天气、日期和设置按钮），内置 **Playpen Sans Arabic** / **Comic Relief** 童趣字体，完整保留原版应用图标与 TV 横幅，自动开启并锁定 **家庭保护 DNS**，并提供 **4 套儿童主题**，其 `1920×1080` 高清壁纸直接从 GitHub (`/kids_themes/`) 自动下载缓存。
@@ -86,7 +91,7 @@
 * **🖥️ 智能看板屏保、新闻语音播报与统一高清晰背景音乐**：支持 **天气**、**新闻**、**财经**、**体育** 或 **全部自动轮播**（**新闻 60s → 天气 10s → 财经 10s → 足球 10s → 返回新闻并自动切换至下一栏目**）；新闻屏保支持 **语音朗读（TTS）** 完整播报全部 6 条新闻后再切换画面，且所有信息看板共享统一的高清晰背景音乐曲目（**Bossa Nova**、**Smooth Jazz**、**Calm Ocean Waves**、**Classic Chillout**、环境白噪音与自定义 MP3），TTS 播报时自动压低背景音量。
 * **🌙 默认屏保等待时间调整为 10 分钟**：默认无操作启动时长更新为 **10 分钟**（支持 2、5、10、15、30 分钟或关闭交由系统接管）。
 * **🖱️ 全屏边缘虚拟鼠标、场景自适应三横线菜单键 (`☰`) 与校验版 OTA 更新**：网页门户与 HTML5 游戏中的虚拟鼠标可顺畅触达屏幕最顶与最底边缘；遥控器 **菜单键 (`☰` 三横线)** 按场景智能响应（主屏打开 **设置**，IPTV 中打开 **IPTV 设置**，网页门户/游戏中切换 **虚拟鼠标**）；修复遥控器长按 `OK` 松手后误启动应用的问题；焕新紧凑版 **Salsa Store** 图标；蓝色启动画面底部新增精致 `v3.0` 版本标识；支持带 SHA-256 与签名校验的 **GitHub OTA 自动升级**。
-* **🌐 4 大实时信息看板、默认网页门户与 21 种语言 v3.0 引擎**：全屏 **天气**、**新闻**（21 种语言 5 大栏目）、**财经与市场**、**10 大项目体育中心（365Scores）**，默认包含 **TechnoBaldy**、**YouTube TV**、**YouTube Kids TV**、**Google** 及 **4 大游戏门户**，防裁剪顶部栏与轻快 60 FPS v3.0 引擎。
+* **🌐 4 大实时信息看板、默认网页门户与 21 种语言 v3.0 引擎**：全屏 **天气**、**新闻**（21 种语言 5 大栏目）、**财经与市场**、**10 大项目体育中心（365Scores）**，默认包含 **科技秃叔 (TechnoBaldy)**、**YouTube TV**、**YouTube Kids TV**、**Google** 及 **4 大游戏门户**，防裁剪顶部栏与轻快 60 FPS v3.0 引擎。
 
 ### ⚡ 极致性能与秒级响应
 * **图标与横幅并行预加载**：后台利用多核 CPU 并发解码应用包、图标和横幅，启动时瞬间呈现在屏幕上。
@@ -146,9 +151,9 @@
 | :---: | :---: |
 | *![IPTV 播放器](docs/screenshots/iptv_player.png)* | *![Salsa Store](docs/screenshots/aura_store.png)* |
 
-| 游戏门户 | Mini Downloader |
+| 游戏门户 | 下载器 (Downloader) |
 | :---: | :---: |
-| *![游戏门户](docs/screenshots/gaming_portals.png)* | *![Mini Downloader](docs/screenshots/mini_downloader.png)* |
+| *![游戏门户](docs/screenshots/gaming_portals.png)* | *![下载器 (Downloader)](docs/screenshots/mini_downloader.png)* |
 
 </div>
 
@@ -202,7 +207,7 @@ adb install -r salsa-tv-launcher.apk
   * `INTERNET` 与 `ACCESS_NETWORK_STATE`：用于天气、实时信息看板、IPTV 播放、网页门户及 OTA 更新检测。
   * `ACCESS_COARSE_LOCATION` *（可选）*：仅用于自动获取本地天气（也支持手动选择城市）。
   * `RECORD_AUDIO` *（可选）*：仅在用户主动触发全局语音搜索时使用。
-  * `REQUEST_INSTALL_PACKAGES` 与 `REQUEST_DELETE_PACKAGES`：用于 Salsa Store、Mini Downloader、OTA 更新与应用存储管理器。
+  * `REQUEST_INSTALL_PACKAGES` 与 `REQUEST_DELETE_PACKAGES`：用于 Salsa Store、下载器 (Downloader)、OTA 更新与应用存储管理器。
   * `BIND_VPN_SERVICE`：仅在设备本地建立 DNS 过滤隧道（广告拦截 / 家庭保护），不向外部服务器转发流量。
   * `RECEIVE_BOOT_COMPLETED`：开机后自动恢复用户已启用的 DNS 护盾。
 * **PIN 保护家庭模式与启动器限制提示**：退出家庭保护模式或儿童配置文件需输入 **4 位 PIN 码**。*注意*：仅靠启动器本身无法阻止儿童通过其他应用或系统 **Home 键**退出；如需更强防护，请将 Salsa TV 设为**默认桌面启动器**并对**系统设置**启用 PIN 锁。

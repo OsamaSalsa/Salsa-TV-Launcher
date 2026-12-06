@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.10
+# 📺 Salsa TV Launcher v5.13
 
 **Rasakan masa depan hiburan rumah dengan antarmuka TV yang modern, super cepat, dan sinematik.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.13-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -27,7 +27,7 @@
 
 ## ✨ Ringkasan
 
-**Salsa TV Launcher** bukan sekadar layar beranda biasa; ini adalah ekosistem hiburan lengkap yang dirancang dari awal untuk **Android TV dan Smart TV Box**. Dibangun 100% dengan **Kotlin** dan **Jetpack Compose**, Salsa memadukan estetika "Glassmorphism" sinematik yang halus dengan berbagai fitur bawaan canggih seperti pemutar **IPTV / TV Langsung** bawaan, **Hub Cloud Gaming**, **Toko Aplikasi Salsa Store**, serta **Mini Downloader** untuk memasang paket APK secara langsung.
+**Salsa TV Launcher** bukan sekadar layar beranda biasa; ini adalah ekosistem hiburan lengkap yang dirancang dari awal untuk **Android TV dan Smart TV Box**. Dibangun 100% dengan **Kotlin** dan **Jetpack Compose**, Salsa memadukan estetika "Glassmorphism" sinematik yang halus dengan berbagai fitur bawaan canggih seperti pemutar **IPTV / TV Langsung** bawaan, **Hub Cloud Gaming**, **Toko Aplikasi Salsa Store**, serta **Pengunduh (Downloader)** untuk memasang paket APK secara langsung.
 
 Dirancang khusus untuk remote TV (navigasi D-Pad), setiap animasi, efek fokus, dan transisi disempurnakan untuk menghadirkan pengalaman 60 FPS yang mulus tanpa lag.
 
@@ -35,10 +35,15 @@ Dirancang khusus untuk remote TV (navigasi D-Pad), setiap animasi, efek fokus, d
 
 ## 🚀 Fitur Utama
 
+### 🆕 Yang Baru di Versi 5.13
+* **🌍 Nama & Ubin Dinamis di 21 Bahasa (YouTube, Pengunduh, TechnoBaldy)**: `Pengunduh (Downloader)` resmi berganti nama menjadi **Pengunduh (Downloader)** dan bersama **YouTube**, **TechnoBaldy**, serta portal bawaan lainnya menyesuaikan secara dinamis di semua 21 bahasa.
+* **🧠 Pencarian Cerdas Multibahasa, Toleran Typo & Kata Mirip**: Mencari lintas 21 bahasa sekaligus, memahami salah ketik (`yutube`, `downloder`), dan menemukan kata serupa di Aplikasi, Suara, Salsa Store, dan IPTV.
+* **📦 Distribusi Bersih melalui GitHub Releases**: Unduhan APK dan pembaruan otomatis OTA langsung dari **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)**.
+
 ### 🆕 Yang Baru di Versi 5.10
 * **🏠 Permintaan Peluncur Default yang Bersih saat Mulai (ADB Hanya di Pengaturan)**: Saat pertama dijalankan, aplikasi hanya meminta pengaturan **Peluncur Default** melalui dialog sistem standar tanpa dialog ADB di awal; **Pengelola Peluncur (ADB Lokal)** tersedia khusus di dalam **Pengaturan > Sistem & Pintasan TV**.
 * **🧸 Perlindungan Ketuk Ganda (`Double-tap`) Mode Anak & Panduan Remote**: Di Mode Anak, menekan sekali Pengaturan, Menu (`☰`), Ganti Akun, IPTV, atau menahan `OK` menampilkan pesan tenang **2 detik**; menekan dua kali (`Double-tap`) dalam 2 detik membuka dialog PIN — kini didokumentasikan dalam **Panduan Remote TV** di semua 21 bahasa.
-* **📁 Izin File & Penyimpanan, Wallpaper Kustom & Unduhan Umum**: Kelola **Izin File & Penyimpanan** dan pilih **Wallpaper Kustom** langsung dari file perangkat di **Pengaturan** maupun **Pusat Kontrol Cepat**, ditambah penyimpanan file umum ke folder `Downloads` melalui **Mini Downloader**.
+* **📁 Izin File & Penyimpanan, Wallpaper Kustom & Unduhan Umum**: Kelola **Izin File & Penyimpanan** dan pilih **Wallpaper Kustom** langsung dari file perangkat di **Pengaturan** maupun **Pusat Kontrol Cepat**, ditambah penyimpanan file umum ke folder `Downloads` melalui **Pengunduh (Downloader)**.
 
 ### 🆕 Yang Baru di Versi 3.4
 * **🎨 Ikon Seluler SalsaTV Bercahaya Baru & Banner TV HD / Splash**: Tampilan baru dengan ikon adaptif SalsaTV bercahaya untuk ponsel dan banner HD 16:9 tajam untuk Android TV serta layar splash pembuka.
@@ -129,12 +134,12 @@ Dirancang khusus untuk remote TV (navigasi D-Pad), setiap animasi, efek fokus, d
 
 ---
 
-### 📥 5. Mini Downloader & Sideloader APK via URL/Kode
+### 📥 5. Pengunduh (Downloader) & Sideloader APK via URL/Kode
 * **Unduh lewat URL atau Kode Pendek:** Masukkan tautan `.apk` langsung atau kode angka pendek menggunakan keyboard layar yang ramah remote TV.
 * **Riwayat Unduhan:** Kelola, pasang ulang, atau hapus file APK yang telah diunduh sebelumnya dengan mudah.
 
 <div align="center">
-  <img src="docs/screenshots/mini_downloader.png" alt="Mini Downloader" width="750"/>
+  <img src="docs/screenshots/mini_downloader.png" alt="Pengunduh (Downloader)" width="750"/>
 </div>
 
 ---

@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.10
+# 📺 Salsa TV Launcher v5.13
 
 **Trải nghiệm tương lai của giải trí gia đình với giao diện TV hiện đại, siêu mượt và đậm chất điện ảnh.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.13-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
@@ -26,7 +26,7 @@
 
 ## ✨ Tổng Quan
 
-**Salsa TV Launcher** không chỉ là một màn hình chính thông thường; đây là một hệ sinh thái giải trí toàn diện được thiết kế riêng cho **Android TV và Smart TV Box**. Được xây dựng 100% bằng **Kotlin** và **Jetpack Compose**, Salsa kết hợp phong cách thiết kế "Glassmorphism" mượt mà, đậm chất điện ảnh với các công cụ mạnh mẽ tích hợp sẵn như trình phát **IPTV / Truyền hình trực tiếp**, **Trung tâm Cloud Gaming**, **Kho ứng dụng Salsa Store** và **Mini Downloader** để tải và cài đặt trực tiếp các gói APK.
+**Salsa TV Launcher** không chỉ là một màn hình chính thông thường; đây là một hệ sinh thái giải trí toàn diện được thiết kế riêng cho **Android TV và Smart TV Box**. Được xây dựng 100% bằng **Kotlin** và **Jetpack Compose**, Salsa kết hợp phong cách thiết kế "Glassmorphism" mượt mà, đậm chất điện ảnh với các công cụ mạnh mẽ tích hợp sẵn như trình phát **IPTV / Truyền hình trực tiếp**, **Trung tâm Cloud Gaming**, **Kho ứng dụng Salsa Store** và **Trình tải xuống (Downloader)** để tải và cài đặt trực tiếp các gói APK.
 
 Được tối ưu hóa chuyên biệt cho điều khiển từ xa của TV (điều hướng D-Pad), mọi hiệu ứng chuyển động, trạng thái tiêu điểm và chuyển cảnh đều đạt tốc độ 60 FPS mượt mà không giật lag.
 
@@ -34,10 +34,15 @@
 
 ## 🚀 Tính Năng Nổi Bật
 
+### 🆕 Có gì mới ở Phiên bản 5.13
+* **🌍 Tên & Ô Ứng Dụng Động Cho 21 Ngôn Ngữ (YouTube, Trình tải xuống, TechnoBaldy)**: `Trình tải xuống (Downloader)` chính thức đổi tên thành **Trình tải xuống (Downloader)** và cùng với **YouTube**, **TechnoBaldy** tự động thay đổi tên hiển thị theo cả 21 ngôn ngữ.
+* **🧠 Tìm Kiếm Thông Minh Đa Ngôn Ngữ, Chịu Lỗi Chính Tả & Từ Tương Tự**: Tìm kiếm đồng thời trên 21 ngôn ngữ, nhận diện lỗi gõ sai (`yutube`, `downloder`) và tìm các từ liên quan/tương tự trong Ứng dụng, Giọng nói, Cửa hàng Salsa và IPTV.
+* **📦 Phân Phối Gọn Gàng Qua GitHub Releases**: Tải APK và tự động cập nhật OTA trực tiếp từ **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)**.
+
 ### 🆕 Có gì mới ở Phiên bản 5.10
 * **🏠 Hỏi đặt làm Launcher Mặc định gọn gàng khi mở app (ADB chỉ trong Cài đặt)**: Khi khởi động, ứng dụng chỉ yêu cầu đặt làm **Launcher Mặc định** qua hộp thoại hệ thống Android chuẩn — không hiển thị cửa sổ ADB lúc mở app; **Quản lý Launcher (ADB cục bộ)** chỉ nằm riêng trong **Cài đặt > Hệ thống & Lối tắt TV**.
 * **🧸 Bảo vệ Nhấn đúp (`Double-tap`) Chế độ Trẻ em & Cập nhật Hướng dẫn Remote**: Trong Chế độ Trẻ em, nhấn 1 lần vào Cài đặt, Menu (`☰`), Đổi tài khoản, IPTV hoặc nhấn giữ `OK` sẽ hiện nhắc nhở nhẹ nhàng **2 giây**; nhấn đúp (`Double-tap`) trong 2 giây để mở hộp thoại PIN — đã được bổ sung vào **Hướng dẫn Điều khiển TV** ở tất cả 21 ngôn ngữ.
-* **📁 Quyền Tệp & Bộ nhớ, Hình nền Tùy chỉnh & Tải tệp Chung**: Quản lý **Quyền tệp & bộ nhớ** và chọn **Hình nền tùy chỉnh** từ tệp thiết bị ngay trong **Cài đặt** và **Trung tâm Điều khiển Nhanh**, hỗ trợ **Mini Downloader** lưu các tệp thông thường trực tiếp vào thư mục `Downloads`.
+* **📁 Quyền Tệp & Bộ nhớ, Hình nền Tùy chỉnh & Tải tệp Chung**: Quản lý **Quyền tệp & bộ nhớ** và chọn **Hình nền tùy chỉnh** từ tệp thiết bị ngay trong **Cài đặt** và **Trung tâm Điều khiển Nhanh**, hỗ trợ **Trình tải xuống (Downloader)** lưu các tệp thông thường trực tiếp vào thư mục `Downloads`.
 
 ### 🆕 Tính Năng Mới ở Phiên Bản 3.4
 * **🎨 Biểu tượng di động SalsaTV phát sáng mới & Banner TV HD / Màn hình khởi động**: Làm mới nhận diện với biểu tượng thích ứng SalsaTV phát sáng cho điện thoại và banner HD 16:9 sắc nét cho Android TV cùng màn hình khởi động.
@@ -128,12 +133,12 @@
 
 ---
 
-### 📥 5. Mini Downloader & Cài Đặt APK Qua URL/Mã Số
+### 📥 5. Trình tải xuống (Downloader) & Cài Đặt APK Qua URL/Mã Số
 * **Tải Qua URL Hoặc Mã Ngắn:** Nhập bất kỳ liên kết `.apk` trực tiếp nào hoặc mã số ngắn bằng bàn phím ảo thân thiện với điều khiển TV.
 * **Lịch Sử Tải Xuống:** Quản lý, cài đặt lại hoặc xóa các tệp APK đã tải xuống trước đó một cách dễ dàng.
 
 <div align="center">
-  <img src="docs/screenshots/mini_downloader.png" alt="Mini Downloader" width="750"/>
+  <img src="docs/screenshots/mini_downloader.png" alt="Trình tải xuống (Downloader)" width="750"/>
 </div>
 
 ---
@@ -178,7 +183,7 @@ Salsa TV Launcher được thiết kế để điều khiển dễ dàng bằng 
   * `INTERNET` & `ACCESS_NETWORK_STATE`: Dùng cho thời tiết, bảng thông tin trực tiếp, phát IPTV, cổng web và cập nhật OTA.
   * `ACCESS_COARSE_LOCATION` *(Tùy chọn)*: Chỉ dùng để tự động xác định thời tiết địa phương (có thể chọn thành phố thủ công).
   * `RECORD_AUDIO` *(Tùy chọn)*: Chỉ kích hoạt khi người dùng chủ động mở Tìm kiếm bằng giọng nói.
-  * `REQUEST_INSTALL_PACKAGES` & `REQUEST_DELETE_PACKAGES`: Dùng cho Salsa Store, Mini Downloader, cập nhật OTA và Trình quản lý dung lượng ứng dụng.
+  * `REQUEST_INSTALL_PACKAGES` & `REQUEST_DELETE_PACKAGES`: Dùng cho Salsa Store, Trình tải xuống (Downloader), cập nhật OTA và Trình quản lý dung lượng ứng dụng.
   * `BIND_VPN_SERVICE`: Chỉ tạo đường hầm VPN cục bộ trên thiết bị cho Lá chắn DNS (AdBlock / Bảo vệ Gia đình), không gửi lưu lượng ra máy chủ ngoài.
   * `RECEIVE_BOOT_COMPLETED`: Tự động khôi phục Lá chắn DNS đã chọn sau khi khởi động lại TV.
 * **Chế Độ Bảo Vệ Gia Đình Khóa PIN & Giới Hạn Của Launcher:** Thoát khỏi Chế độ Bảo vệ Gia Đình hoặc Hồ sơ Trẻ em yêu cầu **mã PIN 4 chữ số**. *Lưu ý:* Riêng một ứng dụng Launcher không thể ngăn trẻ thoát ra qua ứng dụng khác hoặc nút **Home** hệ thống; để bảo vệ tốt nhất, hãy đặt Salsa TV làm **Launcher Màn Hình Chính Mặc Định** và khóa PIN đối với **Cài đặt Hệ thống**.

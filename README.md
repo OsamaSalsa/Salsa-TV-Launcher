@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.12
+# 📺 Salsa TV Launcher v5.13
 
 ![Home Screen](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *The All-in-One TV solution that replaces dozens of separate apps on your device.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.12-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.13-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -30,8 +30,8 @@ Most smart TV launchers today are cluttered with forced ads, heavy video preview
 ### ✨ Core Integrated Modules
 1. **🚀 Ultra-Fast & Lightweight Launcher**: Sub-second app startup, GPU-accelerated focus movement, parallel icon preloading, and 0% CPU bloat.
 2. **📺 Built-in IPTV & Favorites Row**: M3U playlist player with instant 1-click playback for favorite channels directly on the home screen.
-3. **🎥 MiniTube**: Lightweight YouTube TV Leanback experience with fast guest playback and full TV remote controls.
-4. **📥 Mini Downloader**: High-speed file and APK downloader with smart 1-click package installer.
+3. **🎥 YouTube (Localized)**: Lightweight YouTube TV Leanback experience with dynamic localized naming in all 21 languages and full TV remote controls.
+4. **📥 Downloader**: High-speed file and APK downloader localized across all 21 languages (e.g., **Downloader** / **داونلودر**) with smart 1-click package installer.
 5. **🛒 Salsa Store**: Clean web app marketplace to browse and install Android TV tools and utilities.
 6. **🕹️ 4 Gaming Portals**: Thousands of instant online HTML5 games without downloads (**CrazyGames**, **Poki**, **Playhop**, **EasyGames**).
 7. **🛡️ System-Wide Ad & Tracker Blocker**: Built-in AdGuard DNS protection shields your entire TV from intrusive popups, banners, and telemetry.
@@ -39,6 +39,11 @@ Most smart TV launchers today are cluttered with forced ads, heavy video preview
 ---
 
 ## 🌟 New Features & Latest Enhancements
+
+### 🆕 What's New in Version 5.13
+* **🌍 Dynamic 21-Language Names & Banners for YouTube & Downloader**: Renamed `Mini Downloader` officially to **Downloader** (`داونلودر` in Arabic, `Téléchargeur`, `Descargador`, `Загрузчик`, and all 21 languages), and localized both **YouTube** (`يوتيوب`, `ユーチューブ`, `유튜브`, `Ютуб`, etc.) and **Downloader** names and home tiles dynamically according to your active language.
+* **🧠 Smarter Multilingual, Typo-Tolerant & Similar-Word Search**: Unified fuzzy search across Apps, Voice Search, Salsa Store, and IPTV channels now understands all 21 language variants, cross-script transliterations, spelling typos (`yutube`, `downloder`, `يوتوب`, `دنلودر`), and similar/related words (`sporting` → `sports`, `مسلسلات` → `drama`, `وثائقية` → `documentary`, consonant abbreviations like `ytb`).
+* **📦 Clean GitHub Releases Distribution & Auto-Update**: APK downloads and OTA auto-updates fetch directly from **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** without cluttering the repository homepage.
 
 ### 🆕 What's New in Version 5.12
 * **🔢 Smart Numeric Channel Zap (`0–9` on Home & IPTV)**: Press single or multi-digit channel numbers (e.g., `12`) directly from the Home Screen or inside IPTV with a smooth 1.1-second auto-commit window (or instant `OK`).
@@ -48,7 +53,7 @@ Most smart TV launchers today are cluttered with forced ads, heavy video preview
 ### 🆕 What's New in Version 5.10
 * **🏠 Clean Default Launcher Startup Prompt (ADB Strictly in Settings)**: On first launch, Salsa TV only asks to set it as your **Default Launcher** using standard Android system dialogs — with no ADB prompt on startup. The built-in local ADB **Launcher Manager** remains dedicated strictly inside **Settings > System & TV Shortcuts**.
 * **🧸 Kids Mode Double-Tap (`2×`) Protection & Remote Guide Update**: Inside Kids Mode, a single press on Settings, Menu (`☰`), Account Switcher, IPTV, or Long-Press `OK` shows a calm **2-second** parental lock hint without interrupting; double-tapping (`Double-tap`) within 2 seconds opens the PIN prompt, and the **TV Remote Controls Guide** now documents **Double-Tap (`2×`)** across all 21 languages.
-* **📁 File & Storage Permissions, Custom Wallpapers & General Downloads**: Manage **Files & Storage Permission** and pick a **Custom Wallpaper** directly from device files inside both **Settings** and **Quick Control Center**, plus expanded **Mini Downloader** support for saving general files directly to system `Downloads`.
+* **📁 File & Storage Permissions, Custom Wallpapers & General Downloads**: Manage **Files & Storage Permission** and pick a **Custom Wallpaper** directly from device files inside both **Settings** and **Quick Control Center**, plus expanded **Downloader** support for saving general files directly to system `Downloads`.
 
 ### 🆕 What's New in Version 3.4
 * **🎨 New Glowing SalsaTV Mobile Icon & HD TV Banner / Splash**: Refreshed app branding with a new glowing adaptive SalsaTV icon for mobile devices and a crisp 16:9 HD banner used for both the Android TV Leanback tile and startup splash screen.
@@ -77,7 +82,7 @@ Most smart TV launchers today are cluttered with forced ads, heavy video preview
 ### 📦 Highlights from Version 3.1
 * **🧸 Kids Mode Profiles & 4 GitHub-Hosted Kids Themes (`Rainbow Unicorn`, `Magic Garden`, `Space Explorer`, `Dino Jungle`)**: Create dedicated **Kids Mode** user profiles protected by a mandatory **4-digit PIN** (entered on profile creation) required to open Settings or edit menus. Kids Mode presents a playful child-friendly layout with a **Settings-only top bar** (Clock, Weather, Date, and Settings avatar button only), **Playpen Sans Arabic** / **Comic Relief** typography, original app icons & Android TV banners preserved as-is, automatic **Family Protection DNS** enabled and locked, and **4 selectable Kids Themes** whose `1920×1080` wallpapers are dynamically fetched and cached from GitHub (`/kids_themes/`).
 * **🛒 100% Live `Salsa Store` Database (`https://auratv.freedev.app/index.html`) & Native TV Category Sidebar**: Zero app names or catalog snapshots are bundled or cached inside the APK — every time you open **Salsa Store**, it fetches the latest live app names, icons, descriptions, and download links directly from `https://auratv.freedev.app/index.html` and presents them in the native Android TV categorized interface, starting with **Web Browsers** as the first section, followed by **Social Media**, and then all remaining categories.
-* **⌨️ Automatic Soft Keyboard for Web & App Input/Search Fields (Except YouTube)**: Clicking any text box or search input inside web sites, portals, or Mini Downloader pages with the virtual mouse or remote immediately opens a native Android TV text input bar and triggers the default system keyboard (`IME`) — while leaving **YouTube TV** untouched so it uses its own built-in on-screen keyboard.
+* **⌨️ Automatic Soft Keyboard for Web & App Input/Search Fields (Except YouTube)**: Clicking any text box or search input inside web sites, portals, or Downloader pages with the virtual mouse or remote immediately opens a native Android TV text input bar and triggers the default system keyboard (`IME`) — while leaving **YouTube TV** untouched so it uses its own built-in on-screen keyboard.
 * **🔐 Per-Profile PIN System, Masked Double-Entry Setup, Profile Entry Lock & Admin `Master PIN` Recovery**: Removed any hardcoded default PIN (`1234` no longer exists). Before locking any app, home section, IPTV category, or family DNS mode, the user must first create a 4-digit PIN by **entering it twice to confirm**. PINs are never displayed in plain text inside Settings or Profile Editor (shown only as masked `••••`), and changing or removing a PIN requires verifying the current PIN first. Each user profile has its own independent PIN and an optional **Lock Profile Entry with PIN** toggle so nobody can switch into that profile without its PIN. The **`Main` profile is the undeletable Admin (`Master`)**: it can edit or reset any other profile's settings/PIN, and its PIN works everywhere as the **`Master PIN Code`** to enter, unlock, or edit any profile if a user forgets their PIN.
 * **🎙️ Enhanced Android TV Voice Search Reliability**: Directly binds to Android TV's installed `RecognitionService` (`katniss` / Google TV Speech Services) with clean session teardown, extended Bluetooth remote microphone silence thresholds, and automatic instant-retry fallback so voice search consistently hears your voice on the first press.
 * **🏠 Built-in `Launcher Manager` (Local ADB Default HOME Setup — No External PC/Phone Needed)**: Set Salsa TV Launcher as your persistent default HOME launcher directly from inside the app over local ADB (`127.0.0.1:5555`) with persistent RSA key pair authentication, step-by-step wizard (`cmd package set-home-activity` with `pm` fallback), live verification, optional stock launcher disable, one-click stock launcher restoration, and standard HOME chooser fallback — available directly inside **Settings > System & TV Shortcuts > Launcher Manager**.
@@ -159,7 +164,7 @@ Salsa TV Launcher is built with a strict privacy-first, zero-telemetry architect
 | `INTERNET` & `ACCESS_NETWORK_STATE` | Required for streaming IPTV channels, fetching live Weather/News/Economy/Sports Hub dashboards, Salsa Store catalog, and GitHub OTA updates. |
 | `ACCESS_COARSE_LOCATION` | Optional approximate (city-level) location fallback for the local Weather widget & dashboard (no fine GPS tracking). |
 | `RECORD_AUDIO` | Optional; used exclusively when you trigger the in-app **Voice Search (`🎤`)** dialog to search apps, IPTV channels, or the web by voice. |
-| `REQUEST_INSTALL_PACKAGES` | Used only when you explicitly download and install an APK via **Mini Downloader**, **Salsa Store**, or the **GitHub OTA Auto-Updater**. |
+| `REQUEST_INSTALL_PACKAGES` | Used only when you explicitly download and install an APK via **Downloader**, **Salsa Store**, or the **GitHub OTA Auto-Updater**. |
 | `REQUEST_DELETE_PACKAGES` | Used only when you explicitly choose **Uninstall** on an app inside the **App Storage Manager** or App Management menu. |
 | `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | Used only when you enable the local **AdGuard DNS / Family Protection Shield** to route DNS queries to AdGuard DNS without external servers. |
 | `RECEIVE_BOOT_COMPLETED` | Allows the launcher and optional DNS Shield to start cleanly when your Android TV powers on. |
@@ -178,9 +183,9 @@ Salsa TV Launcher is built with a strict privacy-first, zero-telemetry architect
 | :---: | :---: |
 | *![IPTV Player](docs/screenshots/iptv_player.png)* | *![Salsa Store](docs/screenshots/aura_store.png)* |
 
-| Gaming Portals | Mini Downloader |
+| Gaming Portals | Downloader |
 | :---: | :---: |
-| *![Gaming Portals](docs/screenshots/gaming_portals.png)* | *![Mini Downloader](docs/screenshots/mini_downloader.png)* |
+| *![Gaming Portals](docs/screenshots/gaming_portals.png)* | *![Downloader](docs/screenshots/mini_downloader.png)* |
 
 </div>
 

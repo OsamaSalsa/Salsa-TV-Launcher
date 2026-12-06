@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.10
+# 📺 Salsa TV Launcher v5.13
 
 **Ervaar de toekomst van home-entertainment met een moderne, razendsnelle en filmische tv-interface.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.13-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -27,7 +27,7 @@
 
 ## ✨ Overzicht
 
-**Salsa TV Launcher** is niet zomaar een startscherm; het is een compleet entertainment-ecosysteem dat vanaf de basis is opgebouwd voor **Android TV en Smart TV Boxen**. Volledig gebouwd met **Kotlin** en **Jetpack Compose**, combineert Salsa een vloeiende, filmische "Glassmorphism"-esthetiek met krachtige ingebouwde tools zoals een native **IPTV / Live TV-speler**, een **Cloud Gaming Hub**, de **Salsa App Store** en een **Mini Downloader** voor het direct installeren van APK-pakketten.
+**Salsa TV Launcher** is niet zomaar een startscherm; het is een compleet entertainment-ecosysteem dat vanaf de basis is opgebouwd voor **Android TV en Smart TV Boxen**. Volledig gebouwd met **Kotlin** en **Jetpack Compose**, combineert Salsa een vloeiende, filmische "Glassmorphism"-esthetiek met krachtige ingebouwde tools zoals een native **IPTV / Live TV-speler**, een **Cloud Gaming Hub**, de **Salsa App Store** en een **Downloader** voor het direct installeren van APK-pakketten.
 
 Speciaal ontworpen voor tv-afstandsbedieningen (D-Pad-navigatie), waarbij elke animatie, focusstatus en overgang is afgestemd op een soepele 60 FPS-ervaring zonder haperingen.
 
@@ -35,10 +35,15 @@ Speciaal ontworpen voor tv-afstandsbedieningen (D-Pad-navigatie), waarbij elke a
 
 ## 🚀 Belangrijkste Functies
 
+### 🆕 Nieuw in Versie 5.13
+* **🌍 Dynamische Namen & Tegels in 21 Talen (YouTube, Downloader, TechnoBaldy)**: `Downloader` heet voortaan officieel **Downloader** en past zich samen met **YouTube**, **TechnoBaldy** en de ingebouwde portalen dynamisch aan alle 21 talen aan.
+* **🧠 Slimme Meertalige Zoekfunctie met Spelfout- & Gelijkaardige-Woordenherkenning**: Zoekt tegelijkertijd in 21 talen, herkent typefouten (`yutube`, `downloder`) en vindt verwante woorden in Apps, Spraakzoeken, Salsa Store en IPTV.
+* **📦 Schone Distributie via GitHub Releases**: APK-downloads en OTA-updates verlopen rechtstreeks via **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)**.
+
 ### 🆕 Nieuw in Versie 5.10
 * **🏠 Schone Standaard-Launcher-melding bij opstarten (ADB alleen in Instellingen)**: Bij het opstarten vraagt Salsa TV alleen via de standaard Android-systeemvensters om de app als **Standaard Launcher** in te stellen — zonder ADB-pop-up bij het starten. De lokale ADB **Launcher Manager** staat uitsluitend in **Instellingen > Systeem & TV-snelkoppelingen**.
 * **🧸 Kindermodus-beveiliging met Dubbeltikken (`Double-tap`) & Afstandsbedieningsgids**: In de Kindermodus toont één keer drukken op Instellingen, Menu (`☰`), Account wisselen, IPTV of lang `OK` een rustige melding van **2 seconden**; twee keer drukken (`Double-tap`) binnen 2 seconden opent het pincodevenster — nu gedocumenteerd in de **Afstandsbedieningsgids** in alle 21 talen.
-* **📁 Bestands- & opslagmachtigingen, eigen achtergronden & algemene downloads**: Beheer **Bestands- & opslagmachtigingen** en kies een **Aangepaste achtergrond** uit apparaatbestanden vanuit zowel **Instellingen** als het **Snelle Controlecentrum**, met ondersteuning om algemene bestanden via **Mini Downloader** direct op te slaan in `Downloads`.
+* **📁 Bestands- & opslagmachtigingen, eigen achtergronden & algemene downloads**: Beheer **Bestands- & opslagmachtigingen** en kies een **Aangepaste achtergrond** uit apparaatbestanden vanuit zowel **Instellingen** als het **Snelle Controlecentrum**, met ondersteuning om algemene bestanden via **Downloader** direct op te slaan in `Downloads`.
 
 ### 🆕 Nieuw in Versie 3.4
 * **🎨 Nieuw gloeiend SalsaTV mobiel icoon & HD TV-banner / opstartscherm**: Vernieuwde uitstraling met een adaptief gloeiend SalsaTV-icoon voor mobiel en een scherpe 16:9 HD-banner voor Android TV en het opstartscherm.
@@ -128,12 +133,12 @@ Speciaal ontworpen voor tv-afstandsbedieningen (D-Pad-navigatie), waarbij elke a
 
 ---
 
-### 📥 5. Mini Downloader & APK Sideloader via URL/Code
+### 📥 5. Downloader & APK Sideloader via URL/Code
 * **Downloaden via URL of Korte Code:** Voer een directe `.apk`-link of korte numerieke code in met het afstandsbedieningsvriendelijke schermtoetsenbord.
 * **Downloadgeschiedenis:** Beheer, herinstalleer of verwijder eerder gedownloade APK-bestanden eenvoudig.
 
 <div align="center">
-  <img src="docs/screenshots/mini_downloader.png" alt="Mini Downloader" width="750"/>
+  <img src="docs/screenshots/mini_downloader.png" alt="Downloader" width="750"/>
 </div>
 
 ---

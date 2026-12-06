@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.10
+# 📺 Salsa TV Launcher v5.13
 
 ![홈 화면](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *기기에 설치된 수십 개의 개별 앱을 하나로 대체하는 올인원 TV 솔루션입니다.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.13-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -29,8 +29,8 @@
 ### ✨ 핵심 통합 모듈
 1. **🚀 초고속 경량 런처**: 1초 미만의 빠른 앱 실행, GPU 가속 포커스 이동, 병렬 아이콘 사전 로딩, CPU 부하 0%.
 2. **📺 내장 IPTV 플레이어 및 즐겨찾기 행**: M3U 재생목록을 지원하며 홈 화면에서 클릭 한 번으로 즐겨찾는 채널을 즉시 재생합니다.
-3. **🎥 MiniTube**: 빠른 게스트 재생과 완전한 TV 리모컨 제어를 지원하는 가벼운 YouTube TV Leanback 경험.
-4. **📥 Mini Downloader**: 스마트 원클릭 패키지 설치 기능을 갖춘 고속 파일 및 APK 다운로더.
+3. **🎥 유튜브 (YouTube)**: 빠른 게스트 재생과 완전한 TV 리모컨 제어를 지원하는 가벼운 YouTube TV Leanback 경험.
+4. **📥 다운로더 (Downloader)**: 스마트 원클릭 패키지 설치 기능을 갖춘 고속 파일 및 APK 다운로더.
 5. **🛒 Salsa Store**: Android TV 도구와 유틸리티를 간편하게 탐색하고 설치할 수 있는 깔끔한 웹 앱 마켓.
 6. **🕹️ 4가지 게임 포털**: 별도 다운로드 없이 즉시 즐기는 수천 개의 온라인 HTML5 게임 (**CrazyGames**, **Poki**, **Playhop**, **EasyGames**).
 7. **🛡️ 시스템 전체 광고 및 추적 차단기**: 내장 AdGuard DNS 보호 기능으로 TV 전체의 팝업, 배너 및 데이터 추적을 차단합니다.
@@ -39,10 +39,15 @@
 
 ## 🌟 새로운 기능 및 최신 개선 사항
 
+### 🆕 버전 5.13의 새로운 기능
+* **🌍 21개 언어 동적 앱 이름 및 타일 (유튜브, 다운로더, 테크노발디)**: `다운로더 (Downloader)`가 공식적으로 **다운로더(Downloader)**로 변경되었으며, **유튜브(YouTube)**, **테크노발디(TechnoBaldy)** 및 기본 포털 이름이 앱 언어에 맞춰 21개 언어로 자동 변환됩니다.
+* **🧠 다국어·오타 허용·유사어 스마트 검색**: 21개 언어 이름을 동시에 검색하고 오타(`yutube`, `downloder`) 및 유사/관련 단어를 앱, 음성 검색, Salsa 스토어, IPTV에서 정확히 찾아줍니다.
+* **📦 GitHub Releases 기반 깔끔한 배포**: APK 다운로드와 OTA 자동 업데이트가 **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)**에서 직접 이루어집니다.
+
 ### 🆕 버전 5.10의 새로운 기능
 * **🏠 시작 시 깔끔한 기본 런처 설정 안내 (ADB는 설정에서만 제공)**: 앱 시작 시에는 표준 Android 시스템 창으로 **기본 런처 설정**만 안내하며 부팅 시 ADB 팝업을 띄우지 않습니다. 내장 로컬 ADB **런처 관리자**는 **설정 > 시스템 및 TV 바로가기**에서만 사용할 수 있습니다.
 * **🧸 키즈 모드 두 번 누르기(`Double-tap`) 보호 및 리모컨 가이드 업데이트**: 키즈 모드에서 설정, 메뉴(`☰`), 계정 전환, IPTV 또는 `OK` 길게 누르기를 한 번 누르면 차분한 **2초 안내 메시지**가 나타나며, 2초 이내에 두 번 누르면(`Double-tap`) PIN 창이 열립니다 — 21개 언어 **리모컨 가이드**에도 반영되었습니다.
-* **📁 파일 및 저장소 권한, 사용자 지정 배경화면 및 일반 다운로드**: **설정**과 **빠른 제어 센터** 모두에서 **파일 및 저장소 권한**을 관리하고 기기 파일에서 **사용자 지정 배경화면**을 선택할 수 있으며, **Mini Downloader**로 일반 파일을 `Downloads` 폴더에 저장합니다.
+* **📁 파일 및 저장소 권한, 사용자 지정 배경화면 및 일반 다운로드**: **설정**과 **빠른 제어 센터** 모두에서 **파일 및 저장소 권한**을 관리하고 기기 파일에서 **사용자 지정 배경화면**을 선택할 수 있으며, **다운로더 (Downloader)**로 일반 파일을 `Downloads` 폴더에 저장합니다.
 
 ### 🆕 버전 3.4 새로운 기능
 * **🎨 새로운 네온 SalsaTV 모바일 아이콘 및 HD TV 배너 / 스플래시**: 모바일용 적응형 발광 SalsaTV 아이콘과 Android TV 및 시작 화면용 선명한 16:9 HD 배너 적용.
@@ -66,7 +71,7 @@
 * **🌤️ 3단계 프로그레시브 날씨 화면 & 깔끔한 도시 검색**: 현재 날씨, 7일 예보, 시간대별 상세 정보로 이어지는 3단계 전환과 추천 도시 없이 깔끔한 직접 검색·GPS 자동 감지 다이얼로그를 제공합니다.
 * **📰 확장된 뉴스 카드 & 스크린세이버 음성 읽기 최적화**: 겹치던 '다음 뉴스' 상자와 하단 업데이트 표시줄을 제거해 뉴스 이미지와 제목이 화면에 꽉 차고 선명하게 표시되며, **뉴스 음성 읽기(TTS)**는 뉴스 및 스크린세이버에 집중 배치했습니다.
 * **🎬 YouTube 공식 번역 제목 지원 & 5종 환경 영상 프리셋**: `m.youtube.com` 재생 프리셋을 **5개**로 늘리고(로컬 USB/기기 영상 지원), AI 번역이나 내장 API 키 없이 **원본 제목**과 앱 언어에 맞는 **YouTube 공식 다국어 제목**을 자동 캐시합니다.
-* **🌐 웹 프리셋 추가(`TechnoBaldy`, `YouTube Kids TV`) & API 키 완전 제거**: **TechnoBaldy** 및 **YouTube Kids TV** 프리셋을 추가하고 `BuildConfig`와 APK에서 모든 `API_KEY` / `GEMINI_API_KEY`를 제외했습니다.
+* **🌐 웹 프리셋 추가(`테크노발디 (TechnoBaldy)`, `YouTube Kids TV`) & API 키 완전 제거**: **테크노발디 (TechnoBaldy)** 및 **YouTube Kids TV** 프리셋을 추가하고 `BuildConfig`와 APK에서 모든 `API_KEY` / `GEMINI_API_KEY`를 제외했습니다.
 
 ### 📦 버전 3.1 주요 기능
 * **🧸 키즈 모드(`Kids Mode`) & GitHub 호스팅 4종 키즈 테마(`무지개 유니콘`, `마법의 정원`, `우주 탐험가`, `공룡 정글`)**: 설정 및 편집 메뉴 접근 시 필수로 요구되는 **4자리 PIN**(생성 시 설정)으로 보호되는 어린이 전용 프로필을 만드세요. **설정 버튼만 있는 상단 바**(시계, 날씨, 날짜 및 설정 아바타 버튼만 표시), **Playpen Sans Arabic** / **Comic Relief** 글꼴, 원본 앱 아이콘 및 TV 배너 그대로 유지, 자동 **가족 보호 DNS** 활성화, 그리고 GitHub(`/kids_themes/`)에서 `1920×1080` 배경화면을 자동 다운로드·캐시하는 **4가지 키즈 테마**를 제공합니다.
@@ -86,7 +91,7 @@
 * **🖥️ 대시보드 화면보호기, 뉴스 음성 읽기 & 통합 선명 음악**: **날씨**, **뉴스**, **경제**, **스포츠** 또는 **전체 자동 순환**을 지원하며, 뉴스 모드는 6개 기사를 모두 읽어준 뒤 전환하는 **음성 읽기(TTS)**를 제공하고 모든 정보 대시보드가 슬라이드쇼/텍스트와 동일한 선명한 배경 음악(**Bossa Nova**, **Smooth Jazz**, **Calm Ocean Waves**, **Classic Chillout**, 앰비언트, MP3) 및 음성 재생 시 자동 볼륨 감소를 공유합니다.
 * **🌙 기본 화면보호기 대기 시간 10분으로 변경**: 기본 비활성 대기 시간을 **10분**으로 변경했습니다 (2, 5, 10, 15, 30분 또는 사용 안 함으로 설정 가능).
 * **🖱️ 상하 끝까지 닿는 가상 마우스, 상황별 3선 메뉴(`☰`) & 시작 화면 버전 표시**: 웹 포털과 HTML5 게임에서 가상 마우스가 화면 최상단·최하단까지 이동하며, **메뉴 버튼(`☰` 세 줄)**은 홈 화면에서 **설정**, IPTV에서 **IPTV 설정**을 열고 웹 포털/게임에서는 **가상 마우스**를 전환합니다. `OK` 길게 누르기 오작동 방지, 새 **Salsa Store** 아이콘, `v3.0` 표시 및 **GitHub OTA 자동 업데이트** 지원.
-* **🌐 4대 실시간 대시보드, 기본 웹 포털 & 21개 언어 v3.0 엔진**: **날씨**, **뉴스**(21개 언어 5개 섹션), **경제 및 시장**, **10종목 스포츠 허브(365Scores)**, 기본 포털(**TechnoBaldy**, **YouTube TV**, **YouTube Kids TV**, **Google**, **CrazyGames**, **Poki**, **Playhop**, **EasyGames**), 잘림 없는 상단 바 및 가볍고 빠른 60FPS v3.0 엔진.
+* **🌐 4대 실시간 대시보드, 기본 웹 포털 & 21개 언어 v3.0 엔진**: **날씨**, **뉴스**(21개 언어 5개 섹션), **경제 및 시장**, **10종목 스포츠 허브(365Scores)**, 기본 포털(**테크노발디 (TechnoBaldy)**, **YouTube TV**, **YouTube Kids TV**, **Google**, **CrazyGames**, **Poki**, **Playhop**, **EasyGames**), 잘림 없는 상단 바 및 가볍고 빠른 60FPS v3.0 엔진.
 
 ### ⚡ 극강의 성능과 즉각적인 앱 실행
 * **아이콘 및 배너 병렬 프리로딩**: 앱 패키지, 아이콘 및 배너를 백그라운드 멀티코어 CPU에서 동시에 디코딩하여 실행 시 멈춤 없이 즉시 표시합니다.
@@ -158,9 +163,9 @@
 | :---: | :---: |
 | *![IPTV 플레이어](docs/screenshots/iptv_player.png)* | *![Salsa Store](docs/screenshots/aura_store.png)* |
 
-| 게임 포털 | Mini Downloader |
+| 게임 포털 | 다운로더 (Downloader) |
 | :---: | :---: |
-| *![게임 포털](docs/screenshots/gaming_portals.png)* | *![Mini Downloader](docs/screenshots/mini_downloader.png)* |
+| *![게임 포털](docs/screenshots/gaming_portals.png)* | *![다운로더 (Downloader)](docs/screenshots/mini_downloader.png)* |
 
 </div>
 

@@ -5,7 +5,6 @@
 #   - Multilingual README showcase pages (README.md, README_*.md)
 #   - Screenshots used by README pages (docs/screenshots/**)
 #   - Kids Mode remote theme wallpapers (kids_themes/**)
-#   - Pre-built APK in root directory (salsa-tv-launcher.apk)
 #   - Auto-updater manifest for devices (version.json)
 # All Kotlin source code, Gradle build scripts, workflows, secrets, and caches
 # remain strictly private and ignored from GitHub.
@@ -24,7 +23,6 @@ docs/*
 !docs/screenshots/**
 !kids_themes/
 !kids_themes/**
-!salsa-tv-launcher.apk
 !version.json
 !.github/
 .github/*

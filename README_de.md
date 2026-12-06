@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.10
+# 📺 Salsa TV Launcher v5.13
 
 ![Startbildschirm](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *Die All-in-One-TV-Lösung, die Dutzende einzelner Apps auf Ihrem Gerät ersetzt.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.13-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -29,8 +29,8 @@ Die meisten Smart-TV-Launcher sind heute mit erzwungener Werbung, schweren Video
 ### ✨ Integrierte Kernmodule
 1. **🚀 Ultraschneller & schlanker Launcher**: Blitzschneller App-Start, GPU-beschleunigte Fokusbewegung, paralleles Vorladen von Icons und 0 % CPU-Ballast.
 2. **📺 Integrierter IPTV-Player & Favoritenleiste**: M3U-Playlist-Player mit sofortiger 1-Klick-Wiedergabe Ihrer Lieblingssender direkt auf dem Startbildschirm.
-3. **🎥 MiniTube**: Schlankes YouTube TV Leanback-Erlebnis mit schneller Gastwiedergabe und voller TV-Fernbedienungssteuerung.
-4. **📥 Mini Downloader**: Hochgeschwindigkeits-Datei- und APK-Downloader mit intelligentem 1-Klick-Paketinstaller.
+3. **🎥 YouTube**: Schlankes YouTube TV Leanback-Erlebnis mit schneller Gastwiedergabe und voller TV-Fernbedienungssteuerung.
+4. **📥 Downloader**: Hochgeschwindigkeits-Datei- und APK-Downloader mit intelligentem 1-Klick-Paketinstaller.
 5. **🛒 Salsa Store**: Übersichtlicher Web-App-Marktplatz zum Durchsuchen und Installieren von Android-TV-Tools und Dienstprogrammen.
 6. **🕹️ 4 Spieleportale**: Tausende sofort spielbare HTML5-Online-Spiele ohne Downloads (**CrazyGames**, **Poki**, **Playhop**, **EasyGames**).
 7. **🛡️ Systemweiter Werbe- & Tracker-Blocker**: Integrierter AdGuard-DNS-Schutz schirmt Ihren gesamten Fernseher vor Popups, Bannern und Telemetrie ab.
@@ -39,10 +39,15 @@ Die meisten Smart-TV-Launcher sind heute mit erzwungener Werbung, schweren Video
 
 ## 🌟 Neue Funktionen & aktuelle Verbesserungen
 
+### 🆕 Neu in Version 5.13
+* **🌍 Dynamische Namen & Kacheln in 21 Sprachen (YouTube, Downloader, TechnoBaldy)**: `Downloader` wurde offiziell in **Downloader** umbenannt und zusammen mit **YouTube**, **TechnoBaldy** sowie den weiteren integrierten Portalen dynamisch an alle 21 App-Sprachen angepasst.
+* **🧠 Intelligente mehrsprachige Suche mit Tippfehler- & Ähnlichkeitstoleranz**: Einheitliche Suche in Apps, Sprachsuche, Salsa Store und IPTV erkennt automatisch alle 21 Sprachnamen, Tippfehler (`yutube`, `downloder`) sowie ähnliche/verwandte Wörter.
+* **📦 Saubere Verteilung über GitHub Releases**: APK-Downloads und OTA-Updates erfolgen direkt über **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** ohne APK-Datei im Hauptverzeichnis.
+
 ### 🆕 Neuheiten in Version 5.10
 * **🏠 Saubere Standard-Launcher-Abfrage beim Start (ADB nur in den Einstellungen)**: Beim Start fragt Salsa TV ausschließlich über die regulären Android-Systemdialoge nach der Festlegung als Standard-Launcher — ohne ADB-Dialog beim Booten. Der integrierte lokale ADB **Launcher Manager** befindet sich ausschließlich in **Einstellungen > System & TV-Kurzbefehle**.
 * **🧸 Kindermodus-Schutz per Doppeltippen (`Double-tap`) & aktualisierte Fernbedienungshilfe**: Im Kindermodus zeigt ein einzelner Druck auf Einstellungen, Menü (`☰`), Profilwechsel, IPTV oder langes `OK` einen ruhigen **2-Sekunden-Hinweis**; zweimaliges Tippen (`Double-tap`) innerhalb von 2 Sekunden öffnet die PIN-Abfrage — jetzt auch im **TV-Fernbedienungs-Leitfaden** in allen 21 Sprachen dokumentiert.
-* **📁 Datei- & Speicherberechtigungen, eigene Hintergrundbilder & allgemeine Downloads**: Verwalte **Datei- & Speicherberechtigungen** und wähle ein **benutzerdefiniertes Hintergrundbild** direkt aus deinen Gerätedateien sowohl in den **Einstellungen** als auch im **Schnellkontrollzentrum**, inklusive Speichern allgemeiner Dateien im Ordner `Downloads` über den **Mini Downloader**.
+* **📁 Datei- & Speicherberechtigungen, eigene Hintergrundbilder & allgemeine Downloads**: Verwalte **Datei- & Speicherberechtigungen** und wähle ein **benutzerdefiniertes Hintergrundbild** direkt aus deinen Gerätedateien sowohl in den **Einstellungen** als auch im **Schnellkontrollzentrum**, inklusive Speichern allgemeiner Dateien im Ordner `Downloads` über den **Downloader**.
 
 ### 🆕 Neu in Version 3.4
 * **🎨 Neues leuchtendes SalsaTV-Mobil-Icon & HD-TV-Banner / Startbildschirm**: Frisches Branding mit neuem adaptivem SalsaTV-Symbol für Mobilgeräte sowie einem scharfen 16:9-HD-Banner für Android TV und den Startbildschirm.
@@ -163,9 +168,9 @@ Die meisten Smart-TV-Launcher sind heute mit erzwungener Werbung, schweren Video
 | :---: | :---: |
 | *![IPTV-Player](docs/screenshots/iptv_player.png)* | *![Salsa Store](docs/screenshots/aura_store.png)* |
 
-| Spieleportale | Mini Downloader |
+| Spieleportale | Downloader |
 | :---: | :---: |
-| *![Spieleportale](docs/screenshots/gaming_portals.png)* | *![Mini Downloader](docs/screenshots/mini_downloader.png)* |
+| *![Spieleportale](docs/screenshots/gaming_portals.png)* | *![Downloader](docs/screenshots/mini_downloader.png)* |
 
 </div>
 

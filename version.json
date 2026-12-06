@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "5.12",
+  "versionCode": 36,
+  "versionName": "5.13",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "f76ee3a3c53c46353153aead8c7a23f8abea2638ac33f19c5e87448da1aee460",
-  "changelog": "Salsa TV Launcher v5.12 - Direct numeric remote channel zapping (1-digit & multi-digit with 1.1s smart auto-commit across Home & IPTV), RTL wallpaper orientation preservation, continuous live weather sky/icon animations, full Arabic & multilingual weather localization, and verified GitHub Releases OTA auto-update.",
+  "sha256": "88bb7644a34768b75262dd4627c8669a7c518c5a03e68328e57dfd8488740de6",
+  "changelog": "Salsa TV Launcher v5.13 - Dynamic 21-language naming & tiles for YouTube, Downloader (officially renamed from Mini Downloader / داونلودر), TechnoBaldy (تكنوبالدي), Salsa Store & built-in portals, smarter multilingual typo-tolerant and similar-word fuzzy search across Apps, Voice Search, Salsa Store & IPTV, and clean GitHub Releases OTA distribution.",
   "mandatory": false
 }

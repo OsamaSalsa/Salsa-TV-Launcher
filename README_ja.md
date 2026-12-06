@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.10
+# 📺 Salsa TV Launcher v5.13
 
 ![ホーム画面](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *テレビ上の数十もの個別アプリをひとつに統合するオールインワン TV ソリューション。*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.13-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -29,8 +29,8 @@
 ### ✨ 統合されたコアモジュール
 1. **🚀 超高速＆軽量ランチャー**：1秒未満の起動、GPU アクセラレーションによるフォーカス移動、並列アイコン事前読み込み、CPU 負荷ゼロ。
 2. **📺 内蔵 IPTV ＆ お気に入り行**：M3U プレイリストに対応し、ホーム画面から1クリックでお気に入りチャンネルを再生。
-3. **🎥 MiniTube**：TV リモコン操作とゲスト再生に対応した軽快な YouTube TV Leanback 体験。
-4. **📥 Mini Downloader**：スマートな1クリックインストーラーを備えた高速ファイル＆ APK ダウンローダー。
+3. **🎥 ユーチューブ (YouTube)**：TV リモコン操作とゲスト再生に対応した軽快な YouTube TV Leanback 体験。
+4. **📥 ダウンローダー (Downloader)**：スマートな1クリックインストーラーを備えた高速ファイル＆ APK ダウンローダー。
 5. **🛒 Salsa Store**：Android TV 向けツールやユーティリティを簡単に閲覧・導入できる Web アプリストア。
 6. **🕹️ 4つのゲームポータル**：ダウンロード不要ですぐ遊べる数千本の HTML5 オンラインゲーム（**CrazyGames**、**Poki**、**Playhop**、**EasyGames**）。
 7. **🛡️ システム全体の広告＆トラッカーブロック**：内蔵 AdGuard DNS 保護により、テレビ全体のポップアップ、バナー、追跡をブロック。
@@ -39,10 +39,15 @@
 
 ## 🌟 新機能と最新の強化点
 
+### 🆕 バージョン 5.13 の新機能
+* **🌍 21言語対応の動的アプリ名＆タイル（ユーチューブ、ダウンローダー、テクノバルディ）**: `ダウンローダー (Downloader)` を正式に **ダウンローダー（Downloader）** に改称し、**ユーチューブ（YouTube）** や **テクノバルディ（TechnoBaldy）** とともに選択言語に応じて自動翻訳表示します。
+* **🧠 多言語・誤字許容・類似語対応のスマート検索**: 全21言語の名称、タイプミス（`yutube`, `downloder`）、関連語・類似語をアプリ・音声検索・Salsa ストア・IPTV 横断で素早く検出します。
+* **📦 GitHub Releases からのクリーンな配布**: APK ダウンロードおよび OTA 自動更新は **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** を直接使用します。
+
 ### 🆕 バージョン 5.10 の新機能
 * **🏠 起動時のシンプルなデフォルトランチャー設定案内（ADB は設定内のみ）**: 起動時は標準の Android システム画面による**デフォルトランチャー**設定のみを案内し、起動時に ADB ダイアログは表示されません。ローカル ADB の **ランチャー管理** は**設定 > システムと TV ショートカット**内に専用配置されています。
 * **🧸 キッズモードのダブルタップ（`Double-tap`）保護とリモコンガイド更新**: キッズモードでは、設定・メニュー（`☰`）・アカウント切替・IPTV・`OK`長押しを1回押すと穏やかな **2秒間** の案内のみが表示され、2秒以内の2回押し（`Double-tap`）で PIN 入力画面が開きます。全21言語の**リモコン操作ガイド**にも追記済みです。
-* **📁 ファイルとストレージ権限・カスタム壁紙・汎用ダウンロード**: **設定**と**クイックコントロールセンター**の両方から**ファイルとストレージ権限**を管理し、端末内画像から**カスタム壁紙**を設定できるほか、**Mini Downloader** で一般ファイルを `Downloads` フォルダへ保存できます。
+* **📁 ファイルとストレージ権限・カスタム壁紙・汎用ダウンロード**: **設定**と**クイックコントロールセンター**の両方から**ファイルとストレージ権限**を管理し、端末内画像から**カスタム壁紙**を設定できるほか、**ダウンローダー (Downloader)** で一般ファイルを `Downloads` フォルダへ保存できます。
 
 ### 🆕 バージョン 3.4 の新機能
 * **🎨 新しい発光デザインの SalsaTV モバイルアイコン & HD TV バナー / スプラッシュ**: モバイル向けの新しいアダプティブ発光アイコンと、Android TV および起動画面用の鮮明な 16:9 HD バナーを採用。
@@ -66,7 +71,7 @@
 * **🌤️ 3段階プログレッシブ天気画面＆すっきりした都市検索**: 現在の天気→7日間予報→時間別詳細へ滑らかに移行する3段階レイアウトと、おすすめ都市を廃した直感的な都市検索＆GPS自動検出を採用しました。
 * **📰 拡大されたニュースカード＆音声読み上げの最適化**: 重なり合う「次のニュース」カードと下部の更新日時行を削除し、記事写真と見出しをフルサイズで鮮明に表示。**ニュース音声読み上げ（TTS）**はニュース画面とスクリーンセーバーに集約しました。
 * **🎬 YouTube 公式翻訳タイトル対応＆5種類の環境動画プリセット**: `m.youtube.com` 再生対応の環境動画を **5本** に拡充し（USB/端末ローカル動画も対応）、動画の**原題**とアプリの言語に合わせた **YouTube 公式翻訳タイトル**を自動取得・キャッシュ（AI 翻訳不使用・API キー非搭載）。
-* **🌐 新規 Web プリセット（`TechnoBaldy`・`YouTube Kids TV`）＆ API キー完全排除**: **TechnoBaldy** と **YouTube Kids TV** を追加し、`BuildConfig` および APK からすべての `API_KEY` / `GEMINI_API_KEY` を除外しました。
+* **🌐 新規 Web プリセット（`テクノバルディ (TechnoBaldy)`・`YouTube Kids TV`）＆ API キー完全排除**: **テクノバルディ (TechnoBaldy)** と **YouTube Kids TV** を追加し、`BuildConfig` および APK からすべての `API_KEY` / `GEMINI_API_KEY` を除外しました。
 
 ### 📦 バージョン 3.1 の主な機能
 * **🧸 キッズモード（`Kids Mode`）＆ GitHub ホストの4つのキッズテーマ（`レインボーユニコーン`・`マジカルガーデン`・`スペースエクスプローラー`・`恐竜ジャングル`）**：設定や編集メニューを開く際に必須となる **4桁の PIN**（作成時に設定）で保護された子供専用プロフィールを作成できます。**設定のみの上部バー**（時計・天気・日付・設定ボタンのみ）、**Playpen Sans Arabic** / **Comic Relief** フォント、元のアプリアイコン＆TVバナーの忠実な表示、自動 **ファミリー保護 DNS** の有効化、さらに GitHub（`/kids_themes/`）から `1920×1080` 壁紙を自動ダウンロード＆キャッシュする **4種類のキッズテーマ** を搭載。
@@ -86,7 +91,7 @@
 * **🖥️ ダッシュボード・スクリーンセーバー、ニュース音声読み上げ＆統一クリア音楽**：**天気**・**ニュース**・**経済**・**スポーツ**・**すべて自動切替**に対応。ニュースモードでは全6件を読み終えてから切り替わる **音声読み上げ（TTS）** を備え、すべての情報ボードでスライドショー等と同じ高明瞭な背景音楽（**Bossa Nova**、**Smooth Jazz**、**Calm Ocean Waves**、**Classic Chillout**、環境音、MP3）と音声読み上げ時の自動音量ダウンに対応。
 * **🌙 デフォルトのスクリーンセーバー待機時間を10分に変更**：既定の無操作タイマーを **10分** に更新（2・5・10・15・30分または無効に変更可能）。
 * **🖱️ 端から端まで届く仮想マウス、文脈対応3本線メニュー（`☰`）＆ 起動画面バージョン**：Webポータル・HTML5ゲームの仮想マウスが画面の上下端まで到達。**メニューキー（`☰` 三本線）** はホーム画面で **設定**、IPTV で **IPTV設定** を開き、Webポータル／ゲームでは **仮想マウス** を切り替えます。`OK` 長押しの誤起動防止、新 **Salsa Store** アイコン、`v3.0` 表示、**GitHub OTA 自動アップデート** に対応。
-* **🌐 4つのライブ情報ダッシュボード、Webポータル＆21言語 v3.0 エンジン**：**天気**・**ニュース**（21言語・5部門）・**経済＆マーケット**・**10競技スポーツハブ（365Scores）**、デフォルトポータル（**TechnoBaldy**・**YouTube TV**・**YouTube Kids TV**・**Google**・**CrazyGames**・**Poki**・**Playhop**・**EasyGames**）、見切れない上部バー、軽量 60FPS v3.0 エンジン。
+* **🌐 4つのライブ情報ダッシュボード、Webポータル＆21言語 v3.0 エンジン**：**天気**・**ニュース**（21言語・5部門）・**経済＆マーケット**・**10競技スポーツハブ（365Scores）**、デフォルトポータル（**テクノバルディ (TechnoBaldy)**・**YouTube TV**・**YouTube Kids TV**・**Google**・**CrazyGames**・**Poki**・**Playhop**・**EasyGames**）、見切れない上部バー、軽量 60FPS v3.0 エンジン。
 
 ### ⚡ 圧倒的なパフォーマンスと瞬時の起動
 * **アイコンとバナーの並列プリロード**：アプリ、アイコン、バナーをバックグラウンドのマルチコア CPU で並列デコードし、起動直後から即座に表示します。
@@ -158,9 +163,9 @@
 | :---: | :---: |
 | *![IPTV プレーヤー](docs/screenshots/iptv_player.png)* | *![Salsa Store](docs/screenshots/aura_store.png)* |
 
-| ゲームポータル | Mini Downloader |
+| ゲームポータル | ダウンローダー (Downloader) |
 | :---: | :---: |
-| *![ゲームポータル](docs/screenshots/gaming_portals.png)* | *![Mini Downloader](docs/screenshots/mini_downloader.png)* |
+| *![ゲームポータル](docs/screenshots/gaming_portals.png)* | *![ダウンローダー (Downloader)](docs/screenshots/mini_downloader.png)* |
 
 </div>
 

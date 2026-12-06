@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.10
+# 📺 Salsa TV Launcher v5.13
 
 ![Écran d'accueil](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *La solution tout-en-un qui remplace des dizaines d'applications séparées sur votre téléviseur.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.13-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -29,8 +29,8 @@ La plupart des lanceurs Android TV actuels sont saturés de publicités imposée
 ### ✨ 7 modules intégrés fondamentaux
 1. **🚀 Lanceur ultra-rapide et léger** : Démarrage instantané, décodage parallèle des icônes sur processeurs multi-cœurs et navigation 60 FPS sans ralentissement.
 2. **📺 Lecteur IPTV avec favoris en accueil** : Prise en charge des listes M3U et lecture en 1 clic de vos chaînes préférées depuis l'écran principal.
-3. **🎥 MiniTube** : Passerelle YouTube Leanback optimisée pour TV avec lecture fluide en mode invité.
-4. **📥 Mini Downloader** : Gestionnaire de téléchargement rapide de fichiers et d'APK avec installateur automatique intelligent.
+3. **🎥 YouTube** : Passerelle YouTube Leanback optimisée pour TV avec lecture fluide en mode invité.
+4. **📥 Téléchargeur (Downloader)** : Gestionnaire de téléchargement rapide de fichiers et d'APK avec installateur automatique intelligent.
 5. **🛒 Salsa Store** : Magasin web intégré pour découvrir et installer facilement des utilitaires Android TV.
 6. **🕹️ 4 portails de jeux en ligne** : Des milliers de jeux HTML5 instantanés sans téléchargement (**CrazyGames**, **Poki**, **Playhop**, **EasyGames**).
 7. **🛡️ Bloqueur de publicités à l'échelle du système** : Moteur AdGuard DNS intégré bloquant les fenêtres publicitaires et traceurs sur tout le téléviseur.
@@ -39,10 +39,15 @@ La plupart des lanceurs Android TV actuels sont saturés de publicités imposée
 
 ## 🌟 Nouvelles fonctionnalités et améliorations récentes
 
+### 🆕 Nouveautés de la version 5.13
+* **🌍 Noms et Tuiles Dynamiques en 21 Langues (YouTube, Téléchargeur, TechnoBaldy)** : `Téléchargeur (Downloader)` devient officiellement **Téléchargeur (Downloader)** et s'adapte dynamiquement avec **YouTube**, **TechnoBaldy** et les portails intégrés dans les 21 langues.
+* **🧠 Recherche Intelligente Multilingue, Tolérante aux Fautes & Mots Similaires** : Recherche simultanée dans toutes les langues, correction des fautes de frappe (`yutube`, `downloder`) et détection des termes proches dans Applications, Recherche Vocale, Salsa Store et IPTV.
+* **📦 Distribution Épurée via GitHub Releases** : Téléchargements APK et mises à jour OTA directement depuis **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)**.
+
 ### 🆕 Nouveautés de la version 5.10
 * **🏠 Demande simple de lanceur par défaut au démarrage (ADB uniquement dans Paramètres)** : Au lancement, l'application demande uniquement de définir Salsa TV comme **lanceur par défaut** via les boîtes de dialogue système standard, sans fenêtre ADB au démarrage. Le **Gestionnaire de lanceur (ADB local)** reste disponible exclusivement dans **Paramètres > Système et raccourcis TV**.
 * **🧸 Protection Double appui (`Double-tap`) en Mode Enfants & Guide Télécommande** : En Mode Enfants, un appui simple sur Paramètres, Menu (`☰`), Changement de profil, IPTV ou appui long sur `OK` affiche un rappel discret de **2 secondes** ; un double appui (`Double-tap`) en moins de 2 secondes ouvre le code PIN — désormais documenté dans le **Guide de la télécommande** dans les 21 langues.
-* **📁 Permissions fichiers & stockage, fonds personnalisés et téléchargements** : Gérez l'**autorisation fichiers et stockage** et choisissez un **fond d'écran personnalisé** depuis vos fichiers directement dans les **Paramètres** et le **Centre de Contrôle Rapide**, avec enregistrement général des fichiers dans `Téléchargements` via **Mini Downloader**.
+* **📁 Permissions fichiers & stockage, fonds personnalisés et téléchargements** : Gérez l'**autorisation fichiers et stockage** et choisissez un **fond d'écran personnalisé** depuis vos fichiers directement dans les **Paramètres** et le **Centre de Contrôle Rapide**, avec enregistrement général des fichiers dans `Téléchargements` via **Téléchargeur (Downloader)**.
 
 ### 🆕 Nouveautés de la version 3.4
 * **🎨 Nouvelle icône mobile lumineuse SalsaTV & bannière TV HD / écran de démarrage**: Identité visuelle modernisée avec une icône adaptative lumineuse pour mobile et une bannière HD 16:9 nette pour Android TV et l'écran de lancement.

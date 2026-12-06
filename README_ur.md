@@ -4,12 +4,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.10
+# 📺 Salsa TV Launcher v5.13
 
 **جدید، تیز رفتار اور سنیما طرز کے ٹی وی انٹرفیس کے ساتھ گھریلو تفریح کے مستقبل کا تجربہ کریں۔**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.13-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
@@ -28,7 +28,7 @@
 
 ## ✨ عمومی جائزہ
 
-**Salsa TV Launcher** صرف ایک عام ہوم اسکرین نہیں ہے؛ بلکہ یہ ایک مکمل تفریحی ایکو سسٹم ہے جسے خاص طور پر **Android TV اور Smart TV Boxes** کے لیے ڈیزائن کیا گیا ہے۔ 100% **Kotlin** اور **Jetpack Compose** کے ساتھ تیار کردہ، Salsa خوبصورت اور جدید "Glassmorphism" ڈیزائن کو طاقتور بلٹ ان ٹولز کے ساتھ یکجا کرتا ہے، جس میں بلٹ ان **IPTV / لائیو ٹی وی پلیئر**، **کلاؤڈ گیمنگ حب**، **Salsa ایپ اسٹور**، اور براہ راست APK انسٹال کرنے کے لیے **منی ڈاؤن لوڈر (Mini Downloader)** شامل ہیں۔
+**Salsa TV Launcher** صرف ایک عام ہوم اسکرین نہیں ہے؛ بلکہ یہ ایک مکمل تفریحی ایکو سسٹم ہے جسے خاص طور پر **Android TV اور Smart TV Boxes** کے لیے ڈیزائن کیا گیا ہے۔ 100% **Kotlin** اور **Jetpack Compose** کے ساتھ تیار کردہ، Salsa خوبصورت اور جدید "Glassmorphism" ڈیزائن کو طاقتور بلٹ ان ٹولز کے ساتھ یکجا کرتا ہے، جس میں بلٹ ان **IPTV / لائیو ٹی وی پلیئر**، **کلاؤڈ گیمنگ حب**، **Salsa ایپ اسٹور**، اور براہ راست APK انسٹال کرنے کے لیے **ڈاؤن لوڈر (Downloader)** شامل ہیں۔
 
 ٹی وی ریموٹ کنٹرول (D-Pad نیویگیشن) کے لیے خاص طور پر تیار کیا گیا ہر اینیمیشن، فوکس ایفیکٹ اور ٹرانزیشن بغیر کسی رکاوٹ کے 60 FPS پر انتہائی ہموار تجربہ فراہم کرتا ہے۔
 
@@ -36,10 +36,15 @@
 
 ## 🚀 نمایاں خصوصیات
 
+### 🆕 ورژن 5.13 کی نئی خصوصیات
+* **🌍 21 زبانوں میں متحرک نام اور ٹائلز (یوٹیوب، ڈاؤن لوڈر، ٹیکنو بالڈی)**: `ڈاؤن لوڈر (Downloader)` کو باضابطہ طور پر **ڈاؤن لوڈر (Downloader)** کا نام دیا گیا ہے اور **یوٹیوب (YouTube)**، **ڈاؤن لوڈر**، **ٹیکنو بالڈی (TechnoBaldy)** اور اندرونی پورٹلز کے نام ایپ کی زبان کے مطابق 21 زبانوں میں خودکار تبدیل ہوتے ہیں۔
+* **🧠 املا کی غلطیوں اور ملتے جلتے الفاظ کی پہچان کے ساتھ اسمارٹ کثیر لسانی تلاش**: تمام 21 زبانوں میں بیک وقت تلاش، غلط املا (`yutube`, `downloder`) کی درست پہچان اور ایپس، وائس سرچ، سالسا اسٹور اور IPTV میں ملتے جلتے الفاظ کی تلاش۔
+* **📦 GitHub Releases کے ذریعے صاف تقسیم**: APK ڈاؤن لوڈ اور خودکار OTA اپ ڈیٹ براہِ راست **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** سے دستیاب ہیں۔
+
 ### 🆕 ورژن 5.10 کی نئی خصوصیات
 * **🏠 آغاز پر صرف ڈیفالٹ لانچر کی درخواست (ADB صرف ترتیبات میں):** ایپ کے آغاز پر صرف معیاری Android سسٹم ڈائیلاگ کے ذریعے **ڈیفالٹ لانچر** مقرر کرنے کی درخواست کی جاتی ہے — شروع میں کوئی ADB ونڈو نہیں آتی؛ مقامی ADB **لانچر مینیجر** خصوصی طور پر **ترتیبات > سسٹم اور TV شارٹ کٹس** میں موجود ہے۔
 * **🧸 کڈز موڈ ڈبل ٹیپ (`Double-tap`) تحفظ اور ریموٹ گائیڈ اپ ڈیٹ:** کڈز موڈ میں ترتیبات، مینو (`☰`)، اکاؤنٹ تبدیلی، IPTV یا طویل `OK` پر ایک بار دبانے سے **2 سیکنڈ** کا پرسکون انتباہ دکھائی دیتا ہے؛ 2 سیکنڈ میں دو بار دبانے (`Double-tap`) سے PIN باکس کھلتا ہے — جو اب تمام 21 زبانوں کی **ریموٹ کنٹرول گائیڈ** میں شامل ہے۔
-* **📁 فائلیں اور اسٹوریج اجازتیں، حسبِ منشا وال پیپرز اور عمومی ڈاؤن لوڈز:** **ترتیبات** اور **فوری کنٹرول سینٹر** دونوں میں **فائل و اسٹوریج اجازت** کا انتظام کریں اور ڈیوائس کی فائلوں سے **اپنا وال پیپر** منتخب کریں، نیز **Mini Downloader** کے ذریعے عمومی فائلیں براہِ راست `Downloads` میں محفوظ کریں۔
+* **📁 فائلیں اور اسٹوریج اجازتیں، حسبِ منشا وال پیپرز اور عمومی ڈاؤن لوڈز:** **ترتیبات** اور **فوری کنٹرول سینٹر** دونوں میں **فائل و اسٹوریج اجازت** کا انتظام کریں اور ڈیوائس کی فائلوں سے **اپنا وال پیپر** منتخب کریں، نیز **ڈاؤن لوڈر (Downloader)** کے ذریعے عمومی فائلیں براہِ راست `Downloads` میں محفوظ کریں۔
 
 ### 🆕 ورژن 3.4 کی نئی خصوصیات
 * **🎨 نیا چمکدار SalsaTV موبائل آئیکن اور HD ٹی وی بینر / اسپلیش اسکرین**: موبائل کے لیے نیا روشن اڈاپٹیو SalsaTV آئیکن اور Android TV و اسٹارٹ اپ اسکرین کے لیے واضح 16:9 HD بینر۔
@@ -130,12 +135,12 @@
 
 ---
 
-### 📥 5. منی ڈاؤن لوڈر (Mini Downloader) اور APK انسٹالر
+### 📥 5. ڈاؤن لوڈر (Downloader) اور APK انسٹالر
 * **لنک (URL) یا مختصر کوڈ کے ذریعے ڈاؤن لوڈ:** ریموٹ فرینڈلی اسکرین کی بورڈ کا استعمال کرتے ہوئے کوئی بھی براہ راست `.apk` لنک یا مختصر عددی کوڈ درج کریں۔
 * **ڈاؤن لوڈ ہسٹری:** پہلے سے ڈاؤن لوڈ کی گئی APK فائلوں کو آسانی سے دوبارہ انسٹال کریں یا حذف کریں۔
 
 <div align="center">
-  <img src="docs/screenshots/mini_downloader.png" alt="Mini Downloader" width="750"/>
+  <img src="docs/screenshots/mini_downloader.png" alt="ڈاؤن لوڈر (Downloader)" width="750"/>
 </div>
 
 ---

@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.10
+# 📺 Salsa TV Launcher v5.13
 
 **Modern, ultra hızlı ve sinematik bir TV arayüzü ile ev eğlencesinin geleceğini deneyimleyin.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.10-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.13-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
@@ -34,10 +34,15 @@ TV uzaktan kumandaları (D-Pad navigasyonu) için özel olarak optimize edilmiş
 
 ## 🚀 Temel Özellikler
 
+### 🆕 Sürüm 5.13 Yenilikleri
+* **🌍 21 Dilde Dinamik Uygulama Adları ve Kartları (YouTube, İndirici, TechnoBaldy)**: `İndirici (Downloader)` resmi olarak **İndirici (Downloader)** adına geçti; **YouTube**, **İndirici**, **TechnoBaldy** ve yerleşik portallar seçili uygulama diline göre dinamik olarak güncellenir.
+* **🧠 Yazım Hatası ve Benzer Kelime Destekli Akıllı Çok Dilli Arama**: 21 dilde aynı anda arama yapar, yazım hatalarını (`yutube`, `downloder`) anlar ve Uygulamalar, Sesli Arama, Salsa Mağaza ve IPTV genelinde benzer kelimeleri bulur.
+* **📦 GitHub Releases ile Temiz Dağıtım**: APK indirmeleri ve OTA otomatik güncellemeleri doğrudan **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** üzerinden yapılır.
+
 ### 🆕 Sürüm 5.10 Yenilikleri
 * **🏠 Açılışta Yalın Varsayılan Başlatıcı İstemi (ADB Yalnızca Ayarlar'da)**: Uygulama açılışta yalnızca standart Android sistem pencereleri üzerinden **Varsayılan Başlatıcı** olmayı ister — açılışta ADB penceresi gösterilmez. Yerel ADB **Başlatıcı Yöneticisi** yalnızca **Ayarlar > Sistem ve TV Kısayolları** içinde yer alır.
 * **🧸 Çocuk Modu Çift Tıklama (`Double-tap`) Koruması & Kumanda Rehberi Güncellemesi**: Çocuk Modu'nda Ayarlar, Menü (`☰`), Profil Değiştirme, IPTV veya uzun `OK` basımına tek dokunuş sakin bir **2 saniyelik** uyarı gösterir; 2 saniye içinde çift tıklama (`Double-tap`) PIN ekranını açar — artık tüm 21 dilde **TV Kumanda Rehberi** içinde açıklanmaktadır.
-* **📁 Dosya ve Depolama İzinleri, Özel Duvar Kağıtları ve Genel İndirmeler**: Hem **Ayarlar** hem de **Hızlı Kontrol Merkezi** üzerinden **Dosya ve Depolama İzni**ni yönetin ve cihaz dosyalarından **Özel Duvar Kağıdı** seçin; ayrıca **Mini Downloader** ile genel dosyaları doğrudan `Downloads` klasörüne kaydedin.
+* **📁 Dosya ve Depolama İzinleri, Özel Duvar Kağıtları ve Genel İndirmeler**: Hem **Ayarlar** hem de **Hızlı Kontrol Merkezi** üzerinden **Dosya ve Depolama İzni**ni yönetin ve cihaz dosyalarından **Özel Duvar Kağıdı** seçin; ayrıca **İndirici (Downloader)** ile genel dosyaları doğrudan `Downloads` klasörüne kaydedin.
 
 ### 🆕 Sürüm 3.4 Yenilikleri
 * **🎨 Yeni Parlayan SalsaTV Mobil Simgesi ve HD TV Afişi / Açılış Ekranı**: Mobil cihazlar için yeni uyarlanabilir parlayan SalsaTV simgesi ve Android TV ile açılış ekranı için keskin 16:9 HD afiş.
@@ -132,7 +137,7 @@ TV uzaktan kumandaları (D-Pad navigasyonu) için özel olarak optimize edilmiş
 * **İndirme Geçmişi:** Daha önce indirilen APK dosyalarını kolayca yeniden kurun veya silin.
 
 <div align="center">
-  <img src="docs/screenshots/mini_downloader.png" alt="Mini Downloader" width="750"/>
+  <img src="docs/screenshots/mini_downloader.png" alt="İndirici (Downloader)" width="750"/>
 </div>
 
 ---
