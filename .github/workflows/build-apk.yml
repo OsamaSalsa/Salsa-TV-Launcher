@@ -86,7 +86,7 @@ jobs:
           ROOT_APK="salsa-tv-launcher.apk"
           BUILT_APK="app/build/outputs/apk/compact/app-compact.apk"
 
-          if [ "$EVENT_NAME" != "release" ] && [ -f "$ROOT_APK" ] && [ -s "$ROOT_APK" ]; then
+          if [ "$EVENT_NAME" != "release" ] && [ -f "$ROOT_APK" ] && [ -s "$ROOT_APK" ] && unzip -tqq "$ROOT_APK" >/dev/null 2>&1; then
             cp "$ROOT_APK" "$RELEASE_TMP_APK"
           elif [ "$EVENT_NAME" != "release" ] && ls update_apk/chunk_*.txt >/dev/null 2>&1; then
             LC_ALL=C cat update_apk/chunk_*.txt | tr -d '\r\n' | base64 -d > "$RELEASE_TMP_APK"
