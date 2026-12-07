@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.13
+# 📺 Salsa TV Launcher v5.14
 
 ![ホーム画面](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *テレビ上の数十もの個別アプリをひとつに統合するオールインワン TV ソリューション。*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.13-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.14-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -38,6 +38,11 @@
 ---
 
 ## 🌟 新機能と最新の強化点
+
+### 🆕 バージョン 5.14 の新機能
+* **📺 信頼性を高めた IPTV M3U 解析＆21言語エラー通知**: 最大5回の HTTP/HTTPS・相対リダイレクトを手動追跡し、UTF-8 BOM を除去、チャンネル名内のコンマを保持、`#EXTGRP:` と `#EXTVLCOPT` に対応して21言語で明確なエラーを表示します。
+* **🧭 画面状態を保つ言語切替とライフサイクル安定化**: Activity スコープの ViewModel で適切に解放処理を行い、言語変更時も現在の画面と設定セクションを維持し、プロセスごとの自動更新チェックと D-Pad 並べ替え操作を安定化しました。
+* **📦 GitHub Releases 対応のアップデート可能リリース v5.14**: リポジトリ直下に APK を置かず、**GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** 経由で安全に OTA 更新できます。
 
 ### 🆕 バージョン 5.13 の新機能
 * **🌍 21言語対応の動的アプリ名＆タイル（ユーチューブ、ダウンローダー、テクノバルディ）**: `ダウンローダー (Downloader)` を正式に **ダウンローダー（Downloader）** に改称し、**ユーチューブ（YouTube）** や **テクノバルディ（TechnoBaldy）** とともに選択言語に応じて自動翻訳表示します。

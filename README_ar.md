@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.13
+# 📺 Salsa TV Launcher v5.14
 
 ![الشاشة الرئيسية](docs/screenshots/home_ar.png)
 
@@ -10,7 +10,7 @@
 *الحل الشامل الذي يغنيك عن عشرات التطبيقات المنفصلة على تلفازك الذكي.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.13-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.14-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -41,6 +41,11 @@
 ---
 
 ## 🌟 أحدث الميزات والإضافات المطوّرة
+
+### 🆕 أبرز إضافات وتحديثات الإصدار 5.14
+* **📺 تحليل أدق لقوائم IPTV M3U ورسائل أخطاء مترجمة**: متابعة تلقائية لـ 5 تحويلات (`http`/`https` والروابط النسبية)، إزالة علامة UTF-8 BOM، الحفاظ على الفواصل داخل أسماء القنوات، دعم وسوم `#EXTGRP:` و `#EXTVLCOPT`، وعرض رسائل خطأ واضحة ومترجمة بجميع اللغات الـ 21 عند تعذر التحميل.
+* **🧭 ثبات التنقل والذاكرة عند تغيير اللغة**: ربط الـ ViewModels بدورة حياة الـ Activity مع تنظيف سليم للذاكرة، الحفاظ على نفس الشاشة وقسم الإعدادات عند تبديل اللغة دون إعادة إنشاء الواجهة، التحقق من التحديث التلقائي مرة واحدة لكل جلسة تشغيل، وضمان استمرار عمل إعادة الترتيب بأزرار الريموت (`D-Pad`).
+* **📦 إصدار 5.14 قابل للتحديث التلقائي عبر GitHub Releases**: توزيع نظيف للتحديثات التلقائية عبر **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** بدون وضع أي ملف APK في المجلد الرئيسي.
 
 ### 🆕 أبرز إضافات وتحديثات الإصدار 5.13
 * **🌍 تعريب وترجمة ديناميكية ليوتيوب وداونلودر بجميع اللغات الـ 21**: اعتماد الاسم الرسمي **داونلودر (`Downloader`)** بدلاً من الاسم السابق وتغير أسماء وشعارات **يوتيوب (`YouTube`)** و**داونلودر (`Downloader`)** و**تكنوبالدي (`TechnoBaldy`)** ديناميكياً عبر جميع اللغات الـ 21 على الشاشة الرئيسية ووضع الأطفال والبحث.

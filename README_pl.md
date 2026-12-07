@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.13
+# 📺 Salsa TV Launcher v5.14
 
 **Odkryj przyszłość domowej rozrywki dzięki nowoczesnemu, ultraszybkiemu i kinowemu interfejsowi TV.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.13-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.14-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -34,6 +34,11 @@ Zaprojektowany specjalnie pod obsługę pilotem telewizyjnym (nawigacja D-Pad), 
 ---
 
 ## 🚀 Główne Funkcje
+
+### 🆕 Co nowego w wersji 5.14
+* **📺 Niezawodne parsowanie IPTV M3U i zlokalizowane błędy**: Ręczna obsługa do 5 przekierowań HTTP/HTTPS i względnych, usuwanie UTF-8 BOM, zachowywanie przecinków w nazwach kanałów, obsługa `#EXTGRP:` i `#EXTVLCOPT` oraz komunikaty błędów we wszystkich 21 językach.
+* **🧭 Stabilność cyklu życia i płynna zmiana języka**: ViewModele powiązane z Activity z prawidłowym czyszczeniem, zachowanie aktywnego ekranu i sekcji Ustawień po zmianie języka, jednokrotne sprawdzanie aktualizacji na proces oraz zweryfikowane przestawianie D-Pad.
+* **📦 Wersja 5.14 gotowa do aktualizacji przez GitHub Releases**: Czysta dystrybucja OTA przez **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** bez pliku APK w katalogu głównym.
 
 ### 🆕 Co nowego w wersji 5.13
 * **🌍 Dynamiczne Nazwy i Kafelki w 21 Językach (YouTube, Pobieracz, TechnoBaldy)**: `Pobieracz (Downloader)` został oficjalnie przemianowany na **Pobieracz (Downloader)**, a **YouTube**, **Pobieracz**, **TechnoBaldy** i wbudowane portale automatycznie dostosowują się do wszystkich 21 języków.
