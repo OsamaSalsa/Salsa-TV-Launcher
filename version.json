@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
-  "versionName": "5.16",
+  "versionCode": 40,
+  "versionName": "5.17",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "45ae512722f18ad62373c8a33d6c2a6db218ad45c7459999d0dcc0fba260aed0",
-  "changelog": "Salsa TV Launcher v5.16 (Compact) - Restored all dynamic ambient backgrounds, screensavers, and full-intensity weather effects; separated Lite Mode from explicit Reduce Motion with Developer/Advanced diagnostics; restored Apps Start Position (450dp); kept wallpaper changing exclusively in Live UI Settings while keeping Kids Mode profile focused on Theme Selection and removing duplicate Live UI settings from Profile and Settings.",
+  "sha256": "e58e213e058f8194e5dc9e01d3202128c5d89b40e213b4aba9192d2011bd4ef6",
+  "changelog": "Salsa TV Launcher v5.17 (Compact) - Removed unused mockup drawables, switched all UI screens and animation helpers to reuse the singleton SalsaTvApp preferences store, kept all dynamic ambient backgrounds and screensavers intact, and packaged as a compact R8-minified APK.",
   "mandatory": false
 }
