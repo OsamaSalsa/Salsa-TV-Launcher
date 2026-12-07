@@ -105,6 +105,7 @@ jobs:
               gh release edit "$TAG" --notes "$RELEASE_NOTES" --latest
             else
               gh release create "$TAG" "$RELEASE_TMP_APK" \
+                --target "${{ github.sha }}" \
                 --title "Salsa TV Launcher $TAG" \
                 --notes "$RELEASE_NOTES" \
                 --latest
