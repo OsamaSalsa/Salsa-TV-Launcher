@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.14
+# 📺 Salsa TV Launcher v5.15
 
 **Experimente o futuro do entretenimento doméstico com uma interface de TV moderna, ultrarrápida e cinematográfica.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.14-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.15-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -35,10 +35,10 @@ Projetado especificamente para controles remotos de TV (navegação D-Pad), cada
 
 ## 🚀 Principais Recursos
 
-### 🆕 Novidades da Versão 5.14
+### 🆕 Novidades da Versão 5.15
 * **📺 Análise de IPTV M3U mais confiável e erros localizados**: Segue manualmente até 5 redirecionamentos HTTP/HTTPS e relativos, remove o BOM UTF-8, preserva vírgulas em nomes de canais, suporta `#EXTGRP:` e `#EXTVLCOPT` e exibe erros claros nos 21 idiomas.
 * **🧭 Estabilidade de ciclo de vida e troca de idioma contínua**: ViewModels vinculados à Activity com limpeza adequada, preservação da tela atual e seção de Configurações ao trocar o idioma, verificação única de atualização por processo e reordenação D-Pad verificada.
-* **📦 Versão 5.14 atualizável via GitHub Releases**: Distribuição OTA limpa via **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** sem manter APK na raiz do repositório.
+* **📦 Versão 5.15 atualizável via GitHub Releases**: Distribuição OTA limpa via **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** sem manter APK na raiz do repositório.
 
 ### 🆕 Novidades da Versão 5.13
 * **🌍 Nomes e Blocos Dinâmicos em 21 Idiomas (YouTube, Baixador, TechnoBaldy)**: O `Baixador (Downloader)` passou a chamar-se oficialmente **Baixador (Downloader)** e adapta-se dinamicamente junto com **YouTube**, **TechnoBaldy** e os portais integrados nos 21 idiomas.

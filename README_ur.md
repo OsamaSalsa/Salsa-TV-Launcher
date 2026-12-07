@@ -4,12 +4,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.14
+# 📺 Salsa TV Launcher v5.15
 
 **جدید، تیز رفتار اور سنیما طرز کے ٹی وی انٹرفیس کے ساتھ گھریلو تفریح کے مستقبل کا تجربہ کریں۔**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.14-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.15-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
@@ -36,10 +36,10 @@
 
 ## 🚀 نمایاں خصوصیات
 
-### 🆕 ورژن 5.14 کی نئی خصوصیات
+### 🆕 ورژن 5.15 کی نئی خصوصیات
 * **📺 زیادہ مستحکم IPTV M3U پارسنگ اور مترجم شدہ خرابیاں**: 5 تک HTTP/HTTPS اور نسبتی ری ڈائریکٹس کو دستی طور پر فالو کرتا ہے، UTF-8 BOM ہٹاتا ہے، چینل کے ناموں میں کامے محفوظ رکھتا ہے، `#EXTGRP:` اور `#EXTVLCOPT` کی معاونت کرتا ہے اور تمام 21 زبانوں میں واضح خرابی کے پیغامات دکھاتا ہے۔
 * **🧭 زبان تبدیلی پر اسکرین کا تحفظ اور لائف سائیکل استحکام**: Activity سے منسلک ViewModels کی درست صفائی، زبان بدلنے پر موجودہ اسکرین اور ترتیبات کا سیکشن برقرار رکھنا، فی سیشن ایک بار اپ ڈیٹ چیک اور D-Pad ترتیب کی مکمل تصدیق۔
-* **📦 GitHub Releases کے ذریعے اپ ڈیٹ کے قابل ورژن 5.14**: مرکزی ڈائریکٹری میں APK رکھے بغیر **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** سے صاف OTA اپ ڈیٹ تقسیم۔
+* **📦 GitHub Releases کے ذریعے اپ ڈیٹ کے قابل ورژن 5.15**: مرکزی ڈائریکٹری میں APK رکھے بغیر **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** سے صاف OTA اپ ڈیٹ تقسیم۔
 
 ### 🆕 ورژن 5.13 کی نئی خصوصیات
 * **🌍 21 زبانوں میں متحرک نام اور ٹائلز (یوٹیوب، ڈاؤن لوڈر، ٹیکنو بالڈی)**: `ڈاؤن لوڈر (Downloader)` کو باضابطہ طور پر **ڈاؤن لوڈر (Downloader)** کا نام دیا گیا ہے اور **یوٹیوب (YouTube)**، **ڈاؤن لوڈر**، **ٹیکنو بالڈی (TechnoBaldy)** اور اندرونی پورٹلز کے نام ایپ کی زبان کے مطابق 21 زبانوں میں خودکار تبدیل ہوتے ہیں۔

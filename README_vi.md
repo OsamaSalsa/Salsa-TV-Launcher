@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.14
+# 📺 Salsa TV Launcher v5.15
 
 **Trải nghiệm tương lai của giải trí gia đình với giao diện TV hiện đại, siêu mượt và đậm chất điện ảnh.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.14-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.15-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
@@ -34,10 +34,10 @@
 
 ## 🚀 Tính Năng Nổi Bật
 
-### 🆕 Có gì mới ở Phiên bản 5.14
+### 🆕 Có gì mới ở Phiên bản 5.15
 * **📺 Phân tích IPTV M3U ổn định hơn & lỗi đa ngôn ngữ**: Theo dõi thủ công tối đa 5 chuyển hướng HTTP/HTTPS và đường dẫn tương đối, loại bỏ UTF-8 BOM, giữ nguyên dấu phẩy trong tên kênh, hỗ trợ `#EXTGRP:` và `#EXTVLCOPT` cùng thông báo lỗi rõ ràng ở cả 21 ngôn ngữ.
 * **🧭 Ổn định vòng đời & đổi ngôn ngữ mượt mà**: ViewModel gắn với Activity giúp dọn dẹp đúng cách, giữ nguyên màn hình hiện tại và mục Cài đặt khi đổi ngôn ngữ mà không tạo lại giao diện, kiểm tra cập nhật một lần mỗi tiến trình và sắp xếp D-Pad ổn định.
-* **📦 Phiên bản 5.14 sẵn sàng cập nhật qua GitHub Releases**: Phát hành OTA sạch sẽ trực tiếp qua **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** không để tệp APK tại thư mục gốc.
+* **📦 Phiên bản 5.15 sẵn sàng cập nhật qua GitHub Releases**: Phát hành OTA sạch sẽ trực tiếp qua **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** không để tệp APK tại thư mục gốc.
 
 ### 🆕 Có gì mới ở Phiên bản 5.13
 * **🌍 Tên & Ô Ứng Dụng Động Cho 21 Ngôn Ngữ (YouTube, Trình tải xuống, TechnoBaldy)**: `Trình tải xuống (Downloader)` chính thức đổi tên thành **Trình tải xuống (Downloader)** và cùng với **YouTube**, **TechnoBaldy** tự động thay đổi tên hiển thị theo cả 21 ngôn ngữ.

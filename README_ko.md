@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.14
+# 📺 Salsa TV Launcher v5.15
 
 ![홈 화면](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *기기에 설치된 수십 개의 개별 앱을 하나로 대체하는 올인원 TV 솔루션입니다.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.14-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.15-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -39,10 +39,10 @@
 
 ## 🌟 새로운 기능 및 최신 개선 사항
 
-### 🆕 버전 5.14의 새로운 기능
+### 🆕 버전 5.15의 새로운 기능
 * **📺 더욱 안정적인 IPTV M3U 파싱 및 다국어 오류 안내**: 최대 5회의 HTTP/HTTPS 및 상대 경로 리디렉션을 수동 처리하고 UTF-8 BOM 제거, 채널명 내 쉼표 보존, `#EXTGRP:` 및 `#EXTVLCOPT` 지원과 21개 언어 오류 메시지를 제공합니다.
 * **🧭 언어 전환 시 화면 유지 및 수명 주기 안정화**: Activity 범위의 ViewModel로 자원을 안전하게 정리하며, 언어를 바꿔도 현재 화면과 설정 섹션을 유지하고 프로세스당 1회 업데이트 확인 및 D-Pad 순서 변경을 안정적으로 유지합니다.
-* **📦 GitHub Releases 기반 업데이트 지원 v5.14 릴리스**: 루트 폴더에 APK 파일 없이 **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)**를 통한 깔끔한 OTA 업데이트를 지원합니다.
+* **📦 GitHub Releases 기반 업데이트 지원 v5.15 릴리스**: 루트 폴더에 APK 파일 없이 **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)**를 통한 깔끔한 OTA 업데이트를 지원합니다.
 
 ### 🆕 버전 5.13의 새로운 기능
 * **🌍 21개 언어 동적 앱 이름 및 타일 (유튜브, 다운로더, 테크노발디)**: `다운로더 (Downloader)`가 공식적으로 **다운로더(Downloader)**로 변경되었으며, **유튜브(YouTube)**, **테크노발디(TechnoBaldy)** 및 기본 포털 이름이 앱 언어에 맞춰 21개 언어로 자동 변환됩니다.

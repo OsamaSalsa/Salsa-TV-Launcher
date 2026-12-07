@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.14
+# 📺 Salsa TV Launcher v5.15
 
 **Rasakan masa depan hiburan rumah dengan antarmuka TV yang modern, super cepat, dan sinematik.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.14-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.15-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -35,10 +35,10 @@ Dirancang khusus untuk remote TV (navigasi D-Pad), setiap animasi, efek fokus, d
 
 ## 🚀 Fitur Utama
 
-### 🆕 Yang Baru di Versi 5.14
+### 🆕 Yang Baru di Versi 5.15
 * **📺 Parsing IPTV M3U Lebih Andal & Pesan Error Terlokalisasi**: Mengikuti hingga 5 pengalihan HTTP/HTTPS dan relatif secara manual, menghapus UTF-8 BOM, mempertahankan koma pada nama saluran, mendukung `#EXTGRP:` dan `#EXTVLCOPT`, serta menampilkan pesan error yang jelas dalam 21 bahasa.
 * **🧭 Stabilitas Siklus Hidup & Ganti Bahasa Tanpa Reset**: ViewModel terikat pada Activity dengan pembersihan yang tepat, mempertahankan layar aktif dan bagian Pengaturan saat mengganti bahasa, pemeriksaan pembaruan sekali per proses, dan pengurutan ulang D-Pad yang terverifikasi.
-* **📦 Rilis v5.14 Dapat Diperbarui via GitHub Releases**: Distribusi OTA bersih melalui **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** tanpa menyimpan APK di direktori utama.
+* **📦 Rilis v5.15 Dapat Diperbarui via GitHub Releases**: Distribusi OTA bersih melalui **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** tanpa menyimpan APK di direktori utama.
 
 ### 🆕 Yang Baru di Versi 5.13
 * **🌍 Nama & Ubin Dinamis di 21 Bahasa (YouTube, Pengunduh, TechnoBaldy)**: `Pengunduh (Downloader)` resmi berganti nama menjadi **Pengunduh (Downloader)** dan bersama **YouTube**, **TechnoBaldy**, serta portal bawaan lainnya menyesuaikan secara dinamis di semua 21 bahasa.
