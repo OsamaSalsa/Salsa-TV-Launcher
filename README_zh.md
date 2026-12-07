@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.17
+# 📺 Salsa TV Launcher v5.16
 
 ![主屏幕](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *一体化的电视解决方案，取代设备上数十个独立的应用程序。*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.17-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.16-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -39,10 +39,10 @@
 
 ## 🌟 新特性与最新优化
 
-### 🆕 版本 5.17 全新亮点
+### 🆕 版本 5.16 全新亮点
 * **📺 更可靠的 IPTV M3U 解析与多语言错误提示**：手动跟踪最多 5 次 HTTP/HTTPS 及相对路径重定向，自动清除 UTF-8 BOM，完整保留频道名称中的逗号，支持 `#EXTGRP:` 与 `#EXTVLCOPT`，并在全部 21 种语言中展示清晰错误提示。
 * **🧭 无缝切换语言与生命周期稳定性**：ViewModel 绑定 Activity 生命周期并正确释放资源；切换语言时保留当前页面与设置分类而不重置界面状态；每个进程仅执行一次自动更新检查，并完整保留遥控器方向键（D-Pad）排序功能。
-* **📦 支持 OTA 更新的 5.17 版本发布**：通过 **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** 提供洁净的自动更新分发，根目录不放置 APK 文件。
+* **📦 支持 OTA 更新的 5.16 版本发布**：通过 **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** 提供洁净的自动更新分发，根目录不放置 APK 文件。
 
 ### 🆕 版本 5.13 全新亮点
 * **🌍 21 种语言动态应用名称与磁贴（油管 YouTube、下载器、科技秃叔 TechnoBaldy）**：`下载器 (Downloader)` 正式更名为 **下载器（Downloader）**，并与 **油管 YouTube**、**科技秃叔 TechnoBaldy** 及内置门户一起随当前应用语言动态切换名称。

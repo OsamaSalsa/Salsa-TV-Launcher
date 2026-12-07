@@ -4,12 +4,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.17
+# 📺 Salsa TV Launcher v5.16
 
 **آینده سرگرمی‌های خانگی را با یک رابط کاربری مدرن، فوق‌سریع و سینمایی برای تلویزیون تجربه کنید.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.17-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.16-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,10 +37,10 @@
 
 ## 🚀 ویژگی‌های کلیدی
 
-### 🆕 ویژگی‌های جدید در نسخه 5.17
+### 🆕 ویژگی‌های جدید در نسخه 5.16
 * **📺 تجزیه مطمئن‌تر فهرست‌های IPTV M3U و نمایش خطاها به ۲۱ زبان**: دنبال‌کردن دستی تا ۵ تغییر مسیر HTTP/HTTPS و نسبی، حذف سرآیند UTF-8 BOM، حفظ کاما در نام شبکه‌ها، پشتیبانی از `#EXTGRP:` و `#EXTVLCOPT` و نمایش پیام خطای شفاف به هر ۲۱ زبان.
 * **🧭 پایداری چرخه حیات و حفظ صفحه هنگام تغییر زبان**: اتصال ViewModelها به چرخه حیات Activity با پاک‌سازی صحیح، حفظ صفحه فعال و بخش تنظیمات هنگام تغییر زبان بدون بازسازی رابط کاربری، بررسی خودکار آپدیت یک‌بار در هر اجرا و جابه‌جایی مطمئن با دکمه‌های D-Pad ریموت.
-* **📦 نسخه 5.17 آماده به‌روزرسانی خودکار از طریق GitHub Releases**: توزیع تمیز OTA از طریق **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** بدون قراردادن فایل APK در پوشه اصلی.
+* **📦 نسخه 5.16 آماده به‌روزرسانی خودکار از طریق GitHub Releases**: توزیع تمیز OTA از طریق **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** بدون قراردادن فایل APK در پوشه اصلی.
 
 ### 🆕 ویژگی‌های جدید در نسخه 5.13
 * **🌍 ترجمه و نام‌گذاری پویا به ۲۱ زبان (یوتیوب، دانلودر، تکنوبالدی)**: ابزار `دانلودر (Downloader)` رسماً به **دانلودر (Downloader)** تغییر نام داد و نام‌های **یوتیوب (YouTube)**، **دانلودر**، **تکنوبالدی (TechnoBaldy)** و سایر بخش‌های داخلی متناسب با زبان برنامه در ۲۱ زبان تغییر می‌کنند.
