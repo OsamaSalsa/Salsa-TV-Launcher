@@ -43,7 +43,7 @@ googleid = "1.1.1"
 media3 = "1.5.1"
 palette = "1.0.0"
 webkit = "1.12.1"
-dadb = "1.2.10"
+dadb = "2.0.0"
 
 
 [libraries]
