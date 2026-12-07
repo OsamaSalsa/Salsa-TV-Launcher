@@ -25,9 +25,6 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-        with:
-          ref: ${{ github.event.repository.default_branch }}
-          fetch-depth: 0
 
       - name: Set up JDK 21
         if: github.event_name != 'release' && hashFiles('salsa-tv-launcher.apk') == '' && hashFiles('update_apk/*.txt') == '' && hashFiles('app/build.gradle.kts') != ''
@@ -50,7 +47,7 @@ jobs:
           fi
           gradle :app:assembleCompact -x lintVitalCompact -x lintVitalAnalyzeCompact -x lintVitalReportCompact --no-daemon
 
-      - name: Publish APK to GitHub Releases and sync version.json
+      - name: Publish APK to GitHub Releases
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           EVENT_NAME: ${{ github.event_name }}
@@ -105,7 +102,7 @@ jobs:
               gh release edit "$TAG" --notes "$RELEASE_NOTES" --latest
             else
               gh release create "$TAG" "$RELEASE_TMP_APK" \
-                --target "${{ github.sha }}" \
+                --target "$GITHUB_SHA" \
                 --title "Salsa TV Launcher $TAG" \
                 --notes "$RELEASE_NOTES" \
                 --latest
@@ -127,4 +124,3 @@ jobs:
             echo "No built APK or Release $TAG found."
             exit 1
           fi
-
