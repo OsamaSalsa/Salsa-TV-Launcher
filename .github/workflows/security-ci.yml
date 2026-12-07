@@ -60,7 +60,7 @@ jobs:
 
       - name: Upload Android Lint SARIF to GitHub Security
         if: always() && hashFiles('app/build/reports/lint-results-debug.sarif') != ''
-        uses: github/codeql-action/upload-sarif@v3
+        uses: github/codeql-action/upload-sarif@v4
         with:
           sarif_file: app/build/reports/lint-results-debug.sarif
           category: android-lint
@@ -102,7 +102,7 @@ jobs:
 
       - name: Upload Detekt SARIF to GitHub Security
         if: always() && hashFiles('detekt-report.sarif') != ''
-        uses: github/codeql-action/upload-sarif@v3
+        uses: github/codeql-action/upload-sarif@v4
         with:
           sarif_file: detekt-report.sarif
           category: detekt
@@ -135,7 +135,7 @@ jobs:
 
       - name: Upload MobSFScan SARIF to GitHub Security
         if: always() && hashFiles('mobsfscan-results.sarif') != ''
-        uses: github/codeql-action/upload-sarif@v3
+        uses: github/codeql-action/upload-sarif@v4
         with:
           sarif_file: mobsfscan-results.sarif
           category: mobsfscan
