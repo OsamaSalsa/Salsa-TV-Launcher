@@ -127,24 +127,3 @@ jobs:
             exit 1
           fi
 
-          RELEASE_APK_URL="https://github.com/${{ github.repository }}/releases/latest/download/salsa-tv-launcher.apk"
-
-          python3 -c "
-          import json
-          with open('version.json', 'r', encoding='utf-8') as f:
-              data = json.load(f)
-          data['versionCode'] = int('$VERSION_CODE')
-          data['versionName'] = '$VERSION_NAME'
-          data['apkUrl'] = '$RELEASE_APK_URL'
-          data['sha256'] = '$SHA256'
-          with open('version.json', 'w', encoding='utf-8') as f:
-              json.dump(data, f, indent=2, ensure_ascii=False)
-              f.write('\n')
-          "
-
-      - name: Commit updated version.json
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add version.json
-          git diff --staged --quiet || (git commit -m "chore: update version.json for release [skip ci]" && git push)

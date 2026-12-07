@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "5.15",
+  "versionCode": 39,
+  "versionName": "5.16",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "ffa2d0bd880f580da2bdc0d26bc649318e197d2376977fb4f81dc07e51826568",
-  "changelog": "Salsa TV Launcher v5.15 - Android TV 3-meter visual polish (3dp bright accent focus border, 1.06x 120ms scale animation & soft glow, top-bar icon tooltips & accessibility labels, 5% overscan safe margins, 24dp scroll edge fades, 16sp accurate remote key-hint bar, semicolon-split IPTV categories, parsed channel resolution badges & monogram tiles, neutral dark glass favorite channel tiles with white logo backing, restored dynamic backgrounds, screensavers & weather effects, full 21-language translation sync, and R8 release optimizations).",
+  "sha256": "216cd6ee6ac05061a858ab216c8dcc48bbca36dc98aed020765d51ab387022b2",
+  "changelog": "Salsa TV Launcher v5.16 - Restored all dynamic ambient backgrounds, screensavers, and full-intensity weather effects; decoupled Lite Mode from explicit Reduce Motion with Developer/Advanced diagnostics; restored previous Apps Start Position (450dp); kept wallpaper changing exclusively in Live UI Settings while keeping Kids Mode profile focused on Theme Selection and removing duplicate Live UI settings from Profile and Settings.",
   "mandatory": false
 }
