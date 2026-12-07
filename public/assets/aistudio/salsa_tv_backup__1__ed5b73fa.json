@@ -1,0 +1,31 @@
+{
+  "app": "Salsa TV Launcher",
+  "schemaVersion": 2,
+  "appVersion": "5.07",
+  "timestamp": 1796452337521,
+  "preferences": {
+    "has_prompted_launcher": true,
+    "app_language": "ar_rtl",
+    "p_prof_mx9zt861_app_language": "ar_rtl",
+    "p_prof_mx9zt861_dns_blocker_mode": "family",
+    "p_prof_mx9zt861_ads_blocker_enabled": true,
+    "p_prof_mx9zt861_screensaver_mode": "clock_date",
+    "p_prof_mx9zt861_screensaver_clock_theme": "kids_unicorn",
+    "user_profiles_list_v1": "default|Main|person|4294688548||false|false|unicorn|true|\nprof_mx9zt861|مستخدم|kids|4294928068||true|false|unicorn|true|\nprof_mx9ztisq|مستخدم|person|4281652121||false|false|unicorn|true|",
+    "active_user_profile_id": "prof_mx9ztisq",
+    "p_prof_mx9zt861_profile_fav_channel_keys": "",
+    "p_prof_mx9ztisq_app_language": "ar_rtl",
+    "p_prof_mx9ztisq_dns_blocker_mode": "off",
+    "p_prof_mx9ztisq_ads_blocker_enabled": false,
+    "p_prof_mx9ztisq_screensaver_mode": "clock_date",
+    "p_prof_mx9ztisq_screensaver_clock_theme": "kids_unicorn",
+    "p_prof_mx9ztisq_profile_fav_channel_keys": "",
+    "p_prof_mx9ztisq_wallpaper_mode": "preset",
+    "p_prof_mx9ztisq_dynamic_background_enabled": false,
+    "p_prof_mx9ztisq_custom_wallpaper_url": "https:\/\/images.unsplash.com\/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=1920&q=85",
+    "profile_pins_sealed": "v2:EcTovlDKAXLy+NW4:i7aezlaBW8IrnR1X7AQ1JMRw+sS0vag5FvAZpdH7PYar3E9C\/z\/h\/jinV1w4yakiSTMdeuWboMLkep1p+68cQRVYHuvRniUDQ+Cegg=="
+  },
+  "weatherPreferences": {},
+  "iptvPlaylists": [],
+  "iptvChannels": []
+}

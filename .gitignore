@@ -1,32 +1,26 @@
-# ==============================================================================
-# GitHub Showcase & OTA Distribution Whitelist (NO Source Code Published)
-# ==============================================================================
-# Only publishes:
-#   - Multilingual README showcase pages (README.md, README_*.md)
-#   - Screenshots used by README pages (docs/screenshots/**)
-#   - Kids Mode remote theme wallpapers (kids_themes/**)
-#   - Auto-updater manifest for devices (version.json)
-# All Kotlin source code, Gradle build scripts, workflows, secrets, and caches
-# remain strictly private and ignored from GitHub.
-# ==============================================================================
+# Gradle & Android build outputs
+.gradle/
+.kotlin/
+.build-outputs/
+build/
+app/build/
+captures/
 
-# Ignore everything in the repository by default
-/*
+# Local environment, keys & secrets
+.env
+*.env.local
+local.properties
+*.jks
+*.keystore
+!debug.keystore.base64
 
-# Explicitly allow only public showcase, Kids Mode themes, APK, and OTA files
-!.gitignore
-!README.md
-!README_*.md
-!docs/
-docs/*
-!docs/screenshots/
-!docs/screenshots/**
-!kids_themes/
-!kids_themes/**
-!version.json
-!.github/
-.github/*
-!.github/workflows/
-.github/workflows/*
-!.github/workflows/build-apk.yml
+# Never commit APK/AAB binaries to the repository (published via GitHub Releases)
+*.apk
+*.aab
 
+# IDE, OS & AI Studio workspace artifacts
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+.aistudio/

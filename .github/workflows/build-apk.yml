@@ -3,15 +3,20 @@ name: Build & Publish Salsa TV Launcher APK Release
 on:
   push:
     branches: [ main ]
-    paths:
-      - 'version.json'
-      - '.github/workflows/build-apk.yml'
+    paths-ignore:
+      - 'README*.md'
+      - 'docs/**'
+      - 'kids_themes/**'
   release:
     types: [ published, edited, released ]
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: publish-apk-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   publish-apk:
@@ -24,7 +29,32 @@ jobs:
           ref: main
           fetch-depth: 0
 
-      - name: Sync GitHub Release asset and version.json
+      - name: Set up JDK 21
+        if: github.event_name != 'release'
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+
+      - name: Set up Android SDK
+        if: github.event_name != 'release'
+        uses: android-actions/setup-android@v3
+
+      - name: Setup Gradle
+        if: github.event_name != 'release'
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.3.1'
+
+      - name: Build Compact APK on Push
+        if: github.event_name != 'release'
+        run: |
+          if [ ! -f debug.keystore ] && [ -f debug.keystore.base64 ]; then
+            base64 -d debug.keystore.base64 > debug.keystore
+          fi
+          gradle :app:assembleCompact -x lintVitalCompact -x lintVitalAnalyzeCompact -x lintVitalReportCompact --no-daemon
+
+      - name: Publish APK to GitHub Releases and sync version.json
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           EVENT_NAME: ${{ github.event_name }}
@@ -32,27 +62,31 @@ jobs:
         run: |
           CURRENT_VERSION_CODE=$(python3 -c "import json; print(json.load(open('version.json'))['versionCode'])")
           CURRENT_VERSION_NAME=$(python3 -c "import json; print(json.load(open('version.json'))['versionName'])")
+
+          GRADLE_CODE=$(grep -E 'versionCode\s*=' app/build.gradle.kts | head -n 1 | sed -E 's/[^0-9]//g')
+          GRADLE_NAME=$(grep -E 'versionName\s*=' app/build.gradle.kts | head -n 1 | sed -E 's/.*"([^"]+)".*/\1/')
+
+          VERSION_CODE="${GRADLE_CODE:-$CURRENT_VERSION_CODE}"
+          VERSION_NAME="${GRADLE_NAME:-$CURRENT_VERSION_NAME}"
+
           if [ "$EVENT_NAME" = "release" ] && [ -n "$RELEASE_TAG" ]; then
             TAG="$RELEASE_TAG"
             VERSION_NAME="${TAG#v}"
             VERSION_NAME="${VERSION_NAME#V}"
+            if [ "$VERSION_NAME" != "$CURRENT_VERSION_NAME" ] && [ "$VERSION_CODE" = "$CURRENT_VERSION_CODE" ]; then
+              VERSION_CODE=$((CURRENT_VERSION_CODE + 1))
+            fi
           else
-            TAG="v${CURRENT_VERSION_NAME}"
-            VERSION_NAME="$CURRENT_VERSION_NAME"
+            TAG="v${VERSION_NAME}"
           fi
-          if [ "$VERSION_NAME" != "$CURRENT_VERSION_NAME" ]; then
-            VERSION_CODE=$((CURRENT_VERSION_CODE + 1))
-          else
-            VERSION_CODE="$CURRENT_VERSION_CODE"
-          fi
+
           RELEASE_TMP_DIR="/tmp/release-apk"
           mkdir -p "$RELEASE_TMP_DIR"
           RELEASE_TMP_APK="$RELEASE_TMP_DIR/salsa-tv-launcher.apk"
-          ASSET_NAME="salsa-tv-launcher.apk"
+          BUILT_APK="app/build/outputs/apk/compact/app-compact.apk"
 
-          if [ -f "salsa-tv-launcher.apk" ] && [ -s "salsa-tv-launcher.apk" ]; then
-            echo "Uploading salsa-tv-launcher.apk to Release $TAG..."
-            cp "salsa-tv-launcher.apk" "$RELEASE_TMP_APK"
+          if [ "$EVENT_NAME" != "release" ] && [ -f "$BUILT_APK" ] && [ -s "$BUILT_APK" ]; then
+            cp "$BUILT_APK" "$RELEASE_TMP_APK"
             SHA256=$(sha256sum "$RELEASE_TMP_APK" | awk '{print $1}')
             RELEASE_NOTES=$(printf 'Salsa TV Launcher %s (versionCode %s)\nSHA-256: %s' "$TAG" "$VERSION_CODE" "$SHA256")
             if gh release view "$TAG" >/dev/null 2>&1; then
@@ -70,18 +104,16 @@ jobs:
               echo "No APK asset attached to Release $TAG yet."
               exit 0
             fi
-            echo "Found $ASSET_NAME in Release $TAG; computing exact SHA-256..."
             gh release download "$TAG" -p "$ASSET_NAME" -O "$RELEASE_TMP_APK" --clobber
             SHA256=$(sha256sum "$RELEASE_TMP_APK" | awk '{print $1}')
             if [ "$ASSET_NAME" != "salsa-tv-launcher.apk" ]; then
-              echo "Uploading standardized salsa-tv-launcher.apk asset to Release $TAG..."
               gh release upload "$TAG" "$RELEASE_TMP_APK" --clobber
             fi
             RELEASE_NOTES=$(printf 'Salsa TV Launcher %s (versionCode %s)\nSHA-256: %s' "$TAG" "$VERSION_CODE" "$SHA256")
             gh release edit "$TAG" --notes "$RELEASE_NOTES" --latest
           else
-            echo "No APK in repository root or Release $TAG yet; upload salsa-tv-launcher.apk directly to GitHub Releases ($TAG)."
-            exit 0
+            echo "No built APK or Release $TAG found."
+            exit 1
           fi
 
           RELEASE_APK_URL="https://github.com/${{ github.repository }}/releases/latest/download/salsa-tv-launcher.apk"
@@ -105,4 +137,3 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add version.json
           git diff --staged --quiet || (git commit -m "chore: update version.json for release [skip ci]" && git push)
-
