@@ -1,26 +1,24 @@
-# Gradle & Android build outputs
-.gradle/
-.kotlin/
-.build-outputs/
-build/
-app/build/
-captures/
+# Hide all source code, build scripts, and private files by default
+*
 
-# Local environment, keys & secrets
-.env
-*.env.local
-local.properties
-*.jks
-*.keystore
-!debug.keystore.base64
+# Allow ignore rules & GitHub Release auto-publish workflow
+!.gitignore
+!.github/
+!.github/workflows/
+!.github/workflows/build-apk.yml
 
-# Never commit APK/AAB binaries to the repository (published via GitHub Releases)
-*.apk
-*.aab
+# Allow multilingual README documentation
+!README*.md
 
-# IDE, OS & AI Studio workspace artifacts
-.idea/
-*.iml
-.DS_Store
-Thumbs.db
-.aistudio/
+# Allow README screenshots
+!docs/
+!docs/screenshots/
+!docs/screenshots/*
+
+# Allow Kids Mode background wallpapers
+!kids_themes/
+!kids_themes/*
+
+# Allow OTA update manifest and root release APK
+!version.json
+!salsa-tv-launcher.apk

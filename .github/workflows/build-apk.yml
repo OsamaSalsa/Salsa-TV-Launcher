@@ -2,7 +2,7 @@ name: Build & Publish Salsa TV Launcher APK Release
 
 on:
   push:
-    branches: [ main ]
+    branches: [ main, master ]
     paths-ignore:
       - 'README*.md'
       - 'docs/**'
@@ -26,28 +26,28 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.event.repository.default_branch }}
           fetch-depth: 0
 
       - name: Set up JDK 21
-        if: github.event_name != 'release'
+        if: github.event_name != 'release' && hashFiles('salsa-tv-launcher.apk') == ''
         uses: actions/setup-java@v4
         with:
           java-version: '21'
           distribution: 'temurin'
 
       - name: Set up Android SDK
-        if: github.event_name != 'release'
+        if: github.event_name != 'release' && hashFiles('salsa-tv-launcher.apk') == ''
         uses: android-actions/setup-android@v3
 
       - name: Setup Gradle
-        if: github.event_name != 'release'
+        if: github.event_name != 'release' && hashFiles('salsa-tv-launcher.apk') == ''
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '9.3.1'
 
       - name: Build Compact APK on Push
-        if: github.event_name != 'release'
+        if: github.event_name != 'release' && hashFiles('salsa-tv-launcher.apk') == ''
         run: |
           if [ ! -f debug.keystore ] && [ -f debug.keystore.base64 ]; then
             base64 -d debug.keystore.base64 > debug.keystore
@@ -63,8 +63,12 @@ jobs:
           CURRENT_VERSION_CODE=$(python3 -c "import json; print(json.load(open('version.json'))['versionCode'])")
           CURRENT_VERSION_NAME=$(python3 -c "import json; print(json.load(open('version.json'))['versionName'])")
 
-          GRADLE_CODE=$(grep -E 'versionCode\s*=' app/build.gradle.kts | head -n 1 | sed -E 's/[^0-9]//g')
-          GRADLE_NAME=$(grep -E 'versionName\s*=' app/build.gradle.kts | head -n 1 | sed -E 's/.*"([^"]+)".*/\1/')
+          GRADLE_CODE=""
+          GRADLE_NAME=""
+          if [ -f app/build.gradle.kts ]; then
+            GRADLE_CODE=$(grep -E 'versionCode\s*=' app/build.gradle.kts | head -n 1 | sed -E 's/[^0-9]//g')
+            GRADLE_NAME=$(grep -E 'versionName\s*=' app/build.gradle.kts | head -n 1 | sed -E 's/.*"([^"]+)".*/\1/')
+          fi
 
           VERSION_CODE="${GRADLE_CODE:-$CURRENT_VERSION_CODE}"
           VERSION_NAME="${GRADLE_NAME:-$CURRENT_VERSION_NAME}"
@@ -83,10 +87,16 @@ jobs:
           RELEASE_TMP_DIR="/tmp/release-apk"
           mkdir -p "$RELEASE_TMP_DIR"
           RELEASE_TMP_APK="$RELEASE_TMP_DIR/salsa-tv-launcher.apk"
+          ROOT_APK="salsa-tv-launcher.apk"
           BUILT_APK="app/build/outputs/apk/compact/app-compact.apk"
 
-          if [ "$EVENT_NAME" != "release" ] && [ -f "$BUILT_APK" ] && [ -s "$BUILT_APK" ]; then
+          if [ "$EVENT_NAME" != "release" ] && [ -f "$ROOT_APK" ] && [ -s "$ROOT_APK" ]; then
+            cp "$ROOT_APK" "$RELEASE_TMP_APK"
+          elif [ "$EVENT_NAME" != "release" ] && [ -f "$BUILT_APK" ] && [ -s "$BUILT_APK" ]; then
             cp "$BUILT_APK" "$RELEASE_TMP_APK"
+          fi
+
+          if [ -f "$RELEASE_TMP_APK" ] && [ -s "$RELEASE_TMP_APK" ]; then
             SHA256=$(sha256sum "$RELEASE_TMP_APK" | awk '{print $1}')
             RELEASE_NOTES=$(printf 'Salsa TV Launcher %s (versionCode %s)\nSHA-256: %s' "$TAG" "$VERSION_CODE" "$SHA256")
             if gh release view "$TAG" >/dev/null 2>&1; then
