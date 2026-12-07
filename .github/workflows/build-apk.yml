@@ -6,6 +6,8 @@ on:
     paths:
       - 'version.json'
       - '.github/workflows/build-apk.yml'
+  release:
+    types: [ published, edited, released ]
   workflow_dispatch:
 
 permissions:
@@ -19,17 +21,34 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 0
 
       - name: Sync GitHub Release asset and version.json
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EVENT_NAME: ${{ github.event_name }}
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
         run: |
-          VERSION_CODE=$(python3 -c "import json; print(json.load(open('version.json'))['versionCode'])")
-          VERSION_NAME=$(python3 -c "import json; print(json.load(open('version.json'))['versionName'])")
-          TAG="v${VERSION_NAME}"
-          RELEASE_APK_URL="https://github.com/${{ github.repository }}/releases/latest/download/salsa-tv-launcher.apk"
-          RELEASE_TMP_APK="/tmp/salsa-tv-launcher.apk"
+          CURRENT_VERSION_CODE=$(python3 -c "import json; print(json.load(open('version.json'))['versionCode'])")
+          CURRENT_VERSION_NAME=$(python3 -c "import json; print(json.load(open('version.json'))['versionName'])")
+          if [ "$EVENT_NAME" = "release" ] && [ -n "$RELEASE_TAG" ]; then
+            TAG="$RELEASE_TAG"
+            VERSION_NAME="${TAG#v}"
+            VERSION_NAME="${VERSION_NAME#V}"
+          else
+            TAG="v${CURRENT_VERSION_NAME}"
+            VERSION_NAME="$CURRENT_VERSION_NAME"
+          fi
+          if [ "$VERSION_NAME" != "$CURRENT_VERSION_NAME" ]; then
+            VERSION_CODE=$((CURRENT_VERSION_CODE + 1))
+          else
+            VERSION_CODE="$CURRENT_VERSION_CODE"
+          fi
+          RELEASE_TMP_DIR="/tmp/release-apk"
+          mkdir -p "$RELEASE_TMP_DIR"
+          RELEASE_TMP_APK="$RELEASE_TMP_DIR/salsa-tv-launcher.apk"
+          ASSET_NAME="salsa-tv-launcher.apk"
 
           if [ -f "salsa-tv-launcher.apk" ] && [ -s "salsa-tv-launcher.apk" ]; then
             echo "Uploading salsa-tv-launcher.apk to Release $TAG..."
@@ -45,14 +64,27 @@ jobs:
                 --notes "$RELEASE_NOTES" \
                 --latest
             fi
-          elif gh release download "$TAG" -p "salsa-tv-launcher.apk" -O "$RELEASE_TMP_APK" >/dev/null 2>&1; then
-            echo "Found salsa-tv-launcher.apk already attached to Release $TAG; verifying SHA-256..."
+          elif gh release view "$TAG" >/dev/null 2>&1; then
+            ASSET_NAME=$(gh release view "$TAG" --json assets -q '(.assets[] | select(.name == "salsa-tv-launcher.apk") | .name) // (.assets[] | select(.name | ascii_downcase | endswith(".apk")) | .name) // empty' | head -n 1)
+            if [ -z "$ASSET_NAME" ]; then
+              echo "No APK asset attached to Release $TAG yet."
+              exit 0
+            fi
+            echo "Found $ASSET_NAME in Release $TAG; computing exact SHA-256..."
+            gh release download "$TAG" -p "$ASSET_NAME" -O "$RELEASE_TMP_APK" --clobber
             SHA256=$(sha256sum "$RELEASE_TMP_APK" | awk '{print $1}')
-            gh release edit "$TAG" --latest
+            if [ "$ASSET_NAME" != "salsa-tv-launcher.apk" ]; then
+              echo "Uploading standardized salsa-tv-launcher.apk asset to Release $TAG..."
+              gh release upload "$TAG" "$RELEASE_TMP_APK" --clobber
+            fi
+            RELEASE_NOTES=$(printf 'Salsa TV Launcher %s (versionCode %s)\nSHA-256: %s' "$TAG" "$VERSION_CODE" "$SHA256")
+            gh release edit "$TAG" --notes "$RELEASE_NOTES" --latest
           else
             echo "No APK in repository root or Release $TAG yet; upload salsa-tv-launcher.apk directly to GitHub Releases ($TAG)."
             exit 0
           fi
+
+          RELEASE_APK_URL="https://github.com/${{ github.repository }}/releases/latest/download/salsa-tv-launcher.apk"
 
           python3 -c "
           import json

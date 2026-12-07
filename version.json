@@ -2,7 +2,7 @@
   "versionCode": 37,
   "versionName": "5.14",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "98afadd3e0106a9c12428a99c65984f7da48cd05407bab72494bb4f39b070232",
+  "sha256": "",
   "changelog": "Salsa TV Launcher v5.14 - Reliable IPTV M3U playlist parsing (up to 5 manual HTTP/HTTPS/relative redirects, UTF-8 BOM stripping, commas preserved in channel names, #EXTGRP: & #EXTVLCOPT support, and localized 21-language HTTP/network error messages), Activity-scoped ViewModels with preserved navigation/Settings state across language switches, once-per-process auto-update check, verified D-pad reorder interception, and clean GitHub Releases OTA updates.",
   "mandatory": false
 }
