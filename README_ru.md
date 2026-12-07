@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.15
+# 📺 Salsa TV Launcher v5.17
 
 ![Главный экран](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *Универсальное решение «Всё в одном», заменяющее десятки отдельных приложений на вашем телевизоре.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.15-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.17-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -39,10 +39,10 @@
 
 ## 🌟 Новые возможности и последние улучшения
 
-### 🆕 Новое в версии 5.15
+### 🆕 Новое в версии 5.17
 * **📺 Надежный парсинг IPTV M3U и локализованные ошибки**: Ручная обработка до 5 HTTP/HTTPS и относительных перенаправлений, очистка UTF-8 BOM, сохранение запятых в названиях каналов, поддержка `#EXTGRP:` и `#EXTVLCOPT` и понятные сообщения об ошибках на всех 21 языках.
 * **🧭 Стабильный жизненный цикл и переключение языка без сброса**: ViewModel привязаны к Activity с корректной очисткой, сохранение текущего экрана и раздела Настроек при смене языка, однократная проверка обновлений за сеанс и проверенная перестановка с D-Pad.
-* **📦 Обновляемый релиз v5.15 через GitHub Releases**: Чистое OTA-обновление через **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** без APK-файла в корне репозитория.
+* **📦 Обновляемый релиз v5.17 через GitHub Releases**: Чистое OTA-обновление через **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** без APK-файла в корне репозитория.
 
 ### 🆕 Новое в версии 5.13
 * **🌍 Динамические названия и плитки на 21 языке (Ютуб, Загрузчик, ТехноБалди)**: `Загрузчик (Downloader)` официально переименован в **Загрузчик (Downloader)** и вместе с **Ютуб (YouTube)**, **ТехноБалди (TechnoBaldy)** и встроенными порталами автоматически переводится на все 21 язык.
