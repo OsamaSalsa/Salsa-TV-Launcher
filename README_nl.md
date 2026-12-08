@@ -4,161 +4,176 @@
 
 # 📺 Salsa TV Launcher v5.19
 
-**Ervaar de toekomst van home-entertainment met een moderne, razendsnelle en filmische tv-interface.**
+![Startscherm](docs/screenshots/home.png)
 
-[![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.19-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
-[![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
-[![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
+**Een moderne, aanpasbare, ultrasnelle en 100% advertentievrije Android TV Launcher & Mediacentrum gebouwd met Jetpack Compose.**  
+*De alles-in-één TV-oplossing die tientallen afzonderlijke apps op uw apparaat vervangt.*
+
+[![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
+[![Version](https://img.shields.io/badge/Version-5.19-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
+[![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
-[![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
+[![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
+[![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4.svg?style=for-the-badge&logo=jetpackcompose)](https://developer.android.com/jetpack/compose)
 
-<br>
-
-### 📥 [Klik hier om de nieuwste APK-versie te downloaden (Klaar voor installatie)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
-
-<br>
-
-<img src="docs/screenshots/home.png" alt="Salsa TV Launcher Main Preview" width="800"/>
+---
 
 </div>
 
+## 🚀 De Alles-in-Één Oplossing
+
+De meeste Smart TV-launchers zitten tegenwoordig vol opgedrongen reclame, zware videovoorbeelden, ongewenste aanbevelingen en trage interfaces.
+
+**Salsa TV Launcher** is ontworpen als het tegenovergestelde. Het is niet alleen een startscherm, maar een compleet mediacentrum dat al uw TV-behoeften samenbrengt in één schone, snelle en volledig advertentievrije hub.
+
+### ✨ Geïntegreerde Kernmodules
+1. **🚀 Ultrasnelle & Lichte Launcher**: Opstarten binnen een seconde, GPU-versnelde focusbeweging, parallel vooraf laden van pictogrammen en 0% CPU-ballast.
+2. **📺 Ingebouwde IPTV & Favorietenrij**: M3U-afspeellijstspeler met directe 1-klikweergave van favoriete zenders rechtstreeks vanaf het startscherm.
+3. **🎥 YouTube (Gelokaliseerd)**: Lichte YouTube TV Leanback-ervaring met dynamische naamgeving in alle 21 talen en volledige afstandsbedieningsondersteuning.
+4. **📥 Downloader**: Snelle bestands- en APK-downloader gelokaliseerd in alle 21 talen met slimme 1-klik pakketinstallatie.
+5. **🛒 Winkel (`Store`)**: Schone webapp-marktplaats voor het bekijken en installeren van Android TV-hulpprogramma's.
+6. **🕹️ 4 Gameportalen**: Duizenden directe online HTML5-games zonder downloads (**CrazyGames**, **Poki**, **Playhop**, **EasyGames**).
+7. **🛡️ Systeembrede Advertentie- & Trackerblokkering**: Ingebouwde AdGuard DNS-bescherming beschermt uw hele TV tegen pop-ups, banners en telemetrie.
+
 ---
 
-## ✨ Overzicht
-
-**Salsa TV Launcher** is niet zomaar een startscherm; het is een compleet entertainment-ecosysteem dat vanaf de basis is opgebouwd voor **Android TV en Smart TV Boxen**. Volledig gebouwd met **Kotlin** en **Jetpack Compose**, combineert Salsa een vloeiende, filmische "Glassmorphism"-esthetiek met krachtige ingebouwde tools zoals een native **IPTV / Live TV-speler**, een **Cloud Gaming Hub**, de **Salsa App Store** en een **Downloader** voor het direct installeren van APK-pakketten.
-
-Speciaal ontworpen voor tv-afstandsbedieningen (D-Pad-navigatie), waarbij elke animatie, focusstatus en overgang is afgestemd op een soepele 60 FPS-ervaring zonder haperingen.
-
----
-
-## 🚀 Belangrijkste Functies
+## 🌟 Nieuwe Functies & Laatste Verbeteringen
 
 ### 🆕 Nieuw in Versie 5.19
-* **📺 Betrouwbaardere IPTV M3U-parsing & gelokaliseerde fouten**: Volgt handmatig tot 5 HTTP/HTTPS- en relatieve omleidingen, verwijdert UTF-8 BOM, behoudt komma's in zendernamen, ondersteunt `#EXTGRP:` en `#EXTVLCOPT` en toont duidelijke foutmeldingen in alle 21 talen.
-* **🧭 Stabiele levenscyclus & taalwissel zonder reset**: Activity-scoped ViewModels met nette opschoning, behoud van huidig scherm en Instellingen-sectie bij taalwissel, eenmalige updatecontrole per proces en geverifieerde D-Pad-herordening.
-* **📦 Updatebare Versie 5.19 via GitHub Releases**: Schone OTA-updates via **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** zonder APK-bestand in de hoofdmap.
+* **👤 Strikte Profielisolatie voor Instellingen & IPTV + Compacte R8 APK**: Elk gebruikersprofiel bewaart nu volledig gescheiden launchervoorkeuren (achtergrond, thema, klok, weer, snelkoppelingen, Kindermodus, DNS-schild, back-up/herstel) én gescheiden IPTV-afspeellijsten, zenders en favorieten, terwijl R8-optimalisatie zorgt voor een compacte **~5,9 MB** APK.
+* **📺 Betrouwbaardere IPTV M3U-parsing & Gelokaliseerde Fouten**: Volgt handmatig tot 5 (`http`/`https` en relatieve) omleidingen, verwijdert UTF-8 BOM, behoudt komma's in zendernamen, ondersteunt `#EXTGRP:` en `#EXTVLCOPT` en toont duidelijke foutmeldingen in alle 21 talen.
+* **🧭 Naadloos Taal Wisselen & Levenscyclusstabiliteit**: Activity-gebonden ViewModels met nette opschoning, behoud van het actieve scherm en Instellingen-onderdeel bij taalwissel zonder reset, één updatecontrole per sessie en betrouwbare D-Pad-herordening.
+* **📦 Updatebare v5.19 Release via GitHub Releases**: Klaar voor automatische OTA-updates via **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** zonder APK-bestanden in de hoofdmap.
 
 ### 🆕 Nieuw in Versie 5.13
-* **🌍 Dynamische Namen & Tegels in 21 Talen (YouTube, Downloader, TechnoBaldy)**: `Downloader` heet voortaan officieel **Downloader** en past zich samen met **YouTube**, **TechnoBaldy** en de ingebouwde portalen dynamisch aan alle 21 talen aan.
-* **🧠 Slimme Meertalige Zoekfunctie met Spelfout- & Gelijkaardige-Woordenherkenning**: Zoekt tegelijkertijd in 21 talen, herkent typefouten (`yutube`, `downloder`) en vindt verwante woorden in Apps, Spraakzoeken, Winkel en IPTV.
+* **🌍 Dynamische Namen & Tegels in 21 Talen voor YouTube & Downloader**: Officieel hernoemd naar **Downloader** en lokaliseert de namen en tegels voor **YouTube**, **Downloader** en **TechnoBaldy** dynamisch volgens uw actieve taal.
+* **🧠 Slimmere Meertalige, Typfout-Tolerante & Synoniem-Zoekfunctie**: Geïntegreerd zoeken in Apps, Spraakzoeken, Store en IPTV begrijpt 21 talen, spelfouten (`yutube`, `downloder`) en verwante termen (`sporting` → `sports`, `ytb`).
 * **📦 Schone Distributie via GitHub Releases**: APK-downloads en OTA-updates verlopen rechtstreeks via **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)**.
 
+### 🆕 Nieuw in Versie 5.12
+* **🔢 Slim Numeriek Zappen (`0–9` op Startscherm & IPTV)**: Typ een- of meercijferige zendernummers (bijv. `12`) rechtstreeks vanaf het Startscherm of in IPTV met een vloeiend venster van 1,1 seconde (of direct met `OK`).
+* **🌦️ Geanimeerde Live Weerscènes & Volledige Vertaling**: Continue animaties voor zon, wolken, regen, sneeuw en wind in de Weer-hub en volledige vertaling van alle weermetingen en beschrijvingen naar 21 talen.
+* **🔄 Geverifieerde GitHub Auto-Update (`releases/latest`)**: De ingebouwde OTA-updater controleert `version.json` en GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`) met SHA-256- en handtekeningcontrole.
+
 ### 🆕 Nieuw in Versie 5.10
-* **🏠 Schone Standaard-Launcher-melding bij opstarten (ADB alleen in Instellingen)**: Bij het opstarten vraagt Salsa TV alleen via de standaard Android-systeemvensters om de app als **Standaard Launcher** in te stellen — zonder ADB-pop-up bij het starten. De lokale ADB **Launcher Manager** staat uitsluitend in **Instellingen > Systeem & TV-snelkoppelingen**.
-* **🧸 Kindermodus-beveiliging met Dubbeltikken (`Double-tap`) & Afstandsbedieningsgids**: In de Kindermodus toont één keer drukken op Instellingen, Menu (`☰`), Account wisselen, IPTV of lang `OK` een rustige melding van **2 seconden**; twee keer drukken (`Double-tap`) binnen 2 seconden opent het pincodevenster — nu gedocumenteerd in de **Afstandsbedieningsgids** in alle 21 talen.
-* **📁 Bestands- & opslagmachtigingen, eigen achtergronden & algemene downloads**: Beheer **Bestands- & opslagmachtigingen** en kies een **Aangepaste achtergrond** uit apparaatbestanden vanuit zowel **Instellingen** als het **Snelle Controlecentrum**, met ondersteuning om algemene bestanden via **Downloader** direct op te slaan in `Downloads`.
+* **🏠 Schone Standaard-Launcher Vraag bij Opstarten (ADB Strikt in Instellingen)**: Bij de eerste start vraagt Salsa TV uitsluitend via standaard Android-systeemvensters om als **Standaard Launcher** ingesteld te worden — zonder ADB-melding bij opstarten. De lokale ADB **Launcher Manager** staat uitsluitend in **Instellingen > Systeem & TV-snelkoppelingen**.
+* **🧸 Kindermodus Dubbeltik-Bescherming (`Double-tap • 2×`) & Afstandsbedieningsgids**: In Kindermodus toont één druk op Instellingen, Menu (`☰`), Accountwisselaar, IPTV of Lang Indrukken `OK` een rustige melding van **2 seconden**; tweemaal drukken binnen 2 seconden opent de PIN — gedocumenteerd in de **Afstandsbedieningsgids** in 21 talen.
+* **📁 Bestands- & Opslagrechten, Aangepaste Achtergronden & Algemene Downloads**: Beheer **Bestands- & Opslagrechten** en kies een **Eigen Achtergrond** uit apparaatbestanden in **Instellingen** en het **Snelle Controlecentrum**, plus opslaan van algemene bestanden in `Downloads` via **Downloader**.
 
 ### 🆕 Nieuw in Versie 3.4
-* **🎨 Nieuw gloeiend SalsaTV mobiel icoon & HD TV-banner / opstartscherm**: Vernieuwde uitstraling met een adaptief gloeiend SalsaTV-icoon voor mobiel en een scherpe 16:9 HD-banner voor Android TV en het opstartscherm.
-* **🧸 Volledig Arabisch Kids Mode-lettertype (`Playpen Sans Arabic`) & instelbare app-startpositie**: Kids Mode gebruikt nu het volledige variabele **Playpen Sans Arabic**-lettertype; de standaard startpositie van apps sluit aan bij de standaardmodus (`450dp`) met soepel verkleinende bovenbalk bij scrollen, plus live bediening van de **App-startpositie** in Kids Live UI.
-* **🎛️ Compact Snelbedieningscentrum**: Lange inline kleur- en themasubpanelen verwijderd zodat het bedieningscentrum kort, overzichtelijk en razendsnel blijft met één-klik wisselen van achtergrond- en screensavermodus.
-* **🏆 Gefocuste Live Sporthub met 9 sporten**: Gericht op **9 kernsporten** (Voetbal, Basketbal, Tennis, Handbal, Volleybal, American Football, IJshockey, Honkbal en Rugby).
-* **⚡ Lichtere ~5,4 MB APK, vloeiendere 60fps-engine & aangescherpte beveiliging**: APK verkleind naar **~5,4 MB** via hoogwaardige WebP-compressie en het verwijderen van 2.100+ ongebruikte teksten en dode code; vloeiendere spraakzoek-animaties, geharde WebViews, veilige back-upvalidatie (zonder pincodes, 5 MB limiet) en brede TV- & mobiele compatibiliteit.
+* **🎨 Nieuw Lichtgevend SalsaTV Mobiel Icoon & HD TV Banner / Splash**: Opgefriste visuele stijl met een lichtgevend adaptief mobiel icoon en een scherpe 16:9 HD-banner voor Android TV.
+* **🧸 Volledig Arabisch Kindermodus-Lettertype (`Playpen Sans Arabic`) & Instelbare App-Startpositie**: Geüpgraded naar volledig variabel **Playpen Sans Arabic**, standaard app-positie gelijkgetrokken (`450dp`) met soepel krimpende bovenbalk bij scrollen en directe regeling in Kids Live UI.
+* **🎛️ Compact Snel Controlecentrum**: Opgeruimd naar één overzichtelijk scherm zonder lange kleur-subpanelen, met 1-klik Wisselen voor Achtergrond en Screensaver.
+* **🏆 Gerichte Live Sporthub met 9 Sporten**: Voetbal, Basketbal, Tennis, Handbal, Volleybal, American Football, IJshockey, Honkbal en Rugby.
+* **⚡ Lichtere ~5,4 MB APK, Vloeiendere 60fps Engine & Beveiliging**: Hoogwaardige WebP-compressie, 2.100+ ongebruikte teksten verwijderd, verscherpte WebViews en veilige back-upvalidatie (zonder pincodes, max. 5 MB).
 
-### 📦 Hoogtepunten van Versie 3.2
-* **🕒 Geünificeerde Klok-screensaver met 8 Thema's (incl. 4 Kawaii-kinderwekkers)**: Alle klokken zijn samengebracht in één **Klok**-modus: **Klassiek Minimalistisch**, **Smaragd Aurora Reflectie** (met een **echte verticaal gespiegelde live-reflectie van de klok- en secondencijfers** direct onder de basislijn, die live meebeweegt en vloeiend naar beneden vervaagt), **Tech Activiteitsringen** (live RAM/Opslag/CPU-meters), **Royal Gold Chronograaf** (vloeiende analoge wijzers, live TEMP/RAM/DISK-subwijzerplaten en het gouden **Salsa TV-kroonembleem** zowel op de wijzerplaat achter de wijzers als als subtiel 15% transparant watermerk op het hele scherm) en **4 Kawaii-kinderwekkerthema's** die automatisch aansluiten op de Kindermodus-achtergronden.
-* **🔐 Gedetailleerde Profielrechten voor Instellingen & Live Weergave (`Live UI`)**: Stel per profiel afzonderlijk **Instellingen & Controlecentrum** (Menu, bovenbalk en Controlecentrum) en **Live Weergave-instellingen** in als **Open**, **PIN-vergrendeld** of **Verborgen** in de hele app.
-* **🎛️ Volledig Scherm Controlecentrum & Standaard Dynamische Aurora**: **Geanimeerde dynamische aurora** en beide pictogrammen (**Instellingen + Controlecentrum**) zijn standaard actief, met **TV-ingangsschakelaar (HDMI / Tuner / AV)**, **Bluetooth & gekoppelde apparaten** en **Essentiële app-instellingen** volledig vertaald in 21 talen.
-* **👤 Volledige Profielisolatie**: Elk profiel behoudt zijn eigen **Screensaver**, **handmatige weerstad & °C/°F-eenheid** en **favoriete sportcompetities & clubs**.
-* **⚡ Haperingsvrije 60fps-engine, Geharde WebViews & Vloeiende `m.youtube.com`-weergave**: Overbodige recompositions geëlimineerd met behoud van volledige achtergrondkwaliteit, vloeiend afspelen op `m.youtube.com`, oneindige offline herlaadlussen opgelost, strikte YouTube-domeinvalidatie, 100% vertaling in alle 21 talen en slankere ~5,6 MB APK.
+### 📦 Hoogtepunten uit Versie 3.2
+* **🕒 Verenigde Klok-Screensaver met 8 Thema's (Inclusief 4 Kids Kawaii Wekkerthema's)**: **Klassiek Minimalistisch**, **Smaragd Aurora Reflectie** (met een **echte op de basislijn uitgelijnde verticale spiegelreflectie** van klok & seconden), **Tech Activity Rings** (live RAM/Opslag/CPU-meters), **Koninklijke Gouden Chronograaf** (vloeiende wijzers, live TEMP/RAM/DISK en het gouden **Salsa TV-kroonembleem** op de wijzerplaat en als 15% watermerk) en **4 Kids Kawaii Wekkers** passend bij de 4 Kindermodus-thema's.
+* **🔐 Gedetailleerde Profielrechten voor Instellingen & Live Weergave (`Live UI`)**: Stel **Instellingen & Controlecentrum** en **Live UI-instellingen** per profiel in als **Open**, **PIN-vergrendeld** of **Verborgen**.
+* **🎛️ Volledig Scherm Controlecentrum & Standaard Geanimeerde Aurora**: Met **TV-ingangsschakelaar (HDMI / Tuner / AV)**, **Bluetooth & gekoppelde apparaten** en **Essentiële App-instellingen** in 21 talen.
+* **👤 Volledige Profielisolatie**: Elk profiel bewaart zijn eigen **Screensaver**, **handmatige Weer-stad & °C/°F-eenheid** en **favoriete sportcompetities & clubs**.
+* **⚡ Haperingvrije 60fps Engine & Vloeiend `m.youtube.com` Afspelen**: Compose-recomposities verwijderd, verborgen Aurora-lagen gepauzeerd zonder kwaliteitsverlies, 100% vertalingen in 21 talen en ~5,6 MB APK.
 
 ### 📦 Hoogtepunten uit Versie 3.15
-* **🏆 Multi-Sport Live Sportcentrum (10 Sporten — Powered by 365Scores)**: Het voetbalscherm is uitgebreid naar een compleet **Sportcentrum met 10 sporten**: **Voetbal** (standaard hoofdpagina), **Basketbal** (NBA, EuroLeague), **Tennis** (ATP/WTA), **Handbal**, **Volleybal**, **American Football** (NFL), **IJshockey** (NHL), **Honkbal** (MLB), **Rugby** en **Cricket** — met live standen & winkansen, competitiefilters, ranglijsten, topspelers, sportnieuws, **dynamische geanimeerde arena-achtergronden per sport** en **Sport Screensaver**-ondersteuning.
-* **🌌 Geanimeerde Dynamische Achtergronden & 9 Aurora-Paletten**: Verbeterde GPU-versnelde **Dynamic Aurora Live** met **9 kleurpaletten** en op maat gemaakte geanimeerde achtergronden voor **Startscherm**, **Kindermodus**, **Nieuws**, **Sportcentrum**, **Economie** en **Broadcast Tekst**.
-* **🧸 Kindermodus-Verfijning, Pastel Zenderkaarten & Compacte IPTV-Knoppen**: Houdt het **ronde Profielpictogram** zichtbaar tijdens het scrollen, geeft favoriete zenderkaarten een **duidelijke lichte pastelkleur** passend bij de rand, vereenvoudigt **Live UI-instellingen voor Kinderen** en gebruikt **compacte vorige/volgende kanaalpijlen** in de kinder-IPTV-speler.
-* **📊 Live Systeem Info-Balk & Compacte Bovenbalk-Samenvatting**: Real-time glazen hardwarebalk (**Apparaat, Netwerk, RAM, Opslag, CPU, Temperatuur, Uptime, Bluetooth, Voeding**) met een **compacte samenvatting van 3–4 dynamische waarden** in de bovenbalk bij het scrollen.
-* **🌤️ Progressief 3-Fase Weerscherm & Schone Stadszoeker**: Vloeiende 3-fase weergave (huidig weer, 7-daagse verwachting, uurdetails) met directe zoekfunctie en GPS zonder voorgestelde steden.
-* **📰 Grotere Nieuwskaarten & Screensaver-Voorleesfunctie**: Overlappende 'Volgend bericht'-vakken en onderste updateregel verwijderd zodat foto's en koppen volledig tot hun recht komen; **Nieuws Voorlezer (TTS)** blijft actief in Nieuws en de Screensaver.
-* **🎬 Officiële Vertaalde YouTube-Titels & 5 Video-Presets**: Uitgebreid naar **5 ingebouwde sfeervideo's** via `m.youtube.com` (plus lokale USB-video's) met automatische caching van **originele titels** en **officiële YouTube-vertalingen** — zonder AI-vertaling en zonder API-sleutels in de APK.
-* **🌐 Nieuwe Web-Presets (`TechnoBaldy`, `YouTube Kids TV`) & Zero-Key Beveiliging**: **TechnoBaldy** en **YouTube Kids TV** toegevoegd en alle `API_KEY`/`GEMINI_API_KEY`-velden uit `BuildConfig` verwijderd.
+* **🏆 Multisport Live Sporthub (10 Sporten — Powered by 365Scores)**: Voetbal, Basketbal (NBA, EuroLeague), Tennis (ATP/WTA), Handbal, Volleybal, NFL, NHL, MLB, Rugby en Cricket — met live scores, winstkansen, standen, topspelers, nieuws en **geanimeerde arena-achtergronden per sport**.
+* **🌌 Geanimeerde Dynamische Achtergronden & 9 Aurora-Paletten**: **Dynamic Aurora Live** met **9 kleurenpaletten** op Startscherm, Kindermodus, Nieuws, Sport, Economie en Broadcast Text.
+* **🧸 Kindermodus Verfijning & Pastel Zenderkaarten**: Houdt het **ronde Profielicoon** zichtbaar tijdens scrollen, **heldere pastelkleuren** voor favoriete zenders en **compacte pijlknoppen** in de Kids IPTV-speler.
+* **📊 Live Systeem Tech-Infobalk & Compacte Bovenbalk-Samenvatting**: Real-time matglas-telemetrie (**Apparaat, Netwerk, RAM, Opslag, CPU, Temperatuur, Uptime, Bluetooth, Voeding**) met 3–4 live statistieken in de bovenbalk bij scrollen.
+* **🌤️ Progressief 3-Staps Weerscherm & Schone Stadszoeker**: Huidige weerscène, 7-daagse verwachting en uurlijkse details met directe zoekfunctie en GPS.
+* **📰 Grotere Nieuws-Kaarten & Voorleesfunctie (TTS)**: Zonder overlappende banners, met geconcentreerde **Nieuws Voorlezer (TTS)** in het Nieuwscentrum en Screensaver.
+* **🎬 Officiële Vertaalde YouTube-Titels & 5 Sfeer-Video's**: **5 streams** via `m.youtube.com` (plus eigen URL/ID en USB/`Media3`) met caching van **originele en officiële YouTube-vertalingen** zonder AI of API-sleutels.
+* **🌐 Nieuwe Webpresets (`TechnoBaldy`, `YouTube Kids TV`) & Zero-Key Beveiliging**: Alle `API_KEY`- / `GEMINI_API_KEY`-velden verwijderd uit `BuildConfig`.
 
 ### 📦 Hoogtepunten uit Versie 3.1
-* **🧸 Kindermodus (`Kids Mode`) & 4 GitHub-gehoste Kinderthema's (`Regenboogeenhoorn`, `Magische Tuin`, `Ruimteverkenner`, `Dino Jungle`)**: Maak speciale kinderprofielen aan die bij het aanmaken worden beveiligd met een **verplichte 4-cijferige pincode** om Instellingen of bewerkingsmenu's te openen. Voorzien van een bovenbalk met **alleen Instellingen** (alleen Klok, Weer, Datum en Instellingen-knop), **Playpen Sans Arabic** / **Comic Relief**-lettertypen, ongewijzigde originele app-iconen en TV-banners, automatisch ingeschakelde **Gezinsbescherming DNS** en **4 kinderthema's** waarvan de `1920×1080`-achtergronden automatisch vanaf GitHub (`/kids_themes/`) worden gedownload.
-* **🛒 100% Live Winkel-catalogus (Geen Opgeslagen App-namen)**: Alle opgeslagen app-lijsten zijn uit de app verwijderd — **Winkel** haalt app-namen, logo's, beschrijvingen en directe downloadlinks elke keer live online op en toont ze in de native gecategoriseerde tv-interface: **Webbrowsers** als eerste sectie, gevolgd door **Sociale Media** en daarna de overige categorieën.
-* **⌨️ Automatisch Systeemtoetsenbord voor Web-invoer- & Zoekvelden (Behalve YouTube)**: Klikken op een zoek- of tekstinvoerveld (`<input>`, `<textarea>`, `contenteditable` of zoekvak) binnen websites en webapps opent direct een native Android TV-invoerbalk en het standaard schermtoetsenbord, en vult de ingevoerde tekst automatisch in op de webpagina (**YouTube** uitgezonderd, zodat het eigen ingebouwde tv-toetsenbord behouden blijft).
-* **🔐 Pincode per Profiel, Verborgen Dubbele Invoer, Profieltoegangsvergrendeling & Admin `Master PIN`**: Geen standaard-PIN (`1234`) meer — vóór het vergrendelen van apps of secties moet eerst een 4-cijferige pincode worden aangemaakt door deze **tweemaal ter bevestiging in te voeren**. Pincodes worden altijd verborgen weergegeven (`••••`), wijzigen of verwijderen vereist de huidige pincode, elk profiel heeft een optionele **Profieltoegangsvergrendeling met PIN**, en het **`Main`-profiel is de niet-verwijderbare Beheerder (`Admin`)** waarvan de pincode werkt als **`Master PIN Code`** om elk profiel te openen of te bewerken als een pincode is vergeten.
-* **🎙️ Verbeterde Android TV Spraakzoekfunctie**: Directe koppeling met de Android TV-spraakservice (`katniss`) met ruimere Bluetooth-microfoontijd en automatische herhaling.
-* **🏠 Ingebouwde `Launcher Manager` (Standaard HOME via lokale ADB — zonder externe pc of telefoon)**: Stel Salsa TV Launcher rechtstreeks vanuit de app in als uw permanente standaard HOME-launcher via lokale ADB (`127.0.0.1:5555`) met opgeslagen RSA-sleutelpaar, 3-stappenwizard (`cmd package set-home-activity` met `pm`-fallback), directe verificatie, herstel van de standaard-launcher met 1 klik en het Android-systeemkeuzemenu als alternatief (**Instellingen > Systeem & TV-snelkoppelingen > Launcher Manager**).
-* **👤 Meerdere Gebruikersprofielen, Dynamische Profiel-Accentkleur & Isolatie per Gebruiker (`Profiles / Users`)**: Maak meerdere onafhankelijke gezinsprofielen — elk met een eigen **Dynamische Thema-Accentkleur** (8 contrastrijke tinten afgestemd op tv die dynamisch het geel/goud vervangen in de begroeting, startschermpictogrammen [Apps, Games, Web, IPTV], Instellingen, IPTV en alle focusranden), eigen **Uiterlijk & Achtergrond**, **Screensaver**, **Taal**, **IPTV-favorieten & Zendervolgorde**, **Volgorde van Apps / Web / Games**, optionele **4-cijferige Profiel-PIN** en **sectiebeheer per gebruiker** (**IPTV**, **Apps**, **Web** of **Games** tonen, vergrendelen met PIN of verbergen).
-* **🔢 Snel Zappen met Cijfertoetsen (`0–9`) & Hoog-Contrast Zenderbadges**: Druk op cijfertoetsen (`0–9`) op uw afstandsbediening vanuit het Startscherm, de IPTV-zenderlijst of de live speler om direct naar een zendernummer te springen — voorzien van duidelijke hoog-contrast zendernummerbadges (zwarte cijfers op een halftransparante witte achtergrond).
-* **🎞️ Lokale Video-screensaver vanaf Apparaat / USB (`Media3 / ExoPlayer`)**: Kies naast schone `m.youtube.com`-streams op volledig scherm zonder overlays elk lokaal videobestand vanaf uw TV-opslag of USB-stick via het veilige **Storage Access Framework (SAF)** zonder opslagrechten.
-* **📡 Broadcast Tekst-screensaver (12 Geanimeerde Thema's, Donkere Dynamische Achtergronden & Voorleesfunctie)**: 12 unieke studiothema's — 6 klassiekers plus 6 creatieve nieuwe thema's (**Aurora Silk**, **Synthwave 80s**, **Cosmic Orbit**, **Royal Arabesque**, **Audio Studio Equalizer**, **Crystal Prism Hologram**) — met eigen animaties, lay-outs en **per thema een donkere dynamische achtergrond met wisselende gekleurde schaduwen** + live voorbeelden in Instellingen, bewerkbare regels (`3–15s`), **Spraaklezer (TTS)** die wacht tot het voorlezen klaar is en optionele achtergrondmuziek of lokale MP3.
-* **📺 IPTV Slim Foutbeheer (`Volgende Zender` + 15s) & Geheim 3× OK Cadeau**: Wanneer een IPTV-zender niet laadt, verschijnt een overzichtelijke melding met één gefocuste knop (**Volgende Zender**) en een **afteltimer van 15 seconden** die automatisch opnieuw probeert. Daarnaast ontgrendelt 3× drukken op `OK` op de lege IPTV-kaart ingebouwde afspeellijsten met een feestelijke cadeau-animatie.
-* **🛒 Winkel Topcategorieën & Schone `m.youtube.com` Video-screensaver**: **Winkel** plaatst **Webbrowsers** en **Sociale Media** bovenaan de catalogus van 9 categorieën met samengestelde Android TV-hulpprogramma's en spelers (met offline fallback); de video-screensaver speelt altijd schoon schermvullend via `m.youtube.com` zonder tekst of overlays op het beeld.
-* **🎨 Live UI-instellingen (`Live UI Settings`) — Directe Kloknotatie**: Het zwevende menu op het startscherm bevat nu een directe keuze voor **Kloknotatie** (**`24u • 22:00`** / **`12u • AM/PM`**) naast klokgrootte en datumnotatie, plus live voorbeeld voor 4K-achtergronden, helderheid, rijhoogte, raster, transparantie, begroeting, weer, nachtfilter, Material You en Lite-modus.
-* **🖥️ Dashboard-screensavers, Nieuws-voorleesfunctie & Geünificeerde Heldere Muziek**: Toon **Weer**, **Nieuws**, **Economie**, **Sport** of **Alles automatisch wisselen**; de Nieuws-screensaver biedt **Spraaklezer (TTS)** voor alle 6 berichten vóór het wisselen, en alle dashboards delen dezelfde kristalheldere muzieknummers (**Bossa Nova**, **Smooth Jazz**, **Calm Ocean Waves**, **Classic Chillout**, ambient & MP3) met automatische volumeverlaging bij spraak.
-* **🌙 Standaard Screensaver-time-out van 10 Minuten**: Standaard inactiviteitstijd gewijzigd naar **10 minuten** (instelbaar: 2, 5, 10, 15, 30 min of Uitgeschakeld).
-* **🖱️ Virtuele Muis van Rand tot Rand, Contextuele Menuknop (`☰`) & Versie op Startscherm**: De virtuele cursor in webportalen en HTML5-games bereikt soepel de boven- en onderrand; de **Menuknop (`☰` Drie Lijnen)** opent **Instellingen** op het Startscherm, **IPTV-instellingen** in IPTV en schakelt de **Virtuele Muis** in webportalen/games; betrouwbaar lang indrukken van `OK`; compact **Winkel**-icoon; `v3.0`-versie en **automatische GitHub OTA-updates**.
-* **🌐 Live 4-Dashboard Centrum, Webportalen & v3.0-engine in 21 Talen**: **Weer**, **Nieuws** (21 talen, 5 rubrieken), **Economie & Markten**, **10-Sporten Sportcentrum (365Scores)**, standaard webportalen (**TechnoBaldy**, **YouTube TV**, **YouTube Kids TV**, **Google**, **CrazyGames**, **Poki**, **Playhop**, **EasyGames**), responsieve bovenbalk en snelle 60 FPS v3.0-engine.
+* **🧸 Kindermodus (`Kids Mode`) & 4 GitHub-Thema's (`Rainbow Unicorn`, `Magic Garden`, `Space Explorer`, `Dino Jungle`)**: Kinderprofielen met **verplichte 4-cijferige PIN**, **Playpen Sans Arabic** / **Comic Relief**, vergrendeld **Gezinsbescherming DNS** en `1920×1080` achtergronden van GitHub (`/kids_themes/`).
+* **🛒 100% Live `Store`-Catalogus & TV-Categorieën**: Geen appnamen lokaal opgeslagen in de APK — laadt altijd live online met **Webbrowsers** en **Sociale Media** bovenaan.
+* **⌨️ Automatisch Schermtoetsenbord voor Webinvoervelden (Behalve YouTube)**: Opent direct het systeemschermtoetsenbord (`IME`) bij invoer- of zoekvelden op websites en gameportalen.
+* **🔐 PIN-Systeem per Profiel, Dubbele Bevestiging, Profielvergrendeling & Admin `Master PIN`**: Standaard `1234` verwijderd, tweemaal invoeren gemaskeerd (`••••`), optionele profieltoegangsvergrendeling en **`Main` Admin Master PIN**.
+* **🎙️ Betere Android TV Spraakherkenning**: Directe koppeling met `katniss` / Google Speech Services, langere Bluetooth-mic tolerantie en automatische herpoging.
+* **🏠 Ingebouwde `Launcher Manager` (Lokale ADB Standaard HOME — Zonder PC/Telefoon)**: Permanente HOME-configuratie via `127.0.0.1:5555` met RSA-sleutel, 3-staps wizard, 1-klik herstel van de standaard launcher en systeemkiezer.
+* **👤 Meerdere Gebruikersprofielen & Dynamische Accentkleur**: 8 contrastrijke TV-accentkleuren, eigen thema, taal, IPTV, app-volgorde, PIN en sectiebeheer (Tonen/PIN/Verbergen) per gebruiker.
+* **🔢 Snel Numeriek Zappen (`0–9`) & Contrasterende Badges**: Zwarte cijfers op een halfdoorzichtige witte badge.
+* **🎞️ Lokale Video / USB Screensaver (`Media3 / ExoPlayer`)**: Naadloze weergave zonder opslagrechten via `SAF`.
+* **📡 Broadcast Tekst Showcase (12 Geanimeerde Thema's, Donkere Achtergronden & TTS)**: **Aurora Silk**, **Synthwave 80s**, **Cosmic Orbit**, **Royal Arabesque**, **Audio Studio Equalizer**, **Crystal Prism Hologram** plus 6 klassiekers, met instelbare duur (`3s–15s`), TTS en MP3.
+* **📺 Slim IPTV-Foutberstel (`Volgende Zender` + 15s) & Geheim 3× OK Cadeau**: 15s aftellen voor automatisch opnieuw proberen en 3× `OK` op lege IPTV-kaart voor ingebouwde afspeellijsten.
+* **🛒 Store Topcategorieën & Pure `m.youtube.com` Video**: Volledig scherm zonder tekst of overlays.
+* **🎨 Live UI Settings HUD — Directe Klokformaat-Schakelaar**: **`24h • 22:00`** / **`12h • AM/PM`**, 4K-achtergronden, helderheid, glastransparantie, nachtfilter, Material You en Low-RAM.
+* **🖥️ Dashboard-Screensavers, Nieuws-TTS & Uniforme Muziek**: Weer, Nieuws (6 items met TTS), Economie, Sport of Auto-Wisselen met heldere muziek (**Bossa Nova**, **Smooth Jazz**, **Calm Ocean Waves**, **Classic Chillout**, MP3).
+* **🌙 Standaard Screensaver-Time-out van 10 Minuten**: 2, 5, 10, 15, 30 min of Uitgeschakeld.
+* **🖱️ Randloze Virtuele Muis, Contextuele Menutoets (`☰`) & Versie bij Opstarten**: Volledig randbereik, slimme `☰`-toets en GitHub OTA-updates met SHA-256.
+* **🌐 Live 4-Dashboard Hub & 21-Talen Engine**: Directe toegang tot Weer, Nieuws, Economie, Sport en webportalen.
 
-### 🖥️ 1. Filmisch en Dynamisch Startscherm
-* **Slimme Focus met Zoom:** Kaarten komen tot leven wanneer ze worden geselecteerd met oplichtende randen, zachte schaduwen en dynamische schaling.
-* **Contextuele Header & Live Weer:** Toont poëtische begroetingen op basis van het tijdstip van de dag, een realtime klok (12u/24u), netwerkstatus (Wi-Fi / Ethernet) en live lokale weersomstandigheden.
-* **Favorieten & Snel Vastmaken:** Maak uw favoriete apps vast aan de snelle toegangsrij of wijzig direct de volgorde.
-* **Ondersteuning voor 21 Talen (LTR & RTL):** Volledig gelokaliseerd in **21 talen**, waaronder Nederlands, Engels, Arabisch, Duits, Frans, Italiaans, Russisch, Spaans, Portugees, Turks, Pools, Grieks, Indonesisch, Vietnamees, Thais, Chinees, Japans, Koreaans, Hindi, Urdu en Perzisch.
+### ⚡ Extreme Prestaties & Direct Starten
+* **Parallel Voorladen van Pictogrammen & Banners**: Gelijktijdig gedecodeerd op multi-core CPU's zonder haperingen.
+* **Directe 110ms D-Pad Navigatie**: `graphicsLayer` GPU-versnelling voorkomt cursorvertraging.
+* **GPU-Geoptimaliseerde Dynamische Gloed**: Radiale hardwaregradiënten voor stabiele 60fps op elke TV.
+* **Schoon Startscherm (Onderste Edit-Knop Verwijderd)**: Snel herschikken via **Lang Indrukken `OK`**.
 
-<div align="center">
-  <img src="docs/screenshots/home_screen.png" alt="Home Screen" width="48%"/>
-  <img src="docs/screenshots/wallpaper_grid.png" alt="Wallpaper and Grid" width="48%"/>
-</div>
+### 🌙 Intelligente Screensaver & Systeemoverdracht
+* **Slimme Externe Overdracht (`Uitgeschakeld`)**: Geeft `FLAG_KEEP_SCREEN_ON` vrij zodat de standaard TV-screensaver kan starten.
+* **Ingebouwde Slaapmodus (`Ingeschakeld`)**: Standaard na 10 minuten (2, 5, 10, 15 of 30 min):
+  * **Klok & Datum**: Heldere tijd met inbrandbeveiliging.
+  * **4K Achtergrond & Info**: 45°-hoekgradiënt met klok, datum en begroeting.
+  * **Filmische Videoscreensaver (`m.youtube.com`) & Eigen Streams**: Haardvuur, winterhut of watervallen + eigen YouTube-URL's/ID's, lokaal videobestand en **Live Voorbeeld**.
+  * **Foto Diavoorstelling (`Slideshow`)**: Vanaf USB/apparaatmap, gekozen foto's of 4K-galerijen:
+    * **Duur & Willekeurig**: `5s`, `10s`, `15s`, `30s`, `1m`, `5m` met optioneel shufflen.
+    * **Fotobeweging**: **Ken Burns (Pan & Zoom)**, **Zachte Zoom** of **Statisch**.
+    * **Overgangen**: **Crossfade**, **Horizontaal Schuiven**, **Zoom & Vervagen**, **Zachte Schaal**, **3D-Flip** of **Willekeurig**.
+    * **Atmosferische Deeltjes**: **Vallende Sneeuw ❄️**, **Vuurvliegjes ✨**, **Zachte Regen 🌧️**, **Herfstbladeren 🍂**, **Sakura Bloesem 🌸**, **Fonkelende Sterren ⭐** of **Bokeh Licht 🔮**.
+    * **Hoekklok & Achtergrondmuziek**: 45°-klok + **Bossa Nova**, **Smooth Jazz**, **Calm Ocean Waves**, **Classic Chillout**, natuurgeluiden of eigen MP3.
 
----
+### 🕒 Uitgebreide Aanpassing van Klok, Datum & Begroeting
+* **Meertalige Typografie (21 Talen)**: **Nederlands**, **Arabisch (Cairo-lettertype)**, **Engels**, **Duits**, **Spaans**, **Frans**, **Italiaans**, **Russisch**, **Portugees**, **Turks**, **Pools**, **Grieks**, **Indonesisch**, **Vietnamees**, **Thais**, **Chinees**, **Japans**, **Koreaans**, **Hindi**, **Urdu (RTL)** en **Perzisch (RTL)**.
+* **Klokinstellingen**: 12/24-uurs weergave, optionele seconden en 3 groottes (Compact, Gemiddeld, Groot).
+* **Amerikaanse & Internationale Datumformaten**: `MM/dd/yyyy`, `MMMM d, yyyy`, `EEEE, MMMM d, yyyy`, `EEE, MMM d`, `dd/MM/yyyy`, `yyyy-MM-dd`, `dd.MM.yyyy`, Volledig of Verborgen.
+* **Begroetingsstijlen**: Poëtisch per uur, Warm, Kort, Eigen tekst of Verborgen.
 
-### 📺 2. Ingebouwde IPTV- en Live TV-speler
-* **M3U / M3U8 Afspeellijst-ondersteuning:** Voeg uw eigen afspeellijsten toe of ontdek vooraf geladen wereldwijde tv-zenders.
-* **Native ExoPlayer (Media3) Engine:** Razendsnel zappen tussen kanalen met ondersteuning voor HLS- en DASH-streams.
-* **Categoriefilter & Zoeken:** Filter zenders op Sport, Nieuws, Films, Kinderen of zoek direct op naam.
-* **Favoriete Zenders:** Sla uw meest bekeken zenders op voor toegang met één klik vanaf het startscherm.
+### 🎛️ Launcher- & Startschermindeling
+* **Bovenbalk Controlecentrum & Directe Instellingen**: Kies het **Snelle Controlecentrum**, directe **Instellingen**, of **Beide Samen**.
+* **Standaardfocus op Instellingen**: Snelle toegang bij opstarten.
+* **Verticale App-Verschuiving**: 6 benoemde niveaus van Hoog tot Zeer Laag (standaard 450) voor 4K-achtergronden.
+* **Aangepaste Rasterdichtheid**: 4, 5, 6 of 7 apps per rij.
+* **Glasdoorzichtigheid & Material You**: 10%–100% transparantie en **Material You Dynamische Kleuren**.
+* **Sideloaded / Niet-TV Apps**: Toon alleen TV-apps of **alle geïnstalleerde Android-apps**, plus verborgen apps herstellen en volgorde resetten.
 
-<div align="center">
-  <img src="docs/screenshots/iptv_player.png" alt="IPTV Player" width="750"/>
-</div>
+### 🎙️ Universeel Spraakzoeken & Interactieve IPTV
+* **Universeel Spraak- & Snelzoeken (`🎤`)**: Zoek gelijktijdig in apps, live IPTV en web/YouTube.
+* **Snel Controlecentrum (`Control Center`)**: Glazen paneel voor 12u/24u, dynamische achtergrond, screensaver, spraakzoeken, Wi-Fi en instellingen.
+* **Multi-Playlist IPTV-Beheer & Infobalk**: Meerdere **M3U-lijsten** en **XMLTV EPG**, horizontale **zenderstrip (`◀ / ▶`)**, EPG, slaaptimer, beeldverhouding, PIN-vergrendeling en slim foutherstel (**Volgende Zender** + **15s automatisch opnieuw proberen**).
+* **Schone Onderste Opstart & 240dp Klokheader**: De klok krimpt automatisch zodra rijen binnen `240dp` van de bovenkant komen.
+* **Slimme Webbladwijzers**: HD-iconen en openen van YouTube-links in **YouTube TV Leanback**.
+* **Recente Apps & GitHub OTA Updater**: SHA-256 & handtekeningverificatie.
 
----
+### 🔒 Privacy, App-Opslagbeheer, Gezinsbescherming (PIN) & Organisatie
+* **Ingebouwd App-Opslagbeheer**: Bekijk apps gesorteerd op grootte (`MB`) en **verwijder apps direct**.
+* **10 Snelle Systeemsnelkoppelingen (met `Launcher Manager`)**: **Launcher Manager (Lokale ADB)**, **Ontwikkelaarsopties**, **Wi-Fi**, **Ethernet**, **Beeldscherm**, **Geluid**, **Datum & Tijd**, **Alle Instellingen**, **App-info** en **Opslagbeheer**.
+* **Dubbel-Modus DNS-Schild (`AdBlock` & `PIN-Beveiligde Gezinsmodus`)**: **Het verlaten van de Gezinsbeschermingsmodus of wijzigen van de PIN vereist strikt de 4-cijferige pincode.**
+* **App- & IPTV-Vergrendeling met PIN**: Beveiliging met 4-cijferige PIN.
+* **Apps Ordenen & Verbergen**: Categoriseren (Apps vs. Games) of systeemapps verbergen.
+* **Veilige Terug-Navigatie**: Voorkomt onbedoeld verlaten naar het systeembureaublad.
 
-### 🛍️ 3. Winkel (App Store voor TV)
-* **Geselecteerde Catalogus voor Android TV:** Download en installeer de beste streaming-apps, mediaspelers, browsers en hulpprogramma's die zijn geoptimaliseerd voor tv — zonder Google-account.
-* **Direct Downloaden & Installeren:** Realtime voortgangsbalken met automatische activering van het pakketinstallatieprogramma.
-
-<div align="center">
-  <img src="docs/screenshots/store_screen.png" alt="Winkel" width="750"/>
-</div>
-
----
-
-### 🎮 4. Cloud Gaming Portals & Web Apps
-* **Gamen Zonder Console:** Directe toegang met één klik tot **Xbox Cloud Gaming**, **NVIDIA GeForce NOW**, **Amazon Luna** en retro/web-gameportals.
-* **Geoptimaliseerd voor Controllers:** Verbind uw Bluetooth-controller en verander uw tv in een volledig gamingstation.
-
-<div align="center">
-  <img src="docs/screenshots/gaming_portals.png" alt="Gaming Portals" width="750"/>
-</div>
-
----
-
-### 📥 5. Downloader & APK Sideloader via URL/Code
-* **Downloaden via URL of Korte Code:** Voer een directe `.apk`-link of korte numerieke code in met het afstandsbedieningsvriendelijke schermtoetsenbord.
-* **Downloadgeschiedenis:** Beheer, herinstalleer of verwijder eerder gedownloade APK-bestanden eenvoudig.
-
-<div align="center">
-  <img src="docs/screenshots/mini_downloader.png" alt="Downloader" width="750"/>
-</div>
+> ⚠️ **Belangrijke Opmerking over Kindermodus / Gezinsbescherming**: Het verlaten binnen de launcher is beveiligd met PIN. Echter, **een launcher alleen kan niet voorkomen dat een kind via een andere app of de `Home`-knop vertrekt**, tenzij **Salsa TV Launcher** is ingesteld als **Standaard Start-app** en **Systeeminstellingen** (en andere browsers/launchers) ook met PIN vergrendeld zijn.
 
 ---
 
-### 🎨 6. Uitgebreide Personalisatie & Ouderlijk Toezicht
-* **4K Achtergronden & Thema's:** Kies uit tientallen haarscherpe achtergronden (Natuur, Ruimte, Abstract, Cyberpunk, Minimalistisch) of stel een eigen afbeelding in vanaf intern geheugen/USB.
-* **Bovenbalk Pictogrammodus:** Kies voor het tonen van het **Bedieningspaneel**, sla het Bedieningspaneel over voor **Directe Instellingen**, of **Toon Beide Pictogrammen Samen** op het startscherm.
-* **Amerikaanse & Internationale Datumnotaties:** Amerikaans (`MM/dd/yyyy`, `MMMM d, yyyy`, `EEEE, MMMM d, yyyy`, `EEE, MMM d`), Internationaal (`dd/MM/yyyy`), ISO (`yyyy-MM-dd`), Europees (`dd.MM.yyyy`) of verborgen.
-* **UI-schaling, Dynamische Kleuren (Material You) & Alle Android-apps (Sideloaded APKs):** Pas het aantal kolommen en de kaarttransparantie (10%–100%) aan, activeer **Material You Dynamische Kleuren**, en schakel tussen alleen TV-apps of **alle geïnstalleerde Android-apps (inclusief mobiele APK's)**.
-* **Filmische Screensaver (`m.youtube.com`), Eigen YouTube-video's & Fotodiavoorstelling (`Slideshow`):** Speel schermvullende video's schoon af via `m.youtube.com` zonder tekst of overlays, voeg uw eigen YouTube-video's toe met **directe live voorvertoning**, of speel foto's af vanuit een map (geheugen/USB) of 4K-galerijen met instelbare duur (`5s`–`5m`), **Ken Burns / Zachte Zoom / Statisch**, 6 overgangen, 7 sfeereffecten (**Sneeuw ❄️**, **Vuurvliegjes ✨**, **Regen 🌧️**, **Herfstbladeren 🍂**, **Sakura 🌸**, **Sterren ⭐**, **Bokeh 🔮**), hoekklok en heldere achtergrondmuziek (**Bossa Nova**, **Smooth Jazz**, **Calm Ocean Waves**, **Classic Chillout**) of eigen MP3.
-* **Ingebouwde App-opslagbeheerder & 10 Systeemsnelkoppelingen (met `Launcher Manager`):** Bekijk alle geïnstalleerde apps gesorteerd op grootte (`MB`), open systeeminfo of **verwijder apps direct** om ruimte vrij te maken, plus 10 snelle systeemsnelkoppelingen (**Launcher Manager**, **Ontwikkelaarsopties**, Wi-Fi, Ethernet, Scherm, Geluid, Datum/Tijd, Alle instellingen, App-info, Opslagbeheer).
-* **Dual-Mode DNS-schild (AdBlock + Gezinsbescherming met PIN) & Pincode-slot:** Kies tussen **Advertentie- & Trackerblokkering** of **Gezinsbeschermingsmodus** (**uitschakelen vereist strikt uw 4-cijferige pincode**) en beveilig apps en IPTV-categorieën met een pincode.
-* **Universeel Spraakzoeken (`🎤`), Slimme Webbladwijzers & Multi-Playlist IPTV:** Geïntegreerd spraakzoeken, beheer van **meerdere M3U-afspeellijsten**, slimme webbladwijzers met automatische HD-pictogrammen en **YouTube TV Leanback**-modus, rij met recente apps en geverifieerde GitHub OTA-updates.
+## 🛡️ Beveiliging & Toestemmingstransparantie
 
-> ⚠️ **Belangrijke Opmerking over Kinder- / Gezinsbescherming:** Het verlaten van deze modus in de launcher is beveiligd met PIN. **Een launcher alleen kan echter niet voorkomen dat een kind vertrekt via een andere app of de `Home`-knop**, tenzij u **Salsa TV Launcher** instelt als **Standaard Startscherm** en **Systeeminstellingen** vergrendelt met een PIN.
+Salsa TV Launcher is gebouwd met strikte privacy zonder tracking of telemetrie:
+* **HTTPS als Standaard (`network_security_config.xml`)**: Onversleuteld HTTP-verkeer is wereldwijd uitgeschakeld (`cleartextTrafficPermitted="false"`).
+* **WebView Veilig Browsen Ingeschakeld**: Google Safe Browsing actief (`EnableSafeBrowsing=true`) met `MetricsOptOut=true`.
+* **Geverifieerde OTA Auto-Updates**: `AppUpdateManager` controleert **SHA-256-hash** (`version.json`), **pakketnaam** en **APK-handtekeningcertificaat**.
+* **Geen Brede Toegang tot Alle Bestanden (`Geen MANAGE_EXTERNAL_STORAGE`)**: Gebruikt Androids **SAF**-kiezers en optionele media-/opslagrechten (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`, `READ_EXTERNAL_STORAGE` ≤ API 32, `WRITE_EXTERNAL_STORAGE` ≤ API 29) in **Instellingen** en het **Controlecentrum**.
+
+| Toestemming | Waarom Nodig |
+| :--- | :--- |
+| `INTERNET` & `ACCESS_NETWORK_STATE` | Nodig voor het streamen van IPTV, ophalen van Weer/Nieuws/Economie/Sport-dashboards, Store-catalogus en GitHub OTA-updates. |
+| `ACCESS_COARSE_LOCATION` | Optionele globale locatie (stadsniveau, geen precieze GPS-tracking) voor de lokale Weer-widget en het dashboard. |
+| `RECORD_AUDIO` | Optioneel; uitsluitend gebruikt wanneer u **Spraakzoeken (`🎤`)** opent om apps, IPTV-zenders of het web te doorzoeken. |
+| `REQUEST_INSTALL_PACKAGES` | Alleen gebruikt wanneer u expliciet een APK downloadt en installeert via **Downloader**, **Store** of de **GitHub OTA Updater**. |
+| `REQUEST_DELETE_PACKAGES` | Alleen gebruikt wanneer u expliciet **Verwijderen** kiest bij een app in **App-Opslagbeheer** of het app-menu. |
+| `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | Alleen gebruikt bij het inschakelen van het lokale **AdGuard DNS / Gezinsbeschermingsschild** zonder externe servers. |
+| `RECEIVE_BOOT_COMPLETED` | Zorgt dat de launcher en het optionele DNS-schild netjes opstarten wanneer uw Android TV aangaat. |
 
 ---
 
@@ -166,86 +181,94 @@ Speciaal ontworpen voor tv-afstandsbedieningen (D-Pad-navigatie), waarbij elke a
 
 <div align="center">
 
-| Instellingen & TV-snelkoppelingen | Screensavermodi |
+| Startscherm & Sfeerlicht | 4K-Achtergronden & Eigen Foto's |
 | :---: | :---: |
-| *![Instellingen & TV-snelkoppelingen](docs/screenshots/settings_screen.png)* | *![Screensavermodi](docs/screenshots/screensaver_modes.jpg)* |
+| *![Startscherm](docs/screenshots/home_screen.png)* | *![Achtergronden](docs/screenshots/wallpaper_grid.png)* |
 
-| Nieuwscentrum | Live Sportcentrum |
+| Geïntegreerde IPTV-Speler | Winkel (`Store`) |
 | :---: | :---: |
-| *![Nieuwscentrum](docs/screenshots/news_center.png)* | *![Live Sportcentrum](docs/screenshots/sports_hub.png)* |
+| *![IPTV-Speler](docs/screenshots/iptv_player.png)* | *![Store](docs/screenshots/store_screen.png)* |
+
+| Gameportalen | Downloader |
+| :---: | :---: |
+| *![Gameportalen](docs/screenshots/gaming_portals.png)* | *![Downloader](docs/screenshots/mini_downloader.png)* |
+
+| Instellingen & TV-Snelkoppelingen | Ambient Screensavers |
+| :---: | :---: |
+| *![Instellingen](docs/screenshots/settings_screen.png)* | *![Screensavers](docs/screenshots/screensaver_modes.jpg)* |
+
+| Nieuwscentrum | Live Sporthub |
+| :---: | :---: |
+| *![Nieuwscentrum](docs/screenshots/news_center.png)* | *![Sporthub](docs/screenshots/sports_hub.png)* |
 
 | Economisch Dashboard | Live Weer |
 | :---: | :---: |
 | *![Economisch Dashboard](docs/screenshots/economic_dashboard.png)* | *![Live Weer](docs/screenshots/weather_screen.png)* |
 
-| Universeel & Spraakgestuurd Zoeken |
+| Universeel & Spraakzoeken |
 | :---: |
-| *![Universeel & Spraakgestuurd Zoeken](docs/screenshots/voice_search.png)* |
+| *![Spraakzoeken](docs/screenshots/voice_search.png)* |
 
 </div>
 
 ---
 
-## 🛡️ Beveiliging & Transparantie van Machtigingen
+## 📥 APK Download & Installatie
 
-* **Standaard HTTPS (`network_security_config.xml`)**: Niet-versleuteld HTTP-verkeer is globaal uitgeschakeld (`cleartextTrafficPermitted="false"`), met gerichte uitzonderingen alleen waar nodig.
-* **WebView Safe Browsing Actief**: Google Safe Browsing is ingeschakeld (`EnableSafeBrowsing=true`) zonder telemetrie (`MetricsOptOut=true`).
-* **Geverifieerde OTA-updates**: Vóór installatie controleert `AppUpdateManager` de **SHA-256-hash** (`version.json`), de **pakketnaam** en het **APK-handtekeningcertificaat**.
-* **Geen brede toegang tot alle bestanden (`Geen MANAGE_EXTERNAL_STORAGE`)**: Vraagt nooit `MANAGE_EXTERNAL_STORAGE` aan; combineert veilige **SAF**-kiezers met optionele media-/opslagmachtigingen (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`, `READ_EXTERNAL_STORAGE` ≤ API 32, `WRITE_EXTERNAL_STORAGE` ≤ API 29) in **Instellingen** en het **Controlecentrum** voor eigen achtergronden en downloads.
-* **Uitleg van machtigingen**: `INTERNET`/`ACCESS_NETWORK_STATE` (IPTV, dashboards, Store, OTA), optioneel `ACCESS_COARSE_LOCATION` (grof stadsweer), optioneel `RECORD_AUDIO` (alleen voor Spraakzoeken `🎤`), `REQUEST_INSTALL_PACKAGES`/`REQUEST_DELETE_PACKAGES` (alleen op directe gebruikersactie), `BIND_VPN_SERVICE` (lokaal AdGuard DNS-schild) en `RECEIVE_BOOT_COMPLETED`.
+> ℹ️ **Platformopmerking**: Salsa TV Launcher is primair ontworpen voor **Android TV, Google TV en TV Boxen** met afstandsbediening (`D-Pad`). *(Ondersteuning voor kleine mobiele/aanraakschermen is momenteel **experimenteel / in ontwikkeling**).*
 
----
+### Optie 1: Directe APK-Download
+Download de nieuwste officiële release-APK rechtstreeks naar uw Android TV-apparaat:
 
-## 🎮 Sneltoetsengids voor de Afstandsbediening
+👉 **[Download Nieuwste Salsa TV Launcher APK](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**  
+👉 **[Downloader Korte Code / Directe Link: aftv.news/8829018](http://aftv.news/8829018)**
 
-Salsa TV Launcher is ontworpen om moeiteloos te worden bediend met elke standaard Android TV-afstandsbediening:
-
-| Knop op Afstandsbediening | Waar te gebruiken | Uitgevoerde Actie |
-| :--- | :--- | :--- |
-| **OK / Selecteren (Kort indrukken)** | Elke app of kaart | Opent de geselecteerde app, zender of portal. |
-| **OK / Selecteren (Lang indrukken)** | Op een app- of zendericoon | Opent het **Snelle Opties-menu** (Verplaatsen, Verbergen, Pincode-slot, Spelcategorie, App-info, Verwijderen). |
-| **Cijfertoetsen (`0–9`)** | Startscherm • IPTV-lijst • Speler | **Snel Zappen**: typ een zendernummer om er direct naartoe te springen (`OK` bevestigen, `Terug` wijzigen). |
-| **Menu-knop (☰ Drie Lijnen)** | Afhankelijk van het scherm | Opent **Instellingen** op het **Startscherm**, opent **IPTV-instellingen** in **IPTV** (zenders & speler; `INFO`/`GUIDE` voor de infobalk) en schakelt de **Virtuele Muis** in **Webportalen & Games**. |
-| **Spraak / Google Assistent-knop (🎤)** | Overal in de Launcher | Opent **Universeel Spraakzoeken** van Salsa om apps en IPTV-zenders te zoeken of spraakopdrachten uit te voeren. |
-| **Navigatietoetsen (D-Pad)** | Door de hele app | Navigeert soepel tussen categorieën, apps, zenders en afspeelknoppen. |
-| **Terug-knop (Back)** | Binnen vensters/spelers | Sluit geopende menu's, verlaat de volledig scherm-speler of keert terug naar de bovenkant van het startscherm. |
-| **Dubbeltikken (`Double-tap • 2×`)** | Kindermodus • Instellingen • Profielen • Menu's | 1e druk toont een rustige melding van 2 seconden; druk binnen 2 seconden opnieuw (`Double-tap`) om het pincodevenster te openen. |
-
-> 💡 **Tip:** U kunt deze volledige knoppengids ook altijd direct in de app bekijken via **Instellingen > Afstandsbedieningsgids**.
-
----
-
-## 🛠️ Architectuur & Technologieën
-
-* **Taal:** 100% [Kotlin](https://kotlinlang.org/) met Coroutines en StateFlow.
-* **Gebruikersinterface (UI):** 100% [Jetpack Compose](https://developer.android.com/jetpack/compose) + adaptief Material Design 3 voor TV.
-* **Architectuur:** MVVM (Model-View-ViewModel) met schone statusscheiding (`UiState`).
-* **Media Afspelen:** [AndroidX Media3 / ExoPlayer](https://developer.android.com/guide/topics/media/media3) voor HLS/M3U8-streams.
-* **Afbeeldingen Laden:** [Coil](https://coil-kt.github.io/coil/) met geoptimaliseerde schijf- en geheugencache.
-* **Netwerk & Weer:** OkHttp + Open-Meteo API voor nauwkeurige weergegevens zonder API-sleutel.
-
----
-
-## 📦 Installatie
-
-> ℹ️ **Platformopmerking**: Salsa TV Launcher is primair ontworpen voor **Android TV, Google TV en TV Boxen** met afstandsbediening (`D-Pad`). *(Ondersteuning voor kleine mobiele/touchscreens is momenteel **experimenteel / in ontwikkeling**).*
-
-### Methode 1: Directe APK Download (Aanbevolen)
-1. Download het bestand [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk).
-   👉 **[Downloader Korte Code / Directe Link: aftv.news/8829018](http://aftv.news/8829018)**
-2. Zet het bestand over naar uw Android TV via een USB-stick, *Send Files to TV* of de *Downloader*-app.
-3. Installeer de APK en verleen de gevraagde machtigingen.
-4. Druk op de **Home-knop** op uw afstandsbediening en selecteer **Salsa TV Launcher** als uw standaard startscherm (**"Altijd"**).
-
-### Methode 2: Installatie via ADB
+### Optie 2: Installatie via ADB
 ```bash
-adb connect <IP_VAN_UW_TV>:5555
+# Verbinden met het IP-adres van uw Android TV
+adb connect <YOUR_TV_IP_ADDRESS>:5555
+
+# Installeer de APK
 adb install -r salsa-tv-launcher.apk
 ```
+
+### Optie 3: Instellen als Standaard Startscherm (Ingebouwde `Launcher Manager` via Lokale ADB)
+1. Open **Instellingen > Systeem & TV-snelkoppelingen** in Salsa TV Launcher en kies **Launcher Manager**.
+2. Volg de 3-stappenwizard: schakel **Opties voor ontwikkelaars & USB-/Netwerkfoutopsporing** in, druk op **Verbinden** (keur *"Altijd toestaan"* goed op uw TV) en druk op **Instellen als HOME** zonder externe PC of telefoon (met **Standaard launcher herstellen** in 1 klik).
+
+---
+
+## 🎮 Afstandsbediening Snelkoppelingen
+
+| Afstandsbedieningstoets | Actie |
+| :--- | :--- |
+| **D-Pad Pijlen** | Vloeiende snelle navigatie door apps, zenders en instellingen. |
+| **OK / D-Pad Midden** | Start geselecteerde app of speel IPTV-zender af. |
+| **OK Lang Indrukken** | Opent App-/Zenderbeheermenu (Herschikken, PIN-vergrendelen, Verbergen, Games-categorie, App-info/Verwijderen). |
+| **Cijfertoetsen (`0–9`)** | **Snel Zenderkiezen**: typ een zendernummer op Startscherm, IPTV-lijst of Speler (`OK` bevestigen, `Terug` aanpassen). |
+| **Menu (`☰` Drie Lijnen)** | Contextgevoelig: opent **Instellingen** op Startscherm, **IPTV-Instellingen** in IPTV (`INFO`/`GUIDE` voor speler-OSD) en schakelt **Virtuele Muis** om in Webportalen & Games. |
+| **Spraak- / Google Assistant-knop (`🎤`)** | Opent Spraakzoeken in de app voor apps, IPTV-zenders of webzoekopdrachten. |
+| **Instellingenknop (`KEYCODE_SETTINGS`)** | Opent het Snelle Controlecentrum of gaat direct naar Instellingen (afhankelijk van uw bovenbalkvoorkeur). |
+| **Terug-knop (Back)** | Keert terug naar vorig scherm of veilig naar Home zonder af te sluiten naar OS. |
+| **Dubbeltik (`Double-tap • 2×`)** | **Kindermodus Bescherming**: in Kindermodus toont de 1e druk op Instellingen, Menu (`☰`), Profielen, IPTV of Lang `OK` een rustige melding van 2s; de 2e druk binnen 2s opent de PIN-dialoog. |
+
+---
+
+## 🛠️ Tech Stack
+
+* **Programmeertaal**: [Kotlin](https://kotlinlang.org/)
+* **UI-Framework**: [Jetpack Compose (Material 3)](https://developer.android.com/jetpack/compose)
+* **Architectuur**: MVVM + Coroutines & StateFlow
+* **Afbeeldingsengine**: [Coil](https://coil-kt.github.io/coil/)
+* **Media-afspelen**: [Media3 / ExoPlayer](https://developer.android.com/media/media3)
 
 ---
 
 ## 📄 Licentie & Auteursrecht
 
 Ontworpen en ontwikkeld door **© Osama Salsa**.  
-Deze repository host de officieel gecompileerde release-APK, meertalige documentatie, screenshots en geverifieerde OTA-updatemanifesten (`version.json`).
+Deze repository host de officiële gecompileerde release-APK, meertalige documentatie, schermafbeeldingen en geverifieerde OTA-updatemanifesten (`version.json`).
+
+<div align="center">
+  <sub>Met ❤️ gemaakt voor een schone, snelle en advertentievrije Android TV-ervaring wereldwijd.</sub>
+</div>

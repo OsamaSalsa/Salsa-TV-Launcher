@@ -10,7 +10,8 @@
 *一体化的电视解决方案，取代设备上数十个独立的应用程序。*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.19-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.19-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -40,14 +41,20 @@
 ## 🌟 新特性与最新优化
 
 ### 🆕 版本 5.19 全新亮点
+* **👤 严格的多用户设置与 IPTV 隔离 + R8 精简安装包**：每位用户现在都拥有完全独立的启动器偏好设置（壁纸、主题、时钟、天气、快捷方式、儿童模式、DNS 护盾、备份/恢复）以及各自独立的 IPTV 播放列表、频道与收藏夹；同时经 R8 优化打包出小巧的 **~5.9 MB** 安装包。
 * **📺 更可靠的 IPTV M3U 解析与多语言错误提示**：手动跟踪最多 5 次 HTTP/HTTPS 及相对路径重定向，自动清除 UTF-8 BOM，完整保留频道名称中的逗号，支持 `#EXTGRP:` 与 `#EXTVLCOPT`，并在全部 21 种语言中展示清晰错误提示。
 * **🧭 无缝切换语言与生命周期稳定性**：ViewModel 绑定 Activity 生命周期并正确释放资源；切换语言时保留当前页面与设置分类而不重置界面状态；每个进程仅执行一次自动更新检查，并完整保留遥控器方向键（D-Pad）排序功能。
 * **📦 支持 OTA 更新的 5.19 版本发布**：通过 **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** 提供洁净的自动更新分发，根目录不放置 APK 文件。
 
 ### 🆕 版本 5.13 全新亮点
 * **🌍 21 种语言动态应用名称与磁贴（油管 YouTube、下载器、科技秃叔 TechnoBaldy）**：`下载器 (Downloader)` 正式更名为 **下载器（Downloader）**，并与 **油管 YouTube**、**科技秃叔 TechnoBaldy** 及内置门户一起随当前应用语言动态切换名称。
-* **🧠 智能多语言、容错拼写与相似词搜索**：同时支持 21 种语言名称检索、拼写纠错（`yutube`、`downloder`）及相似/关联词匹配，覆盖应用、语音搜索、Salsa 应用商店和 IPTV 频道。
+* **🧠 智能多语言、容错拼写与相似词搜索**：同时支持 21 种语言名称检索、拼写纠错（`yutube`、`downloder`）及相似/关联词匹配，覆盖应用、语音搜索、商店和 IPTV 频道。
 * **📦 通过 GitHub Releases 洁净分发**：APK 下载与 OTA 自动更新直接通过 **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** 获取。
+
+### 🆕 版本 5.12 全新亮点
+* **🔢 智能数字切台（`0–9` 主屏幕与 IPTV）**：在主屏幕或 IPTV 内直接按下遥控器一位或多位频道数字（如 `12`），1.1 秒后平滑自动跳转（或按 `OK` 立即切换）。
+* **🌦️ 实时动态天气场景与全面本地化**：恢复天气中心持续流畅的晴天、多云、雨雪及微风动画，并将全部天气指标与描述完整翻译至中文及全部 21 种支持语言。
+* **🔄 已验证的 GitHub 自动更新（`releases/latest`）**：内置 OTA 更新器校验 `version.json` 并通过 GitHub Releases 拉取更新，严格比对 SHA-256 与 APK 签名证书。
 
 ### 🆕 版本 5.10 全新亮点
 * **🏠 启动时仅简洁请求设为默认桌面（ADB 仅保留在设置中）**：启动应用时仅通过 Android 标准系统弹窗请求设为**默认桌面**，开机不再弹出 ADB 界面；本地 ADB **桌面管理器**专属于**设置 > 系统与电视快捷方式**。
@@ -110,7 +117,12 @@
   * **时钟与日期模式**：带防烧屏漂移保护的明亮时钟与日期。
   * **4K 壁纸与信息模式**：左下角 45 度渐变遮罩，清晰呈现时间、日期与实时问候。
   * **沉浸式电影视频屏保（纯净 `m.youtube.com` 播放与自定义预览）**：始终通过 `m.youtube.com` 全屏播放壁炉、冬日木屋或热带瀑布等高清视频，画面零文字、无 HUD 遮罩或登录提示，并支持**添加自定义 YouTube 视频链接/ID**、删除或恢复预设视频，以及在设置中**一键启动实时预览**。
-  * **照片幻灯片屏保（`Slideshow`）**：从设备存储/USB 自定义文件夹、精选照片或内置 4K 图库播放幻灯片，支持自定义切换时间（`5秒`至`5分钟`）、**Ken Burns 平移缩放 / 轻柔缩放 / 静态展示**、6 种入场过渡动画、7 种唯美粒子特效（**飘雪 ❄️**、**萤火虫 ✨**、**细雨 🌧️**、**秋叶 🍂**、**樱花 🌸**、**繁星 ⭐**、**光斑 🔮**）、角落时钟日期问候以及高清晰内置音乐（**Bossa Nova**、**Smooth Jazz**、**Calm Ocean Waves**、**Classic Chillout**、环境白噪音）或自定义 MP3 背景音乐。
+  * **照片幻灯片屏保（`Slideshow`）**：从设备存储/USB 自定义文件夹、精选照片或内置 4K 图库打造客厅电子画框：
+    * **单张时长与随机播放**：可配置每张照片停留时间（`5秒`、`10秒`、`15秒`、`30秒`、`1分钟`、`5分钟`）及随机顺序。
+    * **画面动态**：选择 **Ken Burns 平移缩放**、**轻柔缩放** 或 **静态展示**。
+    * **入场过渡**：**淡入淡出**、**横向滑动**、**缩放渐变**、**柔光放大**、**3D 翻转** 或 **随机切换**。
+    * **氛围粒子特效**：**飘雪 ❄️**、**萤火虫 ✨**、**细雨 🌧️**、**秋叶 🍂**、**樱花 🌸**、**繁星 ⭐** 或 **散景光斑 🔮**。
+    * **角落时钟与背景音乐**：显示 45° 角落时钟、日期与问候语，并支持清晰内置音乐（**Bossa Nova**、**Smooth Jazz**、**Calm Ocean Waves**、**Classic Chillout**、环境白噪音）或自定义 MP3 音频及夜间自动调暗。
 
 ### 🕒 全面的时钟、日期与问候语定制
 * **21 种语言全面本地化**：完整支持 **中文**、**阿拉伯语（Cairo 字体）**、**英语**、**德语**、**法语**、**意大利语**、**西班牙语**、**俄语**、**葡萄牙语**、**土耳其语**、**波兰语**、**荷兰语**、**希腊语**、**印尼语**、**越南语**、**泰语**、**日语**、**韩语**、**印地语**、**乌尔都语** 和 **波斯语**。
@@ -141,6 +153,28 @@
 * **PIN 码应用锁**：使用 4 位 PIN 码锁定敏感应用。
 * **应用排序与隐藏**：自由移动、分类（应用与游戏）或隐藏不需要的系统预装应用。
 * **防误触返回键**：在主屏幕按下返回键时防止意外退出到系统桌面。
+
+> ⚠️ **关于儿童 / 家庭保护模式的重要提示**：在启动器内退出家庭保护模式受 4 位 PIN 码保护。但请注意，**仅凭启动器自身无法阻止孩子通过其他已安装应用或系统 `Home` 键退出**，除非将 **Salsa TV Launcher** 设为设备**默认桌面启动器**并对**系统设置**（及其他桌面/浏览器）开启 PIN 应用锁。
+
+---
+
+## 🛡️ 安全、隐私与权限透明说明
+
+Salsa TV Launcher 采用严格隐私优先与零遥测架构打造：
+* **默认强制 HTTPS (`network_security_config.xml`)**：全局禁用明文 HTTP 流量（`cleartextTrafficPermitted="false"`），仅对不支持 HTTPS 的少数服务保留定向例外。
+* **启用 WebView 安全浏览**：所有内置 WebView 均启用 Google Safe Browsing（`EnableSafeBrowsing=true`）并关闭使用数据统计上报（`MetricsOptOut=true`）。
+* **可验证的 OTA 自动更新**：每次安装更新前均会校验 `version.json` 中的 **SHA-256 哈希值**、应用包名及 **APK 签名证书**，确保安装包完整可信。
+* **零全盘存储权限（不使用 `MANAGE_EXTERNAL_STORAGE`）**：绝不申请 `MANAGE_EXTERNAL_STORAGE`；通过安全的 **SAF** 系统选择器以及可在**设置**与**控制中心**自主授予的媒体/存储权限（`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`、`READ_EXTERNAL_STORAGE` ≤ API 32、`WRITE_EXTERNAL_STORAGE` ≤ API 29）来支持自定义壁纸与下载保存。
+
+| 权限 | 用途说明 |
+| :--- | :--- |
+| `INTERNET` 与 `ACCESS_NETWORK_STATE` | 用于播放 IPTV 频道、拉取天气/新闻/经济/体育实时看板、商店目录以及 GitHub OTA 更新。 |
+| `ACCESS_COARSE_LOCATION` | 可选的城市级大致定位（不使用高精度 GPS 追踪），仅用于本地天气卡片与天气面板。 |
+| `RECORD_AUDIO` | 可选；仅在您主动触发内置**语音搜索（`🎤`）**对话框以语音查找应用、IPTV 频道或网页时使用。 |
+| `REQUEST_INSTALL_PACKAGES` | 仅当您主动通过**下载器 (Downloader)**、**商店**或 **GitHub OTA 自动更新**安装 APK 时使用。 |
+| `REQUEST_DELETE_PACKAGES` | 仅当您在**应用存储管理器**或应用管理菜单中主动选择**卸载**应用时使用。 |
+| `FOREGROUND_SERVICE` 与 `BIND_VPN_SERVICE` | 仅在开启本地 **AdGuard DNS / 家庭安全防护盾**时使用，用于在设备本地路由 DNS 查询而不经过外部服务器。 |
+| `RECEIVE_BOOT_COMPLETED` | 允许开机时自动启动桌面并恢复您启用的 DNS 护盾。 |
 
 ---
 
@@ -182,8 +216,10 @@
 
 ## 📥 APK 下载与安装
 
+> ℹ️ **平台说明**：Salsa TV Launcher 主要面向使用遥控器（`D-Pad`）操控的 **Android TV、Google TV 及电视盒子**设计。*（小屏手机与触控屏适配目前仍处于**实验阶段 / 持续开发中**）*。
+
 ### 方式 1：直接下载 APK
-直接下载最新编译发布的 APK 到您的电视或手机：
+直接下载最新编译发布的 APK 到您的 Android TV 设备：
 
 👉 **[下载最新版 Salsa TV Launcher APK](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**  
 👉 **[Downloader 短代码 / 直链：aftv.news/8829018](http://aftv.news/8829018)**
@@ -214,25 +250,9 @@ adb install -r salsa-tv-launcher.apk
 | **菜单键 (`☰` 三横线)** | 场景自适应：在主屏幕打开**设置**，在 IPTV（频道浏览与播放器，而 `INFO`/`GUIDE` 键用于切换频道信息栏）内打开 **IPTV 设置**，在网页门户与游戏中切换**虚拟鼠标模式**。 |
 | **语音 / Google 助理键 (`🎤`)** | 打开内置语音搜索，快速查找应用、IPTV 频道或网页。 |
 | **数字键 (`0–9`)** | 在 IPTV 频道列表或全屏播放器中使用 **数字快速切台（Quick Zap）**，直接跳转到对应频道编号。 |
+| **设置键 (`KEYCODE_SETTINGS`)** | 根据您的顶栏图标偏好，打开快捷控制中心或直接进入设置界面。 |
 | **返回键 (Back)** | 返回上一页，或在主屏安全回到顶部而不退出应用。 |
 | **双击保护（`Double-tap • 2×`）** | **儿童模式保护**：在儿童模式下，首次单按设置、菜单（`☰`）、账户切换、IPTV 或长按 `OK` 显示 2 秒柔和提示；2 秒内第二次按键打开保护 PIN 框。 |
-
----
-
-## 🔒 安全、隐私与权限透明说明
-
-* **默认强制 HTTPS 与 WebView 安全浏览**：通过 `network_security_config.xml`（`cleartextTrafficPermitted="false"`）默认启用 HTTPS；内置 WebView 已开启 **Safe Browsing**（`EnableSafeBrowsing=true`）并关闭遥测统计（`MetricsOptOut=true`）。
-* **可验证的 OTA 自动更新**：每次安装更新前均会校验 `version.json` 中的 **SHA-256 哈希值**、应用包名及 **APK 签名证书**，确保安装包完整可信。
-* **零全盘存储权限（不使用 `MANAGE_EXTERNAL_STORAGE`）**：绝不申请 `MANAGE_EXTERNAL_STORAGE`；通过安全的 **SAF** 系统选择器以及可在**设置**与**控制中心**自主授予的媒体/存储权限（`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`、`READ_EXTERNAL_STORAGE` ≤ API 32、`WRITE_EXTERNAL_STORAGE` ≤ API 29）来支持自定义壁纸与下载保存。
-* **各项权限用途说明**：
-  * `INTERNET` 与 `ACCESS_NETWORK_STATE`：用于天气、实时信息看板、IPTV 播放、网页门户及 OTA 更新检测。
-  * `ACCESS_COARSE_LOCATION` *（可选）*：仅用于自动获取本地天气（也支持手动选择城市）。
-  * `RECORD_AUDIO` *（可选）*：仅在用户主动触发全局语音搜索时使用。
-  * `REQUEST_INSTALL_PACKAGES` 与 `REQUEST_DELETE_PACKAGES`：用于 商店、下载器 (Downloader)、OTA 更新与应用存储管理器。
-  * `BIND_VPN_SERVICE`：仅在设备本地建立 DNS 过滤隧道（广告拦截 / 家庭保护），不向外部服务器转发流量。
-  * `RECEIVE_BOOT_COMPLETED`：开机后自动恢复用户已启用的 DNS 护盾。
-* **PIN 保护家庭模式与启动器限制提示**：退出家庭保护模式或儿童配置文件需输入 **4 位 PIN 码**。*注意*：仅靠启动器本身无法阻止儿童通过其他应用或系统 **Home 键**退出；如需更强防护，请将 Salsa TV 设为**默认桌面启动器**并对**系统设置**启用 PIN 锁。
-* **平台说明（手机 / 小屏触控设备）**：Salsa TV Launcher 主要面向 **Android TV 与智能电视盒子**设计。小屏手机与触控屏适配目前仍处于**实验阶段 / 持续开发中**。
 
 ---
 

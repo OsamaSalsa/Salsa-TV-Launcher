@@ -10,7 +10,8 @@
 *기기에 설치된 수십 개의 개별 앱을 하나로 대체하는 올인원 TV 솔루션입니다.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.19-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.19-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -40,14 +41,20 @@
 ## 🌟 새로운 기능 및 최신 개선 사항
 
 ### 🆕 버전 5.19의 새로운 기능
+* **👤 프로필별 엄격한 설정·IPTV 분리 및 컴팩트 R8 APK**: 이제 모든 사용자 프로필이 런처 설정(배경화면, 테마, 시계, 날씨, 바로가기, 키즈 모드, DNS 보호, 백업/복원)뿐 아니라 별도의 IPTV 재생목록, 채널 및 즐겨찾기를 완전히 독립 보관하며 R8 최적화로 약 **~5.9 MB** 크기의 릴리스 APK를 제공합니다.
 * **📺 더욱 안정적인 IPTV M3U 파싱 및 다국어 오류 안내**: 최대 5회의 HTTP/HTTPS 및 상대 경로 리디렉션을 수동 처리하고 UTF-8 BOM 제거, 채널명 내 쉼표 보존, `#EXTGRP:` 및 `#EXTVLCOPT` 지원과 21개 언어 오류 메시지를 제공합니다.
 * **🧭 언어 전환 시 화면 유지 및 수명 주기 안정화**: Activity 범위의 ViewModel로 자원을 안전하게 정리하며, 언어를 바꿔도 현재 화면과 설정 섹션을 유지하고 프로세스당 1회 업데이트 확인 및 D-Pad 순서 변경을 안정적으로 유지합니다.
 * **📦 GitHub Releases 기반 업데이트 지원 v5.19 릴리스**: 루트 폴더에 APK 파일 없이 **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)**를 통한 깔끔한 OTA 업데이트를 지원합니다.
 
 ### 🆕 버전 5.13의 새로운 기능
 * **🌍 21개 언어 동적 앱 이름 및 타일 (유튜브, 다운로더, 테크노발디)**: `다운로더 (Downloader)`가 공식적으로 **다운로더(Downloader)**로 변경되었으며, **유튜브(YouTube)**, **테크노발디(TechnoBaldy)** 및 기본 포털 이름이 앱 언어에 맞춰 21개 언어로 자동 변환됩니다.
-* **🧠 다국어·오타 허용·유사어 스마트 검색**: 21개 언어 이름을 동시에 검색하고 오타(`yutube`, `downloder`) 및 유사/관련 단어를 앱, 음성 검색, Salsa 스토어, IPTV에서 정확히 찾아줍니다.
+* **🧠 다국어·오타 허용·유사어 스마트 검색**: 21개 언어 이름을 동시에 검색하고 오타(`yutube`, `downloder`) 및 유사/관련 단어를 앱, 음성 검색, 스토어, IPTV에서 정확히 찾아줍니다.
 * **📦 GitHub Releases 기반 깔끔한 배포**: APK 다운로드와 OTA 자동 업데이트가 **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)**에서 직접 이루어집니다.
+
+### 🆕 버전 5.12의 새로운 기능
+* **🔢 스마트 숫자 채널 이동 (`0–9` 홈 화면 및 IPTV)**: 홈 화면이나 IPTV 내에서 리모컨 숫자 키로 한 자리 또는 두 자리 채널 번호(예: `12`)를 누르면 1.1초 후 자동 전환(또는 `OK`로 즉시 전환)됩니다.
+* **🌦️ 실시간 애니메이션 날씨 배경 및 전체 번역**: 날씨 허브의 태양·구름·비·눈·바람 연속 애니메이션을 복구하고 모든 기상 정보와 설명을 21개 언어로 완역했습니다.
+* **🔄 검증된 GitHub 자동 업데이트 (`releases/latest`)**: 내장 OTA 업데이터가 SHA-256 해시 및 APK 서명 검증과 함께 `version.json` 및 GitHub Releases를 확인합니다.
 
 ### 🆕 버전 5.10의 새로운 기능
 * **🏠 시작 시 깔끔한 기본 런처 설정 안내 (ADB는 설정에서만 제공)**: 앱 시작 시에는 표준 Android 시스템 창으로 **기본 런처 설정**만 안내하며 부팅 시 ADB 팝업을 띄우지 않습니다. 내장 로컬 ADB **런처 관리자**는 **설정 > 시스템 및 TV 바로가기**에서만 사용할 수 있습니다.
@@ -110,7 +117,12 @@
   * **시계 및 날짜 모드**: 번인 방지(드리프트 보호) 기능이 포함된 선명한 시계와 날짜.
   * **4K 배경화면 및 정보 모드**: 45도 모서리 그라데이션 위에 시계, 날짜 및 실시간 인사말 표시.
   * **시네마틱 비디오 화면 보호기 (`m.youtube.com`, 사용자 지정 YouTube 비디오 및 실시간 미리보기)**: 텍스트나 배너 오버레이 없이 `m.youtube.com`을 통해 전체 화면으로 벽난로, 겨울 오두막, 열대 폭포 영상을 감상하세요. **사용자 지정 YouTube URL/ID 추가**, 기본 비디오 삭제/복원 및 설정에서 **즉시 실시간 미리보기**를 지원합니다.
-  * **사진 슬라이드쇼 화면 보호기 (`Slideshow`)**: 기기 저장소/USB의 특정 폴더, 선택한 사진 또는 4K 갤러리를 슬라이드쇼로 재생합니다. 사진별 표시 시간(`5초`~`5분`), 모션(**Ken Burns** / **부드러운 줌** / **정지**), 6가지 전환 효과, 7가지 분위기 효과(**눈 내림 ❄️**, **반딧불이 ✨**, **잔잔한 비 🌧️**, **단풍잎 🍂**, **벚꽃잎 🌸**, **반짝이는 별 ⭐**, **보케 조명 🔮**), 모서리 시계 및 선명한 배경 음악(**Bossa Nova**, **Smooth Jazz**, **Calm Ocean Waves**, **Classic Chillout**, 내장 사운드/MP3)을 지원합니다.
+  * **사진 슬라이드쇼 화면 보호기 (`Slideshow`)**: 기기 저장소/USB 폴더, 선택한 사진 또는 내장 4K 갤러리를 살아 있는 갤러리처럼 재생합니다:
+    * **전환 시간 및 셔플**: 사진별 간격(`5초`, `10초`, `15초`, `30초`, `1분`, `5분`)과 선택적 무작위 순서.
+    * **사진 모션**: **Ken Burns (팬 & 줌)**, **부드러운 줌** 또는 **정지**.
+    * **화면 전환 효과**: **크로스페이드**, **가로 슬라이드**, **줌 & 페이드**, **소프트 스케일**, **3D 입체 회전** 또는 **무작위**.
+    * **분위기 입자 효과**: **눈 내림 ❄️**, **반딧불이 ✨**, **잔잔한 비 🌧️**, **단풍잎 🍂**, **벚꽃잎 🌸**, **반짝이는 별 ⭐** 또는 **보케 조명 🔮**.
+    * **모서리 시계 및 배경 음악**: 45° 모서리 시계·날짜·인사말 및 선명한 내장 음악(**Bossa Nova**, **Smooth Jazz**, **Calm Ocean Waves**, **Classic Chillout**, 환경음) 또는 사용자 MP3(음량/야간 밝기 조절 지원).
 
 ### 🕒 완벽한 시계, 날짜 및 인사말 맞춤 설정
 * **21개 언어 다국어 타이포그래피**: **한국어**, **아랍어(Cairo 글꼴)**, **영어**, **독일어**, **프랑스어**, **이탈리아어**, **스페인어**, **러시아어**, **포르투갈어**, **튀르키예어**, **폴란드어**, **네덜란드어**, **그리스어**, **인도네시아어**, **베트남어**, **태국어**, **중국어**, **일본어**, **힌디어**, **우르두어**, **페르시아어**를 완벽 지원합니다.
@@ -148,11 +160,21 @@
 
 ## 🛡️ 보안 및 권한 투명성
 
+Salsa TV Launcher는 추적이나 데이터 수집이 전혀 없는 개인정보 우선 설계를 따릅니다:
 * **기본 HTTPS 통신 (`network_security_config.xml`)**: 암호화되지 않은 HTTP 트래픽을 전역 차단(`cleartextTrafficPermitted="false"`)하고 필요한 최소 예외만 허용합니다.
 * **WebView 세이프 브라우징 활성화**: 모든 내장 WebView에 Google Safe Browsing이 활성화(`EnableSafeBrowsing=true`)되며 원격 측정은 비활성화(`MetricsOptOut=true`)됩니다.
 * **검증된 OTA 자동 업데이트**: GitHub에서 내려받은 업데이트 APK 설치 전 **SHA-256 해시**(`version.json`), **패키지 이름**, **APK 서명 인증서**를 검증합니다.
 * **광범위한 전체 파일 권한 미사용 (`MANAGE_EXTERNAL_STORAGE` 없음)**: `MANAGE_EXTERNAL_STORAGE`를 요청하지 않으며, 안전한 **SAF** 선택기와 함께 **설정** 및 **제어 센터**에서 관리할 수 있는 선택적 미디어/저장소 권한(`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`, `READ_EXTERNAL_STORAGE` ≤ API 32, `WRITE_EXTERNAL_STORAGE` ≤ API 29)으로 배경화면 선택 및 다운로드를 지원합니다.
-* **권한 사용 목적**: `INTERNET`/`ACCESS_NETWORK_STATE`(IPTV, 대시보드, 스토어, OTA), 선택형 `ACCESS_COARSE_LOCATION`(도시 수준 날씨), 선택형 `RECORD_AUDIO`(음성 검색 `🎤` 전용), `REQUEST_INSTALL_PACKAGES`/`REQUEST_DELETE_PACKAGES`(사용자 직접 설치/삭제 시), `BIND_VPN_SERVICE`(로컬 AdGuard DNS 보호), `RECEIVE_BOOT_COMPLETED`.
+
+| 권한 | 필요한 이유 |
+| :--- | :--- |
+| `INTERNET` & `ACCESS_NETWORK_STATE` | IPTV 스트리밍, 날씨/뉴스/경제/스포츠 허브 대시보드, 스토어 카탈로그 및 GitHub OTA 업데이트에 필요합니다. |
+| `ACCESS_COARSE_LOCATION` | 지역 날씨 위젯 및 대시보드를 위한 선택적 대략 위치(도시 수준, 정밀 GPS 추적 없음). |
+| `RECORD_AUDIO` | 선택 사항; 앱 내 **음성 검색 (`🎤`)**을 열어 앱, IPTV 채널 또는 웹을 검색할 때만 사용됩니다. |
+| `REQUEST_INSTALL_PACKAGES` | 사용자가 **다운로더**, **스토어** 또는 **GitHub OTA 자동 업데이터**로 APK를 직접 내려받아 설치할 때만 사용됩니다. |
+| `REQUEST_DELETE_PACKAGES` | 사용자가 **앱 저장소 관리자** 또는 앱 관리 메뉴에서 **제거**를 선택할 때만 사용됩니다. |
+| `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | 외부 서버 없이 DNS 요청을 로컬 라우팅하는 **AdGuard DNS / 가족 보호 실드**를 켠 경우에만 사용됩니다. |
+| `RECEIVE_BOOT_COMPLETED` | Android TV 부팅 시 런처와 선택적 DNS 실드가 정상 시작되도록 합니다. |
 
 ---
 
@@ -228,6 +250,7 @@ adb install -r salsa-tv-launcher.apk
 | **숫자 키 (`0–9`)** | **빠른 채널 전환**: 홈 화면, IPTV 채널 목록 또는 플레이어에서 채널 번호를 입력해 바로 이동(`OK` 확인, `뒤로` 수정). |
 | **메뉴 버튼 (`☰` 세 줄 버튼)** | 화면별 맞춤 동작: **홈 화면**에서는 **설정** 열기, **IPTV**(목록 및 플레이어)에서는 **IPTV 설정** 열기(`INFO`/`GUIDE`는 채널 정보 표시줄 전환), **웹 포털 및 게임**에서는 **가상 마우스 모드** 전환. |
 | **음성 / Google 어시스턴트 버튼 (`🎤`)** | 앱 내 음성 검색을 열어 앱, IPTV 채널 또는 웹 검색 실행. |
+| **설정 버튼 (`KEYCODE_SETTINGS`)** | 상단 바 아이콘 설정에 따라 빠른 제어 센터 또는 설정 화면을 바로 엽니다. |
 | **뒤로 가기 버튼** | 이전 화면으로 돌아가거나 앱을 종료하지 않고 안전하게 홈으로 복귀. |
 | **두 번 누르기 (`Double-tap • 2×`)** | **키즈 모드 보호**: 키즈 모드에서 설정, 메뉴(`☰`), 프로필, IPTV 또는 `OK` 길게 누르기를 1회 누르면 2초 안내가 뜨며, 2초 이내 2회 누르면 보호 PIN 창이 열립니다. |
 

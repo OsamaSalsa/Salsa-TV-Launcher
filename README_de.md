@@ -10,7 +10,8 @@
 *Die All-in-One-TV-Lösung, die Dutzende einzelner Apps auf Ihrem Gerät ersetzt.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.19-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.19-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -40,6 +41,7 @@ Die meisten Smart-TV-Launcher sind heute mit erzwungener Werbung, schweren Video
 ## 🌟 Neue Funktionen & aktuelle Verbesserungen
 
 ### 🆕 Neu in Version 5.19
+* **👤 Strikte Profil-Isolation für Einstellungen & IPTV + kompakte R8-APK**: Jedes Benutzerprofil speichert jetzt vollständig getrennte Launcher-Einstellungen (Hintergrundbild, Design, Uhr, Wetter, Verknüpfungen, Kindermodus, DNS-Schutz, Backup/Wiederherstellung) sowie eigene IPTV-Playlists, Sender und Favoriten, während R8-Optimierung eine kompakte **~5,9 MB** Release-APK erzeugt.
 * **📺 Zuverlässigeres IPTV-M3U-Parsing & lokalisierte Fehler**: Folgt bis zu 5 HTTP/HTTPS- und relativen Weiterleitungen manuell, entfernt UTF-8-BOM-Markierungen, bewahrt Kommas in Sendernamen, unterstützt `#EXTGRP:` und `#EXTVLCOPT` und zeigt klare Fehlermeldungen in allen 21 Sprachen.
 * **🧭 Stabiler Lebenszyklus & Sprachwechsel ohne Reset**: Activity-gebundene ViewModels mit sauberer Bereinigung, Erhalt des aktiven Bildschirms und Einstellungsbereichs beim Sprachwechsel, einmalige Update-Prüfung pro Prozess und zuverlässige D-Pad-Neuanordnung.
 * **📦 Aktualisierbares Release v5.19 über GitHub Releases**: Saubere OTA-Verteilung über **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** ohne APK-Datei im Hauptverzeichnis.
@@ -48,6 +50,11 @@ Die meisten Smart-TV-Launcher sind heute mit erzwungener Werbung, schweren Video
 * **🌍 Dynamische Namen & Kacheln in 21 Sprachen (YouTube, Downloader, TechnoBaldy)**: `Downloader` wurde offiziell in **Downloader** umbenannt und zusammen mit **YouTube**, **TechnoBaldy** sowie den weiteren integrierten Portalen dynamisch an alle 21 App-Sprachen angepasst.
 * **🧠 Intelligente mehrsprachige Suche mit Tippfehler- & Ähnlichkeitstoleranz**: Einheitliche Suche in Apps, Sprachsuche, Store und IPTV erkennt automatisch alle 21 Sprachnamen, Tippfehler (`yutube`, `downloder`) sowie ähnliche/verwandte Wörter.
 * **📦 Saubere Verteilung über GitHub Releases**: APK-Downloads und OTA-Updates erfolgen direkt über **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** ohne APK-Datei im Hauptverzeichnis.
+
+### 🆕 Neu in Version 5.12
+* **🔢 Schneller Ziffern-Senderwechsel (`0–9` auf Startbildschirm & IPTV)**: Geben Sie ein- oder mehrstellige Sendernummern (z. B. `12`) direkt auf dem Startbildschirm oder in IPTV mit einem sanften 1,1-Sekunden-Zeitfenster (oder sofort per `OK`) ein.
+* **🌦️ Animierte Live-Wetterszenen & vollständige Lokalisierung**: Durchgehende Sonnen-, Wolken-, Regen-, Schnee- und Windanimationen im Wetter-Hub sowie vollständig übersetzte Wetterwerte und Beschreibungen in allen unterstützten Sprachen.
+* **🔄 Verifiziertes GitHub Auto-Update (`releases/latest`)**: Integrierter OTA-Updater prüft `version.json` und GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`) mit SHA-256- und APK-Signaturprüfung.
 
 ### 🆕 Neuheiten in Version 5.10
 * **🏠 Saubere Standard-Launcher-Abfrage beim Start (ADB nur in den Einstellungen)**: Beim Start fragt Salsa TV ausschließlich über die regulären Android-Systemdialoge nach der Festlegung als Standard-Launcher — ohne ADB-Dialog beim Booten. Der integrierte lokale ADB **Launcher Manager** befindet sich ausschließlich in **Einstellungen > System & TV-Kurzbefehle**.
@@ -153,11 +160,21 @@ Die meisten Smart-TV-Launcher sind heute mit erzwungener Werbung, schweren Video
 
 ## 🛡️ Sicherheit & Transparenz der Berechtigungen
 
+Salsa TV Launcher verfolgt eine strikte Datenschutz-Architektur ohne Tracking oder Telemetrie:
 * **HTTPS standardmäßig (`network_security_config.xml`)**: Unverschlüsselter HTTP-Verkehr ist global deaktiviert (`cleartextTrafficPermitted="false"`), mit gezielten Ausnahmen nur für Dienste ohne HTTPS.
 * **WebView Safe Browsing aktiv**: Google Safe Browsing ist für alle eingebetteten WebViews aktiviert (`EnableSafeBrowsing=true`) bei deaktivierter Telemetrie (`MetricsOptOut=true`).
 * **Verifizierte OTA-Updates**: Vor der Installation überprüft `AppUpdateManager` die **SHA-256-Prüfsumme** (`version.json`), den **Paketnamen** sowie das **APK-Signaturzertifikat**.
 * **Kein breiter Vollzugriff (`Kein MANAGE_EXTERNAL_STORAGE`)**: Fordert niemals `MANAGE_EXTERNAL_STORAGE` an; nutzt sichere **SAF**-Dateiauswahl sowie optionale, vom Nutzer freigegebene Medien-/Speicherberechtigungen (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`, `READ_EXTERNAL_STORAGE` ≤ API 32, `WRITE_EXTERNAL_STORAGE` ≤ API 29) in den **Einstellungen** und im **Kontrollzentrum** für eigene Hintergrundbilder und Downloads.
-* **Erklärte Berechtigungen**: `INTERNET`/`ACCESS_NETWORK_STATE` (IPTV, Dashboards, Store, OTA), optional `ACCESS_COARSE_LOCATION` (grobe Stadt-Wetterdaten), optional `RECORD_AUDIO` (nur bei Sprachsuche `🎤`), `REQUEST_INSTALL_PACKAGES`/`REQUEST_DELETE_PACKAGES` (nur bei expliziter App-Installation/Deinstallation), `BIND_VPN_SERVICE` (lokaler AdGuard-DNS-Schutz) und `RECEIVE_BOOT_COMPLETED` (Autostart).
+
+| Berechtigung | Verwendungszweck |
+| :--- | :--- |
+| `INTERNET` & `ACCESS_NETWORK_STATE` | Erforderlich für IPTV-Streams, Live-Dashboards (Wetter/Nachrichten/Wirtschaft/Sport), Store-Katalog und GitHub-OTA-Updates. |
+| `ACCESS_COARSE_LOCATION` | Optionaler ungefährer Standort (auf Stadtebene, kein präzises GPS) für das lokale Wetter-Widget und -Dashboard. |
+| `RECORD_AUDIO` | Optional; wird ausschließlich beim Öffnen der **Sprachsuche (`🎤`)** zum Suchen von Apps, IPTV-Kanälen oder im Web per Sprache genutzt. |
+| `REQUEST_INSTALL_PACKAGES` | Wird nur verwendet, wenn Sie explizit eine APK über **Downloader**, **Store** oder den **GitHub OTA Auto-Updater** herunterladen und installieren. |
+| `REQUEST_DELETE_PACKAGES` | Wird nur verwendet, wenn Sie eine App direkt im **App-Speichermanager** oder App-Menü **deinstallieren**. |
+| `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | Wird ausschließlich bei aktiviertem **AdGuard DNS / Familienschutz-Schild** genutzt, um DNS-Anfragen lokal ohne externe Server zu filtern. |
+| `RECEIVE_BOOT_COMPLETED` | Ermöglicht den sauberen Start des Launchers und des optionalen DNS-Schutzes beim Einschalten Ihres Android TV. |
 
 ---
 

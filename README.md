@@ -41,6 +41,7 @@ Most smart TV launchers today are cluttered with forced ads, heavy video preview
 ## 🌟 New Features & Latest Enhancements
 
 ### 🆕 What's New in Version 5.19
+* **👤 Strict Per-Profile Settings & IPTV Isolation + Compact R8 APK**: Every user profile now keeps completely isolated launcher preferences (wallpaper, theme, clock, weather, shortcuts, Kids Mode, DNS shield, backup/restore) as well as separate IPTV playlists, channels, and favorites, while R8 code shrinking produces a compact **~5.9 MB** release APK.
 * **📺 More Reliable IPTV M3U Parsing & Localized Errors**: Follows up to 5 cross-protocol (`http`/`https`) and relative redirects manually, strips UTF-8 BOM headers, preserves commas inside channel names, supports `#EXTGRP:` and `#EXTVLCOPT`, and surfaces clear HTTP/playlist error messages in all 21 languages.
 * **🧭 Seamless Language Switching & Lifecycle Stability**: Activity-scoped ViewModels with proper cleanup, preserved active screen and Settings section when switching languages without resetting UI state, once-per-process auto-update check, and reliable D-pad reorder interception.
 * **📦 Updatable v5.19 Release via GitHub Releases**: Ready for automatic OTA updates via **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** with no APK file cluttering the repository root.

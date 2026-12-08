@@ -4,158 +4,176 @@
 
 # 📺 Salsa TV Launcher v5.19
 
-**Modern, ultra hızlı ve sinematik bir TV arayüzü ile ev eğlencesinin geleceğini deneyimleyin.**
+![Ana Ekran](docs/screenshots/home.png)
 
-[![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.19-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
-[![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
-[![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
-[![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
+**Jetpack Compose ile geliştirilmiş modern, özelleştirilebilir, ultra hızlı ve %100 Reklamsız Android TV Başlatıcısı ve Medya Merkezi.**  
+*Cihazınızdaki onlarca ayrı uygulamanın yerini alan Hepsi Bir Arada TV çözümü.*
 
-<br>
+[![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
+[![Version](https://img.shields.io/badge/Version-5.19-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
+[![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
+[![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4.svg?style=for-the-badge&logo=jetpackcompose)](https://developer.android.com/jetpack/compose)
 
-### 📥 [En Son APK Sürümünü İndirmek İçin Buraya Tıklayın (Kuruluma Hazır)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
-
-<br>
-
-<img src="docs/screenshots/home.png" alt="Salsa TV Launcher Main Preview" width="800"/>
+---
 
 </div>
 
+## 🚀 Hepsi Bir Arada TV Çözümü
+
+Günümüzün çoğu akıllı TV başlatıcısı zorunlu reklamlar, ağır video önizlemeleri, istenmeyen öneriler ve takılan arayüzlerle doludur.
+
+**Salsa TV Launcher** tam tersi olacak şekilde tasarlanmıştır. Yalnızca bir ana ekran değil; ayrı TV uygulamalarına olan ihtiyacı tek bir temiz, hızlı ve tamamen reklamsız merkezde toplayan hepsi bir arada bir medya merkezidir.
+
+### ✨ Entegre Ana Modüller
+1. **🚀 Ultra Hızlı ve Hafif Başlatıcı**: Saniyenin altında açılış, GPU hızlandırmalı odak hareketi, paralel simge ön yükleme ve %0 CPU yükü.
+2. **📺 Dahili IPTV ve Favoriler Satırı**: Doğrudan ana ekrandan favori kanalları tek tıkla anında oynatan M3U liste oynatıcısı.
+3. **🎥 YouTube (Yerelleştirilmiş)**: 21 dilde dinamik adlandırma ve tam TV kumanda desteğiyle hafif YouTube TV Leanback deneyimi.
+4. **📥 Downloader**: Akıllı tek tıkla paket yükleyici ile 21 dilde yerelleştirilmiş yüksek hızlı dosya ve APK indirici (ör. **Downloader**).
+5. **🛒 Mağaza (`Store`)**: Android TV araçlarını ve yardımcı uygulamalarını inceleyip yüklemek için temiz web uygulama kataloğu.
+6. **🕹️ 4 Oyun Portalı**: İndirme gerektirmeyen binlerce anlık HTML5 oyunu (**CrazyGames**, **Poki**, **Playhop**, **EasyGames**).
+7. **🛡️ Sistem Çapında Reklam ve İzleyici Engelleyici**: Dahili AdGuard DNS koruması, tüm TV'nizi rahatsız edici açılır pencerelerden, banner'lardan ve izlemeden korur.
+
 ---
 
-## ✨ Genel Bakış
-
-**Salsa TV Launcher** sıradan bir ana ekran değildir; **Android TV ve Akıllı TV Kutuları (TV Box)** için sıfırdan tasarlanmış eksiksiz bir eğlence ekosistemidir. Tamamen **Kotlin** ve **Jetpack Compose** ile geliştirilen Salsa, akıcı ve sinematik "Glassmorphism" tasarımını yerleşik **IPTV / Canlı TV** oynatıcısı, **Bulut Oyun Merkezi**, **Salsa Uygulama Mağazası** ve doğrudan APK kurulumu sağlayan **Mini İndirici (Downloader)** gibi güçlü araçlarla birleştirir.
-
-TV uzaktan kumandaları (D-Pad navigasyonu) için özel olarak optimize edilmiş her animasyon, odak efekti ve geçiş, takılma olmadan pürüzsüz bir 60 FPS deneyimi sunmak üzere ayarlanmıştır.
-
----
-
-## 🚀 Temel Özellikler
+## 🌟 Yeni Özellikler ve Son Geliştirmeler
 
 ### 🆕 Sürüm 5.19 Yenilikleri
-* **📺 Daha Güvenilir IPTV M3U Ayrıştırma ve Yerelleştirilmiş Hatalar**: En fazla 5 HTTP/HTTPS ve göreli yönlendirmeyi manuel takip eder, UTF-8 BOM temizler, kanal adlarındaki virgülleri korur, `#EXTGRP:` ve `#EXTVLCOPT` destekler ve 21 dilde net hata mesajları sunar.
-* **🧭 Kesintisiz Dil Değişimi ve Yaşam Döngüsü Kararlılığı**: Activity kapsamlı ViewModel temizliği, dil değişiminde mevcut ekranın ve Ayarlar bölümünün korunması, süreç başına tek otomatik güncelleme denetimi ve doğrulanmış D-Pad sıralama.
-* **📦 GitHub Releases Üzerinden Güncellenebilir 5.19 Sürümü**: Ana dizinde APK dosyası olmadan doğrudan **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** ile OTA güncelleme desteği.
+* **👤 Profil Bazlı Katı Ayarlar ve IPTV İzolasyonu + Kompakt R8 APK**: Her kullanıcı profili artık tamamen izole başlatıcı tercihlerini (duvar kağıdı, tema, saat, hava durumu, kısayollar, Çocuk Modu, DNS kalkanı, yedekleme/geri yükleme) ve ayrı IPTV oynatma listelerini, kanallarını ve favorilerini saklar; R8 kod küçültme ile yalnızca **~5.9 MB** sürüm APK elde edilir.
+* **📺 Daha Güvenilir IPTV M3U Ayrıştırma ve Yerelleştirilmiş Hatalar**: Protokoller arası (`http`/`https`) ve göreceli 5 yönlendirmeye kadar manuel takip eder, UTF-8 BOM başlıklarını temizler, kanal adlarındaki virgülleri korur, `#EXTGRP:` ve `#EXTVLCOPT` destekler ve 21 dilde net HTTP/liste hata mesajları gösterir.
+* **🧭 Akıcı Dil Değiştirme ve Yaşam Döngüsü Kararlılığı**: Doğru temizliğe sahip Activity kapsamlı ViewModel'ler, dil değiştirirken UI durumunu sıfırlamadan aktif ekranı ve Ayarlar bölümünü koruma, süreç başına tek otomatik güncelleme kontrolü ve güvenilir D-Pad sıralama yakalama.
+* **📦 GitHub Releases Üzerinden Güncellenebilir v5.19 Sürümü**: Depo kök dizinini APK dosyasıyla doldurmadan **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** üzerinden otomatik OTA güncellemelerine hazır.
 
 ### 🆕 Sürüm 5.13 Yenilikleri
-* **🌍 21 Dilde Dinamik Uygulama Adları ve Kartları (YouTube, İndirici, TechnoBaldy)**: `İndirici (Downloader)` resmi olarak **İndirici (Downloader)** adına geçti; **YouTube**, **İndirici**, **TechnoBaldy** ve yerleşik portallar seçili uygulama diline göre dinamik olarak güncellenir.
-* **🧠 Yazım Hatası ve Benzer Kelime Destekli Akıllı Çok Dilli Arama**: 21 dilde aynı anda arama yapar, yazım hatalarını (`yutube`, `downloder`) anlar ve Uygulamalar, Sesli Arama, Salsa Mağaza ve IPTV genelinde benzer kelimeleri bulur.
-* **📦 GitHub Releases ile Temiz Dağıtım**: APK indirmeleri ve OTA otomatik güncellemeleri doğrudan **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** üzerinden yapılır.
+* **🌍 YouTube ve Downloader İçin 21 Dilde Dinamik Adlar ve Kartlar**: `Mini Downloader` resmi olarak **Downloader** adına geçti; **YouTube** ve **Downloader** adları ile ana ekran kutucukları etkin dilinize göre dinamik olarak güncellenir.
+* **🧠 Yazım Hatası Toleranslı ve Benzer Kelimeli Çok Dilli Arama**: Uygulamalar, Sesli Arama, Store ve IPTV kanallarında birleşik bulanık arama; 21 dili, yazım hatalarını (`yutube`, `downloder`) ve ilgili kelimeleri (`sporting` → `sports`, `ytb`) algılar.
+* **📦 Temiz GitHub Releases Dağıtımı ve Otomatik Güncelleme**: APK indirmeleri ve OTA güncellemeleri doğrudan **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** üzerinden alınır.
+
+### 🆕 Sürüm 5.12 Yenilikleri
+* **🔢 Akıllı Rakamla Kanal Geçişi (Ana Ekran ve IPTV'de `0–9`)**: Ana Ekrandan veya IPTV içinden tek ya da çok haneli kanal numaralarını (ör. `12`) tuşlayarak 1.1 saniyelik akıcı otomatik geçişle (veya anında `OK`) kanala atlayın.
+* **🌦️ Canlı Animasyonlu Hava Durumu Sahneleri ve Tam Çeviri**: Güneş, bulut, yağmur, kar ve rüzgar animasyonları geri getirildi ve tüm hava durumu verileri/açıklamaları desteklenen tüm dillere çevrildi.
+* **🔄 Doğrulanmış GitHub Otomatik Güncelleme (`releases/latest`)**: Dahili OTA güncelleyici `version.json` ve GitHub Releases'i SHA-256 ve APK imza doğrulamasıyla kontrol eder.
 
 ### 🆕 Sürüm 5.10 Yenilikleri
-* **🏠 Açılışta Yalın Varsayılan Başlatıcı İstemi (ADB Yalnızca Ayarlar'da)**: Uygulama açılışta yalnızca standart Android sistem pencereleri üzerinden **Varsayılan Başlatıcı** olmayı ister — açılışta ADB penceresi gösterilmez. Yerel ADB **Başlatıcı Yöneticisi** yalnızca **Ayarlar > Sistem ve TV Kısayolları** içinde yer alır.
-* **🧸 Çocuk Modu Çift Tıklama (`Double-tap`) Koruması & Kumanda Rehberi Güncellemesi**: Çocuk Modu'nda Ayarlar, Menü (`☰`), Profil Değiştirme, IPTV veya uzun `OK` basımına tek dokunuş sakin bir **2 saniyelik** uyarı gösterir; 2 saniye içinde çift tıklama (`Double-tap`) PIN ekranını açar — artık tüm 21 dilde **TV Kumanda Rehberi** içinde açıklanmaktadır.
-* **📁 Dosya ve Depolama İzinleri, Özel Duvar Kağıtları ve Genel İndirmeler**: Hem **Ayarlar** hem de **Hızlı Kontrol Merkezi** üzerinden **Dosya ve Depolama İzni**ni yönetin ve cihaz dosyalarından **Özel Duvar Kağıdı** seçin; ayrıca **İndirici (Downloader)** ile genel dosyaları doğrudan `Downloads` klasörüne kaydedin.
+* **🏠 Açılışta Temiz Varsayılan Başlatıcı İstemi (ADB Yalnızca Ayarlarda)**: İlk açılışta Salsa TV yalnızca standart Android sistem diyaloglarıyla **Varsayılan Başlatıcı** olmayı ister — açılışta ADB penceresi çıkmaz. Yerel ADB **Launcher Manager** yalnızca **Ayarlar > Sistem ve TV Kısayolları** içinde yer alır.
+* **🧸 Çocuk Modunda Çift Dokunma (`Double-tap • 2×`) Koruması ve Kumanda Rehberi**: Çocuk Modunda Ayarlar, Menü (`☰`), Profil Değiştirici, IPTV veya Uzun `OK` basışında tek dokunuş 2 saniyelik sakin bir uyarı gösterir; 2 saniye içinde ikinci basış PIN penceresini açar ve 21 dildeki kumanda rehberinde belgelenir.
+* **📁 Dosya ve Depolama İzinleri, Özel Duvar Kağıtları ve Genel İndirmeler**: Hem **Ayarlar** hem **Hızlı Kontrol Merkezi** içinden **Dosya ve Depolama İznini** yönetip cihazdan **Özel Duvar Kağıdı** seçin; ayrıca **Downloader** ile genel dosyaları doğrudan sistem `Downloads` klasörüne kaydedin.
 
 ### 🆕 Sürüm 3.4 Yenilikleri
-* **🎨 Yeni Parlayan SalsaTV Mobil Simgesi ve HD TV Afişi / Açılış Ekranı**: Mobil cihazlar için yeni uyarlanabilir parlayan SalsaTV simgesi ve Android TV ile açılış ekranı için keskin 16:9 HD afiş.
-* **🧸 Tam Arapça Çocuk Modu Yazı Tipi (`Playpen Sans Arabic`) ve Ayarlanabilir Uygulama Başlangıç Konumu**: Çocuk Modu Arapça yazı tipi tam değişken **Playpen Sans Arabic** sürümüne yükseltildi; varsayılan uygulama başlangıç boşluğu Standart Mod (`450dp`) ile eşitlendi, kaydırmada üst çubuk akıcı biçimde küçülür ve Çocuk Canlı Arayüz Ayarlarına **Uygulama Başlangıç Konumu** kontrolü eklendi.
-* **🎛️ Kompakt Hızlı Kontrol Merkezi**: Sayfayı uzatan satır içi renk/tema alt panelleri kaldırılarak Kontrol Merkezi kısa, sade ve hızlı hale getirildi; duvar kağıdı ve ekran koruyucu tek tıkla değiştirilebilir.
-* **🏆 9 Ana Spora Odaklı Canlı Spor Merkezi**: **9 temel spor** (Futbol, Basketbol, Tenis, Hentbol, Voleybol, Amerikan Futbolu, Buz Hokeyi, Beyzbol ve Ragbi) etrafında sadeleştirildi.
-* **⚡ Daha Hafif ~5,4 MB APK, Daha Akıcı 60fps Motor ve Güvenlik Güçlendirmesi**: Yüksek kaliteli WebP sıkıştırması ve 2.100+ kullanılmayan metin ile gereksiz kodun silinmesi sayesinde APK **~5,4 MB** boyutuna indi; sesli arama animasyonları ve listeler hızlandırıldı, WebView ve yedek doğrulaması (PIN hariç, 5 MB sınır) ile TV + mobil uyumluluğu güçlendirildi.
+* **🎨 Yeni Parlayan SalsaTV Mobil Simgesi ve HD TV Banner / Açılış Ekranı**: Parlak uyarlamalı mobil simge ve Android TV Leanback için net 16:9 HD banner ile yenilenmiş tasarım.
+* **🧸 Tam Arapça Çocuk Modu Yazı Tipi (`Playpen Sans Arabic`) ve Ayarlanabilir Başlangıç Konumu**: Standart Mod ile uyumlu `450dp` başlangıç konumu ve kaydırırken küçülen üst çubuk ile canlı **Uygulama Başlangıç Konumu** ayarı.
+* **🎛️ Kompakt Hızlı Kontrol Merkezi ve İyileştirilmiş Seçim Menüleri**: Tek tıkla Duvar Kağıdı Stili ve Ekran Koruyucu Modu geçişiyle sade tek ekranlı düzen.
+* **🏆 9 Temel Spora Odaklı Canlı Spor Merkezi**: Futbol, Basketbol, Tenis, Hentbol, Voleybol, Amerikan Futbolu, Buz Hokeyi, Beyzbol ve Ragbi.
+* **⚡ Daha Hafif ~5.4 MB APK, Akıcı 60fps Motor ve Güvenlik Sıkılaştırması**: WebP sıkıştırma, 2.100+ kullanılmayan metnin temizlenmesi ve güvenli yedek doğrulaması (PIN'ler hariç, 5 MB sınırı).
 
-### 📦 Sürüm 3.2 Öne Çıkanları
-* **🕒 8 Temalı Birleşik Saat Ekran Koruyucu (4 Çocuk Kawaii Alarm Teması Dahil)**: Tüm saatler tek bir **Saat** modunda birleştirildi: **Klasik Minimalist**, **Zümrüt Aurora Yansıması** (gerçek saat ve saniye rakamlarının taban çizgisinin hemen altında **canlı güncellenen ve aşağı doğru yumuşakça kaybolan gerçek dikey ayna yansıması**), **Tech Aktivite Halkaları** (canlı RAM/Depolama/CPU göstergeleri), **Kraliyet Altın Kronograf** (akıcı analog ibreler, canlı TEMP/RAM/DISK alt kadranları ve hem kadran üzerinde ibrelerin arkasında hem de tam ekran %15 şeffaf arka plan filigranı olarak altın **Salsa TV taç logosu**) ve Çocuk Modu arka planlarıyla otomatik eşleşen **4 Çocuk Kawaii Alarm Saati** teması.
-* **🔐 Profil Bazlı Ayarlar ve Canlı Görünüm (`Live UI`) İzinleri**: Her profilde **Ayarlar ve Kontrol Merkezi** (Menü, üst çubuk ve Kontrol Merkezi) ile **Canlı Görünüm Ayarları** erişimini ayrı ayrı **Açık**, **PIN Kilitli** veya **Gizli** olarak ayarlayın.
-* **🎛️ Tam Ekran Kontrol Merkezi ve Varsayılan Dinamik Aurora**: **Hareketli Dinamik Aurora** ve her iki üst simge (**Ayarlar + Kontrol Merkezi**) varsayılan olarak etkindir; **TV Girişleri (HDMI / Tuner / AV)**, **Bluetooth ve eşleşen cihazlar** ve **Temel Uygulama Ayarları** 21 dilde %100 çeviriyle sunulur.
-* **👤 Tam Profil İzolasyonu**: Her profil kendi **Ekran Koruyucu**, **manuel Hava Durumu şehri ve °C/°F birimi** ile **favori spor ligleri ve takımlarını** bağımsız olarak saklar.
-* **⚡ Donmasız 60fps Motor, Güçlendirilmiş WebView ve Akıcı `m.youtube.com` Oynatma**: Dinamik duvar kağıdı kalitesinden ödün vermeden gereksiz yeniden çizimler kaldırıldı, `m.youtube.com` oynatımı hızlandırıldı, çevrimdışı sonsuz yeniden yükleme döngüleri önlendi, YouTube alan adı doğrulaması sıkılaştırıldı, 21 dilin tamamı %100 tamamlandı ve APK boyutu ~5,6 MB'a düşürüldü.
+### 📦 Sürüm 3.2 Öne Çıkanlar
+* **🕒 8 Temalı Birleşik Saat Ekran Koruyucusu (4 Çocuk Kawaii Alarm Teması Dahil)**: **Classic Minimalist**, **Emerald Aurora Reflection** (gerçek saat ve saniye rakamlarının **taban hizalı canlı dikey yansıması** ile), **Tech Activity Rings** (canlı RAM/Depolama/CPU göstergeleri), **Royal Gold Chronograph** (akıcı ibreler, TEMP/RAM/DISK alt kadranları ve altın **Salsa TV taç amblemi**) ve **4 Çocuk Kawaii Alarm Saati** teması.
+* **🔐 Ayarlar ve Canlı Görünüm İçin Profil Bazlı Ayrıntılı İzinler**: Her profil için **Ayarlar ve Kontrol Merkezi** ile **Canlı Görünüm Ayarlarını** bağımsız olarak **Açık**, **PIN Kilitli** veya **Gizli** yapın.
+* **🎛️ Tam Ekran Kontrol Merkezi ve Varsayılan Dinamik Aurora**: **TV Giriş Değiştirici (HDMI / Tuner / AV)**, **Bluetooth açma/kapama ve eşleşmiş cihazlar** ile **Temel Uygulama Ayarları** 21 dilde.
+* **👤 Tam Profil İzolasyonu**: Her profil kendi **Ekran Koruyucusunu**, **manuel hava durumu şehrini / °C-°F birimini** ve **favori spor ligleri ile kulüplerini** bağımsız tutar.
+* **⚡ Donmayan 60fps Motor ve Akıcı `m.youtube.com` Oynatma**: Gizli Aurora katmanlarını duraklatma, güçlendirilmiş WebView'ler, 21 dilde %100 çeviri ve ~5.6 MB hafif APK.
 
 ### 📦 Sürüm 3.15 Öne Çıkanlar
-* **🏆 Çoklu Spor Canlı Spor Merkezi (10 Spor Dalı — 365Scores Destekli)**: Futbol ekranı eksiksiz bir **10 Spor Dallı Canlı Spor Merkezi**ne dönüştürüldü — **Futbol** (varsayılan ana sayfa), **Basketbol** (NBA, EuroLeague), **Tenis** (ATP/WTA), **Hentbol**, **Voleybol**, **Amerikan Futbolu** (NFL), **Buz Hokeyi** (NHL), **Beyzbol** (MLB), **Ragbi** ve **Kriket** — canlı skorlar ve kazanma olasılıkları, lig filtreleri, puan durumları, liderler, haberler, **her spora özel hareketli dinamik arena arka planları** ve tam **Spor Ekran Koruyucu** desteğiyle.
-* **🌌 Gelişmiş Hareketli Dinamik Arka Planlar & 9 Aurora Renk Paleti**: **9 seçilebilir renk paletine** sahip GPU hızlandırmalı **Dynamic Aurora Live** ile **Ana Ekran**, **Çocuk Modu**, **Haberler**, **Spor Merkezi**, **Ekonomi** ve **Canlı Metin Yayını** ekranlarına özel hareketli arka planlar.
-* **🧸 Çocuk Modu (`Kids Mode`) İyileştirmeleri, Pastel Kartlar & Kompakt IPTV Kontrolleri**: Aşağı kaydırıldığında bile **yuvarlak Profil simgesini** üst çubukta görünür tutar, favori kanal kartlarına çerçeve rengiyle uyumlu **canlı ve net pastel tonlar** verir, **Çocuk Live UI Ayarları**nı sadeleştirir ve çocuk IPTV oynatıcısında **kompakt önceki/sonraki kanal okları** kullanır.
-* **📊 Canlı Sistem Teknik Bilgi Çubuğu & Kaydırmada Kompakt Üst Özet**: Gerçek zamanlı donanım telemetri şeridi (**Cihaz, Ağ, RAM, Depolama, CPU, Sıcaklık, Çalışma Süresi, Bluetooth, Güç**) ve kaydırma sırasında üst çubukta Profil simgesinin yanında görünen **3–4 dinamik ölçüm özeti**.
-* **🌤️ 3 Aşamalı Hava Durumu Ekranı & Sade Şehir Arama**: 3 aşamalı akıcı hava durumu deneyimi (anlık hava, 7 günlük tahmin, saatlik ayrıntılar) ve önerilen şehir karmaşası olmadan doğrudan arama + GPS konumu.
-* **📰 Genişletilmiş Haber Kartları & Ekran Koruyucu Sesli Okuma**: Üst üste binen "Sıradaki Haber" kutusu ve alt güncelleme satırı kaldırılarak başlıklar ve görseller net biçimde büyütüldü; **Sesli Haber Okuyucu (TTS)** Haber Merkezi ve Ekran Koruyucuda yer alır.
-* **🎬 Resmi Yerelleştirilmiş YouTube Başlıkları & 5 Ortam Videosu**: `m.youtube.com` üzerinden **5 hazır ortam yayını** (ve yerel USB/cihaz videoları); yapay zekâ çevirisi veya gömülü API anahtarı olmadan **orijinal başlıkları** ve **resmi YouTube çevirilerini** uygulama dilinde otomatik önbelleğe alır.
-* **🌐 Yeni Web Kısayolları (`TechnoBaldy`, `YouTube Kids TV`) & Sıfır Anahtar Güvenliği**: **TechnoBaldy** ve **YouTube Kids TV** eklendi; tüm `API_KEY` ve `GEMINI_API_KEY` alanları `BuildConfig` ve APK dışına çıkarıldı.
+* **🏆 Çoklu Spor Canlı Merkezi (10 Spor — 365Scores Destekli)**: Futbol, Basketbol (NBA, EuroLeague), Tenis (ATP/WTA), Hentbol, Voleybol, NFL, NHL, MLB, Ragbi ve Kriket; canlı skorlar, kazanma olasılıkları, puan durumları, liderler, haberler ve **spora özel dinamik arena arka planları**.
+* **🌌 Dinamik Animasyonlu Arka Planlar ve 9 Aurora Paleti**: GPU hızlandırmalı **Dynamic Aurora Live** (`Classic Aurora`, `Auto`, `Northern Emerald`, `Royal Amethyst`, `Warm Sunset`, `Deep Ocean`, `Crimson Nebula`, `Cyber Neon`, `Golden Midnight`) ile Ana Ekran, Çocuk Modu, Haberler, Spor, Ekonomi ve Yayın Metni ekranları.
+* **🧸 Çocuk Modu İyileştirmeleri, Pastel Kartlar ve Kompakt IPTV Kontrolleri**: Kaydırırken bile görünür kalan **yuvarlak Profil simgesi**, pastel favori kanal kartları ve kompakt önceki/sonraki kanal düğmeleri.
+* **📊 Canlı Sistem Teknik Bilgi Çubuğu ve Kaydırma Özeti**: Buzlu cam donanım telemetrisi (**Cihaz, Ağ, RAM, Depolama, CPU, Sıcaklık, Çalışma Süresi, Bluetooth, Güç**) ve kaydırırken üst çubukta 3–4 dinamik özet metrik.
+* **🌤️ 3 Aşamalı Hava Durumu Ekranı ve Temiz Şehir Arama**: Anlık hava durumu, 7 günlük tahmin ve saatlik detaylar; doğrudan arama ve GPS.
+* **📰 Tam Kart Haber Merkezi ve Sesli Okuyucu**: Çakışan katmanlar kaldırıldı ve **Haber Sesli Okuyucu (TTS)** Haber Merkezi ile Ekran Koruyucuda odaklandı.
+* **🎬 Resmi Çevrilmiş YouTube Başlıkları ve 5 Ortam Videosu**: `m.youtube.com` üzerinden temiz akış (ayrıca `Media3` ile özel URL ve USB video), API anahtarı olmadan orijinal ve resmi çeviri başlık önbelleği.
+* **🌐 Yeni Web Kısayolları (`TechnoBaldy`, `YouTube Kids TV`) ve Anahtarsız Güvenlik**: `BuildConfig` içinden tüm `API_KEY` / `GEMINI_API_KEY` alanları kaldırıldı.
 
 ### 📦 Sürüm 3.1 Öne Çıkanlar
-* **🧸 Çocuk Modu (`Kids Mode`) & GitHub Barındırmalı 4 Çocuk Teması (`Gökkuşağı Tekboynuz`, `Sihirli Bahçe`, `Uzay Kaşifi`, `Dino Ormanı`)**: Ayarları ve düzenleme menülerini korumak için oluşturma sırasında **zorunlu 4 haneli PIN** ile korunan özel çocuk profilleri oluşturun. **Yalnızca Ayarlar** içeren üst çubuk (yalnızca Saat, Hava Durumu, Tarih ve Ayarlar düğmesi), **Playpen Sans Arabic** / **Comic Relief** yazı tipleri, korunan orijinal uygulama simgeleri & TV afişleri, otomatik etkinleştirilen **Aile Koruması DNS** ve arka planları `1920×1080` çözünürlükte doğrudan GitHub'dan (`/kids_themes/`) indirilen **4 çocuk teması** sunar.
-* **🛒 %100 Canlı Mağaza Kataloğu (Uygulama İçinde Kayıtlı İsim Yok)**: Uygulama içinde saklanan tüm yerel uygulama listeleri kaldırıldı — **Mağaza** her açılışta uygulama adlarını, logolarını, açıklamalarını ve indirme bağlantılarını canlı olarak çevrimiçi çeker ve yerel kategorili TV arayüzünde sunar: ilk sırada **İnternet Tarayıcıları**, ikinci sırada **Sosyal Medya** ve ardından diğer kategoriler yer alır.
-* **⌨️ Web Sitelerindeki Yazı ve Arama Kutularına Tıklandığında Otomatik Ekran Klavyesi (YouTube Hariç)**: Web siteleri ve web uygulamaları içindeki herhangi bir metin veya arama alanına (`<input>`, `<textarea>`, `contenteditable` veya arama kutusu) tıklandığında otomatik olarak yerel metin giriş çubuğunu ve varsayılan Android TV ekran klavyesini açar, yazılan metni doğrudan web sayfasına aktarır (kendi yerleşik klavyesine sahip olan **YouTube** hariç).
-* **🔐 Profile Özel Bağımsız PIN Koruması (Varsayılan `1234` Yok), Çift Girişli Doğrulama, Profil Giriş Kilidi & `Main` Yönetici `Master PIN`**: Varsayılan `1234` kodu kaldırıldı — kilit özelliğini kullanmadan önce 4 haneli yeni bir PIN'in iki kez girilerek doğrulanması gerekir. PIN Ayarlarda her zaman `••••` olarak gizlenir, değiştirmek veya kaldırmak için mevcut PIN (veya Master PIN) istenir; her profilin kendi bağımsız PIN'i ve **Profile Girişi PIN ile Kilitle** seçeneği vardır. **`Main` (Admin)** profili silinemez ve PIN'i unutulan herhangi bir profili açmak veya düzenlemek için **Master PIN** olarak çalışır.
-* **🎙️ Geliştirilmiş Android TV Sesli Arama Güvenilirliği**: Doğrudan Android TV konuşma tanıma servislerine (`katniss` / Google Speech Services) bağlanır, Bluetooth kumanda mikrofonları için uzatılmış sessizlik süreleri ve otomatik yeniden deneme sunar.
-* **🏠 Dahili `Launcher Manager` (Yerel ADB ile Varsayılan HOME Kurulumu — Harici PC veya Telefon Gerekmez)**: Kalıcı RSA anahtar doğrulaması, 3 adımlı sihirbaz (`cmd package set-home-activity` ve `pm` yedeği), anlık doğrulama, tek tıkla orijinal başlatıcıyı geri yükleme ve sistem seçici yedeğiyle yerel ADB (`127.0.0.1:5555`) üzerinden doğrudan uygulama içinden Salsa TV Launcher'ı kalıcı varsayılan HOME başlatıcınız yapın (**Ayarlar > Sistem ve TV Kısayolları > Launcher Manager**).
-* **👤 Çoklu Kullanıcı Profilleri, Kullanıcıya Özel Dinamik Tema Vurgu Rengi ve Kişisel İzolasyon (`Profiller / Kullanıcılar`)**: Her aile üyesi için ayrı profiller oluşturun — her profilin kendine özel **Dinamik Tema Vurgu Rengi** (karşılama mesajı, Ana Ekran bölüm simgeleri [Uygulamalar, Oyunlar, Web, IPTV], Ayarlar, IPTV ve tüm odak çerçevelerinde sarı/altın rengin yerini dinamik olarak alan TV uyumlu 8 yüksek kontrastlı renk tonu), **Görünüm ve Duvar Kağıdı**, **Ekran Koruyucu**, **Dil**, **IPTV Favorileri ve Kanal Sırası**, **Uygulamalar / Web / Oyunlar Sırası**, isteğe bağlı **4 haneli Profil PIN'i** ve bölüm başına **Göster / PIN Kilidi / Gizle** kontrolü bulunur.
-* **🔢 Hızlı Sayısal Kanal Geçişi (`0–9`) ve Yüksek Kontrastlı Kanal Numara Rozetleri**: IPTV ekranında ve tam ekran oynatıcıda kumandadaki `0–9` rakam tuşlarına basarak doğrudan herhangi bir kanal numarasına atlayın; yarı saydam beyaz rozet üzerinde siyah rakamlarla her arka planda anında okunabilirlik sağlar.
-* **🎬 Yerel Cihaz / USB Video Ekran Koruyucusu (`Media3 / ExoPlayer`) ve Saf `m.youtube.com` Yayınları**: Sıfır depolama izni gerektiren Android SAF seçicisiyle cihazınızdan veya USB bellekten yerel video dosyalarını tam ekran koruyucu olarak oynatın ya da ekranda hiçbir yazı, HUD veya katman olmadan saf `m.youtube.com` tam ekran yayınlarını kullanın.
-* **📡 Canlı Metin Yayın Ekran Koruyucusu (12 Animasyonlu Tema, Koyu Dinamik Arka Planlar & Sesli Okuyucu)**: 6 klasik artı 6 yaratıcı yeni animasyonlu tema (**Aurora Silk**, **Synthwave 80s**, **Cosmic Orbit**, **Royal Arabesque**, **Audio Studio Equalizer**, **Crystal Prism Hologram**) olmak üzere 12 stüdyo teması; her birinde zıt renkli hareketli gölgelere sahip **temaya özel koyu dinamik arka plan** + Ayarlarda canlı önizleme, düzenlenebilir satırlar (`3–15sn`), anlatım bitene kadar bekleyen **Sesli Okuyucu (TTS)** ve arka plan müziği veya yerel MP3 desteği.
-* **📺 IPTV Akıllı Hata Kurtarma (`Sonraki Kanal` + 15sn) & Gizli 3× OK Hediye Kilidi**: Bir IPTV kanalı açılamadığında yalnızca **Sonraki Kanal** düğmesine odaklanan sade bir ekran ve otomatik yeniden deneme için **15 saniyelik geri sayım** gösterir. Ayrıca boş IPTV kartında `OK` tuşuna 3 kez basmak kutlama hediye animasyonuyla yerleşik listeleri açar.
-* **🛒 Seçilmiş Mağaza Kataloğu**: **Mağaza**, 9 kategorilik kataloğunun en üstünde **Web Tarayıcıları** ve **Sosyal Medya** kategorilerini önceliklendirerek meşru Android TV araçlarını ve medya oynatıcılarını düzenli bir arayüzde sunar.
-* **🎨 Canlı Arayüz Ayarları (`Live UI Settings`) — Doğrudan Saat Formatı Değiştirici**: Ana ekrandaki şeffaf panel artık Saat Boyutu ve Tarih Formatının hemen yanında doğrudan **Saat Formatı** (**`24s • 22:00`** / **`12s • AM/PM`**) seçicisi sunar; 4K duvar kağıtları, parlaklık, uygulama konumu, ızgara, cam saydamlığı, karşılama, hava durumu, gece filtresi, Material You ve hafif mod değişiklikleri anında canlı görünür.
-* **🖥️ Panel Ekran Koruyucuları, Haber Sesli Okuyucusu & Birleştirilmiş Net Müzikler**: **Hava Durumu**, **Haberler**, **Ekonomi**, **Spor** veya **Hepsini Sırayla Göster**; Haberler ekran koruyucusu geçiş yapmadan önce 6 haberi de okuyan **Sesli Okuyucu (TTS)** sunar ve tüm bilgi panelleri Slayt Gösterisi ile aynı kristal netliğindeki müzikleri (**Bossa Nova**, **Smooth Jazz**, **Calm Ocean Waves**, **Classic Chillout**, ortam sesleri & MP3) paylaşır (konuşma sırasında otomatik ses kısma ile).
-* **🌙 Varsayılan Ekran Koruyucu Süresi 10 Dakika**: Varsayılan hareketsizlik süresi **10 dakika** olarak güncellendi (2, 5, 10, 15, 30 dk veya Devre Dışı olarak ayarlanabilir).
-* **🖱️ Kenardan Kenara Sanal Fare, Bağlama Duyarlı Menü Tuşu (`☰`) & Doğrulanmış OTA Güncellemeleri**: Web portalları ve HTML5 oyunlarındaki sanal imleç ekranın en üst ve en alt kenarlarına ulaşır; **Menü (`☰` Üç Çizgi)** tuşu Ana Ekranda **Ayarlar**'ı, IPTV'de **IPTV Ayarları**'nı açar ve Web Portalları/Oyunlarda **Sanal Fare**yi değiştirir; güvenilir uzun `OK` basışı; yeni **Mağaza** simgesi; `v3.0` etiketi ve SHA-256 + imza doğrulamalı **GitHub OTA otomatik güncellemeleri**.
-* **🌐 4 Canlı Bilgi Paneli, Web Portalları & 21 Dilde v3.0 Motoru**: **Hava Durumu**, **Haberler** (21 dil, 5 kategori), **Ekonomi ve Piyasalar** ve **10 Dallı Spor Merkezi (365Scores)** panelleri, varsayılan web portalları (**TechnoBaldy**, **YouTube TV**, **YouTube Kids TV**, **Google**, **CrazyGames**, **Poki**, **Playhop**, **EasyGames**), kırpılmayan üst çubuk ve 60 FPS v3.0 motoru.
+* **🧸 Çocuk Modu Profilleri ve 4 GitHub Teması (`Rainbow Unicorn`, `Magic Garden`, `Space Explorer`, `Dino Jungle`)**: Zorunlu **4 haneli PIN**, **Playpen Sans Arabic** / **Comic Relief** yazı tipleri, otomatik kilitli **Aile Koruma DNS** ve GitHub'dan (`/kids_themes/`) alınan `1920×1080` temalar.
+* **🛒 %100 Canlı `Store` Kataloğu ve Yerel TV Yan Çubuğu**: APK içine gömülü liste yok — her açılışta **Web Tarayıcıları** ve **Sosyal Medya** en üstte olacak şekilde canlı güncellenir.
+* **⌨️ Web Giriş Kutuları İçin Otomatik Sanal Klavye (YouTube Hariç)**: Web sitelerindeki ve portallardaki metin alanlarına tıklandığında sistem klavyesini (`IME`) açar, **YouTube TV** klavyesini korur.
+* **🔐 Profil Bazlı PIN Sistemi, Çift Onay, Profil Giriş Kilidi ve Yönetici `Master PIN`**: Varsayılan `1234` kaldırıldı; maskeli çift giriş (`••••`), isteğe bağlı profil giriş kilidi ve silinemeyen **`Main` Yönetici (`Master PIN`)** profili.
+* **🎙️ Geliştirilmiş Android TV Sesli Arama Güvenilirliği**: Bluetooth kumandalar için uzatılmış sessizlik eşiği ve otomatik yeniden deneme ile `katniss` servisine doğrudan bağlantı.
+* **🏠 Dahili `Launcher Manager` (PC Olmadan Yerel ADB ile Varsayılan HOME)**: RSA anahtar eşleştirmesiyle `127.0.0.1:5555` üzerinden kalıcı varsayılan başlatıcı atama ve tek tıkla orijinal başlatıcıyı geri yükleme.
+* **👤 Çoklu Kullanıcı Profilleri ve Dinamik Tema Vurgu Rengi**: 8 yüksek kontrastlı vurgu rengi, kullanıcıya özel duvar kağıdı, ekran koruyucu, dil, IPTV favorileri, uygulama sırası ve bölüm kontrolleri (Göster/PIN/Gizle).
+* **🔢 Hızlı Rakamla Kanal Geçişi (`0–9`) ve Yüksek Kontrastlı Rozetler**: Yarı saydam beyaz rozet üzerinde siyah kanal numaralarıyla anında geçiş.
+* **🎞️ Yerel Cihaz / USB Video Ekran Koruyucusu (`Media3 / ExoPlayer`)**: `SAF` üzerinden ek izin istemeden yerel veya USB videolarını döngüde tam ekran oynatın.
+* **📡 Yayın Metni Vitrini (`Broadcast Text`) — 12 Animasyonlu Tema ve Sesli Okuyucu**: **Aurora Silk**, **Synthwave 80s**, **Cosmic Orbit**, **Royal Arabesque**, **Audio Studio Equalizer**, **Crystal Prism Hologram** ve 6 klasik tema; düzenlenebilir metinler, **TTS** ve MP3 müziği.
+* **📺 Akıllı IPTV Hata Kurtarma (`Sonraki Kanal` + 15sn) ve Gizli `3× OK` Hediyesi**: 15 saniyelik otomatik yeniden deneme ve boş IPTV kartında `3× OK` ile seçkin listeleri açma.
+* **🛒 `Store` Üst Kategorileri ve Temiz `m.youtube.com` Video Akışı**: Ekranda sıfır metin veya katman ile saf tam ekran akış.
+* **🎨 Canlı UI Ayar Çubuğu — Doğrudan `24h / 12h` Saat Geçişi**: Ana ekranda anlık saat biçimi, boyut, tarih, parlaklık, ızgara yoğunluğu, cam saydamlığı, gece filtresi ve Material You ayarları.
+* **🖥️ Akıllı Pano Ekran Koruyucu, Sesli Haber ve Birleşik Müzik**: **Hava Durumu**, **Haberler**, **Ekonomi**, **Spor** veya **Otomatik Döngü** ile yüksek netlikte arka plan müziği (**Bossa Nova**, **Smooth Jazz**, **Calm Ocean Waves**, **Classic Chillout**, MP3) ve TTS konuşurken otomatik ses kısma.
+* **🌙 Varsayılan 10 Dakika Ekran Koruyucu Süresi**: 2, 5, 10, 15, 30 dk veya Devre Dışı olarak ayarlanabilir.
+* **🖱️ Kenardan Kenara Sanal Fare, Bağlama Duyarlı `☰` Menü ve Açılış Sürüm Göstergesi**: SHA-256 ve imza doğrulamalı GitHub OTA güncellemeleri.
+* **🌐 4 Canlı Pano Merkezi, Web Portalları ve 21 Dil Motoru**: Üst çubuktan Hava Durumu, Haberler, Ekonomi ve Canlı Spor Merkezine doğrudan erişim.
 
-### 🖥️ 1. Sinematik ve Dinamik Ana Ekran
-* **Akıllı Odaklama ve Yakınlaştırma:** Kartlar üzerine gelindiğinde parlayan kenarlıklar, yumuşak gölgeler ve dinamik büyütme efektleriyle canlanır.
-* **Akıllı Üst Bilgi ve Canlı Hava Durumu:** Günün saatine göre şiirsel karşılama mesajları, gerçek zamanlı saat (12s/24s), ağ durumu (Wi-Fi / Ethernet) ve anlık yerel hava durumu bilgilerini gösterir.
-* **Favoriler ve Hızlı Sabitleme:** En sevdiğiniz uygulamaları hızlı erişim çubuğuna sabitleyin veya sıralamasını anında değiştirin.
-* **21 Dil Desteği (LTR ve RTL):** Türkçe, İngilizce, Arapça, Almanca, Fransızca, İtalyanca, Rusça, İspanyolca, Portekizce, Lehçe, Felemenkçe, Yunanca, Endonezce, Vietnamca, Tayca, Çince, Japonca, Korece, Hintçe, Urduca ve Farsça dahil **21 dilde** tam yerelleştirme.
+### ⚡ Üstün Performans ve Anında Uygulama Açılışı
+* **Paralel Simge ve Banner Ön Yükleme**: Çok çekirdekli işlemcilerde eşzamanlı çözümleme ile takılmasız başlangıç.
+* **110ms Anlık D-Pad Odak Geçişi**: Donanım hızlandırmalı `graphicsLayer` render ile gecikmesiz gezinme.
+* **GPU Optimize Ortam Parıltısı**: Tüm Android TV cihazlarda akıcı 60fps kaydırma için hafif radyal gradyanlar.
+* **Temiz Ana Ekran (Alt Düzenle Düğmesi Kaldırıldı)**: Kumanda üzerinde **Uzun `OK` Basışı** ile hızlı sıralama.
 
-<div align="center">
-  <img src="docs/screenshots/home_screen.png" alt="Home Screen" width="48%"/>
-  <img src="docs/screenshots/wallpaper_grid.png" alt="Wallpaper and Grid" width="48%"/>
-</div>
+### 🌙 Akıllı Ekran Koruyucu ve Sisteme Devir
+* **Akıllı Sisteme Devir (`Devre Dışı`)**: Pencere uyanık kalma kilidini (`FLAG_KEEP_SCREEN_ON`) temizleyerek TV'nin kendi ekran koruyucusunun çalışmasına izin verir.
+* **Dahili Ortam Uyku Modu (`Etkin`)**: Varsayılan **10 dakika** hareketsizlikten sonra (2, 5, 10, 15 veya 30 dk) etkinleşir:
+  * **Saat ve Tarih Modu**: Yanma (burn-in) korumalı parlak saat ve tarih.
+  * **4K Duvar Kağıdı ve Bilgi Modu**: Saat, tarih ve canlı selamlamalı 45° köşe gradyanı.
+  * **Sinematik Video ve Özel Akışlar (`m.youtube.com`)**: Katmansız tam ekran şömine, kar kulübesi veya şelale akışları, **özel YouTube URL/ID** veya yerel video ekleme ve **Canlı Önizleme**.
+  * **Fotoğraf Slayt Gösterisi (`Slideshow`)**: Cihaz/USB klasörü, seçili fotoğraflar veya 4K galeriler:
+    * **Süre ve Karıştırma**: Ayarlanabilir aralıklar (`5s`, `10s`, `15s`, `30s`, `1m`, `5m`) ve rastgele sıralama.
+    * **Fotoğraf Hareketi**: **Ken Burns (Kaydır ve Yakınlaştır)**, **Yumuşak Yakınlaştırma** veya **Sabit**.
+    * **Giriş Geçişleri**: **Çapraz Geçiş**, **Yatay Kaydırma**, **Yakınlaştırma ve Solma**, **Yumuşak Ölçekleme**, **3D Perspektif Döndürme** veya **Rastgele**.
+    * **Atmosferik Parçacık Efektleri**: **Yağan Kar ❄️**, **Parlayan Ateşböcekleri ✨**, **Hafif Yağmur 🌧️**, **Sonbahar Yaprakları 🍂**, **Sakura Yaprakları 🌸**, **Parıldayan Yıldızlar ⭐** veya **Bokeh Işıkları 🔮**.
+    * **Köşe Saati ve Ortam Müziği**: 45° saat, tarih ve selamlama ile **Bossa Nova**, **Smooth Jazz**, **Calm Ocean Waves**, **Classic Chillout** veya özel MP3 sesi.
 
----
+### 🕒 Kapsamlı Saat, Tarih ve Selamlama Özelleştirmesi
+* **21 Dilde Tipografi**: **Türkçe**, **İngilizce**, **Arapça (Cairo yazı tipi)**, **Almanca**, **İspanyolca**, **Fransızca**, **İtalyanca**, **Rusça**, **Portekizce**, **Lehçe**, **Felemenkçe**, **Yunanca**, **Endonezce**, **Vietnamca**, **Tayca**, **Çince**, **Japonca**, **Korece**, **Hintçe**, **Urduca (RTL)** ve **Farsça (RTL)** tam yerelleştirme.
+* **Saat Özelleştirme**: 12/24 saat seçimi, isteğe bağlı saniye gösterimi ve 3 boyut (Kompakt, Orta, Büyük).
+* **Amerikan ve Uluslararası Tarih Biçimleri**: Sayısal, uzun, tam gün adlı, uluslararası (`dd/MM/yyyy`), ISO (`yyyy-MM-dd`), Avrupa (`dd.MM.yyyy`) veya Gizli.
+* **Selamlama Stilleri**: Saate göre şiirsel, sıcak, kısa, özel kişisel selamlama veya Gizli.
 
-### 📺 2. Dahili IPTV ve Canlı TV Oynatıcısı
-* **M3U / M3U8 Çalma Listesi Desteği:** Kendi IPTV listelerinizi ekleyin veya önceden yüklenmiş küresel kanalları keşfedin.
-* **Yerleşik ExoPlayer (Media3) Motoru:** HLS ve DASH yayın desteği ile hızlı kanal geçişi.
-* **Kategori Filtreleme ve Arama:** Kanalları Spor, Haber, Film, Çocuk kategorilerine göre filtreleyin veya anında arayın.
-* **Favori Kanallar:** En çok izlediğiniz kanalları ana ekrandan tek tıkla açmak için favorilere kaydedin.
+### 🎛️ Başlatıcı Özelleştirmesi ve Ana Ekran Düzeni
+* **Üst Çubuk Kontrol Merkezi ve Doğrudan Ayarlar Modu**: **Hızlı Kontrol Merkezi** simgesini, doğrudan **Ayarlar** dişlisini veya **Her İkisini Birlikte** gösterin.
+* **Ayarlarda Varsayılan Odak**: Hızlı TV yapılandırması için imleç üst simgelerde açılır.
+* **Dikey Uygulama Konumu**: 4K duvar kağıtlarını sergilemek için 6 adımlı dikey kaydırma (varsayılan 450).
+* **Özel Izgara Yoğunluğu**: Satır başına 4, 5, 6 veya 7 uygulama.
+* **Cam Saydamlığı ve Material You Dinamik Renkleri**: %10–%100 saydamlık ve sistem paletine uyum.
+* **Sideloaded / TV Dışı Uygulamalar**: **Yalnızca TV Uygulamaları** veya **Tüm Yüklü Android Uygulamaları** arasında geçiş ve tek tıkla geri yükleme.
 
-<div align="center">
-  <img src="docs/screenshots/iptv_player.png" alt="IPTV Player" width="750"/>
-</div>
+### 🎙️ Evrensel Sesli Arama ve Etkileşimli IPTV
+* **Evrensel Sesli ve Anlık Arama (`🎤`)**: Kumanda mikrofonu veya ekran klavyesiyle yüklü uygulamalar, canlı IPTV kanalları ve web/YouTube içinde aynı anda arayın.
+* **Hızlı Kontrol Merkezi (`Control Center`)**: 12/24 saat, dinamik arka plan, anında Ekran Koruyucu, Sesli Arama, Wi-Fi ve Ayarlar için şeffaf panel.
+* **Çoklu IPTV Liste Yöneticisi ve Sinema Bilgi Çubuğu**: Birden fazla **M3U listesi** ve `XMLTV EPG` ekleyin, **Kanal Şeridi (`◀ / ▶`)**, canlı EPG, Uyku Zamanlayıcı, Görüntü Oranı (`Sığdır`/`Doldur`/`Yakınlaştır`), Kategori PIN Kilidi, Son Kanalı Sürdürme ve hata kurtarma (**Sonraki Kanal** + **15s otomatik deneme**).
+* **Temiz Açılış ve `240dp` Akıllı Saat Küçültme**: Aşağı kaydırırken `240dp` eşiğinde saat otomatik olarak kompakt başlığa dönüşür.
+* **Akıllı Web Yer İmleri**: Yüksek çözünürlüklü simgeleri otomatik önbelleğe alır ve YouTube linklerini **YouTube TV Leanback** modunda açar.
+* **Son Kullanılan Uygulamalar ve GitHub OTA Güncelleyici**: SHA-256 ve imza sertifikası doğrulamalı güncellemeler.
 
----
+### 🔒 Gizlilik, Depolama Yöneticisi, Aile Koruması (PIN) ve Düzenleme
+* **Dahili Uygulama Depolama Yöneticisi**: Uygulamaları APK boyutuna (`MB`) göre sıralayın, Uygulama Bilgisi açın veya **doğrudan kaldırın**.
+* **10 Hızlı Sistem Kısayolu (`Launcher Manager` Dahil)**: **Launcher Manager (Yerel ADB Varsayılan HOME)**, **Geliştirici Seçenekleri**, **Wi-Fi**, **Ethernet**, **Ekran**, **Ses**, **Tarih ve Saat**, **Tüm Sistem Ayarları**, **Uygulama Bilgisi** ve **Depolama Yöneticisi**.
+* **Çift Modlu DNS Kalkanı (AdBlock ve PIN Korumalı Aile Modu)**: Reklam/izleyici engelleme veya sistem genelinde **Aile Koruması**. **Aile Korumasından çıkmak veya PIN değiştirmek kesinlikle 4 haneli PIN gerektirir.**
+* **PIN Korumalı Uygulama ve IPTV Kategori Kilidi**: Hassas uygulamaları ve kanalları kilitleyin.
+* **Sıralama ve Gizleme**: Uygulamaları taşıyın, Oyun/Uygulama olarak ayırın veya sistem uygulamalarını gizleyin.
+* **Güvenli Geri Tuşu**: Ana ekranda Geri tuşuna basınca sistem masaüstüne kazara çıkışı önler.
 
-### 🛍️ 3. Mağaza (TV Uygulama Mağazası)
-* **TV İçin Seçilmiş Katalog:** Google hesabına ihtiyaç duymadan TV için optimize edilmiş en iyi yayın uygulamalarını, medya oynatıcılarını, tarayıcıları ve araçları indirin.
-* **Doğrudan İndirme ve Kurulum:** Gerçek zamanlı indirme çubuğu ve otomatik paket yükleyici başlatma.
-
-<div align="center">
-  <img src="docs/screenshots/store_screen.png" alt="Mağaza" width="750"/>
-</div>
-
----
-
-### 🎮 4. Bulut Oyun Portalları ve Web Uygulamaları
-* **Konsolsuz Oyun Deneyimi:** **Xbox Cloud Gaming**, **NVIDIA GeForce NOW**, **Amazon Luna** ve retro/web oyun portallarına tek tıkla doğrudan erişim.
-* **Oyun Kolu (Gamepad) Uyumlu:** Bluetooth oyun kolunuzu bağlayın ve televizyonunuzu eksiksiz bir oyun merkezine dönüştürün.
-
-<div align="center">
-  <img src="docs/screenshots/gaming_portals.png" alt="Gaming Portals" width="750"/>
-</div>
-
----
-
-### 📥 5. Mini İndirici (Downloader) ve APK Yükleyici
-* **URL veya Kısa Kod ile İndirme:** Kumanda dostu ekran klavyesini kullanarak herhangi bir doğrudan `.apk` bağlantısını veya kısa sayısal kodu girin.
-* **İndirme Geçmişi:** Daha önce indirilen APK dosyalarını kolayca yeniden kurun veya silin.
-
-<div align="center">
-  <img src="docs/screenshots/mini_downloader.png" alt="İndirici (Downloader)" width="750"/>
-</div>
+> ⚠️ **Çocuk / Aile Koruması Modu Hakkında Önemli Not**: Başlatıcı içinden Aile Koruması Modundan çıkmak 4 haneli PIN ile korunur. Ancak **Salsa TV Launcher** cihazın **Varsayılan Ana Ekran Uygulaması** olarak ayarlanmadığı ve **Sistem Ayarları** (ve diğer başlatıcılar/tarayıcılar) da PIN ile kilitlenmediği sürece, **tek başına bir başlatıcı çocuğun başka bir yüklü uygulama veya sistem `Home` düğmesiyle çıkış yapmasını engelleyemez**.
 
 ---
 
-### 🎨 6. Gelişmiş Özelleştirme ve Ebeveyn Kontrolü
-* **4K Duvar Kağıtları ve Temalar:** Onlarca yüksek çözünürlüklü duvar kağıdı (Doğa, Uzay, Soyut, Cyberpunk, Minimal) arasından seçim yapın veya dahili depolama/USB'den özel bir resim belirleyin.
-* **Üst Çubuk Simge Modu:** Ana ekranda **Hızlı Kontrol Merkezi** simgesini göstermeyi, Kontrol Merkezini atlayıp **Doğrudan Ayarlar** simgesini göstermeyi veya **Her İki Simgeyi Birlikte** göstermeyi seçin.
-* **ABD ve Uluslararası Tarih Biçimleri:** ABD sayısal (`MM/dd/yyyy`), ABD uzun (`MMMM d, yyyy`), ABD tam (`EEEE, MMMM d, yyyy`), kısa (`EEE, MMM d`), Uluslararası (`dd/MM/yyyy`), ISO (`yyyy-MM-dd`), Avrupa (`dd.MM.yyyy`) veya gizli.
-* **Arayüz Ölçekleme, Dinamik Renkler (Material You) ve Tüm Android Uygulamaları (Sideloaded APKs):** Sütun sayısını, kart şeffaflığını (%10–%100), **Material You Dinamik Renklerini** ayarlayın ve yalnızca TV uygulamalarını veya **tüm yüklü Android uygulamalarını (mobil APK'lar dahil)** gösterme arasında geçiş yapın.
-* **Sinematik Ekran Koruyucu (`m.youtube.com`), Özel YouTube Videoları ve Fotoğraf Slayt Gösterisi (`Slideshow`):** Ekranda hiç yazı olmadan `m.youtube.com` üzerinden tam ekran videolar oynatır, kendi YouTube videolarınızı ekleyip **anında canlı önizleme** başlatabilirsiniz; veya cihaz/USB klasöründen ya da 4K galerilerden slayt gösterisi (`5sn`–`5dk`), **Ken Burns / Yumuşak Yakınlaştırma / Sabit** hareket, 6 geçiş, 7 atmosferik efekt (**Kar ❄️**, **Ateşböcekleri ✨**, **Yağmur 🌧️**, **Sonbahar Yaprakları 🍂**, **Sakura 🌸**, **Yıldızlar ⭐**, **Bokeh 🔮**), köşe saati ve net arka plan müzikleri (**Bossa Nova**, **Smooth Jazz**, **Calm Ocean Waves**, **Classic Chillout**) veya özel MP3 çalabilirsiniz.
-* **Dahili Uygulama Depolama Yöneticisi ve 10 Hızlı Sistem Kısayolu (`Launcher Manager` dahil):** Yüklü tüm uygulamaları boyutlarına (`MB`) göre görüntüleyin, sistem bilgilerini açın veya yer açmak için **uygulamaları doğrudan kaldırın**; ayrıca 10 hızlı sistem kısayoluna (**Launcher Manager**, **Geliştirici Seçenekleri**, Wi-Fi, Ethernet, Ekran, Ses, Tarih/Saat, Tüm Ayarlar, Uygulama Bilgisi, Depolama Yöneticisi) tek tıkla erişin.
-* **Çift Modlu DNS Kalkanı (AdBlock + Aile Koruması) ve PIN Kilidi:** **Reklam ve İzleyici Engelleme** veya **Aile Koruma Modu** (yetişkin sitelerini sistem genelinde engeller) arasında seçim yapın; uygulamaları ve IPTV kategorilerini 4 haneli PIN koduyla koruyun.
-* **Evrensel Sesli Arama (`🎤`), Sistem Varsayılan Sesli Asistanı, Akıllı Web Yer İmleri ve Çoklu IPTV Listesi:** Kumandanın mikrofon tuşunu doğrudan kullanmak için **Salsa TV**'yi varsayılan sistem sesli asistanı yapın; **birden fazla M3U çalma listesi** yönetin; web yer imlerinde otomatik HD simge çekme ve **YouTube TV Leanback** modunu kullanın; son uygulamalar satırı ve GitHub OTA güncelleyici.
+## 🛡️ Güvenlik ve İzin Şeffaflığı
+
+Salsa TV Launcher katı bir gizlilik odaklı, sıfır telemetri mimarisiyle oluşturulmuştur:
+* **Varsayılan HTTPS (`network_security_config.xml`)**: Şifresiz HTTP trafiği genel olarak kapalıdır (`cleartextTrafficPermitted="false"`); yalnızca HTTPS desteklemeyen eski servisler için sınırlı istisna tanınır.
+* **WebView Güvenli Tarama Etkin**: Tüm gömülü WebView'lerde Google Safe Browsing etkindir (`EnableSafeBrowsing=true`) ve metrik gönderimi kapalıdır (`MetricsOptOut=true`).
+* **Doğrulanmış OTA Güncellemeleri**: `AppUpdateManager`, GitHub'dan indirilen her güncelleme APK'sını kurmadan önce **SHA-256 karma değerini** (`version.json`), **paket adını** ve **APK imza sertifikasını** doğrular.
+* **Tüm Dosyalara Geniş Erişim Yok (`MANAGE_EXTERNAL_STORAGE Yok`)**: Asla `MANAGE_EXTERNAL_STORAGE` istemez; özel duvar kağıtları ve indirmeler için **SAF** seçicilerini ve isteğe bağlı medya/depolama izinlerini (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`, `READ_EXTERNAL_STORAGE` ≤ API 32, `WRITE_EXTERNAL_STORAGE` ≤ API 29) kullanır.
+
+| İzin | Neden Gereklidir |
+| :--- | :--- |
+| `INTERNET` ve `ACCESS_NETWORK_STATE` | IPTV yayınlarını oynatmak, Hava Durumu/Haber/Ekonomi/Spor merkezlerini, Store kataloğunu ve GitHub OTA güncellemelerini almak için gereklidir. |
+| `ACCESS_COARSE_LOCATION` | Hava Durumu bileşeni ve panosu için isteğe bağlı şehir düzeyinde yaklaşık konum (hassas GPS takibi yoktur). |
+| `RECORD_AUDIO` | İsteğe bağlı; yalnızca uygulama içinden **Sesli Aramayı (`🎤`)** başlattığınızda kullanılır. |
+| `REQUEST_INSTALL_PACKAGES` | Yalnızca **Downloader**, **Store** veya **GitHub OTA Güncelleyici** üzerinden açıkça bir APK indirip yüklediğinizde kullanılır. |
+| `REQUEST_DELETE_PACKAGES` | Yalnızca **Uygulama Depolama Yöneticisi** içinden açıkça **Kaldır** seçeneğini seçtiğinizde kullanılır. |
+| `FOREGROUND_SERVICE` ve `BIND_VPN_SERVICE` | Yalnızca harici sunucular olmadan yerel **AdGuard DNS / Aile Koruması Kalkanını** etkinleştirdiğinizde DNS sorgularını yönlendirmek için kullanılır. |
+| `RECEIVE_BOOT_COMPLETED` | Android TV açıldığında başlatıcının ve isteğe bağlı DNS kalkanının düzgün başlamasını sağlar. |
 
 ---
 
@@ -163,95 +181,94 @@ TV uzaktan kumandaları (D-Pad navigasyonu) için özel olarak optimize edilmiş
 
 <div align="center">
 
-| Ayarlar ve TV Kısayolları | Ekran Koruyucu Modları |
+| Ana Ekran ve Ortam Parıltısı | 4K Duvar Kağıtları ve Fotoğraflar |
 | :---: | :---: |
-| *![Ayarlar ve TV Kısayolları](docs/screenshots/settings_screen.png)* | *![Ekran Koruyucu Modları](docs/screenshots/screensaver_modes.jpg)* |
+| *![Ana Ekran](docs/screenshots/home_screen.png)* | *![Duvar Kağıtları](docs/screenshots/wallpaper_grid.png)* |
+
+| Dahili IPTV Oynatıcı | Mağaza (`Store`) |
+| :---: | :---: |
+| *![IPTV Oynatıcı](docs/screenshots/iptv_player.png)* | *![Store](docs/screenshots/store_screen.png)* |
+
+| Oyun Portalları | Downloader |
+| :---: | :---: |
+| *![Oyun Portalları](docs/screenshots/gaming_portals.png)* | *![Downloader](docs/screenshots/mini_downloader.png)* |
+
+| Ayarlar ve TV Kısayolları | Ortam Ekran Koruyucuları |
+| :---: | :---: |
+| *![Ayarlar](docs/screenshots/settings_screen.png)* | *![Ekran Koruyucular](docs/screenshots/screensaver_modes.jpg)* |
 
 | Haber Merkezi | Canlı Spor Merkezi |
 | :---: | :---: |
 | *![Haber Merkezi](docs/screenshots/news_center.png)* | *![Canlı Spor Merkezi](docs/screenshots/sports_hub.png)* |
 
-| Ekonomi Paneli | Canlı Hava Durumu |
+| Ekonomi Panosu | Canlı Hava Durumu |
 | :---: | :---: |
-| *![Ekonomi Paneli](docs/screenshots/economic_dashboard.png)* | *![Canlı Hava Durumu](docs/screenshots/weather_screen.png)* |
+| *![Ekonomi Panosu](docs/screenshots/economic_dashboard.png)* | *![Canlı Hava Durumu](docs/screenshots/weather_screen.png)* |
 
 | Evrensel ve Sesli Arama |
 | :---: |
-| *![Evrensel ve Sesli Arama](docs/screenshots/voice_search.png)* |
+| *![Sesli Arama](docs/screenshots/voice_search.png)* |
 
 </div>
 
 ---
 
-## 🎮 Uzaktan Kumanda Kısayol Kılavuzu
+## 📥 APK İndirme ve Kurulum
 
-Salsa TV Launcher, standart herhangi bir Android TV kumandasıyla zahmetsizce kontrol edilecek şekilde tasarlanmıştır:
+> ℹ️ **Platform Notu**: Salsa TV Launcher öncelikle uzaktan kumanda (`D-Pad`) ile kontrol edilen **Android TV, Google TV ve TV Box** cihazlar için tasarlanmıştır. *(Küçük telefon/dokunmatik ekran desteği şu anda **deneysel / aktif geliştirme aşamasındadır**)*.
 
-| Kumanda Tuşu | Nerede Kullanılır | Yapılan İşlem |
-| :--- | :--- | :--- |
-| **OK / Seçim Tuşu (Kısa Basış)** | Herhangi bir uygulama veya kart | Seçili uygulamayı, kanalı veya portalı açar. |
-| **OK / Seçim Tuşu (Uzun Basış)** | Bir uygulamanın veya kanalın üzerinde | **Hızlı Seçenekler Menüsünü** açar (Taşı, Gizle, PIN ile Kilitle, Oyun Kategorisi, Uygulama Bilgisi, Kaldır). |
-| **Menü Tuşu (☰ Üç Çizgi)** | Ekrana göre değişir | **Ana Ekranda** **Ayarlar**'ı açar, **IPTV**'de (liste ve oynatıcı) **IPTV Ayarları**'nı açar (`INFO`/`GUIDE` bilgi çubuğunu açar/kapatır), **Web Portalları / Oyunlarda** ise **Sanal Fare**yi açıp kapatır. |
-| **Ses / Google Asistan Tuşu (🎤)** | Başlatıcının herhangi bir yerinde | Uygulamaları, IPTV kanallarını aramak veya sesli komut çalıştırmak için **Evrensel Sesli Aramayı** açar. |
-| **Yön Tuşları (D-Pad)** | Tüm uygulama genelinde | Kategoriler, uygulamalar, kanallar ve oynatıcı kontrolleri arasında akıcı geçiş yapar. |
-| **0–9 Rakam Tuşları** | IPTV Kanal Listesi / Oynatıcı | Herhangi bir kanal numarasına anında atlamak için **Hızlı Sayısal Geçiş (Quick Zap)** özelliğini kullanır. |
-| **Geri Tuşu (Back)** | Pencereler / oynatıcı içinde | Açık menüleri kapatır, tam ekran oynatıcıdan çıkar veya ana ekranın en üstüne döner. |
-| **Çift Dokunma (`Double-tap • 2×`)** | Çocuk Modu • Ayarlar • Profiller • Menüler | İlk basışta 2 saniyelik sakin bir uyarı görünür; koruma PIN penceresini açmak için 2 saniye içinde iki kez (`Double-tap`) basın. |
+### Seçenek 1: Doğrudan APK İndirme
+En son derlenen sürüm APK dosyasını doğrudan Android TV cihazınıza indirin:
 
-> 💡 **İpucu:** Bu kılavuzun tamamına uygulama içinden **Ayarlar > Kumanda Kılavuzu** bölümünden de istediğiniz zaman ulaşabilirsiniz.
+👉 **[En Son Salsa TV Launcher APK Dosyasını İndir](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**  
+👉 **[Downloader Kısa Kodu / Doğrudan Bağlantı: aftv.news/8829018](http://aftv.news/8829018)**
 
----
-
-## 🔒 Güvenlik, Gizlilik ve İzin Şeffaflığı
-
-* **Varsayılan HTTPS & WebView Güvenli Tarama:** Tüm ağ bağlantıları `network_security_config.xml` (`cleartextTrafficPermitted="false"`) üzerinden HTTPS öncelikli çalışır; dahili WebView'de **Safe Browsing** (`EnableSafeBrowsing=true`) etkinleştirilmiş ve telemetri (`MetricsOptOut=true`) devre dışı bırakılmıştır.
-* **Doğrulanmış OTA Otomatik Güncellemeleri:** Kurulum başlatılmadan önce indirilen her APK; `version.json` içindeki **SHA-256 özeti**, paket adı ve **APK imza sertifikası** kontrol edilerek doğrulanır.
-* **Geniş Tüm Dosyalara Erişim İzni Yok (`MANAGE_EXTERNAL_STORAGE` Kullanılmaz):** Hiçbir zaman `MANAGE_EXTERNAL_STORAGE` istemez; özel duvar kağıtları ve indirmeler için güvenli **SAF** seçicilerini ve **Ayarlar** ile **Kontrol Merkezi**'nden yönetilebilen isteğe bağlı medya/depolama izinlerini (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`, `READ_EXTERNAL_STORAGE` ≤ API 32, `WRITE_EXTERNAL_STORAGE` ≤ API 29) kullanır.
-* **İzinlerin Açıklaması:**
-  * `INTERNET` & `ACCESS_NETWORK_STATE`: Hava durumu, canlı bilgi panelleri, IPTV yayınları, web portalları ve OTA güncellemeleri için gereklidir.
-  * `ACCESS_COARSE_LOCATION` *(İsteğe bağlı)*: Yalnızca otomatik yerel hava durumu konumu için kullanılır (manuel şehir seçimi de desteklenir).
-  * `RECORD_AUDIO` *(İsteğe bağlı)*: Yalnızca kullanıcı Evrensel Sesli Arama özelliğini başlattığında kullanılır.
-  * `REQUEST_INSTALL_PACKAGES` & `REQUEST_DELETE_PACKAGES`: Mağaza, Mini İndirici, OTA güncellemeleri ve Uygulama Depolama Yöneticisi için gereklidir.
-  * `BIND_VPN_SERVICE`: Yalnızca yerel DNS Kalkanı (AdBlock / Aile Koruması) için cihaz içi VPN tüneli oluşturur; hiçbir trafik harici sunucuya yönlendirilmez.
-  * `RECEIVE_BOOT_COMPLETED`: Cihaz açıldığında seçilen DNS Kalkanını otomatik olarak geri yükler.
-* **PIN Korumalı Aile Modu ve Başlatıcı Sınırlaması:** Aile Koruma Modundan veya Çocuk Profilinden çıkış **4 haneli PIN** gerektirir. *Not:* Tek başına bir Android başlatıcısı, çocukların başka bir uygulama veya sistemin **Home** tuşu üzerinden çıkmasını engelleyemez; en güçlü koruma için Salsa TV'yi **Varsayılan Ana Ekran Başlatıcısı** olarak ayarlayın ve **Sistem Ayarları**'nı PIN ile kilitleyin.
-* **Platform Notu (Mobil / Küçük Dokunmatik Ekranlar):** Salsa TV Launcher öncelikle **Android TV ve Akıllı TV Kutuları** için tasarlanmıştır. Küçük telefon/dokunmatik ekran düzenleri şu anda **deneysel / aktif geliştirme aşamasındadır**.
-
----
-
-## 🛠️ Mimari ve Teknolojiler
-
-* **Dil:** %100 [Kotlin](https://kotlinlang.org/) (Coroutines ve StateFlow).
-* **Arayüz (UI):** %100 [Jetpack Compose](https://developer.android.com/jetpack/compose) + TV uyumlu Material Design 3.
-* **Mimari:** Temiz durum yönetimi (`UiState`) ile MVVM (Model-View-ViewModel).
-* **Medya Oynatma:** HLS/M3U8 yayınları için [AndroidX Media3 / ExoPlayer](https://developer.android.com/guide/topics/media/media3).
-* **Görsel Yükleme:** Optimize edilmiş disk ve bellek önbelleklemesi ile [Coil](https://coil-kt.github.io/coil/).
-* **Ağ ve Hava Durumu:** API anahtarı gerektirmeyen doğru hava durumu verileri için OkHttp + Open-Meteo API.
-
----
-
-## 📦 Kurulum
-
-### Yöntem 1: Doğrudan APK İndirme (Önerilen)
-1. Releases bölümünden [`salsa-tv-launcher.apk`](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk) dosyasını indirin.
-   👉 **[Downloader Kısa Kodu / Doğrudan Bağlantı: aftv.news/8829018](http://aftv.news/8829018)**
-2. USB bellek, *Send Files to TV* veya *Downloader* uygulaması aracılığıyla Android TV'nize aktarın.
-3. APK dosyasını kurun ve istenen izinleri onaylayın.
-4. Kumandanızdaki **Home (Ana Ekran)** tuşuna basın ve varsayılan başlatıcı olarak **Salsa TV Launcher**'ı (**"Her Zaman"**) seçin.
-
-### Yöntem 2: ADB Üzerinden Kurulum
+### Seçenek 2: ADB Üzerinden Kurulum
 ```bash
 # Android TV IP adresinize bağlanın
-adb connect <TV_IP_ADRESINIZ>:5555
+adb connect <YOUR_TV_IP_ADDRESS>:5555
 
-# APK dosyasını kurun
+# APK dosyasını yükleyin
 adb install -r salsa-tv-launcher.apk
 ```
+
+### Seçenek 3: Varsayılan Başlatıcı Olarak Ayarlama (Yerel ADB ile Dahili `Launcher Manager`)
+1. Salsa TV Launcher içinde **Ayarlar > Sistem ve TV Kısayolları** bölümünü açın ve **Launcher Manager** öğesini seçin.
+2. 3 adımlı sihirbazı izleyin: **Geliştirici Seçenekleri ve USB/Ağ Hata Ayıklama** ayarını açın, **Bağlan** düğmesine basın (TV ekranında *"Her zaman izin ver"* seçeneğini bir kez onaylayın) ve harici PC veya telefon olmadan kalıcı varsayılan başlatıcı yapmak için **HOME Olarak Ayarla** düğmesine basın (istediğiniz zaman tek tıkla **Orijinal başlatıcıyı geri yükle** seçeneğiyle).
+
+---
+
+## 🎮 Uzaktan Kumanda Kısayolları
+
+| Kumanda Tuşu | İşlev |
+| :--- | :--- |
+| **D-Pad Yön Tuşları** | Uygulamalar, kanallar ve ayarlar arasında hızlı ve akıcı gezinme. |
+| **OK / D-Pad Orta** | Seçili uygulamayı başlatır veya IPTV kanalını oynatır. |
+| **Uzun Basış OK** | Uygulama/Kanal Yönetim Menüsünü açar (Sırala, PIN Kilitle, Gizle, Oyun kategorisi, Uygulama Bilgisi/Kaldır). |
+| **Rakam Tuşları (`0–9`)** | **Hızlı Kanal Geçişi**: Doğrudan kanala atlamak için Ana Ekranda, IPTV Listesinde veya canlı IPTV Oynatıcıda kanal numarası yazın (`OK` onaylar, `Geri` düzenler). |
+| **Menü (`☰` Üç Çizgi)** | Bağlama duyarlı: Ana Ekranda **Ayarlar**, IPTV içinde **IPTV Ayarları** (`INFO`/`GUIDE` bilgi çubuğunu açar), Web Portalları ve Oyunlarda **Sanal Fare Modu** açıp kapatır. |
+| **Ses / Google Asistan Tuşu (`🎤`)** | Uygulama, IPTV kanalı veya web araması için dahili Sesli Aramayı açar. |
+| **Ayarlar Tuşu (`KEYCODE_SETTINGS`)** | Üst çubuk tercihinize göre Hızlı Kontrol Merkezini veya doğrudan Ayarları açar. |
+| **Geri Tuşu** | Önceki ekrana döner veya sistem masaüstüne çıkmadan güvenle Ana Ekrana döner. |
+| **Çift Dokunuş (`Double-tap • 2×`)** | **Çocuk Modu Koruması**: Çocuk Modunda Ayarlar, Menü (`☰`), Profiller, IPTV veya Uzun `OK` ilk basışta 2 saniyelik sakin uyarı gösterir; 2 saniye içindeki ikinci basış PIN penceresini açar. |
+
+---
+
+## 🛠️ Teknoloji Yığını
+
+* **Programlama Dili**: [Kotlin](https://kotlinlang.org/)
+* **UI Çatısı**: [Jetpack Compose (Material 3)](https://developer.android.com/jetpack/compose)
+* **Mimari**: MVVM + Coroutines ve StateFlow
+* **Görüntü Motoru**: [Coil](https://coil-kt.github.io/coil/)
+* **Medya Oynatma**: [Media3 / ExoPlayer](https://developer.android.com/media/media3)
 
 ---
 
 ## 📄 Lisans ve Telif Hakkı
 
-Bu depo yalnızca derlenmiş kurulum paketlerini (`salsa-tv-launcher.apk`), sürüm doğrulama meta verilerini (`version.json`) ve belgeleri dağıtır; kaynak kodu kamuya açık değildir.
+**© Osama Salsa** tarafından tasarlandı ve geliştirildi.  
+Bu depo resmi derlenmiş APK sürümünü, çok dilli belgeleri, ekran görüntülerini ve doğrulanmış OTA otomatik güncelleme bildirimlerini (`version.json`) barındırır.
 
-**© Osama Salsa** tarafından tasarlandı ve geliştirildi. Tüm hakları saklıdır.
+<div align="center">
+  <sub>Dünya çapında temiz, hızlı ve reklamsız bir Android TV deneyimi için ❤️ ile yapıldı.</sub>
+</div>

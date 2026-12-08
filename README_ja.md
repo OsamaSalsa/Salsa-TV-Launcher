@@ -10,7 +10,8 @@
 *テレビ上の数十もの個別アプリをひとつに統合するオールインワン TV ソリューション。*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.19-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.19-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -40,14 +41,20 @@
 ## 🌟 新機能と最新の強化点
 
 ### 🆕 バージョン 5.19 の新機能
+* **👤 プロフィールごとの厳格な設定・IPTV分離＆軽量 R8 APK**: 各ユーザープロフィールが設定（壁紙、テーマ、時計、天気、ショートカット、キッズモード、DNS保護、バックアップ/復元）に加え、個別の IPTV プレイリスト・チャンネル・お気に入りを完全に分離して保持。R8 最適化により約 **~5.9 MB** のコンパクトな APK を実現しました。
 * **📺 信頼性を高めた IPTV M3U 解析＆21言語エラー通知**: 最大5回の HTTP/HTTPS・相対リダイレクトを手動追跡し、UTF-8 BOM を除去、チャンネル名内のコンマを保持、`#EXTGRP:` と `#EXTVLCOPT` に対応して21言語で明確なエラーを表示します。
 * **🧭 画面状態を保つ言語切替とライフサイクル安定化**: Activity スコープの ViewModel で適切に解放処理を行い、言語変更時も現在の画面と設定セクションを維持し、プロセスごとの自動更新チェックと D-Pad 並べ替え操作を安定化しました。
 * **📦 GitHub Releases 対応のアップデート可能リリース v5.19**: リポジトリ直下に APK を置かず、**GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** 経由で安全に OTA 更新できます。
 
 ### 🆕 バージョン 5.13 の新機能
 * **🌍 21言語対応の動的アプリ名＆タイル（ユーチューブ、ダウンローダー、テクノバルディ）**: `ダウンローダー (Downloader)` を正式に **ダウンローダー（Downloader）** に改称し、**ユーチューブ（YouTube）** や **テクノバルディ（TechnoBaldy）** とともに選択言語に応じて自動翻訳表示します。
-* **🧠 多言語・誤字許容・類似語対応のスマート検索**: 全21言語の名称、タイプミス（`yutube`, `downloder`）、関連語・類似語をアプリ・音声検索・Salsa ストア・IPTV 横断で素早く検出します。
+* **🧠 多言語・誤字許容・類似語対応のスマート検索**: 全21言語の名称、タイプミス（`yutube`, `downloder`）、関連語・類似語をアプリ・音声検索・ストア・IPTV 横断で素早く検出します。
 * **📦 GitHub Releases からのクリーンな配布**: APK ダウンロードおよび OTA 自動更新は **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** を直接使用します。
+
+### 🆕 バージョン 5.12 の新機能
+* **🔢 数字キーによるクイック選局（`0–9` ホーム画面＆IPTV）**: ホーム画面または IPTV 内から 1桁以上のチャンネル番号（例：`12`）を直接入力し、1.1秒後の自動切替（または `OK` で即座に再生）が可能です。
+* **🌦️ ライブアニメーション天気＆21言語の完全翻訳**: 天気ハブにおける太陽・雲・雨・雪・風の連続アニメーションを復元し、気象指標や説明を全21言語へ完全翻訳しました。
+* **🔄 検証済み GitHub 自動アップデート (`releases/latest`)**: 内蔵の OTA アップデーターが `version.json` と GitHub Releases を参照し、SHA-256 ハッシュおよび APK 署名を検証します。
 
 ### 🆕 バージョン 5.10 の新機能
 * **🏠 起動時のシンプルなデフォルトランチャー設定案内（ADB は設定内のみ）**: 起動時は標準の Android システム画面による**デフォルトランチャー**設定のみを案内し、起動時に ADB ダイアログは表示されません。ローカル ADB の **ランチャー管理** は**設定 > システムと TV ショートカット**内に専用配置されています。
@@ -110,7 +117,12 @@
   * **時計と日付モード**：焼き付き防止（ドリフト保護）付きの明るいデジタル時計。
   * **4K 壁紙＆情報モード**：45度のコーナーグラデーション上に時刻、日付、挨拶を美しく表示。
   * **シネマティック動画スクリーンセーバー（`m.youtube.com`、カスタム YouTube 動画＆ライブプレビュー対応）**：暖炉、冬の山小屋、熱帯の滝を画面上のテキストやオーバーレイなしの `m.youtube.com` 全画面でクリーンに再生。**任意の YouTube 動画 URL/ID の追加**、プリセットの削除・復元、設定画面からの**即時ライブプレビュー再生**に対応しています。
-  * **フォトスライドショー・スクリーンセーバー（`Slideshow`）**：本体ストレージ／USBの指定フォルダ、選択した写真、または内蔵4Kギャラリーをスライド再生。表示時間（`5秒`〜`5分`）、モーション（**Ken Burns**／**ソフトズーム**／**静止**）、6種類の切り替え効果、7種類の環境エフェクト（**降雪 ❄️**、**ホタル ✨**、**小雨 🌧️**、**紅葉 🍂**、**桜吹雪 🌸**、**星空 ⭐**、**ボケ光 🔮**）、コーナー時計、クリアな内蔵BGM（**Bossa Nova**、**Smooth Jazz**、**Calm Ocean Waves**、**Classic Chillout**）や MP3 再生に対応。
+  * **フォトスライドショー・スクリーンセーバー（`Slideshow`）**：本体ストレージ／USBのフォルダ、選択写真、または内蔵4Kギャラリーをリビングギャラリーとして再生：
+    * **表示時間とシャッフル**：写真ごとの表示間隔（`5秒`、`10秒`、`15秒`、`30秒`、`1分`、`5分`）およびシャッフル再生。
+    * **写真モーション**：**Ken Burns（パン＆ズーム）**、**ソフトズーム**、または **静止**。
+    * **切り替えトランジション**：**クロスフェード**、**横スライド**、**ズーム＆フェード**、**ソフトスケール**、**3Dフリップ**、または **ランダム**。
+    * **大気・環境エフェクト**：**降雪 ❄️**、**ホタル ✨**、**小雨 🌧️**、**紅葉 🍂**、**桜吹雪 🌸**、**星空 ⭐**、または **ボケ光 🔮**。
+    * **コーナー時計＆BGM**：45度コーナー時計・日付・挨拶に加え、クリアな内蔵音楽（**Bossa Nova**、**Smooth Jazz**、**Calm Ocean Waves**、**Classic Chillout**、環境音）または独自 MP3 再生（音量・夜間減光対応）。
 
 ### 🕒 時計・日付・挨拶メッセージの高度なカスタマイズ
 * **21言語対応タイポグラフィ**：**日本語**、**アラビア語（Cairo フォント）**、**英語**、**ドイツ語**、**フランス語**、**イタリア語**、**スペイン語**、**ロシア語**、**ポルトガル語**、**トルコ語**、**ポーランド語**、**オランダ語**、**ギリシャ語**、**インドネシア語**、**ベトナム語**、**タイ語**、**中国語**、**韓国語**、**ヒンディー語**、**ウルドゥー語**、**ペルシア語** に完全対応。
@@ -148,11 +160,21 @@
 
 ## 🛡️ セキュリティと権限の透明性
 
+Salsa TV Launcher はトラッキングやデータ収集を一切行わないプライバシー重視の設計です：
 * **デフォルト HTTPS 通信（`network_security_config.xml`）**：非暗号化 HTTP 通信を原則無効化（`cleartextTrafficPermitted="false"`）し、必要な例外のみ最小限に限定しています。
 * **WebView セーフブラウジング有効**：全 WebView で Google Safe Browsing を有効化（`EnableSafeBrowsing=true`）、統計送信を無効化（`MetricsOptOut=true`）。
 * **検証済み OTA 自動アップデート**：GitHub からの更新 APK をインストールする前に、**SHA-256 ハッシュ**（`version.json`）、**パッケージ名**、**APK 署名証明書**の一致を厳格に検証します。
 * **全ファイルへの広範なアクセス権なし（`MANAGE_EXTERNAL_STORAGE` 不使用）**：`MANAGE_EXTERNAL_STORAGE` は一切要求せず、安全な **SAF** ピッカーに加え、**設定**および**コントロールセンター**から任意に許可できるメディア／ストレージ権限（`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`、`READ_EXTERNAL_STORAGE` ≤ API 32、`WRITE_EXTERNAL_STORAGE` ≤ API 29）をカスタム壁紙とダウンロード保存に使用します。
-* **権限の用途**：`INTERNET`/`ACCESS_NETWORK_STATE`（IPTV・情報ボード・ストア・OTA）、任意の `ACCESS_COARSE_LOCATION`（都市レベルの天気）、任意の `RECORD_AUDIO`（音声検索 `🎤` のみ）、`REQUEST_INSTALL_PACKAGES`/`REQUEST_DELETE_PACKAGES`（ユーザー操作時のAPK導入／削除）、`BIND_VPN_SERVICE`（ローカル AdGuard DNS 保護）、`RECEIVE_BOOT_COMPLETED`。
+
+| 権限 | 用途 |
+| :--- | :--- |
+| `INTERNET` & `ACCESS_NETWORK_STATE` | IPTV 再生、天気・ニュース・経済・スポーツ情報ハブ、ストアの取得、GitHub OTA 更新確認に必要です。 |
+| `ACCESS_COARSE_LOCATION` | 地域の天気ウィジェット・ダッシュボード用の任意のおおよその位置情報（都市レベル、高精度 GPS 追跡なし）。 |
+| `RECORD_AUDIO` | 任意。アプリ内の**音声検索（`🎤`）**を開いてアプリ・チャンネル・Web を音声検索する場合のみ使用します。 |
+| `REQUEST_INSTALL_PACKAGES` | **ダウンローダー**、**ストア**、または **GitHub OTA 自動アップデーター**から APK を明示的に導入する場合のみ使用します。 |
+| `REQUEST_DELETE_PACKAGES` | **アプリストレージ管理**または管理メニューからユーザー自身がアプリを**アンインストール**する場合のみ使用します。 |
+| `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | 外部サーバーを介さずローカルで DNS をフィルタリングする **AdGuard DNS / ファミリー保護シールド** 有効時のみ使用します。 |
+| `RECEIVE_BOOT_COMPLETED` | Android TV 起動時にランチャーと任意の DNS シールドを自動復元します。 |
 
 ---
 
@@ -228,6 +250,7 @@ adb install -r salsa-tv-launcher.apk
 | **数字キー (`0–9`)** | **クイック選局**：ホーム画面・IPTV 一覧・プレーヤーでチャンネル番号を入力して直接ジャンプ（`OK` で確定、`戻る` で修正）。 |
 | **メニュー (`☰` 三本線)** | 画面に応じて動作：**ホーム画面**では **設定** を開き、**IPTV**（一覧＆プレーヤー）では **IPTV設定** を開き（`INFO`/`GUIDE` でチャンネル情報バー切替）、**Webポータル・ゲーム**では **仮想マウスモード** を切り替えます。 |
 | **音声 / Google アシスタント (`🎤`)** | アプリ内の音声検索を開き、アプリや IPTV チャンネルを素早く検索。 |
+| **設定ボタン (`KEYCODE_SETTINGS`)** | 上部バーのアイコン設定に応じて、クイックコントロールセンターまたは設定画面を直接開きます。 |
 | **戻るボタン** | 前の画面に戻る、またはホーム画面から終了せず安全に待機。 |
 | **ダブルタップ (`Double-tap • 2×`)** | **キッズモード保護**：キッズモードで設定・メニュー（`☰`）・プロフィール・IPTV・`OK`長押しを1回押すと2秒間の案内を表示、2秒以内の2回目で保護PIN入力を開きます。 |
 

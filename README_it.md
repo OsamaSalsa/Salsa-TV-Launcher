@@ -10,7 +10,8 @@
 *La soluzione All-in-One che sostituisce dozzine di app separate sul tuo televisore.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.19-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.19-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -40,6 +41,7 @@ La maggior parte dei launcher TV attuali è piena di annunci forzati, pesanti an
 ## 🌟 Nuove funzionalità e ultimi miglioramenti
 
 ### 🆕 Novità della Versione 5.19
+* **👤 Isolamento rigoroso di impostazioni e IPTV per profilo + APK R8 compatto**: Ogni profilo utente mantiene ora preferenze completamente separate (sfondo, tema, orologio, meteo, scorciatoie, Modalità Bambini, scudo DNS, backup/ripristino) insieme a playlist, canali e preferiti IPTV indipendenti, mentre la compressione R8 genera un APK da **~5,9 MB**.
 * **📺 Parsing IPTV M3U più affidabile ed errori tradotti**: Gestisce manualmente fino a 5 reindirizzamenti HTTP/HTTPS e relativi, rimuove il BOM UTF-8, preserva le virgole nei nomi dei canali, supporta `#EXTGRP:` e `#EXTVLCOPT` e mostra errori chiari in tutte le 21 lingue.
 * **🧭 Cambio lingua fluido e ciclo di vita stabile**: ViewModel legati all'Activity con pulizia corretta, mantenimento della schermata attiva e della sezione Impostazioni al cambio lingua, controllo aggiornamenti una sola volta per processo e riordino D-Pad verificato.
 * **📦 Versione 5.19 aggiornabile tramite GitHub Releases**: Distribuzione OTA pulita tramite **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** senza file APK nella root del repository.
@@ -48,6 +50,11 @@ La maggior parte dei launcher TV attuali è piena di annunci forzati, pesanti an
 * **🌍 Nomi e Riquadri Dinamici in 21 Lingue (YouTube, Downloader, TechnoBaldy)**: `Downloader` è stato rinominato ufficialmente in **Downloader** e insieme a **YouTube**, **TechnoBaldy** e ai portali integrati si aggiorna dinamicamente in tutte le 21 lingue.
 * **🧠 Ricerca Intelligente Multilingue con Tolleranza agli Errori e Parole Simili**: Cerca contemporaneamente in 21 lingue, riconosce gli errori di battitura (`yutube`, `downloder`) e trova parole simili in App, Ricerca Vocale, Negozio e IPTV.
 * **📦 Distribuzione Pulita via GitHub Releases**: Download APK e aggiornamenti OTA direttamente da **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)**.
+
+### 🆕 Novità della Versione 5.12
+* **🔢 Cambio canale numerico intelligente (`0–9` su Home e IPTV)**: Digita numeri di canale a una o più cifre (es. `12`) direttamente dalla schermata Home o da IPTV con una finestra fluida di 1,1 secondi (o conferma immediata con `OK`).
+* **🌦️ Scene meteo animate in tempo reale e traduzione completa**: Ripristinate le animazioni continue di sole, nuvole, pioggia, neve e vento nel centro Meteo, con traduzione completa di metriche e descrizioni in tutte le 21 lingue.
+* **🔄 Aggiornamento automatico GitHub verificato (`releases/latest`)**: L'updater OTA controlla `version.json` e GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`) verificando hash SHA-256 e firma APK.
 
 ### 🆕 Novità della Versione 5.10
 * **🏠 Richiesta pulita di Launcher Predefinito all'avvio (ADB solo nelle Impostazioni)**: All'avvio l'app chiede esclusivamente di impostarla come **Launcher Predefinito** tramite i dialoghi standard Android, senza finestre ADB all'apertura; il **Gestore Launcher (ADB locale)** è accessibile esclusivamente in **Impostazioni > Sistema e Scorciatoie TV**.
@@ -109,7 +116,12 @@ La maggior parte dei launcher TV attuali è piena di annunci forzati, pesanti an
   * **Orologio e data**: Grande orologio luminoso con protezione burn-in per pannelli TV.
   * **Sfondo 4K con info in basso**: Gradiente a 45° che risalta orario, data e messaggio di benvenuto.
   * **Video cinematografico a schermo intero via `m.youtube.com` e video personalizzati**: Camini caldi, chalet innevati o cascate riprodotti in modo pulito via `m.youtube.com` senza testi né sovrapposizioni, con possibilità di **aggiungere video YouTube personalizzati**, ripristinare i preset e avviare un'**anteprima immediata** dalle Impostazioni.
-  * **Presentazione foto (`Slideshow`)**: Mostra le foto da una cartella su memoria/USB, foto selezionate o gallerie 4K con durata regolabile (`5s`–`5m`), movimento **Ken Burns / Zoom delicato / Statico**, 6 transizioni di ingresso, effetti particellari (**Neve ❄️**, **Lucciole ✨**, **Pioggia 🌧️**, **Foglie d'autunno 🍂**, **Sakura 🌸**, **Stelle ⭐**, **Bokeh 🔮**), orologio in angolo e brani musicali nitidi (**Bossa Nova**, **Smooth Jazz**, **Calm Ocean Waves**, **Classic Chillout**) o MP3 personalizzato.
+  * **Presentazione foto (`Slideshow`)**: Trasforma la tua TV in una galleria vivente usando una cartella su memoria/USB, foto selezionate o gallerie 4K:
+    * **Durata & Riproduzione casuale**: Intervallo regolabile per foto (`5s`, `10s`, `15s`, `30s`, `1m`, `5m`) con ordine casuale opzionale.
+    * **Movimento foto**: Scegli **Ken Burns (Panoramica e Zoom)**, **Zoom delicato** o **Statico**.
+    * **Transizioni di ingresso**: **Dissolvenza incrociata**, **Scorrimento orizzontale**, **Zoom e dissolvenza**, **Scala morbida**, **Capovolgimento 3D** o **Casuale**.
+    * **Effetti particellari atmosferici**: **Neve ❄️**, **Lucciole ✨**, **Pioggia delicata 🌧️**, **Foglie d'autunno 🍂**, **Petali di sakura 🌸**, **Stelle scintillanti ⭐** o **Luci Bokeh 🔮**.
+    * **Orologio in angolo & musica ambientale**: Mostra orologio, data e saluto a 45° con tracce musicali cristalline (**Bossa Nova**, **Smooth Jazz**, **Calm Ocean Waves**, **Classic Chillout**, suoni ambientali) o MP3 personalizzato con controllo volume e attenuazione notturna.
 
 ### 🕒 Personalizzazione totale di orologio, data e saluti
 * **Tipografia multilingue (21 lingue)**: Traduzione completa in **Italiano**, **Arabo (Font Cairo)**, **Inglese**, **Tedesco**, **Francese**, **Spagnolo**, **Russo**, **Portoghese**, **Turco**, **Polacco**, **Olandese**, **Greco**, **Indonesiano**, **Vietnamita**, **Thailandese**, **Cinese**, **Giapponese**, **Coreano**, **Hindi**, **Urdu** e **Persiano**.
@@ -148,11 +160,21 @@ La maggior parte dei launcher TV attuali è piena di annunci forzati, pesanti an
 
 ## 🛡️ Sicurezza e Trasparenza dei Permessi
 
+Salsa TV Launcher è progettato secondo rigorosi principi di privacy e zero telemetria:
 * **HTTPS predefinito (`network_security_config.xml`)**: Il traffico HTTP non crittografato è disattivato globalmente (`cleartextTrafficPermitted="false"`), con eccezioni mirate solo dove necessario.
 * **Navigazione Sicura WebView attiva**: Google Safe Browsing abilitato (`EnableSafeBrowsing=true`) con telemetria disattivata (`MetricsOptOut=true`).
 * **Aggiornamenti OTA Verificati**: Prima di installare aggiornamenti da GitHub, `AppUpdateManager` verifica l'hash **SHA-256** (`version.json`), il **nome del pacchetto** e il **certificato di firma APK**.
 * **Nessun permesso esteso su tutti i file (`No MANAGE_EXTERNAL_STORAGE`)**: Non richiede mai `MANAGE_EXTERNAL_STORAGE`; utilizza i selettori **SAF** insieme ai permessi multimediali/archiviazione facoltativi (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`, `READ_EXTERNAL_STORAGE` ≤ API 32, `WRITE_EXTERNAL_STORAGE` ≤ API 29) gestibili da **Impostazioni** e **Centro di Controllo** per sfondi personalizzati e download.
-* **Motivo dei permessi**: `INTERNET`/`ACCESS_NETWORK_STATE` (IPTV, pannelli, store, OTA), `ACCESS_COARSE_LOCATION` opzionale (meteo cittadino approssimativo), `RECORD_AUDIO` opzionale (solo per Ricerca Vocale `🎤`), `REQUEST_INSTALL_PACKAGES`/`REQUEST_DELETE_PACKAGES` (solo su azione esplicita dell'utente), `BIND_VPN_SERVICE` (scudo locale AdGuard DNS) e `RECEIVE_BOOT_COMPLETED`.
+
+| Permesso | Perché è richiesto |
+| :--- | :--- |
+| `INTERNET` e `ACCESS_NETWORK_STATE` | Necessario per riprodurre canali IPTV, caricare pannelli live (Meteo/Notizie/Economia/Sport), catalogo Negozio e aggiornamenti OTA GitHub. |
+| `ACCESS_COARSE_LOCATION` | Posizione approssimativa facoltativa (a livello di città, nessun tracciamento GPS preciso) per il widget e pannello Meteo. |
+| `RECORD_AUDIO` | Facoltativo; usato esclusivamente quando avvii la **Ricerca Vocale (`🎤`)** per cercare app, canali IPTV o sul web. |
+| `REQUEST_INSTALL_PACKAGES` | Usato solo quando scarichi e installi esplicitamente un APK tramite **Downloader**, **Negozio** o **Aggiornamento OTA GitHub**. |
+| `REQUEST_DELETE_PACKAGES` | Usato solo quando scegli esplicitamente di **Disinstallare** un'app da **Gestione archiviazione** o dal menu gestione. |
+| `FOREGROUND_SERVICE` e `BIND_VPN_SERVICE` | Usato solo attivando lo **Scudo AdGuard DNS / Protezione Famiglia** locale per filtrare query DNS senza server esterni. |
+| `RECEIVE_BOOT_COMPLETED` | Consente al launcher e allo scudo DNS opzionale di avviarsi regolarmente all'accensione della TV. |
 
 ---
 
@@ -204,9 +226,16 @@ Scarica il file APK ufficiale pronto all'uso direttamente sul tuo dispositivo An
 
 ### Opzione 2: Installazione via ADB
 ```bash
+# Connettiti all'indirizzo IP della tua Android TV
 adb connect <IP_DELLA_TV>:5555
+
+# Installa l'APK
 adb install -r salsa-tv-launcher.apk
 ```
+
+### Opzione 3: Impostazione come Launcher Predefinito (`Launcher Manager` integrato via ADB locale)
+1. Apri **Impostazioni > Sistema e Scorciatoie TV** in Salsa TV Launcher e seleziona **Launcher Manager**.
+2. Segui la procedura guidata in 3 passaggi: abilita **Opzioni sviluppatore e Debug USB/Rete**, premi **Connetti** (approva *"Consenti sempre"* sulla TV) e premi **Imposta come HOME** per rendere Salsa TV il launcher predefinito permanente senza bisogno di PC o telefono esterni (con ripristino in 1 clic in qualsiasi momento).
 
 ---
 
@@ -219,9 +248,20 @@ adb install -r salsa-tv-launcher.apk
 | **Pressione prolungata OK** | Apre le opzioni dell'app/canale (Sposta, Blocca con PIN, Nascondi, Giochi, Info/Disinstalla). |
 | **Tasti Numerici (`0–9`)** | **Cambio Rapido Canale**: digita il numero del canale dalla Home, dalla lista IPTV o dal player per passare subito a quel canale (`OK` per confermare, `Indietro` per modificare). |
 | **Tasto Menu (`☰` Tre linee)** | Contestuale: apre le **Impostazioni** nella Home, apre le **Impostazioni IPTV** in IPTV (`INFO`/`GUIDE` mostrano la barra info del player) e attiva/disattiva il **Mouse Virtuale** nei portali web e giochi. |
-| **Doppio tocco (`Double-tap • 2×`)** | **Protezione Modalità Bambini**: in Modalità Bambini, la 1ª pressione su Impostazioni, Menu (`☰`), Profili, IPTV o `OK` prolungato mostra un avviso di 2s; la 2ª pressione entro 2s apre il PIN. |
 | **Tasto Voce / Google Assistant (`🎤`)** | Apre la ricerca vocale integrata per trovare app o canali IPTV. |
+| **Tasto Impostazioni (`KEYCODE_SETTINGS`)** | Apre il Centro di Controllo Rapido o passa direttamente alle Impostazioni (in base alla preferenza barra superiore). |
 | **Tasto Indietro** | Torna alla schermata precedente o alla home in sicurezza. |
+| **Doppio tocco (`Double-tap • 2×`)** | **Protezione Modalità Bambini**: in Modalità Bambini, la 1ª pressione su Impostazioni, Menu (`☰`), Profili, IPTV o `OK` prolungato mostra un avviso di 2s; la 2ª pressione entro 2s apre il PIN. |
+
+---
+
+## 🛠️ Stack Tecnologico
+
+* **Linguaggio**: [Kotlin](https://kotlinlang.org/)
+* **Framework UI**: [Jetpack Compose (Material 3)](https://developer.android.com/jetpack/compose)
+* **Architettura**: MVVM + Coroutines & StateFlow
+* **Motore Immagini**: [Coil](https://coil-kt.github.io/coil/)
+* **Riproduzione Media**: [Media3 / ExoPlayer](https://developer.android.com/media/media3)
 
 ---
 
