@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.17
+# 📺 Salsa TV Launcher v5.18
 
 **Modern, ultra hızlı ve sinematik bir TV arayüzü ile ev eğlencesinin geleceğini deneyimleyin.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.17-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.18-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Download APK](https://img.shields.io/badge/Download-APK%20Release-FF0055?style=for-the-badge&logo=github)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
@@ -34,10 +34,10 @@ TV uzaktan kumandaları (D-Pad navigasyonu) için özel olarak optimize edilmiş
 
 ## 🚀 Temel Özellikler
 
-### 🆕 Sürüm 5.17 Yenilikleri
+### 🆕 Sürüm 5.18 Yenilikleri
 * **📺 Daha Güvenilir IPTV M3U Ayrıştırma ve Yerelleştirilmiş Hatalar**: En fazla 5 HTTP/HTTPS ve göreli yönlendirmeyi manuel takip eder, UTF-8 BOM temizler, kanal adlarındaki virgülleri korur, `#EXTGRP:` ve `#EXTVLCOPT` destekler ve 21 dilde net hata mesajları sunar.
 * **🧭 Kesintisiz Dil Değişimi ve Yaşam Döngüsü Kararlılığı**: Activity kapsamlı ViewModel temizliği, dil değişiminde mevcut ekranın ve Ayarlar bölümünün korunması, süreç başına tek otomatik güncelleme denetimi ve doğrulanmış D-Pad sıralama.
-* **📦 GitHub Releases Üzerinden Güncellenebilir 5.17 Sürümü**: Ana dizinde APK dosyası olmadan doğrudan **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** ile OTA güncelleme desteği.
+* **📦 GitHub Releases Üzerinden Güncellenebilir 5.18 Sürümü**: Ana dizinde APK dosyası olmadan doğrudan **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** ile OTA güncelleme desteği.
 
 ### 🆕 Sürüm 5.13 Yenilikleri
 * **🌍 21 Dilde Dinamik Uygulama Adları ve Kartları (YouTube, İndirici, TechnoBaldy)**: `İndirici (Downloader)` resmi olarak **İndirici (Downloader)** adına geçti; **YouTube**, **İndirici**, **TechnoBaldy** ve yerleşik portallar seçili uygulama diline göre dinamik olarak güncellenir.

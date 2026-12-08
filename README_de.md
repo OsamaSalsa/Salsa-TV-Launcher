@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.17
+# 📺 Salsa TV Launcher v5.18
 
 ![Startbildschirm](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *Die All-in-One-TV-Lösung, die Dutzende einzelner Apps auf Ihrem Gerät ersetzt.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.17-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.18-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
@@ -39,10 +39,10 @@ Die meisten Smart-TV-Launcher sind heute mit erzwungener Werbung, schweren Video
 
 ## 🌟 Neue Funktionen & aktuelle Verbesserungen
 
-### 🆕 Neu in Version 5.17
+### 🆕 Neu in Version 5.18
 * **📺 Zuverlässigeres IPTV-M3U-Parsing & lokalisierte Fehler**: Folgt bis zu 5 HTTP/HTTPS- und relativen Weiterleitungen manuell, entfernt UTF-8-BOM-Markierungen, bewahrt Kommas in Sendernamen, unterstützt `#EXTGRP:` und `#EXTVLCOPT` und zeigt klare Fehlermeldungen in allen 21 Sprachen.
 * **🧭 Stabiler Lebenszyklus & Sprachwechsel ohne Reset**: Activity-gebundene ViewModels mit sauberer Bereinigung, Erhalt des aktiven Bildschirms und Einstellungsbereichs beim Sprachwechsel, einmalige Update-Prüfung pro Prozess und zuverlässige D-Pad-Neuanordnung.
-* **📦 Aktualisierbares Release v5.17 über GitHub Releases**: Saubere OTA-Verteilung über **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** ohne APK-Datei im Hauptverzeichnis.
+* **📦 Aktualisierbares Release v5.18 über GitHub Releases**: Saubere OTA-Verteilung über **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** ohne APK-Datei im Hauptverzeichnis.
 
 ### 🆕 Neu in Version 5.13
 * **🌍 Dynamische Namen & Kacheln in 21 Sprachen (YouTube, Downloader, TechnoBaldy)**: `Downloader` wurde offiziell in **Downloader** umbenannt und zusammen mit **YouTube**, **TechnoBaldy** sowie den weiteren integrierten Portalen dynamisch an alle 21 App-Sprachen angepasst.

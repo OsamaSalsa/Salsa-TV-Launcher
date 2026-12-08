@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
-  "versionName": "5.17",
+  "versionCode": 41,
+  "versionName": "5.18",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "e58e213e058f8194e5dc9e01d3202128c5d89b40e213b4aba9192d2011bd4ef6",
-  "changelog": "Salsa TV Launcher v5.17 (Compact) - Removed unused mockup drawables, switched all UI screens and animation helpers to reuse the singleton SalsaTvApp preferences store, kept all dynamic ambient backgrounds and screensavers intact, and packaged as a compact R8-minified APK.",
+  "sha256": "12dff237c41c7eb39b20bb5c0890ea428a548e723418c81fae97db7797141ef2",
+  "changelog": "Salsa TV Launcher v5.18 (Compact) - Borderless white glass behind favorite and IPTV channels with exact 1:1 opacity scaling (25%-100%) and adaptive text contrast, plus compact R8-minified APK packaging.",
   "mandatory": false
 }
