@@ -31,7 +31,7 @@ La maggior parte dei launcher TV attuali è piena di annunci forzati, pesanti an
 2. **📺 Player IPTV con canali preferiti in home**: Supporto playlist M3U e avvio con 1 clic dei canali preferiti.
 3. **🎥 YouTube**: Esperienza YouTube Leanback ottimizzata per TV con riproduzione ospite rapida.
 4. **📥 Downloader**: Downloader ad alta velocità per file e APK con installatore automatico intelligente.
-5. **🛒 Salsa Store**: Negozio web integrato per esplorare e installare comodamente app per Android TV.
+5. **🛒 Negozio (`Store`)**: Negozio web integrato per esplorare e installare comodamente app per Android TV.
 6. **🕹️ 4 portali di giochi online**: Migliaia di giochi HTML5 istantanei senza download (**CrazyGames**, **Poki**, **Playhop**, **EasyGames**).
 7. **🛡️ Blocco pubblicità a livello di sistema**: Protezione AdGuard DNS integrata per bloccare annunci e tracker su tutto il dispositivo.
 
@@ -46,7 +46,7 @@ La maggior parte dei launcher TV attuali è piena di annunci forzati, pesanti an
 
 ### 🆕 Novità della Versione 5.13
 * **🌍 Nomi e Riquadri Dinamici in 21 Lingue (YouTube, Downloader, TechnoBaldy)**: `Downloader` è stato rinominato ufficialmente in **Downloader** e insieme a **YouTube**, **TechnoBaldy** e ai portali integrati si aggiorna dinamicamente in tutte le 21 lingue.
-* **🧠 Ricerca Intelligente Multilingue con Tolleranza agli Errori e Parole Simili**: Cerca contemporaneamente in 21 lingue, riconosce gli errori di battitura (`yutube`, `downloder`) e trova parole simili in App, Ricerca Vocale, Salsa Store e IPTV.
+* **🧠 Ricerca Intelligente Multilingue con Tolleranza agli Errori e Parole Simili**: Cerca contemporaneamente in 21 lingue, riconosce gli errori di battitura (`yutube`, `downloder`) e trova parole simili in App, Ricerca Vocale, Negozio e IPTV.
 * **📦 Distribuzione Pulita via GitHub Releases**: Download APK e aggiornamenti OTA direttamente da **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)**.
 
 ### 🆕 Novità della Versione 5.10
@@ -80,7 +80,7 @@ La maggior parte dei launcher TV attuali è piena di annunci forzati, pesanti an
 
 ### 📦 In Evidenza dalla Versione 3.1
 * **🧸 Modalità Bambini (`Kids Mode`) & 4 Temi Bambini su GitHub (`Unicorno Arcobaleno`, `Giardino Magico`, `Esploratore Spaziale`, `Giungla dei Dinosauri`)**: Crea profili dedicati ai bambini protetti da un **PIN obbligatorio a 4 cifre** (impostato alla creazione) per accedere alle Impostazioni o ai menu di modifica. Offre una barra superiore con **sole Impostazioni** (Orologio, Meteo, Data e pulsante Impostazioni), caratteri **Playpen Sans Arabic** / **Comic Relief**, icone originali e banner Android TV preservati fedelmente, **Protezione DNS Famiglia** attiva automaticamente e **4 temi bambini** con sfondi `1920×1080` scaricati automaticamente da GitHub (`/kids_themes/`).
-* **🛒 Catalogo `Salsa Store` 100% Live e Categorie TV Native**: Nessun nome di app è memorizzato nell'applicazione — a ogni apertura **Salsa Store** carica in tempo reale nomi, icone, descrizioni e link nel layout nativo per categorie, con **Browser web** come prima categoria, seguito da **Social media** e dalle restanti categorie.
+* **🛒 Catalogo `Negozio` 100% Live e Categorie TV Native**: Nessun nome di app è memorizzato nell'applicazione — a ogni apertura **Negozio** carica in tempo reale nomi, icone, descrizioni e link nel layout nativo per categorie, con **Browser web** come prima categoria, seguito da **Social media** e dalle restanti categorie.
 * **⌨️ Tastiera a Schermo Automatica per Campi di Testo e Ricerca Web (Escluso YouTube)**: Cliccando su qualsiasi casella di testo o barra di ricerca nei siti web si apre subito la tastiera predefinita di sistema per digitare (ad eccezione di **YouTube**, che utilizza la propria tastiera integrata).
 * **🔐 Sistema PIN per Profilo, Doppia Conferma Mascherata, Blocco Accesso Profilo & `Master PIN` Admin**: Rimosso qualsiasi PIN predefinito (`1234` non esiste più). Prima di bloccare app, sezioni o categorie IPTV è necessario creare un PIN a 4 cifre **inserendolo due volte per conferma**. Il PIN è sempre mascherato (`••••`), la modifica o rimozione richiede il PIN attuale, ogni profilo dispone del **Blocco accesso con PIN**, e il profilo **`Main` è l'Amministratore (`Admin`)** (non eliminabile) il cui PIN funge da **`Master PIN Code`** per accedere o modificare qualsiasi profilo in caso di PIN dimenticato.
 * **🎙️ Ricerca Vocale Android TV Più Affidabile**: Collegamento diretto al servizio vocale Android TV (`katniss`) con maggiore tolleranza per il microfono del telecomando Bluetooth e nuovo tentativo automatico.
@@ -90,11 +90,11 @@ La maggior parte dei launcher TV attuali è piena di annunci forzati, pesanti an
 * **🎞️ Salvaschermo Video Locale da Dispositivo / USB (`Media3 / ExoPlayer`)**: Oltre agli streaming puliti a schermo intero via `m.youtube.com` senza sovrapposizioni, seleziona qualsiasi video locale dalla memoria TV o da chiavetta USB tramite il selettore sicuro senza permessi (`SAF`) per la riproduzione fluida in loop.
 * **📡 Salvaschermo Testo Broadcast (12 Temi Animati, Sfondi Scuri Dinamici e Lettore Vocale)**: 12 temi studio unici — 6 classici più 6 nuovi temi creativi (**Aurora Silk**, **Synthwave 80s**, **Cosmic Orbit**, **Royal Arabesque**, **Audio Studio Equalizer**, **Crystal Prism Hologram**) — con animazioni, layout e **sfondi scuri dinamici dedicati a ogni tema** con ombre colorate cangianti + anteprime live nelle Impostazioni, righe modificabili (`3–15s`), **Lettore Vocale (TTS)** che attende la fine della lettura prima di avanzare, e musica ambientale o MP3 locale opzionale.
 * **📺 Ripristino Intelligente Errori IPTV (`Canale Successivo` + 15s) & Regalo Segreto 3× OK**: Quando un canale IPTV non si avvia, mostra una schermata essenziale con un solo pulsante (**Canale Successivo**) e un **conto alla rovescia di 15 secondi** che ritenta automaticamente lo stesso canale. Inoltre, premendo `OK` 3 volte sulla scheda IPTV vuota si sbloccano le playlist integrate con un'animazione celebrativa.
-* **🛒 Categorie Top Salsa Store & Salvaschermo Video Pulito `m.youtube.com`**: **Salsa Store** posiziona **Browser Web** e **Social Media** in cima al catalogo da 9 categorie di utilità e player Android TV verificati (con fallback offline); il salvaschermo video riproduce sempre a schermo intero via `m.youtube.com` senza testi né overlay sullo schermo.
+* **🛒 Categorie Top Negozio & Salvaschermo Video Pulito `m.youtube.com`**: **Negozio** posiziona **Browser Web** e **Social Media** in cima al catalogo da 9 categorie di utilità e player Android TV verificati (con fallback offline); il salvaschermo video riproduce sempre a schermo intero via `m.youtube.com` senza testi né overlay sullo schermo.
 * **🎨 Impostazioni UI Live (`Live UI Settings`) — Formato Ora Diretto**: La barra trasparente sulla Home ora include un selettore diretto del **Formato Ora** (**`24h • 22:00`** vs **`12h • AM/PM`**) accanto a dimensione orologio e formato data, insieme all'anteprima in tempo reale per sfondi 4K, luminosità, offset app, griglia, opacità, saluti, meteo, filtro notte, Material You e modalità leggera.
 * **🖥️ Salvaschermo Pannelli Live, Lettore Vocale & Musica Unificata Cristallina**: Imposta **Meteo**, **Notizie**, **Economia**, **Calcio** o **Rotazione automatica**; il salvaschermo Notizie supporta la **lettura vocale (TTS)** completa dei 6 titoli prima di cambiare schermata, e tutti i pannelli condividono gli stessi brani musicali nitidi (**Bossa Nova**, **Smooth Jazz**, **Calm Ocean Waves**, **Classic Chillout**, ambient e MP3) con riduzione automatica durante il parlato.
 * **🌙 Timeout Predefinito Salvaschermo di 10 Minuti**: L'inattività predefinita è ora di **10 minuti** (configurabile: 2, 5, 10, 15, 30 min o Disattivato).
-* **🖱️ Mouse Virtuale Bordo-a-Bordo, Tasto Menu Contestuale (`☰`) & Versione Avvio**: Il cursore virtuale nei portali web e giochi raggiunge perfettamente i bordi superiore e inferiore; il tasto **Menu (`☰` Tre linee)** apre le **Impostazioni** nella Home, le **Impostazioni IPTV** in IPTV e attiva/disattiva il **Mouse Virtuale** nei portali web/giochi; pressione prolungata affidabile su `OK`; icona compatta **Salsa Store**; indicazione `v3.0` e **aggiornamenti automatici OTA via GitHub**.
+* **🖱️ Mouse Virtuale Bordo-a-Bordo, Tasto Menu Contestuale (`☰`) & Versione Avvio**: Il cursore virtuale nei portali web e giochi raggiunge perfettamente i bordi superiore e inferiore; il tasto **Menu (`☰` Tre linee)** apre le **Impostazioni** nella Home, le **Impostazioni IPTV** in IPTV e attiva/disattiva il **Mouse Virtuale** nei portali web/giochi; pressione prolungata affidabile su `OK`; icona compatta **Negozio**; indicazione `v3.0` e **aggiornamenti automatici OTA via GitHub**.
 * **🌐 Hub 4 Pannelli Live, Portali Web & Motore v3.0 in 21 Lingue**: Accesso diretto a **Meteo**, **Notizie** (21 lingue, 5 sezioni), **Economia e Mercati** e **Centro Multisport 10 Sport (365Scores)**, portali web predefiniti (**TechnoBaldy**, **YouTube TV**, **YouTube Kids TV**, **Google**, **CrazyGames**, **Poki**, **Playhop**, **EasyGames**), barra superiore adattiva e motore v3.0 a 60 FPS.
 
 ### ⚡ Prestazioni estreme e risposta immediata
@@ -164,9 +164,9 @@ La maggior parte dei launcher TV attuali è piena di annunci forzati, pesanti an
 | :---: | :---: |
 | *![Schermata Principale](docs/screenshots/home_screen.png)* | *![Sfondi 4K e Foto](docs/screenshots/wallpaper_grid.png)* |
 
-| Lettore IPTV Integrato | Salsa Store |
+| Lettore IPTV Integrato | Negozio |
 | :---: | :---: |
-| *![Lettore IPTV Integrato](docs/screenshots/iptv_player.png)* | *![Salsa Store](docs/screenshots/aura_store.png)* |
+| *![Lettore IPTV Integrato](docs/screenshots/iptv_player.png)* | *![Negozio](docs/screenshots/store_screen.png)* |
 
 | Portali di Gioco | Downloader |
 | :---: | :---: |

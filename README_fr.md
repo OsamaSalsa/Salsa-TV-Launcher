@@ -31,7 +31,7 @@ La plupart des lanceurs Android TV actuels sont saturés de publicités imposée
 2. **📺 Lecteur IPTV avec favoris en accueil** : Prise en charge des listes M3U et lecture en 1 clic de vos chaînes préférées depuis l'écran principal.
 3. **🎥 YouTube** : Passerelle YouTube Leanback optimisée pour TV avec lecture fluide en mode invité.
 4. **📥 Téléchargeur (Downloader)** : Gestionnaire de téléchargement rapide de fichiers et d'APK avec installateur automatique intelligent.
-5. **🛒 Salsa Store** : Magasin web intégré pour découvrir et installer facilement des utilitaires Android TV.
+5. **🛒 Boutique (`Store`)** : Magasin web intégré pour découvrir et installer facilement des utilitaires Android TV.
 6. **🕹️ 4 portails de jeux en ligne** : Des milliers de jeux HTML5 instantanés sans téléchargement (**CrazyGames**, **Poki**, **Playhop**, **EasyGames**).
 7. **🛡️ Bloqueur de publicités à l'échelle du système** : Moteur AdGuard DNS intégré bloquant les fenêtres publicitaires et traceurs sur tout le téléviseur.
 
@@ -46,7 +46,7 @@ La plupart des lanceurs Android TV actuels sont saturés de publicités imposée
 
 ### 🆕 Nouveautés de la version 5.13
 * **🌍 Noms et Tuiles Dynamiques en 21 Langues (YouTube, Téléchargeur, TechnoBaldy)** : `Téléchargeur (Downloader)` devient officiellement **Téléchargeur (Downloader)** et s'adapte dynamiquement avec **YouTube**, **TechnoBaldy** et les portails intégrés dans les 21 langues.
-* **🧠 Recherche Intelligente Multilingue, Tolérante aux Fautes & Mots Similaires** : Recherche simultanée dans toutes les langues, correction des fautes de frappe (`yutube`, `downloder`) et détection des termes proches dans Applications, Recherche Vocale, Salsa Store et IPTV.
+* **🧠 Recherche Intelligente Multilingue, Tolérante aux Fautes & Mots Similaires** : Recherche simultanée dans toutes les langues, correction des fautes de frappe (`yutube`, `downloder`) et détection des termes proches dans Applications, Recherche Vocale, Boutique et IPTV.
 * **📦 Distribution Épurée via GitHub Releases** : Téléchargements APK et mises à jour OTA directement depuis **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)**.
 
 ### 🆕 Nouveautés de la version 5.10
@@ -80,7 +80,7 @@ La plupart des lanceurs Android TV actuels sont saturés de publicités imposée
 
 ### 📦 Points forts de la version 3.1
 * **🧸 Mode Enfant (`Kids Mode`) & 4 Thèmes Enfants hébergés sur GitHub (`Licorne Arc-en-Ciel`, `Jardin Magique`, `Explorateur Spatial`, `Jungle des Dinos`)** : Créez des profils dédiés aux enfants protégés par un **code PIN obligatoire à 4 chiffres** (défini à la création) pour ouvrir les Paramètres ou les menus d'édition. Affiche une interface ludique avec barre supérieure **Paramètres uniquement** (Horloge, Météo, Date et bouton Paramètres), polices **Playpen Sans Arabic** / **Comic Relief**, icônes et bannières TV originales préservées telles quelles, **Protection Familiale DNS** activée automatiquement et **4 thèmes enfants** dont les fonds `1920×1080` sont téléchargés directement depuis GitHub (`/kids_themes/`).
-* **🛒 Catalogue `Salsa Store` 100 % en Direct & Catégories TV Natives** : Aucun nom d'application n'est stocké dans l'application — à chaque ouverture, **Salsa Store** charge en direct les noms, icônes, descriptions et liens de téléchargement dans l'interface native par catégories TV, avec **Navigateurs Web** en premier, suivi de **Réseaux Sociaux**, puis des autres catégories.
+* **🛒 Catalogue `Boutique` 100 % en Direct & Catégories TV Natives** : Aucun nom d'application n'est stocké dans l'application — à chaque ouverture, **Boutique** charge en direct les noms, icônes, descriptions et liens de téléchargement dans l'interface native par catégories TV, avec **Navigateurs Web** en premier, suivi de **Réseaux Sociaux**, puis des autres catégories.
 * **⌨️ Clavier Virtuel Automatique pour les Champs de Texte et de Recherche Web (Sauf YouTube)** : Cliquer sur une zone de saisie ou de recherche dans un site web ou portail ouvre automatiquement le clavier par défaut du système pour saisir du texte, à l'exception de **YouTube** qui utilise son propre clavier intégré.
 * **🔐 Système de PIN par Profil, Double Saisie Masquée, Verrouillage d'Accès & `Master PIN` Administrateur** : Suppression de tout code PIN par défaut (`1234` n'existe plus). Avant de verrouiller une application, une section ou une catégorie IPTV, l'utilisateur doit créer un code à 4 chiffres en **le saisissant deux fois pour confirmer**. Le PIN est toujours masqué (`••••`), sa modification ou suppression exige l'ancien PIN, chaque profil dispose d'une option **Verrouiller l'accès au profil par PIN**, et le profil **`Main` est l'Administrateur (`Admin`)** (non supprimable) dont le PIN sert de **`Master PIN Code`** pour accéder à n'importe quel profil ou le modifier en cas d'oubli.
 * **🎙️ Recherche Vocale Android TV Plus Fiable** : Liaison directe avec le service vocal Android TV (`katniss`) avec tolérance étendue pour les micros de télécommande Bluetooth et nouvelle tentative automatique.
@@ -90,11 +90,11 @@ La plupart des lanceurs Android TV actuels sont saturés de publicités imposée
 * **🎞️ Économiseur Vidéo Local Appareil / USB (`Media3 / ExoPlayer`)** : En plus des flux plein écran propres via `m.youtube.com` sans aucune superposition, choisissez n'importe quelle vidéo locale sur votre TV ou clé USB via le sélecteur sécurisé sans permission (`SAF`) pour une lecture fluide en boucle plein écran.
 * **📡 Économiseur de Texte Broadcast (12 Thèmes Animés, Fonds Sombres Dynamiques & Lecteur Vocal)** : 12 thèmes studio distincts — 6 classiques plus 6 nouveaux thèmes créatifs (**Aurora Silk**, **Synthwave 80s**, **Cosmic Orbit**, **Royal Arabesque**, **Audio Studio Equalizer**, **Crystal Prism Hologram**) — avec animations, mises en page et **arrière-plans sombres dynamiques propres à chaque thème** aux ombres colorées contrastées + aperçus en direct dans les Paramètres, lignes personnalisables (`3–15s`), **Lecteur Vocal (TTS)** qui attend la fin de la lecture avant d'avancer, et musique d'ambiance ou MP3 local en option.
 * **📺 Récupération Intelligente d'Erreur IPTV (`Chaîne suivante` + 15s) & Cadeau Secret 3× OK** : Lorsqu'une chaîne IPTV échoue, affiche un écran épuré avec une seule action (**Chaîne suivante**) et un **compte à rebours de 15 secondes** qui relance automatiquement la même chaîne. De plus, appuyer 3 fois sur `OK` sur la carte IPTV vide débloque les listes intégrées avec une animation festive de cadeau.
-* **🛒 Catégories Prioritaires Salsa Store & Économiseur Vidéo Pur `m.youtube.com`** : **Salsa Store** place **Navigateurs Web** et **Réseaux Sociaux** en tête de son catalogue à 9 catégories d'utilitaires et lecteurs Android TV vérifiés (avec repli hors ligne) ; l'économiseur vidéo diffuse toujours proprement en plein écran via `m.youtube.com` sans aucun texte ni superposition sur l'image.
+* **🛒 Catégories Prioritaires Boutique & Économiseur Vidéo Pur `m.youtube.com`** : **Boutique** place **Navigateurs Web** et **Réseaux Sociaux** en tête de son catalogue à 9 catégories d'utilitaires et lecteurs Android TV vérifiés (avec repli hors ligne) ; l'économiseur vidéo diffuse toujours proprement en plein écran via `m.youtube.com` sans aucun texte ni superposition sur l'image.
 * **🎨 Réglages UI en Direct (`Live UI Settings`) — Format d'Heure Direct** : Le panneau flottant sur l'écran d'accueil intègre désormais un sélecteur direct de **Format d'Heure** (**`24h • 22:00`** ou **`12h • AM/PM`**) à côté de la taille d'horloge et du format de date, en plus de l'aperçu temps réel des fonds 4K, luminosité, décalage, grille, transparence, salutations, météo, filtre nocturne, Material You et mode léger.
 * **🖥️ Économiseurs Tableaux de Bord, Lecture Vocale & Musique Unifiée Haute Clarté** : Affichez **Météo**, **Actualités**, **Économie**, **Football** ou **Rotation auto** ; le mode Actualités prend en charge la **lecture vocale (TTS)** des 6 titres avant de basculer, et tous les tableaux partagent les mêmes pistes musicales cristallines (**Bossa Nova**, **Smooth Jazz**, **Calm Ocean Waves**, **Classic Chillout**, sons d'ambiance et MP3) avec atténuation automatique pendant la voix.
 * **🌙 Délai par Défaut de l'Économiseur à 10 Minutes** : Le délai d'inactivité par défaut passe à **10 minutes** (réglable : 2, 5, 10, 15, 30 min ou Désactivé).
-* **🖱️ Souris Virtuelle Bord à Bord, Touche Menu Contextuelle (`☰`) & Version au Démarrage** : Le curseur virtuel dans les portails web et jeux atteint les bords haut et bas sans limite ; le bouton **Menu (`☰` Trois lignes)** ouvre les **Paramètres** sur l'Accueil, les **Paramètres IPTV** dans l'IPTV et bascule la **Souris Virtuelle** dans les portails web/jeux ; appui long fiable sur `OK` ; icône compacte **Salsa Store** ; mention `v3.0` et **mises à jour OTA via GitHub**.
+* **🖱️ Souris Virtuelle Bord à Bord, Touche Menu Contextuelle (`☰`) & Version au Démarrage** : Le curseur virtuel dans les portails web et jeux atteint les bords haut et bas sans limite ; le bouton **Menu (`☰` Trois lignes)** ouvre les **Paramètres** sur l'Accueil, les **Paramètres IPTV** dans l'IPTV et bascule la **Souris Virtuelle** dans les portails web/jeux ; appui long fiable sur `OK` ; icône compacte **Boutique** ; mention `v3.0` et **mises à jour OTA via GitHub**.
 * **🌐 Centre à 4 Tableaux en Direct, Portails Web & Moteur v3.0 en 21 Langues** : Accès rapide à **Météo**, **Actualités** (21 langues, 5 rubriques), **Économie & Marchés** et **Centre Multisports 10 Sports (365Scores)**, portails web par défaut (**TechnoBaldy**, **YouTube TV**, **YouTube Kids TV**, **Google**, **CrazyGames**, **Poki**, **Playhop**, **EasyGames**), barre supérieure adaptative et moteur v3.0 60 FPS.
 
 ### ⚡ Performances extrêmes et réactivité immédiate
@@ -164,9 +164,9 @@ La plupart des lanceurs Android TV actuels sont saturés de publicités imposée
 | :---: | :---: |
 | *![Écran d'Accueil & Lueur Ambiante](docs/screenshots/home_screen.png)* | *![Fonds d'Écran 4K & Photos](docs/screenshots/wallpaper_grid.png)* |
 
-| Lecteur IPTV Intégré | Salsa Store |
+| Lecteur IPTV Intégré | Boutique |
 | :---: | :---: |
-| *![Lecteur IPTV Intégré](docs/screenshots/iptv_player.png)* | *![Salsa Store](docs/screenshots/aura_store.png)* |
+| *![Lecteur IPTV Intégré](docs/screenshots/iptv_player.png)* | *![Boutique](docs/screenshots/store_screen.png)* |
 
 | Portails de Jeux | Téléchargeur (Downloader) |
 | :---: | :---: |

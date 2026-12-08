@@ -42,7 +42,7 @@ Speciaal ontworpen voor tv-afstandsbedieningen (D-Pad-navigatie), waarbij elke a
 
 ### 🆕 Nieuw in Versie 5.13
 * **🌍 Dynamische Namen & Tegels in 21 Talen (YouTube, Downloader, TechnoBaldy)**: `Downloader` heet voortaan officieel **Downloader** en past zich samen met **YouTube**, **TechnoBaldy** en de ingebouwde portalen dynamisch aan alle 21 talen aan.
-* **🧠 Slimme Meertalige Zoekfunctie met Spelfout- & Gelijkaardige-Woordenherkenning**: Zoekt tegelijkertijd in 21 talen, herkent typefouten (`yutube`, `downloder`) en vindt verwante woorden in Apps, Spraakzoeken, Salsa Store en IPTV.
+* **🧠 Slimme Meertalige Zoekfunctie met Spelfout- & Gelijkaardige-Woordenherkenning**: Zoekt tegelijkertijd in 21 talen, herkent typefouten (`yutube`, `downloder`) en vindt verwante woorden in Apps, Spraakzoeken, Winkel en IPTV.
 * **📦 Schone Distributie via GitHub Releases**: APK-downloads en OTA-updates verlopen rechtstreeks via **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)**.
 
 ### 🆕 Nieuw in Versie 5.10
@@ -76,7 +76,7 @@ Speciaal ontworpen voor tv-afstandsbedieningen (D-Pad-navigatie), waarbij elke a
 
 ### 📦 Hoogtepunten uit Versie 3.1
 * **🧸 Kindermodus (`Kids Mode`) & 4 GitHub-gehoste Kinderthema's (`Regenboogeenhoorn`, `Magische Tuin`, `Ruimteverkenner`, `Dino Jungle`)**: Maak speciale kinderprofielen aan die bij het aanmaken worden beveiligd met een **verplichte 4-cijferige pincode** om Instellingen of bewerkingsmenu's te openen. Voorzien van een bovenbalk met **alleen Instellingen** (alleen Klok, Weer, Datum en Instellingen-knop), **Playpen Sans Arabic** / **Comic Relief**-lettertypen, ongewijzigde originele app-iconen en TV-banners, automatisch ingeschakelde **Gezinsbescherming DNS** en **4 kinderthema's** waarvan de `1920×1080`-achtergronden automatisch vanaf GitHub (`/kids_themes/`) worden gedownload.
-* **🛒 100% Live Salsa Store-catalogus (Geen Opgeslagen App-namen)**: Alle opgeslagen app-lijsten zijn uit de app verwijderd — **Salsa Store** haalt app-namen, logo's, beschrijvingen en directe downloadlinks elke keer live online op en toont ze in de native gecategoriseerde tv-interface: **Webbrowsers** als eerste sectie, gevolgd door **Sociale Media** en daarna de overige categorieën.
+* **🛒 100% Live Winkel-catalogus (Geen Opgeslagen App-namen)**: Alle opgeslagen app-lijsten zijn uit de app verwijderd — **Winkel** haalt app-namen, logo's, beschrijvingen en directe downloadlinks elke keer live online op en toont ze in de native gecategoriseerde tv-interface: **Webbrowsers** als eerste sectie, gevolgd door **Sociale Media** en daarna de overige categorieën.
 * **⌨️ Automatisch Systeemtoetsenbord voor Web-invoer- & Zoekvelden (Behalve YouTube)**: Klikken op een zoek- of tekstinvoerveld (`<input>`, `<textarea>`, `contenteditable` of zoekvak) binnen websites en webapps opent direct een native Android TV-invoerbalk en het standaard schermtoetsenbord, en vult de ingevoerde tekst automatisch in op de webpagina (**YouTube** uitgezonderd, zodat het eigen ingebouwde tv-toetsenbord behouden blijft).
 * **🔐 Pincode per Profiel, Verborgen Dubbele Invoer, Profieltoegangsvergrendeling & Admin `Master PIN`**: Geen standaard-PIN (`1234`) meer — vóór het vergrendelen van apps of secties moet eerst een 4-cijferige pincode worden aangemaakt door deze **tweemaal ter bevestiging in te voeren**. Pincodes worden altijd verborgen weergegeven (`••••`), wijzigen of verwijderen vereist de huidige pincode, elk profiel heeft een optionele **Profieltoegangsvergrendeling met PIN**, en het **`Main`-profiel is de niet-verwijderbare Beheerder (`Admin`)** waarvan de pincode werkt als **`Master PIN Code`** om elk profiel te openen of te bewerken als een pincode is vergeten.
 * **🎙️ Verbeterde Android TV Spraakzoekfunctie**: Directe koppeling met de Android TV-spraakservice (`katniss`) met ruimere Bluetooth-microfoontijd en automatische herhaling.
@@ -86,11 +86,11 @@ Speciaal ontworpen voor tv-afstandsbedieningen (D-Pad-navigatie), waarbij elke a
 * **🎞️ Lokale Video-screensaver vanaf Apparaat / USB (`Media3 / ExoPlayer`)**: Kies naast schone `m.youtube.com`-streams op volledig scherm zonder overlays elk lokaal videobestand vanaf uw TV-opslag of USB-stick via het veilige **Storage Access Framework (SAF)** zonder opslagrechten.
 * **📡 Broadcast Tekst-screensaver (12 Geanimeerde Thema's, Donkere Dynamische Achtergronden & Voorleesfunctie)**: 12 unieke studiothema's — 6 klassiekers plus 6 creatieve nieuwe thema's (**Aurora Silk**, **Synthwave 80s**, **Cosmic Orbit**, **Royal Arabesque**, **Audio Studio Equalizer**, **Crystal Prism Hologram**) — met eigen animaties, lay-outs en **per thema een donkere dynamische achtergrond met wisselende gekleurde schaduwen** + live voorbeelden in Instellingen, bewerkbare regels (`3–15s`), **Spraaklezer (TTS)** die wacht tot het voorlezen klaar is en optionele achtergrondmuziek of lokale MP3.
 * **📺 IPTV Slim Foutbeheer (`Volgende Zender` + 15s) & Geheim 3× OK Cadeau**: Wanneer een IPTV-zender niet laadt, verschijnt een overzichtelijke melding met één gefocuste knop (**Volgende Zender**) en een **afteltimer van 15 seconden** die automatisch opnieuw probeert. Daarnaast ontgrendelt 3× drukken op `OK` op de lege IPTV-kaart ingebouwde afspeellijsten met een feestelijke cadeau-animatie.
-* **🛒 Salsa Store Topcategorieën & Schone `m.youtube.com` Video-screensaver**: **Salsa Store** plaatst **Webbrowsers** en **Sociale Media** bovenaan de catalogus van 9 categorieën met samengestelde Android TV-hulpprogramma's en spelers (met offline fallback); de video-screensaver speelt altijd schoon schermvullend via `m.youtube.com` zonder tekst of overlays op het beeld.
+* **🛒 Winkel Topcategorieën & Schone `m.youtube.com` Video-screensaver**: **Winkel** plaatst **Webbrowsers** en **Sociale Media** bovenaan de catalogus van 9 categorieën met samengestelde Android TV-hulpprogramma's en spelers (met offline fallback); de video-screensaver speelt altijd schoon schermvullend via `m.youtube.com` zonder tekst of overlays op het beeld.
 * **🎨 Live UI-instellingen (`Live UI Settings`) — Directe Kloknotatie**: Het zwevende menu op het startscherm bevat nu een directe keuze voor **Kloknotatie** (**`24u • 22:00`** / **`12u • AM/PM`**) naast klokgrootte en datumnotatie, plus live voorbeeld voor 4K-achtergronden, helderheid, rijhoogte, raster, transparantie, begroeting, weer, nachtfilter, Material You en Lite-modus.
 * **🖥️ Dashboard-screensavers, Nieuws-voorleesfunctie & Geünificeerde Heldere Muziek**: Toon **Weer**, **Nieuws**, **Economie**, **Sport** of **Alles automatisch wisselen**; de Nieuws-screensaver biedt **Spraaklezer (TTS)** voor alle 6 berichten vóór het wisselen, en alle dashboards delen dezelfde kristalheldere muzieknummers (**Bossa Nova**, **Smooth Jazz**, **Calm Ocean Waves**, **Classic Chillout**, ambient & MP3) met automatische volumeverlaging bij spraak.
 * **🌙 Standaard Screensaver-time-out van 10 Minuten**: Standaard inactiviteitstijd gewijzigd naar **10 minuten** (instelbaar: 2, 5, 10, 15, 30 min of Uitgeschakeld).
-* **🖱️ Virtuele Muis van Rand tot Rand, Contextuele Menuknop (`☰`) & Versie op Startscherm**: De virtuele cursor in webportalen en HTML5-games bereikt soepel de boven- en onderrand; de **Menuknop (`☰` Drie Lijnen)** opent **Instellingen** op het Startscherm, **IPTV-instellingen** in IPTV en schakelt de **Virtuele Muis** in webportalen/games; betrouwbaar lang indrukken van `OK`; compact **Salsa Store**-icoon; `v3.0`-versie en **automatische GitHub OTA-updates**.
+* **🖱️ Virtuele Muis van Rand tot Rand, Contextuele Menuknop (`☰`) & Versie op Startscherm**: De virtuele cursor in webportalen en HTML5-games bereikt soepel de boven- en onderrand; de **Menuknop (`☰` Drie Lijnen)** opent **Instellingen** op het Startscherm, **IPTV-instellingen** in IPTV en schakelt de **Virtuele Muis** in webportalen/games; betrouwbaar lang indrukken van `OK`; compact **Winkel**-icoon; `v3.0`-versie en **automatische GitHub OTA-updates**.
 * **🌐 Live 4-Dashboard Centrum, Webportalen & v3.0-engine in 21 Talen**: **Weer**, **Nieuws** (21 talen, 5 rubrieken), **Economie & Markten**, **10-Sporten Sportcentrum (365Scores)**, standaard webportalen (**TechnoBaldy**, **YouTube TV**, **YouTube Kids TV**, **Google**, **CrazyGames**, **Poki**, **Playhop**, **EasyGames**), responsieve bovenbalk en snelle 60 FPS v3.0-engine.
 
 ### 🖥️ 1. Filmisch en Dynamisch Startscherm
@@ -118,12 +118,12 @@ Speciaal ontworpen voor tv-afstandsbedieningen (D-Pad-navigatie), waarbij elke a
 
 ---
 
-### 🛍️ 3. Salsa Store (App Store voor TV)
+### 🛍️ 3. Winkel (App Store voor TV)
 * **Geselecteerde Catalogus voor Android TV:** Download en installeer de beste streaming-apps, mediaspelers, browsers en hulpprogramma's die zijn geoptimaliseerd voor tv — zonder Google-account.
 * **Direct Downloaden & Installeren:** Realtime voortgangsbalken met automatische activering van het pakketinstallatieprogramma.
 
 <div align="center">
-  <img src="docs/screenshots/aura_store.png" alt="Salsa Store" width="750"/>
+  <img src="docs/screenshots/store_screen.png" alt="Winkel" width="750"/>
 </div>
 
 ---

@@ -27,7 +27,7 @@
 
 ## ✨ Ringkasan
 
-**Salsa TV Launcher** bukan sekadar layar beranda biasa; ini adalah ekosistem hiburan lengkap yang dirancang dari awal untuk **Android TV dan Smart TV Box**. Dibangun 100% dengan **Kotlin** dan **Jetpack Compose**, Salsa memadukan estetika "Glassmorphism" sinematik yang halus dengan berbagai fitur bawaan canggih seperti pemutar **IPTV / TV Langsung** bawaan, **Hub Cloud Gaming**, **Toko Aplikasi Salsa Store**, serta **Pengunduh (Downloader)** untuk memasang paket APK secara langsung.
+**Salsa TV Launcher** bukan sekadar layar beranda biasa; ini adalah ekosistem hiburan lengkap yang dirancang dari awal untuk **Android TV dan Smart TV Box**. Dibangun 100% dengan **Kotlin** dan **Jetpack Compose**, Salsa memadukan estetika "Glassmorphism" sinematik yang halus dengan berbagai fitur bawaan canggih seperti pemutar **IPTV / TV Langsung** bawaan, **Hub Cloud Gaming**, **Toko Aplikasi (`Store`)**, serta **Pengunduh (Downloader)** untuk memasang paket APK secara langsung.
 
 Dirancang khusus untuk remote TV (navigasi D-Pad), setiap animasi, efek fokus, dan transisi disempurnakan untuk menghadirkan pengalaman 60 FPS yang mulus tanpa lag.
 
@@ -42,7 +42,7 @@ Dirancang khusus untuk remote TV (navigasi D-Pad), setiap animasi, efek fokus, d
 
 ### 🆕 Yang Baru di Versi 5.13
 * **🌍 Nama & Ubin Dinamis di 21 Bahasa (YouTube, Pengunduh, TechnoBaldy)**: `Pengunduh (Downloader)` resmi berganti nama menjadi **Pengunduh (Downloader)** dan bersama **YouTube**, **TechnoBaldy**, serta portal bawaan lainnya menyesuaikan secara dinamis di semua 21 bahasa.
-* **🧠 Pencarian Cerdas Multibahasa, Toleran Typo & Kata Mirip**: Mencari lintas 21 bahasa sekaligus, memahami salah ketik (`yutube`, `downloder`), dan menemukan kata serupa di Aplikasi, Suara, Salsa Store, dan IPTV.
+* **🧠 Pencarian Cerdas Multibahasa, Toleran Typo & Kata Mirip**: Mencari lintas 21 bahasa sekaligus, memahami salah ketik (`yutube`, `downloder`), dan menemukan kata serupa di Aplikasi, Suara, Toko, dan IPTV.
 * **📦 Distribusi Bersih melalui GitHub Releases**: Unduhan APK dan pembaruan otomatis OTA langsung dari **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)**.
 
 ### 🆕 Yang Baru di Versi 5.10
@@ -76,22 +76,22 @@ Dirancang khusus untuk remote TV (navigasi D-Pad), setiap animasi, efek fokus, d
 
 ### 📦 Sorotan dari Versi 3.1
 * **🧸 Mode Anak (`Kids Mode`) & 4 Tema Anak di GitHub (`Unicorn Pelangi`, `Taman Ajaib`, `Penjelajah Luar Angkasa`, `Hutan Dinosaurus`)**: Buat profil khusus anak yang dilindungi **PIN 4 digit wajib** saat pembuatan untuk membuka Pengaturan atau menu edit. Menghadirkan tata letak ceria dengan bilah atas **khusus Pengaturan** (Jam, Cuaca, Tanggal, dan tombol Pengaturan saja), font **Playpen Sans Arabic** / **Comic Relief**, ikon aplikasi & banner TV asli tetap utuh, **Perlindungan DNS Keluarga** aktif otomatis, serta **4 tema anak** dengan wallpaper `1920×1080` yang diunduh langsung dari GitHub (`/kids_themes/`).
-* **🛒 Katalog `Salsa Store` 100% Live & Kategori TV Native**: Tidak ada nama aplikasi yang disimpan di dalam aplikasi — setiap kali membuka **Salsa Store**, daftar nama, ikon, deskripsi, dan tautan unduhan dimuat secara langsung dalam tampilan kategori TV native, dimulai dengan **Peramban Web (`Web Browsers`)** di urutan pertama, diikuti **Media Sosial (`Social Media`)**, lalu kategori lainnya.
+* **🛒 Katalog `Toko` 100% Live & Kategori TV Native**: Tidak ada nama aplikasi yang disimpan di dalam aplikasi — setiap kali membuka **Toko**, daftar nama, ikon, deskripsi, dan tautan unduhan dimuat secara langsung dalam tampilan kategori TV native, dimulai dengan **Peramban Web (`Web Browsers`)** di urutan pertama, diikuti **Media Sosial (`Social Media`)**, lalu kategori lainnya.
 * **⌨️ Keyboard Otomatis Saat Mengklik Kolom Teks & Pencarian di Web (Kecuali YouTube)**: Mengklik kolom pencarian atau input teks di dalam situs web langsung memunculkan keyboard default sistem untuk mengetik (kecuali halaman **YouTube** yang memiliki keyboard bawaannya sendiri).
 * **🔐 Sistem PIN Per Profil, Konfirmasi Dua Kali Tersembunyi, Kunci Masuk Profil & `Master PIN` Admin**: Tanpa PIN bawaan (`1234` dihapus). Sebelum mengunci aplikasi, bagian, atau kategori IPTV, pengguna harus membuat PIN 4 digit dengan **memasukkannya dua kali untuk konfirmasi**. PIN selalu disembunyikan (`••••`), mengubah atau menghapus PIN memerlukan PIN lama, setiap profil memiliki opsi **Kunci Masuk Profil dengan PIN**, dan profil **`Main` adalah Admin** (tidak dapat dihapus) yang PIN-nya berfungsi sebagai **`Master PIN Code`** untuk membuka atau mengedit profil mana pun jika lupa PIN.
 * **🎙️ Peningkatan Keandalan Pencarian Suara Android TV**: Terhubung langsung ke layanan suara Android TV (`katniss`) dengan batas waktu mikrofon remote Bluetooth lebih panjang dan coba ulang otomatis.
 * **🛠️ Launcher Manager (`Pengaturan > Pintasan Sistem > Launcher Manager` — Atur sebagai Beranda Default via ADB Lokal)**: Panduan interaktif 3 langkah langsung di dalam aplikasi untuk menjadikan **Salsa TV Launcher** sebagai peluncur `HOME` permanen yang bertahan setelah mulai ulang melalui koneksi ADB lokal perangkat sendiri (`127.0.0.1:5555`) tanpa memerlukan PC atau ponsel eksternal (`cmd package set-home-activity --user 0`), lengkap dengan opsi nonaktifkan peluncur bawaan dan pemulihan satu klik.
-* **🎨 Warna Aksen Tema Dinamis Per Pengguna**: Warna aksen profil pilihan setiap pengguna secara dinamis menggantikan warna kuning/emas default di seluruh aplikasi — termasuk sapaan sambutan, sorotan teks, header bagian Aplikasi/Game/Web, Pengaturan, IPTV, Salsa Store, dan batas fokus.
+* **🎨 Warna Aksen Tema Dinamis Per Pengguna**: Warna aksen profil pilihan setiap pengguna secara dinamis menggantikan warna kuning/emas default di seluruh aplikasi — termasuk sapaan sambutan, sorotan teks, header bagian Aplikasi/Game/Web, Pengaturan, IPTV, Toko, dan batas fokus.
 * **👤 Profil Multi-Pengguna & Isolasi Per Pengguna (`Profiles / Users`)**: Buat beberapa profil keluarga independen — masing-masing dengan **Tampilan, Warna Aksen & Wallpaper**, **Screensaver**, **Bahasa**, **Favorit & Urutan IPTV**, **Urutan Aplikasi/Web/Game**, **PIN Profil 4 digit opsional**, serta **kontrol per bagian** (Tampilkan, Kunci PIN, atau Sembunyikan **IPTV**, **Aplikasi**, **Web**, atau **Game**). Dapat diakses lewat ikon avatar lingkaran datar tanpa bingkai di ujung paling luar bilah atas (**paling kanan di LTR, paling kiri di RTL**).
 * **🔢 Pindah Saluran Cepat dengan Angka (`0–9`) & Lencana Nomor Kontras Tinggi**: Tekan tombol angka (`0–9`) pada remote dari Layar Beranda, Daftar IPTV, atau Pemutar Langsung untuk langsung melompat ke nomor saluran — dilengkapi lencana nomor saluran kontras tinggi (angka hitam di atas latar putih transparan).
 * **🎞️ Screensaver Video Lokal dari Perangkat / USB (`Media3 / ExoPlayer`)**: Selain aliran layar penuh bersih via `m.youtube.com` tanpa overlay teks, pilih file video lokal dari penyimpanan TV atau USB lewat pemilih sistem tanpa izin (`SAF`) untuk pemutaran berulang layar penuh yang mulus.
 * **📡 Screensaver Teks Siaran (12 Tema Animasi, Latar Gelap Dinamis & Pembaca Suara)**: 12 tema studio unik — 6 klasik plus 6 tema animasi kreatif baru (**Aurora Silk**, **Synthwave 80s**, **Cosmic Orbit**, **Royal Arabesque**, **Audio Studio Equalizer**, **Crystal Prism Hologram**) — dengan gerakan, tata letak, dan **latar belakang gelap dinamis khusus untuk setiap tema** beserta bayangan warna kontras + pratinjau langsung di Pengaturan, baris teks dapat diedit (`3–15d`), **Pembaca Suara (TTS)** yang menunggu narasi selesai sebelum berpindah, serta musik latar lembut atau MP3 lokal opsional.
 * **📺 Pemulihan Error IPTV Cerdas (`Saluran Berikutnya` + 15d) & Hadiah Rahasia 3× OK**: Saat saluran IPTV gagal dimuat, menampilkan layar bersih dengan satu tombol fokus (**Saluran Berikutnya**) dan **hitung mundur 15 detik** yang otomatis mencoba ulang saluran yang sama. Selain itu, menekan `OK` 3 kali pada kartu IPTV kosong membuka daftar putar bawaan dengan animasi kotak hadiah.
-* **🛒 Kategori Teratas Salsa Store & Video Screensaver Bersih `m.youtube.com`**: **Salsa Store** memprioritaskan **Browser Web** dan **Media Sosial** di urutan teratas katalog 9 kategori utilitas & pemutar Android TV resmi (dengan cadangan offline); screensaver video selalu memutar layar penuh melalui `m.youtube.com` tanpa teks atau overlay apa pun di layar.
+* **🛒 Kategori Teratas Toko & Video Screensaver Bersih `m.youtube.com`**: **Toko** memprioritaskan **Browser Web** dan **Media Sosial** di urutan teratas katalog 9 kategori utilitas & pemutar Android TV resmi (dengan cadangan offline); screensaver video selalu memutar layar penuh melalui `m.youtube.com` tanpa teks atau overlay apa pun di layar.
 * **🎨 Pengaturan UI Langsung (`Live UI Settings`) — Format Jam Langsung**: Panel melayang di beranda kini memiliki pengalih langsung **Format Jam** (**`24j • 22:00`** / **`12j • AM/PM`**) di samping ukuran jam dan format tanggal, plus pratinjau real-time untuk wallpaper 4K, kecerahan, posisi aplikasi, kisi, transparansi, sapaan, cuaca, filter malam, Material You, dan mode ringan.
 * **🖥️ Screensaver Dasbor, Pembaca Suara Berita & Musik Jernih Terpadu**: Tampilkan **Cuaca**, **Berita**, **Ekonomi**, **Olahraga**, atau **Putar Semua**; mode Berita mendukung **Pembaca Suara (TTS)** hingga 6 berita selesai dibacakan sebelum berganti, dan semua dasbor memakai trek musik latar jernih yang sama (**Bossa Nova**, **Smooth Jazz**, **Calm Ocean Waves**, **Classic Chillout**, ambien & MP3) dengan peredupan otomatis saat TTS berbicara.
 * **🌙 Waktu Tunggu Default Screensaver 10 Menit**: Batas waktu tidak aktif default diperbarui ke **10 menit** (dapat diatur: 2, 5, 10, 15, 30 menit, atau Nonaktif).
-* **🖱️ Mouse Virtual Tepi-ke-Tepi, Tombol Menu Kontekstual (`☰`) & Versi Layar Awal**: Kursor virtual di portal web dan game HTML5 menjangkau penuh tepi atas dan bawah; tombol **Menu (`☰` Tiga Garis)** membuka **Pengaturan** di Beranda, **Pengaturan IPTV** di IPTV, dan mengganti **Mouse Virtual** di portal web/game; tekan lama `OK` yang andal; ikon ringkas **Salsa Store**; indikator `v3.0` serta **pembaruan otomatis GitHub OTA**.
+* **🖱️ Mouse Virtual Tepi-ke-Tepi, Tombol Menu Kontekstual (`☰`) & Versi Layar Awal**: Kursor virtual di portal web dan game HTML5 menjangkau penuh tepi atas dan bawah; tombol **Menu (`☰` Tiga Garis)** membuka **Pengaturan** di Beranda, **Pengaturan IPTV** di IPTV, dan mengganti **Mouse Virtual** di portal web/game; tekan lama `OK` yang andal; ikon ringkas **Toko**; indikator `v3.0` serta **pembaruan otomatis GitHub OTA**.
 * **🌐 Pusat 4 Dasbor Langsung, Portal Web & Mesin v3.0 dalam 21 Bahasa**: **Cuaca**, **Berita** (21 bahasa, 5 kategori), **Ekonomi & Pasar**, **Pusat 10 Olahraga (365Scores)**, portal bawaan (**TechnoBaldy**, **YouTube TV**, **YouTube Kids TV**, **Google**, **CrazyGames**, **Poki**, **Playhop**, **EasyGames**), bilah atas responsif, dan mesin v3.0 60 FPS.
 
 ### 🖥️ 1. Layar Beranda Sinematik & Dinamis
@@ -119,12 +119,12 @@ Dirancang khusus untuk remote TV (navigasi D-Pad), setiap animasi, efek fokus, d
 
 ---
 
-### 🛍️ 3. Salsa Store (Toko Aplikasi TV)
+### 🛍️ 3. Toko (Toko Aplikasi TV)
 * **Katalog Pilihan untuk Android TV:** Unduh dan pasang aplikasi streaming terbaik, pemutar media, browser, dan utilitas yang dioptimalkan untuk TV tanpa memerlukan akun Google.
 * **Unduh & Pasang Langsung:** Bilah progres waktu nyata dengan pemicu pemasang paket otomatis.
 
 <div align="center">
-  <img src="docs/screenshots/aura_store.png" alt="Salsa Store" width="750"/>
+  <img src="docs/screenshots/store_screen.png" alt="Toko" width="750"/>
 </div>
 
 ---
