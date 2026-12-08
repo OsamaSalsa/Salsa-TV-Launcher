@@ -4,7 +4,7 @@
 
 # 📺 Salsa TV Launcher v5.18
 
-![الشاشة الرئيسية](docs/screenshots/home_ar.png)
+![الشاشة الرئيسية](docs/screenshots/home.png)
 
 **لانشر ومركز وسائط حديث، فائق السرعة، خفيف، وقابل للتخصيص بالكامل، وخالٍ من الإعلانات بنسبة 100% لأجهزة Android TV مبني بواسطة Jetpack Compose.**  
 *الحل الشامل الذي يغنيك عن عشرات التطبيقات المنفصلة على تلفازك الذكي.*
@@ -186,15 +186,15 @@
 
 | الشاشة الرئيسية والإضاءة المحيطية | خلفيات 4K الفائقة |
 | :---: | :---: |
-| *![الشاشة الرئيسية](docs/screenshots/home_screen_ar.png)* | *![الخلفيات](docs/screenshots/wallpaper_grid_ar.png)* |
+| *![الشاشة الرئيسية](docs/screenshots/home_screen.png)* | *![الخلفيات](docs/screenshots/wallpaper_grid.png)* |
 
 | مشغّل IPTV المدمج | متجر التطبيقات (`Store`) |
 | :---: | :---: |
-| *![مشغّل IPTV](docs/screenshots/iptv_player_ar.png)* | *![متجر](docs/screenshots/store_screen.png)* |
+| *![مشغّل IPTV](docs/screenshots/iptv_player.png)* | *![متجر](docs/screenshots/store_screen.png)* |
 
 | بوابات الألعاب الفورية | أداة التحميل داونلودر (Downloader) |
 | :---: | :---: |
-| *![بوابات الألعاب](docs/screenshots/gaming_portals_ar.png)* | *![Downloader](docs/screenshots/mini_downloader_ar.png)* |
+| *![بوابات الألعاب](docs/screenshots/gaming_portals.png)* | *![Downloader](docs/screenshots/mini_downloader.png)* |
 
 | الإعدادات واختصارات التلفاز | شاشات التوقف المتنوعة |
 | :---: | :---: |
