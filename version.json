@@ -2,7 +2,8 @@
   "versionCode": 43,
   "versionName": "5.20",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "5fdf359a2e86d39688e96fd51447b790fd72654026dcabee8a0584093eb1da3a",
+  "sha256": "4089dc5b4e4e3c451174544018afc48b9c1f65b1c7673d253f36db758d5dc94e",
   "changelog": "Salsa TV Launcher v5.20 (Compact) - 100% flat shadowless UI design, top menu button label visibility toggle (hidden by default), and YouTube Web video & pre-roll ad black-screen recovery.",
-  "mandatory": false
+  "mandatory": false,
+  "apkChunks": 17
 }
