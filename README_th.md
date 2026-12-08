@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.18
+# 📺 Salsa TV Launcher v5.19
 
 **สัมผัสอนาคตแห่งความบันเทิงภายในบ้านด้วยอินเทอร์เฟซทีวีที่ทันสมัย รวดเร็วเป็นพิเศษ และงดงามระดับภาพยนตร์**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.18-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.19-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -35,10 +35,10 @@
 
 ## 🚀 คุณสมบัติหลัก
 
-### 🆕 มีอะไรใหม่ในเวอร์ชัน 5.18
+### 🆕 มีอะไรใหม่ในเวอร์ชัน 5.19
 * **📺 การอ่านเพลย์ลิสต์ IPTV M3U ที่แม่นยำขึ้นพร้อมข้อความแจ้งข้อผิดพลาดหลายภาษา**: ติดตามการเปลี่ยนเส้นทาง HTTP/HTTPS และลิงก์สัมพัทธ์ด้วยตนเองสูงสุด 5 ครั้ง ตัดส่วนหัว UTF-8 BOM รักษาเครื่องหมายจุลภาคในชื่อช่อง รองรับ `#EXTGRP:` และ `#EXTVLCOPT` และแสดงข้อผิดพลาดชัดเจนทั้ง 21 ภาษา
 * **🧭 ความเสถียรของวงจรการทำงานและเปลี่ยนภาษาโดยไม่รีเซ็ตหน้าจอ**: ผูก ViewModel กับ Activity พร้อมการคืนหน่วยความจำอย่างถูกต้อง คงหน้าจอปัจจุบันและหมวดการตั้งค่าเมื่อเปลี่ยนภาษา ตรวจสอบอัปเดตอัตโนมัติครั้งเดียวต่อการทำงาน และยืนยันการจัดเรียงด้วย D-Pad
-* **📦 เวอร์ชัน 5.18 พร้อมอัปเดตอัตโนมัติผ่าน GitHub Releases**: เผยแพร่ OTA อย่างเป็นระเบียบผ่าน **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** โดยไม่มีไฟล์ APK ในโฟลเดอร์หลัก
+* **📦 เวอร์ชัน 5.19 พร้อมอัปเดตอัตโนมัติผ่าน GitHub Releases**: เผยแพร่ OTA อย่างเป็นระเบียบผ่าน **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** โดยไม่มีไฟล์ APK ในโฟลเดอร์หลัก
 
 ### 🆕 มีอะไรใหม่ในเวอร์ชัน 5.13
 * **🌍 ชื่อและไทล์แอปแบบไดนามิกครบ 21 ภาษา (ยูทูบ, ตัวดาวน์โหลด, เทคโนบัลดี)**: เปลี่ยนชื่อ `ตัวดาวน์โหลด (Downloader)` อย่างเป็นทางการเป็น **ตัวดาวน์โหลด (Downloader)** และปรับชื่อ **ยูทูบ (YouTube)**, **ตัวดาวน์โหลด**, **เทคโนบัลดี (TechnoBaldy)** และพอร์ทัลภายในตามภาษาที่ใช้งานทั้ง 21 ภาษา

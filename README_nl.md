@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.18
+# 📺 Salsa TV Launcher v5.19
 
 **Ervaar de toekomst van home-entertainment met een moderne, razendsnelle en filmische tv-interface.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.18-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.19-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -35,10 +35,10 @@ Speciaal ontworpen voor tv-afstandsbedieningen (D-Pad-navigatie), waarbij elke a
 
 ## 🚀 Belangrijkste Functies
 
-### 🆕 Nieuw in Versie 5.18
+### 🆕 Nieuw in Versie 5.19
 * **📺 Betrouwbaardere IPTV M3U-parsing & gelokaliseerde fouten**: Volgt handmatig tot 5 HTTP/HTTPS- en relatieve omleidingen, verwijdert UTF-8 BOM, behoudt komma's in zendernamen, ondersteunt `#EXTGRP:` en `#EXTVLCOPT` en toont duidelijke foutmeldingen in alle 21 talen.
 * **🧭 Stabiele levenscyclus & taalwissel zonder reset**: Activity-scoped ViewModels met nette opschoning, behoud van huidig scherm en Instellingen-sectie bij taalwissel, eenmalige updatecontrole per proces en geverifieerde D-Pad-herordening.
-* **📦 Updatebare Versie 5.18 via GitHub Releases**: Schone OTA-updates via **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** zonder APK-bestand in de hoofdmap.
+* **📦 Updatebare Versie 5.19 via GitHub Releases**: Schone OTA-updates via **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** zonder APK-bestand in de hoofdmap.
 
 ### 🆕 Nieuw in Versie 5.13
 * **🌍 Dynamische Namen & Tegels in 21 Talen (YouTube, Downloader, TechnoBaldy)**: `Downloader` heet voortaan officieel **Downloader** en past zich samen met **YouTube**, **TechnoBaldy** en de ingebouwde portalen dynamisch aan alle 21 talen aan.

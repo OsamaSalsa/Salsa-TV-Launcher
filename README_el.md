@@ -2,12 +2,12 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.18
+# 📺 Salsa TV Launcher v5.19
 
 **Ζήστε το μέλλον της οικιακής ψυχαγωγίας με ένα σύγχρονο, εξαιρετικά γρήγορο και κινηματογραφικό περιβάλλον τηλεόρασης.**
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.18-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
+[![Version](https://img.shields.io/badge/Version-5.19-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -35,10 +35,10 @@
 
 ## 🚀 Κύρια Χαρακτηριστικά
 
-### 🆕 Νέα στην Έκδοση 5.18
+### 🆕 Νέα στην Έκδοση 5.19
 * **📺 Πιο Αξιόπιστη Ανάλυση IPTV M3U & Μεταφρασμένα Σφάλματα**: Ακολουθεί χειροκίνητα έως 5 ανακατευθύνσεις HTTP/HTTPS και σχετικές διευθύνσεις, αφαιρεί το UTF-8 BOM, διατηρεί τα κόμματα στα ονόματα καναλιών, υποστηρίζει `#EXTGRP:` και `#EXTVLCOPT` και εμφανίζει σαφή μηνύματα σφάλματος και στις 21 γλώσσες.
 * **🧭 Σταθερός Κύκλος Ζωής & Αλλαγή Γλώσσας Χωρίς Επαναφορά**: ViewModels συνδεδεμένα με το Activity με σωστό καθαρισμό, διατήρηση της ενεργής οθόνης και ενότητας Ρυθμίσεων κατά την αλλαγή γλώσσας, έλεγχος ενημερώσεων μία φορά ανά διεργασία και επαληθευμένη αναδιάταξη D-Pad.
-* **📦 Έκδοση 5.18 Έτοιμη για Ενημερώσεις OTA μέσω GitHub Releases**: Καθαρή διανομή από **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** χωρίς αρχείο APK στον βασικό κατάλογο.
+* **📦 Έκδοση 5.19 Έτοιμη για Ενημερώσεις OTA μέσω GitHub Releases**: Καθαρή διανομή από **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** χωρίς αρχείο APK στον βασικό κατάλογο.
 
 ### 🆕 Νέα στην Έκδοση 5.13
 * **🌍 Δυναμική Μετάφραση Ονομάτων & Πλακιδίων σε 21 Γλώσσες (ΓιουΤιούμπ, Πρόγραμμα λήψης, ΤέκνοΜπάλντι)**: Το `Πρόγραμμα λήψης (Downloader)` μετονομάστηκε επίσημα σε **Πρόγραμμα λήψης (Downloader)** και προσαρμόζεται δυναμικά μαζί με το **ΓιουΤιούμπ (YouTube)**, το **ΤέκνοΜπάλντι (TechnoBaldy)** και τις ενσωματωμένες πύλες σε όλες τις 21 γλώσσες.

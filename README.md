@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.18
+# 📺 Salsa TV Launcher v5.19
 
 ![Home Screen](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *The All-in-One TV solution that replaces dozens of separate apps on your device.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.18-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.19-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,10 +40,10 @@ Most smart TV launchers today are cluttered with forced ads, heavy video preview
 
 ## 🌟 New Features & Latest Enhancements
 
-### 🆕 What's New in Version 5.18
+### 🆕 What's New in Version 5.19
 * **📺 More Reliable IPTV M3U Parsing & Localized Errors**: Follows up to 5 cross-protocol (`http`/`https`) and relative redirects manually, strips UTF-8 BOM headers, preserves commas inside channel names, supports `#EXTGRP:` and `#EXTVLCOPT`, and surfaces clear HTTP/playlist error messages in all 21 languages.
 * **🧭 Seamless Language Switching & Lifecycle Stability**: Activity-scoped ViewModels with proper cleanup, preserved active screen and Settings section when switching languages without resetting UI state, once-per-process auto-update check, and reliable D-pad reorder interception.
-* **📦 Updatable v5.18 Release via GitHub Releases**: Ready for automatic OTA updates via **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** with no APK file cluttering the repository root.
+* **📦 Updatable v5.19 Release via GitHub Releases**: Ready for automatic OTA updates via **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** with no APK file cluttering the repository root.
 
 ### 🆕 What's New in Version 5.13
 * **🌍 Dynamic 21-Language Names & Banners for YouTube & Downloader**: Renamed `Mini Downloader` officially to **Downloader** (`داونلودر` in Arabic, `Téléchargeur`, `Descargador`, `Загрузчик`, and all 21 languages), and localized both **YouTube** (`يوتيوب`, `ユーチューブ`, `유튜브`, `Ютуб`, etc.) and **Downloader** names and home tiles dynamically according to your active language.
