@@ -80,7 +80,7 @@ Die meisten Smart-TV-Launcher sind heute mit erzwungener Werbung, schweren Video
 
 ### 📦 Highlights aus Version 3.1
 * **🧸 Kindermodus (`Kids Mode`) & 4 auf GitHub gehostete Kinder-Designs (`Regenbogen-Einhorn`, `Zaubergarten`, `Weltraum-Abenteuer`, `Dino-Dschungel`)**: Erstellen Sie eigene Kinderprofile mit **obligatorischer 4-stelliger PIN** (beim Anlegen festgelegt) zum Schutz der Einstellungen und Bearbeitungsmenüs. Der Kindermodus bietet eine verspielte Oberfläche mit **Nur-Einstellungen-Topbar** (nur Uhr, Wetter, Datum und Einstellungen-Button), **Playpen Sans Arabic** / **Comic Relief**-Schriftarten, unveränderten Original-App-Icons & TV-Bannern, automatisch aktiviertem **Familienschutz-DNS** sowie **4 Kinder-Designs**, deren `1920×1080`-Hintergründe automatisch von GitHub (`/kids_themes/`) geladen werden.
-* **🛒 100 % Live-Datenbank im `Salsa Store` (`https://auratv.freedev.app/index.html`) & Native TV-Kategorien**: Keine App-Namen oder Kataloge mehr lokal in der App gespeichert — bei jedem Öffnen lädt der **Salsa Store** alle App-Namen und Informationen live von `https://auratv.freedev.app/index.html` in der nativen TV-Kategorienansicht, beginnend mit **Webbrowser** als erster Kategorie, gefolgt von **Soziale Medien** und den übrigen Kategorien.
+* **🛒 100 % Live-Katalog im `Salsa Store` & Native TV-Kategorien**: Keine App-Namen oder Kataloge mehr lokal in der App gespeichert — bei jedem Öffnen lädt der **Salsa Store** aktuelle App-Namen, Symbole, Beschreibungen und Download-Links dynamisch online und zeigt sie in der nativen Android-TV-Kategorieansicht an: **Webbrowser** zuerst, gefolgt von **Social Media** und allen weiteren Kategorien.
 * **⌨️ Automatische Bildschirmtastatur für Text- & Suchfelder in Webseiten (außer YouTube)**: Beim Anklicken eines Such- oder Eingabefelds in Webportalen oder im Browser öffnet sich sofort die Standard-Bildschirmtastatur zum Tippen (ausgenommen **YouTube TV**, das seine eigene TV-Tastatur nutzt).
 * **🔐 Profil-PIN-System, verdeckte Doppel-Eingabe, Profil-Zugangssperre & Admin `Master PIN`**: Kein voreingestellter Standard-PIN (`1234`) mehr — vor dem Sperren von Apps, Bereichen oder IPTV-Kategorien muss zuerst eine 4-stellige PIN durch **zweimalige Eingabe** festgelegt werden. PINs werden in den Einstellungen nie im Klartext angezeigt (`••••`), Änderungen/Entfernen erfordern die alte PIN. Jedes Profil besitzt eine eigene PIN samt optionaler **Profil-Zugangssperre beim Wechsel**. Das **`Main`-Profil ist der nicht löschbare Administrator (`Admin`)**, dessen PIN als **`Master PIN Code`** jedes Profil entsperren oder bearbeiten kann, falls eine PIN vergessen wurde.
 * **🎙️ Verbesserte Android-TV-Sprachsuche**: Direkte Anbindung an den Android-TV-Sprachdienst (`katniss` / Google Speech Services) mit längerer Bluetooth-Mikrofon-Toleranz und automatischer Sofort-Wiederholung.
@@ -176,6 +176,22 @@ Die meisten Smart-TV-Launcher sind heute mit erzwungener Werbung, schweren Video
 | Spieleportale | Downloader |
 | :---: | :---: |
 | *![Spieleportale](docs/screenshots/gaming_portals.png)* | *![Downloader](docs/screenshots/mini_downloader.png)* |
+
+| Einstellungen & TV-Verknüpfungen | Bildschirmschoner-Modi |
+| :---: | :---: |
+| *![Einstellungen & TV-Verknüpfungen](docs/screenshots/settings_screen.png)* | *![Bildschirmschoner-Modi](docs/screenshots/screensaver_modes.jpg)* |
+
+| Nachrichtenzentrum | Live-Sportzentrum |
+| :---: | :---: |
+| *![Nachrichtenzentrum](docs/screenshots/news_center.png)* | *![Live-Sportzentrum](docs/screenshots/sports_hub.png)* |
+
+| Wirtschafts-Dashboard | Live-Wetter |
+| :---: | :---: |
+| *![Wirtschafts-Dashboard](docs/screenshots/economic_dashboard.png)* | *![Live-Wetter](docs/screenshots/weather_screen.png)* |
+
+| Universelle & Sprachsuche |
+| :---: |
+| *![Universelle & Sprachsuche](docs/screenshots/voice_search.png)* |
 
 </div>
 

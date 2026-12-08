@@ -80,7 +80,7 @@ La plupart des lanceurs Android TV actuels sont saturés de publicités imposée
 
 ### 📦 Points forts de la version 3.1
 * **🧸 Mode Enfant (`Kids Mode`) & 4 Thèmes Enfants hébergés sur GitHub (`Licorne Arc-en-Ciel`, `Jardin Magique`, `Explorateur Spatial`, `Jungle des Dinos`)** : Créez des profils dédiés aux enfants protégés par un **code PIN obligatoire à 4 chiffres** (défini à la création) pour ouvrir les Paramètres ou les menus d'édition. Affiche une interface ludique avec barre supérieure **Paramètres uniquement** (Horloge, Météo, Date et bouton Paramètres), polices **Playpen Sans Arabic** / **Comic Relief**, icônes et bannières TV originales préservées telles quelles, **Protection Familiale DNS** activée automatiquement et **4 thèmes enfants** dont les fonds `1920×1080` sont téléchargés directement depuis GitHub (`/kids_themes/`).
-* **🛒 Base de Données `Salsa Store` 100 % en Direct (`https://auratv.freedev.app/index.html`) & Catégories TV Natives** : Aucun nom d'application n'est stocké dans l'application — à chaque ouverture, **Salsa Store** charge en direct les noms et informations depuis `https://auratv.freedev.app/index.html` tout en conservant l'affichage natif par catégories, avec **Navigateurs Web** en première section, suivi de **Réseaux sociaux**, puis des autres catégories.
+* **🛒 Catalogue `Salsa Store` 100 % en Direct & Catégories TV Natives** : Aucun nom d'application n'est stocké dans l'application — à chaque ouverture, **Salsa Store** charge en direct les noms, icônes, descriptions et liens de téléchargement dans l'interface native par catégories TV, avec **Navigateurs Web** en premier, suivi de **Réseaux Sociaux**, puis des autres catégories.
 * **⌨️ Clavier Virtuel Automatique pour les Champs de Texte et de Recherche Web (Sauf YouTube)** : Cliquer sur une zone de saisie ou de recherche dans un site web ou portail ouvre automatiquement le clavier par défaut du système pour saisir du texte, à l'exception de **YouTube** qui utilise son propre clavier intégré.
 * **🔐 Système de PIN par Profil, Double Saisie Masquée, Verrouillage d'Accès & `Master PIN` Administrateur** : Suppression de tout code PIN par défaut (`1234` n'existe plus). Avant de verrouiller une application, une section ou une catégorie IPTV, l'utilisateur doit créer un code à 4 chiffres en **le saisissant deux fois pour confirmer**. Le PIN est toujours masqué (`••••`), sa modification ou suppression exige l'ancien PIN, chaque profil dispose d'une option **Verrouiller l'accès au profil par PIN**, et le profil **`Main` est l'Administrateur (`Admin`)** (non supprimable) dont le PIN sert de **`Master PIN Code`** pour accéder à n'importe quel profil ou le modifier en cas d'oubli.
 * **🎙️ Recherche Vocale Android TV Plus Fiable** : Liaison directe avec le service vocal Android TV (`katniss`) avec tolérance étendue pour les micros de télécommande Bluetooth et nouvelle tentative automatique.
@@ -153,6 +153,42 @@ La plupart des lanceurs Android TV actuels sont saturés de publicités imposée
 * **Mises à jour OTA vérifiées** : Avant d'installer une mise à jour GitHub, `AppUpdateManager` vérifie l'empreinte **SHA-256** (`version.json`), le **nom du paquet** et le **certificat de signature APK**.
 * **Aucune permission d'accès total (`Pas de MANAGE_EXTERNAL_STORAGE`)** : Ne demande jamais `MANAGE_EXTERNAL_STORAGE` ; utilise les sélecteurs sécurisés **SAF** ainsi que les permissions média/stockage facultatives (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`, `READ_EXTERNAL_STORAGE` ≤ API 32, `WRITE_EXTERNAL_STORAGE` ≤ API 29) gérables depuis **Paramètres** et le **Centre de Contrôle** pour les fonds personnalisés et téléchargements.
 * **Détail des autorisations** : `INTERNET`/`ACCESS_NETWORK_STATE` (IPTV, tableaux de bord, Store, OTA), `ACCESS_COARSE_LOCATION` facultatif (météo approximative de la ville), `RECORD_AUDIO` facultatif (uniquement pour la Recherche Vocale `🎤`), `REQUEST_INSTALL_PACKAGES`/`REQUEST_DELETE_PACKAGES` (uniquement sur action explicite de l'utilisateur), `BIND_VPN_SERVICE` (bouclier local AdGuard DNS) et `RECEIVE_BOOT_COMPLETED`.
+
+---
+
+## 📱 Captures d'Écran
+
+<div align="center">
+
+| Écran d'Accueil & Lueur Ambiante | Fonds d'Écran 4K & Photos |
+| :---: | :---: |
+| *![Écran d'Accueil & Lueur Ambiante](docs/screenshots/home_screen.png)* | *![Fonds d'Écran 4K & Photos](docs/screenshots/wallpaper_grid.png)* |
+
+| Lecteur IPTV Intégré | Salsa Store |
+| :---: | :---: |
+| *![Lecteur IPTV Intégré](docs/screenshots/iptv_player.png)* | *![Salsa Store](docs/screenshots/aura_store.png)* |
+
+| Portails de Jeux | Téléchargeur (Downloader) |
+| :---: | :---: |
+| *![Portails de Jeux](docs/screenshots/gaming_portals.png)* | *![Téléchargeur (Downloader)](docs/screenshots/mini_downloader.png)* |
+
+| Paramètres & Raccourcis TV | Écrans de Veille |
+| :---: | :---: |
+| *![Paramètres & Raccourcis TV](docs/screenshots/settings_screen.png)* | *![Écrans de Veille](docs/screenshots/screensaver_modes.jpg)* |
+
+| Centre d'Actualités | Hub Sportif en Direct |
+| :---: | :---: |
+| *![Centre d'Actualités](docs/screenshots/news_center.png)* | *![Hub Sportif en Direct](docs/screenshots/sports_hub.png)* |
+
+| Tableau Économique | Météo en Direct |
+| :---: | :---: |
+| *![Tableau Économique](docs/screenshots/economic_dashboard.png)* | *![Météo en Direct](docs/screenshots/weather_screen.png)* |
+
+| Recherche Universelle & Vocale |
+| :---: |
+| *![Recherche Universelle & Vocale](docs/screenshots/voice_search.png)* |
+
+</div>
 
 ---
 

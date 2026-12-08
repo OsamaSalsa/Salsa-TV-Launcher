@@ -76,7 +76,7 @@ Projetado especificamente para controles remotos de TV (navegação D-Pad), cada
 
 ### 📦 Destaques da Versão 3.1
 * **🧸 Modo Infantil (`Kids Mode`) e 4 Temas Infantis Hospedados no GitHub (`Unicórnio Arco-Íris`, `Jardim Mágico`, `Explorador Espacial`, `Selva dos Dinos`)**: Crie perfis infantis protegidos com um **PIN obrigatório de 4 dígitos** (definido na criação) para abrir as Configurações ou menus de edição. Exibe uma barra superior com **apenas Configurações** (Relógio, Clima, Data e botão Configurações), fontes **Playpen Sans Arabic** / **Comic Relief**, ícones originais e banners de TV intactos, **Proteção Familiar DNS** ativada automaticamente e **4 temas infantis** com papéis de parede `1920×1080` baixados diretamente do GitHub (`/kids_themes/`).
-* **🛒 Salsa Store 100% Ao Vivo via `auratv.freedev.app` (Sem Nomes de Apps Armazenados Localmente)**: Removemos todos os catálogos armazenados dentro do aplicativo — a **Salsa Store** busca nomes, ícones, descrições e links de download ao vivo diretamente de `https://auratv.freedev.app/index.html` toda vez que é aberta, mantendo o layout nativo por categorias de TV com **Navegadores de Internet** em primeiro lugar, seguidos por **Redes Sociais** e depois as demais categorias.
+* **🛒 Salsa Store 100% Ao Vivo (Sem Nomes de Apps Armazenados Localmente)**: Removemos todos os catálogos armazenados dentro do aplicativo — a **Salsa Store** busca nomes, ícones, descrições e links de download ao vivo online toda vez que é aberta, mantendo o layout nativo por categorias de TV com **Navegadores de Internet** em primeiro lugar, seguidos por **Redes Sociais** e depois as demais categorias.
 * **⌨️ Teclado Virtual Automático em Campos de Pesquisa e Texto na Web (Exceto YouTube)**: Ao clicar em qualquer campo de texto ou busca (`<input>`, `<textarea>`, `contenteditable` ou caixa de pesquisa) dentro de sites e aplicativos web, o navegador abre automaticamente a barra nativa de digitação e o teclado padrão do Android TV, enviando o texto diretamente para a página (com exceção do **YouTube**, que utiliza seu próprio teclado integrado).
 * **🔐 Sistema de PIN por Perfil, Confirmação Dupla Oculta, Bloqueio de Entrada e `Master PIN` Admin**: Removido qualquer PIN padrão (`1234` não existe mais). Antes de bloquear aplicativos, seções ou categorias IPTV, é necessário criar um PIN de 4 dígitos **digitando-o duas vezes para confirmar**. O PIN fica sempre oculto (`••••`), alterar ou remover exige o PIN atual, cada perfil possui **Bloqueio de entrada com PIN**, e o perfil **`Main` é o Administrador (`Admin`)** (não pode ser excluído), cujo PIN funciona como **`Master PIN Code`** para acessar ou editar qualquer perfil caso o código seja esquecido.
 * **🎙️ Maior Confiabilidade na Pesquisa por Voz no Android TV**: Conexão direta ao serviço de voz do Android TV (`katniss`) com maior tolerância para microfones de controle Bluetooth e nova tentativa automática.
@@ -159,6 +159,30 @@ Projetado especificamente para controles remotos de TV (navegação D-Pad), cada
 * **Pesquisa por Voz Universal (`🎤`), Favoritos Web Inteligentes e Multi-Lista IPTV:** Busca por voz integrada, **múltiplas listas M3U** com barra de informações IPTV interativa (`OK` com carrossel de canais `◀ / ▶` e EPG), favoritos web com ícones HD automáticos e **YouTube TV Leanback**, fila de apps recentes e atualizador OTA verificado via GitHub.
 
 > ⚠️ **Nota Importante sobre o Modo Infantil / Proteção Familiar:** A saída dentro do launcher é protegida por PIN. Contudo, **um launcher sozinho não pode impedir que uma criança saia por outro app ou pelo botão `Home`**, a menos que você defina o **Salsa TV Launcher** como **Launcher Padrão** e também bloqueie as **Configurações do Sistema** com PIN.
+
+---
+
+## 📱 Capturas de Tela
+
+<div align="center">
+
+| Configurações e Atalhos da TV | Modos de Protetor de Tela |
+| :---: | :---: |
+| *![Configurações e Atalhos da TV](docs/screenshots/settings_screen.png)* | *![Modos de Protetor de Tela](docs/screenshots/screensaver_modes.jpg)* |
+
+| Centro de Notícias | Hub Esportivo ao Vivo |
+| :---: | :---: |
+| *![Centro de Notícias](docs/screenshots/news_center.png)* | *![Hub Esportivo ao Vivo](docs/screenshots/sports_hub.png)* |
+
+| Painel Econômico | Clima ao Vivo |
+| :---: | :---: |
+| *![Painel Econômico](docs/screenshots/economic_dashboard.png)* | *![Clima ao Vivo](docs/screenshots/weather_screen.png)* |
+
+| Busca Universal e por Voz |
+| :---: |
+| *![Busca Universal e por Voz](docs/screenshots/voice_search.png)* |
+
+</div>
 
 ---
 

@@ -76,7 +76,7 @@ Zaprojektowany specjalnie pod obsługę pilotem telewizyjnym (nawigacja D-Pad), 
 
 ### 📦 Najważniejsze funkcje wersji 3.1
 * **🧸 Tryb Dzieci (`Kids Mode`) i 4 Motywy z GitHuba (`Tęczowy Jednorożec`, `Magiczny Ogród`, `Kosmiczny Odkrywca`, `Dżungla Dinozaurów`)**: Twórz profile dziecięce zabezpieczone **obowiązkowym 4-cyfrowym kodem PIN** (ustawianym przy tworzeniu) do otwierania Ustawień i menu edycji. Oferuje radosny układ z górnym paskiem zawierającym **tylko Ustawienia** (Zegar, Pogoda, Data i przycisk Ustawień), czcionkami **Playpen Sans Arabic** / **Comic Relief**, oryginalnymi ikonami aplikacji i banerami TV bez zmian, automatycznie włączoną **Ochroną Rodzinną DNS** oraz **4 motywami dziecięcymi**, których tapety `1920×1080` pobierają się bezpośrednio z GitHuba (`/kids_themes/`).
-* **🛒 100% Katalog na Żywo w Salsa Store z `auratv.freedev.app` (Zero Zapisanych Nazw Aplikacji)**: Usunięto wszystkie lokalnie zapisane listy aplikacji — **Salsa Store** za każdym razem pobiera nazwy aplikacji, ikony, opisy i linki bezpośrednio na żywo z `https://auratv.freedev.app/index.html`, prezentując je w natywnym interfejsie kategorii TV: **Przeglądarki internetowe** na pierwszym miejscu, następnie **Media społecznościowe**, a potem pozostałe działy.
+* **🛒 100% Katalog na Żywo w Salsa Store (Zero Zapisanych Nazw Aplikacji)**: Usunięto wszystkie lokalnie zapisane listy aplikacji — **Salsa Store** za każdym razem pobiera nazwy aplikacji, ikony, opisy i linki na żywo online, prezentując je w natywnym interfejsie kategorii TV: **Przeglądarki internetowe** na pierwszym miejscu, następnie **Media społecznościowe**, a potem pozostałe działy.
 * **⌨️ Automatyczna Klawiatura Ekranowa dla Pól Tekstowych i Wyszukiwania na Stronach WWW (Poza YouTube)**: Kliknięcie dowolnego pola wyszukiwania lub wprowadzania tekstu (`<input>`, `<textarea>`, `contenteditable` lub pole szukania) na stronach i w aplikacjach webowych automatycznie otwiera natywny pasek wprowadzania oraz domyślną klawiaturę ekranową Android TV i wpisuje tekst bezpośrednio na stronie (z wyłączeniem **YouTube**, który zachowuje własną klawiaturę).
 * **🔐 System PIN dla Każdego Profilu, Podwójne Potwierdzenie, Blokada Wejścia i `Master PIN` Administratora**: Usunięto domyślny kod PIN (`1234`). Przed zablokowaniem aplikacji lub sekcji należy utworzyć 4-cyfrowy PIN, **wpisując go dwukrotnie w celu potwierdzenia**. PIN jest zawsze ukryty (`••••`), zmiana lub usunięcie wymaga podania starego kodu, każdy profil posiada opcję **Zablokuj wejście do profilu kodem PIN**, a profil **`Main` jest nieusuwalnym Administratorem (`Admin`)**, którego kod działa jako **`Master PIN Code`** pozwalający wejść na każdy profil i zmienić jego ustawienia w razie zapomnienia kodu.
 * **🎙️ Ulepszone Wyszukiwanie Głosowe Android TV**: Bezpośrednie połączenie z usługą rozpoznawania mowy Android TV (`katniss`) z dłuższym czasem nasłuchu mikrofonu pilota Bluetooth i automatycznym ponawianiem.
@@ -159,6 +159,30 @@ Zaprojektowany specjalnie pod obsługę pilotem telewizyjnym (nawigacja D-Pad), 
 * **Wyszukiwanie Głosowe (`🎤`), Inteligentne Zakładki Web i Multi-Lista IPTV:** Zintegrowane wyszukiwanie głosowe, zarządzanie **wieloma listami M3U**, zakładki webowe z ikonami HD i trybem **YouTube TV Leanback**, pasek ostatnich aplikacji oraz zweryfikowane aktualizacje OTA z GitHub.
 
 > ⚠️ **Ważna Uwaga o Trybie Dziecięcym / Ochrony Rodzinnej:** Wyłączenie trybu w launcherze chroni kod PIN. **Sam launcher nie zapobiegnie jednak wyjściu dziecka przez inną aplikację lub przycisk `Home`**, o ile nie ustawisz **Salsa TV Launcher** jako **Domyślnego Ekranu Głównego** oraz nie zablokujesz **Ustawień Systemowych** kodem PIN.
+
+---
+
+## 📱 Zrzuty Ekranu
+
+<div align="center">
+
+| Ustawienia i Skróty TV | Tryby Wygaszacza Ekranu |
+| :---: | :---: |
+| *![Ustawienia i Skróty TV](docs/screenshots/settings_screen.png)* | *![Tryby Wygaszacza Ekranu](docs/screenshots/screensaver_modes.jpg)* |
+
+| Centrum Wiadomości | Centrum Sportu na Żywo |
+| :---: | :---: |
+| *![Centrum Wiadomości](docs/screenshots/news_center.png)* | *![Centrum Sportu na Żywo](docs/screenshots/sports_hub.png)* |
+
+| Panel Ekonomiczny | Pogoda na Żywo |
+| :---: | :---: |
+| *![Panel Ekonomiczny](docs/screenshots/economic_dashboard.png)* | *![Pogoda na Żywo](docs/screenshots/weather_screen.png)* |
+
+| Wyszukiwanie Uniwersalne i Głosowe |
+| :---: |
+| *![Wyszukiwanie Uniwersalne i Głosowe](docs/screenshots/voice_search.png)* |
+
+</div>
 
 ---
 

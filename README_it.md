@@ -80,7 +80,7 @@ La maggior parte dei launcher TV attuali è piena di annunci forzati, pesanti an
 
 ### 📦 In Evidenza dalla Versione 3.1
 * **🧸 Modalità Bambini (`Kids Mode`) & 4 Temi Bambini su GitHub (`Unicorno Arcobaleno`, `Giardino Magico`, `Esploratore Spaziale`, `Giungla dei Dinosauri`)**: Crea profili dedicati ai bambini protetti da un **PIN obbligatorio a 4 cifre** (impostato alla creazione) per accedere alle Impostazioni o ai menu di modifica. Offre una barra superiore con **sole Impostazioni** (Orologio, Meteo, Data e pulsante Impostazioni), caratteri **Playpen Sans Arabic** / **Comic Relief**, icone originali e banner Android TV preservati fedelmente, **Protezione DNS Famiglia** attiva automaticamente e **4 temi bambini** con sfondi `1920×1080` scaricati automaticamente da GitHub (`/kids_themes/`).
-* **🛒 Catalogo `Salsa Store` 100% Live (`https://auratv.freedev.app/index.html`) e Categorie TV Native**: Nessun nome di app è memorizzato nell'applicazione — a ogni apertura **Salsa Store** carica in tempo reale nomi e informazioni da `https://auratv.freedev.app/index.html` nel layout nativo per categorie, con **Browser web** come prima categoria, seguito da **Social media** e dalle restanti categorie.
+* **🛒 Catalogo `Salsa Store` 100% Live e Categorie TV Native**: Nessun nome di app è memorizzato nell'applicazione — a ogni apertura **Salsa Store** carica in tempo reale nomi, icone, descrizioni e link nel layout nativo per categorie, con **Browser web** come prima categoria, seguito da **Social media** e dalle restanti categorie.
 * **⌨️ Tastiera a Schermo Automatica per Campi di Testo e Ricerca Web (Escluso YouTube)**: Cliccando su qualsiasi casella di testo o barra di ricerca nei siti web si apre subito la tastiera predefinita di sistema per digitare (ad eccezione di **YouTube**, che utilizza la propria tastiera integrata).
 * **🔐 Sistema PIN per Profilo, Doppia Conferma Mascherata, Blocco Accesso Profilo & `Master PIN` Admin**: Rimosso qualsiasi PIN predefinito (`1234` non esiste più). Prima di bloccare app, sezioni o categorie IPTV è necessario creare un PIN a 4 cifre **inserendolo due volte per conferma**. Il PIN è sempre mascherato (`••••`), la modifica o rimozione richiede il PIN attuale, ogni profilo dispone del **Blocco accesso con PIN**, e il profilo **`Main` è l'Amministratore (`Admin`)** (non eliminabile) il cui PIN funge da **`Master PIN Code`** per accedere o modificare qualsiasi profilo in caso di PIN dimenticato.
 * **🎙️ Ricerca Vocale Android TV Più Affidabile**: Collegamento diretto al servizio vocale Android TV (`katniss`) con maggiore tolleranza per il microfono del telecomando Bluetooth e nuovo tentativo automatico.
@@ -153,6 +153,42 @@ La maggior parte dei launcher TV attuali è piena di annunci forzati, pesanti an
 * **Aggiornamenti OTA Verificati**: Prima di installare aggiornamenti da GitHub, `AppUpdateManager` verifica l'hash **SHA-256** (`version.json`), il **nome del pacchetto** e il **certificato di firma APK**.
 * **Nessun permesso esteso su tutti i file (`No MANAGE_EXTERNAL_STORAGE`)**: Non richiede mai `MANAGE_EXTERNAL_STORAGE`; utilizza i selettori **SAF** insieme ai permessi multimediali/archiviazione facoltativi (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`, `READ_EXTERNAL_STORAGE` ≤ API 32, `WRITE_EXTERNAL_STORAGE` ≤ API 29) gestibili da **Impostazioni** e **Centro di Controllo** per sfondi personalizzati e download.
 * **Motivo dei permessi**: `INTERNET`/`ACCESS_NETWORK_STATE` (IPTV, pannelli, store, OTA), `ACCESS_COARSE_LOCATION` opzionale (meteo cittadino approssimativo), `RECORD_AUDIO` opzionale (solo per Ricerca Vocale `🎤`), `REQUEST_INSTALL_PACKAGES`/`REQUEST_DELETE_PACKAGES` (solo su azione esplicita dell'utente), `BIND_VPN_SERVICE` (scudo locale AdGuard DNS) e `RECEIVE_BOOT_COMPLETED`.
+
+---
+
+## 📱 Screenshot
+
+<div align="center">
+
+| Schermata Principale | Sfondi 4K e Foto |
+| :---: | :---: |
+| *![Schermata Principale](docs/screenshots/home_screen.png)* | *![Sfondi 4K e Foto](docs/screenshots/wallpaper_grid.png)* |
+
+| Lettore IPTV Integrato | Salsa Store |
+| :---: | :---: |
+| *![Lettore IPTV Integrato](docs/screenshots/iptv_player.png)* | *![Salsa Store](docs/screenshots/aura_store.png)* |
+
+| Portali di Gioco | Downloader |
+| :---: | :---: |
+| *![Portali di Gioco](docs/screenshots/gaming_portals.png)* | *![Downloader](docs/screenshots/mini_downloader.png)* |
+
+| Impostazioni e Scorciatoie TV | Salvaschermo Ambientali |
+| :---: | :---: |
+| *![Impostazioni e Scorciatoie TV](docs/screenshots/settings_screen.png)* | *![Salvaschermo Ambientali](docs/screenshots/screensaver_modes.jpg)* |
+
+| Centro Notizie | Hub Sportivo Live |
+| :---: | :---: |
+| *![Centro Notizie](docs/screenshots/news_center.png)* | *![Hub Sportivo Live](docs/screenshots/sports_hub.png)* |
+
+| Dashboard Economica | Meteo Live |
+| :---: | :---: |
+| *![Dashboard Economica](docs/screenshots/economic_dashboard.png)* | *![Meteo Live](docs/screenshots/weather_screen.png)* |
+
+| Ricerca Universale e Vocale |
+| :---: |
+| *![Ricerca Universale e Vocale](docs/screenshots/voice_search.png)* |
+
+</div>
 
 ---
 

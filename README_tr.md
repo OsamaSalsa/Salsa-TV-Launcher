@@ -75,7 +75,7 @@ TV uzaktan kumandaları (D-Pad navigasyonu) için özel olarak optimize edilmiş
 
 ### 📦 Sürüm 3.1 Öne Çıkanlar
 * **🧸 Çocuk Modu (`Kids Mode`) & GitHub Barındırmalı 4 Çocuk Teması (`Gökkuşağı Tekboynuz`, `Sihirli Bahçe`, `Uzay Kaşifi`, `Dino Ormanı`)**: Ayarları ve düzenleme menülerini korumak için oluşturma sırasında **zorunlu 4 haneli PIN** ile korunan özel çocuk profilleri oluşturun. **Yalnızca Ayarlar** içeren üst çubuk (yalnızca Saat, Hava Durumu, Tarih ve Ayarlar düğmesi), **Playpen Sans Arabic** / **Comic Relief** yazı tipleri, korunan orijinal uygulama simgeleri & TV afişleri, otomatik etkinleştirilen **Aile Koruması DNS** ve arka planları `1920×1080` çözünürlükte doğrudan GitHub'dan (`/kids_themes/`) indirilen **4 çocuk teması** sunar.
-* **🛒 `auratv.freedev.app` Üzerinden %100 Canlı Salsa Store (Uygulama İçinde Kayıtlı İsim Yok)**: Uygulama içinde saklanan tüm yerel uygulama listeleri kaldırıldı — **Salsa Store** her açılışta uygulama adlarını, logolarını, açıklamalarını ve indirme bağlantılarını doğrudan `https://auratv.freedev.app/index.html` adresinden canlı olarak çeker ve yerel kategorili TV arayüzünde sunar: ilk sırada **İnternet Tarayıcıları**, ikinci sırada **Sosyal Medya** ve ardından diğer kategoriler yer alır.
+* **🛒 %100 Canlı Salsa Store Kataloğu (Uygulama İçinde Kayıtlı İsim Yok)**: Uygulama içinde saklanan tüm yerel uygulama listeleri kaldırıldı — **Salsa Store** her açılışta uygulama adlarını, logolarını, açıklamalarını ve indirme bağlantılarını canlı olarak çevrimiçi çeker ve yerel kategorili TV arayüzünde sunar: ilk sırada **İnternet Tarayıcıları**, ikinci sırada **Sosyal Medya** ve ardından diğer kategoriler yer alır.
 * **⌨️ Web Sitelerindeki Yazı ve Arama Kutularına Tıklandığında Otomatik Ekran Klavyesi (YouTube Hariç)**: Web siteleri ve web uygulamaları içindeki herhangi bir metin veya arama alanına (`<input>`, `<textarea>`, `contenteditable` veya arama kutusu) tıklandığında otomatik olarak yerel metin giriş çubuğunu ve varsayılan Android TV ekran klavyesini açar, yazılan metni doğrudan web sayfasına aktarır (kendi yerleşik klavyesine sahip olan **YouTube** hariç).
 * **🔐 Profile Özel Bağımsız PIN Koruması (Varsayılan `1234` Yok), Çift Girişli Doğrulama, Profil Giriş Kilidi & `Main` Yönetici `Master PIN`**: Varsayılan `1234` kodu kaldırıldı — kilit özelliğini kullanmadan önce 4 haneli yeni bir PIN'in iki kez girilerek doğrulanması gerekir. PIN Ayarlarda her zaman `••••` olarak gizlenir, değiştirmek veya kaldırmak için mevcut PIN (veya Master PIN) istenir; her profilin kendi bağımsız PIN'i ve **Profile Girişi PIN ile Kilitle** seçeneği vardır. **`Main` (Admin)** profili silinemez ve PIN'i unutulan herhangi bir profili açmak veya düzenlemek için **Master PIN** olarak çalışır.
 * **🎙️ Geliştirilmiş Android TV Sesli Arama Güvenilirliği**: Doğrudan Android TV konuşma tanıma servislerine (`katniss` / Google Speech Services) bağlanır, Bluetooth kumanda mikrofonları için uzatılmış sessizlik süreleri ve otomatik yeniden deneme sunar.
@@ -156,6 +156,30 @@ TV uzaktan kumandaları (D-Pad navigasyonu) için özel olarak optimize edilmiş
 * **Dahili Uygulama Depolama Yöneticisi ve 10 Hızlı Sistem Kısayolu (`Launcher Manager` dahil):** Yüklü tüm uygulamaları boyutlarına (`MB`) göre görüntüleyin, sistem bilgilerini açın veya yer açmak için **uygulamaları doğrudan kaldırın**; ayrıca 10 hızlı sistem kısayoluna (**Launcher Manager**, **Geliştirici Seçenekleri**, Wi-Fi, Ethernet, Ekran, Ses, Tarih/Saat, Tüm Ayarlar, Uygulama Bilgisi, Depolama Yöneticisi) tek tıkla erişin.
 * **Çift Modlu DNS Kalkanı (AdBlock + Aile Koruması) ve PIN Kilidi:** **Reklam ve İzleyici Engelleme** veya **Aile Koruma Modu** (yetişkin sitelerini sistem genelinde engeller) arasında seçim yapın; uygulamaları ve IPTV kategorilerini 4 haneli PIN koduyla koruyun.
 * **Evrensel Sesli Arama (`🎤`), Sistem Varsayılan Sesli Asistanı, Akıllı Web Yer İmleri ve Çoklu IPTV Listesi:** Kumandanın mikrofon tuşunu doğrudan kullanmak için **Salsa TV**'yi varsayılan sistem sesli asistanı yapın; **birden fazla M3U çalma listesi** yönetin; web yer imlerinde otomatik HD simge çekme ve **YouTube TV Leanback** modunu kullanın; son uygulamalar satırı ve GitHub OTA güncelleyici.
+
+---
+
+## 📱 Ekran Görüntüleri
+
+<div align="center">
+
+| Ayarlar ve TV Kısayolları | Ekran Koruyucu Modları |
+| :---: | :---: |
+| *![Ayarlar ve TV Kısayolları](docs/screenshots/settings_screen.png)* | *![Ekran Koruyucu Modları](docs/screenshots/screensaver_modes.jpg)* |
+
+| Haber Merkezi | Canlı Spor Merkezi |
+| :---: | :---: |
+| *![Haber Merkezi](docs/screenshots/news_center.png)* | *![Canlı Spor Merkezi](docs/screenshots/sports_hub.png)* |
+
+| Ekonomi Paneli | Canlı Hava Durumu |
+| :---: | :---: |
+| *![Ekonomi Paneli](docs/screenshots/economic_dashboard.png)* | *![Canlı Hava Durumu](docs/screenshots/weather_screen.png)* |
+
+| Evrensel ve Sesli Arama |
+| :---: |
+| *![Evrensel ve Sesli Arama](docs/screenshots/voice_search.png)* |
+
+</div>
 
 ---
 

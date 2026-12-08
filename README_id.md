@@ -76,7 +76,7 @@ Dirancang khusus untuk remote TV (navigasi D-Pad), setiap animasi, efek fokus, d
 
 ### 📦 Sorotan dari Versi 3.1
 * **🧸 Mode Anak (`Kids Mode`) & 4 Tema Anak di GitHub (`Unicorn Pelangi`, `Taman Ajaib`, `Penjelajah Luar Angkasa`, `Hutan Dinosaurus`)**: Buat profil khusus anak yang dilindungi **PIN 4 digit wajib** saat pembuatan untuk membuka Pengaturan atau menu edit. Menghadirkan tata letak ceria dengan bilah atas **khusus Pengaturan** (Jam, Cuaca, Tanggal, dan tombol Pengaturan saja), font **Playpen Sans Arabic** / **Comic Relief**, ikon aplikasi & banner TV asli tetap utuh, **Perlindungan DNS Keluarga** aktif otomatis, serta **4 tema anak** dengan wallpaper `1920×1080` yang diunduh langsung dari GitHub (`/kids_themes/`).
-* **🛒 Katalog `Salsa Store` 100% Live (`https://auratv.freedev.app/index.html`) & Kategori TV Native**: Tidak ada nama aplikasi yang disimpan di dalam aplikasi — setiap kali membuka **Salsa Store**, daftar nama dan informasi aplikasi dimuat langsung dari `https://auratv.freedev.app/index.html` dalam tampilan kategori TV native, dimulai dengan **Peramban Web (`Web Browsers`)** di urutan pertama, diikuti **Media Sosial (`Social Media`)**, lalu kategori lainnya.
+* **🛒 Katalog `Salsa Store` 100% Live & Kategori TV Native**: Tidak ada nama aplikasi yang disimpan di dalam aplikasi — setiap kali membuka **Salsa Store**, daftar nama, ikon, deskripsi, dan tautan unduhan dimuat secara langsung dalam tampilan kategori TV native, dimulai dengan **Peramban Web (`Web Browsers`)** di urutan pertama, diikuti **Media Sosial (`Social Media`)**, lalu kategori lainnya.
 * **⌨️ Keyboard Otomatis Saat Mengklik Kolom Teks & Pencarian di Web (Kecuali YouTube)**: Mengklik kolom pencarian atau input teks di dalam situs web langsung memunculkan keyboard default sistem untuk mengetik (kecuali halaman **YouTube** yang memiliki keyboard bawaannya sendiri).
 * **🔐 Sistem PIN Per Profil, Konfirmasi Dua Kali Tersembunyi, Kunci Masuk Profil & `Master PIN` Admin**: Tanpa PIN bawaan (`1234` dihapus). Sebelum mengunci aplikasi, bagian, atau kategori IPTV, pengguna harus membuat PIN 4 digit dengan **memasukkannya dua kali untuk konfirmasi**. PIN selalu disembunyikan (`••••`), mengubah atau menghapus PIN memerlukan PIN lama, setiap profil memiliki opsi **Kunci Masuk Profil dengan PIN**, dan profil **`Main` adalah Admin** (tidak dapat dihapus) yang PIN-nya berfungsi sebagai **`Master PIN Code`** untuk membuka atau mengedit profil mana pun jika lupa PIN.
 * **🎙️ Peningkatan Keandalan Pencarian Suara Android TV**: Terhubung langsung ke layanan suara Android TV (`katniss`) dengan batas waktu mikrofon remote Bluetooth lebih panjang dan coba ulang otomatis.
@@ -160,6 +160,30 @@ Dirancang khusus untuk remote TV (navigasi D-Pad), setiap animasi, efek fokus, d
 * **Pencarian Suara Universal (`🎤`), Bookmark Web Cerdas & Multi-Playlist IPTV:** Pencarian suara terintegrasi, kelola **beberapa playlist M3U**, bookmark web cerdas dengan ikon HD otomatis & mode **YouTube TV Leanback**, baris aplikasi terbaru, serta pembaruan OTA GitHub yang terverifikasi.
 
 > ⚠️ **Catatan Penting Mode Anak / Perlindungan Keluarga:** Menonaktifkan mode di dalam peluncur dilindungi oleh PIN 4 digit. Namun **peluncur saja tidak dapat mencegah anak keluar melalui aplikasi lain atau tombol `Home`**, kecuali **Salsa TV Launcher** ditetapkan sebagai **Beranda Default** dan **Pengaturan Sistem** ikut dikunci dengan PIN.
+
+---
+
+## 📱 Tangkapan Layar Tambahan
+
+<div align="center">
+
+| Pengaturan & Pintasan TV | Mode Screensaver |
+| :---: | :---: |
+| *![Pengaturan & Pintasan TV](docs/screenshots/settings_screen.png)* | *![Mode Screensaver](docs/screenshots/screensaver_modes.jpg)* |
+
+| Pusat Berita | Hub Olahraga Langsung |
+| :---: | :---: |
+| *![Pusat Berita](docs/screenshots/news_center.png)* | *![Hub Olahraga Langsung](docs/screenshots/sports_hub.png)* |
+
+| Dasbor Ekonomi | Cuaca Langsung |
+| :---: | :---: |
+| *![Dasbor Ekonomi](docs/screenshots/economic_dashboard.png)* | *![Cuaca Langsung](docs/screenshots/weather_screen.png)* |
+
+| Pencarian Universal & Suara |
+| :---: |
+| *![Pencarian Universal & Suara](docs/screenshots/voice_search.png)* |
+
+</div>
 
 ---
 

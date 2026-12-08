@@ -80,7 +80,7 @@
 
 ### 📦 3.1 版本核心亮点
 * **🧸 儿童模式 (`Kids Mode`) 与 4 套 GitHub 托管主题 (`彩虹独角兽`、`奇幻花园`、`太空探险家`、`恐龙丛林`)**：创建专属儿童配置，并在创建时强制设置 **4 位 PIN 码**以保护“设置”和编辑菜单。顶部栏**仅保留设置入口**（仅显示时钟、天气、日期和设置按钮），内置 **Playpen Sans Arabic** / **Comic Relief** 童趣字体，完整保留原版应用图标与 TV 横幅，自动开启并锁定 **家庭保护 DNS**，并提供 **4 套儿童主题**，其 `1920×1080` 高清壁纸直接从 GitHub (`/kids_themes/`) 自动下载缓存。
-* **🛒 Salsa Store 100% 实时在线加载自 `auratv.freedev.app`（本地不内置存储任何应用名称）**：彻底移除应用内预存或缓存的应用列表——每次打开 **Salsa Store** 时均实时从 `https://auratv.freedev.app/index.html` 获取最新的应用名称、图标、简介和下载链接，并以原生电视分类界面呈现：**网络浏览器** 固定为第一分类，**社交媒体** 为第二分类，随后展示其余分类。
+* **🛒 Salsa Store 100% 实时在线目录（本地不内置存储任何应用名称）**：彻底移除应用内预存或缓存的应用列表——每次打开 **Salsa Store** 时均实时在线获取最新的应用名称、图标、简介和下载链接，并以原生电视分类界面呈现：**网络浏览器** 固定为第一分类，**社交媒体** 为第二分类，随后展示其余分类。
 * **⌨️ 网页与网页应用内点击输入框/搜索框自动弹出默认软键盘（YouTube 除外）**：在网页门户和浏览器中点击任何文本输入框或搜索框（`<input>`、`<textarea>`、`contenteditable` 或搜索框）时，自动呼出原生输入栏与 Android TV 系统默认软键盘，并将输入内容实时填入网页并提交（**YouTube** 页面除外，保留其自带的专属电视键盘）。
 * **🔐 独立配置文件 PIN 码保护（无默认 `1234` 密码）、双重输入确认、配置文件进入锁与 `Main` 管理员主 PIN 码（`Master PIN`）**：彻底移除 `1234` 等默认密码——首次使用锁定功能前必须新建 4 位 PIN 码并输入两次确认；设置与资料编辑页全程以掩码（`••••`）隐藏显示，修改或取消 PIN 码需先验证旧密码；每个配置文件拥有各自独立的 PIN 码并支持开启**切换/进入该配置文件时强制验证 PIN 码**；主配置文件 **`Main`（管理员 Admin）** 不可删除，其 PIN 码作为全局 **主 PIN 码（Master PIN）** 可在忘记其他配置文件密码时解锁、进入并修改任何配置文件的设置或密码。
 * **🎙️ 增强 Android TV 语音搜索稳定性**：直接绑定 Android TV 语音识别服务（`katniss` / Google 语音服务），针对蓝牙遥控器麦克风延长静音等待时间并支持瞬态错误自动重试。
@@ -159,6 +159,22 @@
 | 游戏门户 | 下载器 (Downloader) |
 | :---: | :---: |
 | *![游戏门户](docs/screenshots/gaming_portals.png)* | *![下载器 (Downloader)](docs/screenshots/mini_downloader.png)* |
+
+| 设置与电视快捷方式 | 屏幕保护程序模式 |
+| :---: | :---: |
+| *![设置与电视快捷方式](docs/screenshots/settings_screen.png)* | *![屏幕保护程序模式](docs/screenshots/screensaver_modes.jpg)* |
+
+| 新闻中心 | 实时体育中心 |
+| :---: | :---: |
+| *![新闻中心](docs/screenshots/news_center.png)* | *![实时体育中心](docs/screenshots/sports_hub.png)* |
+
+| 经济仪表盘 | 实时天气 |
+| :---: | :---: |
+| *![经济仪表盘](docs/screenshots/economic_dashboard.png)* | *![实时天气](docs/screenshots/weather_screen.png)* |
+
+| 全局与语音搜索 |
+| :---: |
+| *![全局与语音搜索](docs/screenshots/voice_search.png)* |
 
 </div>
 

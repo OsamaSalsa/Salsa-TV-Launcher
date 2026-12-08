@@ -76,7 +76,7 @@ Speciaal ontworpen voor tv-afstandsbedieningen (D-Pad-navigatie), waarbij elke a
 
 ### 📦 Hoogtepunten uit Versie 3.1
 * **🧸 Kindermodus (`Kids Mode`) & 4 GitHub-gehoste Kinderthema's (`Regenboogeenhoorn`, `Magische Tuin`, `Ruimteverkenner`, `Dino Jungle`)**: Maak speciale kinderprofielen aan die bij het aanmaken worden beveiligd met een **verplichte 4-cijferige pincode** om Instellingen of bewerkingsmenu's te openen. Voorzien van een bovenbalk met **alleen Instellingen** (alleen Klok, Weer, Datum en Instellingen-knop), **Playpen Sans Arabic** / **Comic Relief**-lettertypen, ongewijzigde originele app-iconen en TV-banners, automatisch ingeschakelde **Gezinsbescherming DNS** en **4 kinderthema's** waarvan de `1920×1080`-achtergronden automatisch vanaf GitHub (`/kids_themes/`) worden gedownload.
-* **🛒 100% Live Salsa Store van `auratv.freedev.app` (Geen Opgeslagen App-namen)**: Alle opgeslagen app-lijsten zijn uit de app verwijderd — **Salsa Store** haalt app-namen, logo's, beschrijvingen en directe downloadlinks elke keer live op van `https://auratv.freedev.app/index.html` en toont ze in de native gecategoriseerde tv-interface: **Webbrowsers** als eerste sectie, gevolgd door **Sociale Media** en daarna de overige categorieën.
+* **🛒 100% Live Salsa Store-catalogus (Geen Opgeslagen App-namen)**: Alle opgeslagen app-lijsten zijn uit de app verwijderd — **Salsa Store** haalt app-namen, logo's, beschrijvingen en directe downloadlinks elke keer live online op en toont ze in de native gecategoriseerde tv-interface: **Webbrowsers** als eerste sectie, gevolgd door **Sociale Media** en daarna de overige categorieën.
 * **⌨️ Automatisch Systeemtoetsenbord voor Web-invoer- & Zoekvelden (Behalve YouTube)**: Klikken op een zoek- of tekstinvoerveld (`<input>`, `<textarea>`, `contenteditable` of zoekvak) binnen websites en webapps opent direct een native Android TV-invoerbalk en het standaard schermtoetsenbord, en vult de ingevoerde tekst automatisch in op de webpagina (**YouTube** uitgezonderd, zodat het eigen ingebouwde tv-toetsenbord behouden blijft).
 * **🔐 Pincode per Profiel, Verborgen Dubbele Invoer, Profieltoegangsvergrendeling & Admin `Master PIN`**: Geen standaard-PIN (`1234`) meer — vóór het vergrendelen van apps of secties moet eerst een 4-cijferige pincode worden aangemaakt door deze **tweemaal ter bevestiging in te voeren**. Pincodes worden altijd verborgen weergegeven (`••••`), wijzigen of verwijderen vereist de huidige pincode, elk profiel heeft een optionele **Profieltoegangsvergrendeling met PIN**, en het **`Main`-profiel is de niet-verwijderbare Beheerder (`Admin`)** waarvan de pincode werkt als **`Master PIN Code`** om elk profiel te openen of te bewerken als een pincode is vergeten.
 * **🎙️ Verbeterde Android TV Spraakzoekfunctie**: Directe koppeling met de Android TV-spraakservice (`katniss`) met ruimere Bluetooth-microfoontijd en automatische herhaling.
@@ -159,6 +159,30 @@ Speciaal ontworpen voor tv-afstandsbedieningen (D-Pad-navigatie), waarbij elke a
 * **Universeel Spraakzoeken (`🎤`), Slimme Webbladwijzers & Multi-Playlist IPTV:** Geïntegreerd spraakzoeken, beheer van **meerdere M3U-afspeellijsten**, slimme webbladwijzers met automatische HD-pictogrammen en **YouTube TV Leanback**-modus, rij met recente apps en geverifieerde GitHub OTA-updates.
 
 > ⚠️ **Belangrijke Opmerking over Kinder- / Gezinsbescherming:** Het verlaten van deze modus in de launcher is beveiligd met PIN. **Een launcher alleen kan echter niet voorkomen dat een kind vertrekt via een andere app of de `Home`-knop**, tenzij u **Salsa TV Launcher** instelt als **Standaard Startscherm** en **Systeeminstellingen** vergrendelt met een PIN.
+
+---
+
+## 📱 Schermafbeeldingen
+
+<div align="center">
+
+| Instellingen & TV-snelkoppelingen | Screensavermodi |
+| :---: | :---: |
+| *![Instellingen & TV-snelkoppelingen](docs/screenshots/settings_screen.png)* | *![Screensavermodi](docs/screenshots/screensaver_modes.jpg)* |
+
+| Nieuwscentrum | Live Sportcentrum |
+| :---: | :---: |
+| *![Nieuwscentrum](docs/screenshots/news_center.png)* | *![Live Sportcentrum](docs/screenshots/sports_hub.png)* |
+
+| Economisch Dashboard | Live Weer |
+| :---: | :---: |
+| *![Economisch Dashboard](docs/screenshots/economic_dashboard.png)* | *![Live Weer](docs/screenshots/weather_screen.png)* |
+
+| Universeel & Spraakgestuurd Zoeken |
+| :---: |
+| *![Universeel & Spraakgestuurd Zoeken](docs/screenshots/voice_search.png)* |
+
+</div>
 
 ---
 

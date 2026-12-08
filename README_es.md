@@ -80,7 +80,7 @@ La mayoría de los lanzadores de Smart TV actuales están llenos de anuncios for
 
 ### 📦 Aspectos Destacados de la Versión 3.1
 * **🧸 Modo Infantil (`Kids Mode`) y 4 Temas Infantiles Alojados en GitHub (`Unicornio Arcoíris`, `Jardín Mágico`, `Explorador Espacial`, `Selva de Dinosaurios`)**: Crea perfiles infantiles protegidos con un **PIN obligatorio de 4 dígitos** al crearlos para entrar en Ajustes o menús de edición. Incluye una barra superior **solo con Ajustes** (Reloj, Clima, Fecha y botón de Ajustes), tipografías **Playpen Sans Arabic** / **Comic Relief**, iconos y banners originales de TV sin alterar, **Protección Familiar DNS** activada automáticamente y **4 temas infantiles** cuyos fondos `1920×1080` se descargan directamente desde GitHub (`/kids_themes/`).
-* **🛒 Catálogo `Salsa Store` 100% en Directo (`https://auratv.freedev.app/index.html`) y Categorías Nativas de TV**: Ningún nombre de aplicación se almacena dentro de la app — cada vez que abres **Salsa Store**, carga los nombres e información en vivo desde `https://auratv.freedev.app/index.html` manteniendo el diseño nativo por categorías, con **Navegadores web** en primer lugar, **Redes sociales** en segundo lugar y luego el resto de categorías.
+* **🛒 Catálogo `Salsa Store` 100% en Directo y Categorías Nativas de TV**: Ningún nombre de aplicación se almacena dentro de la app — cada vez que abres **Salsa Store**, carga en directo los nombres, iconos, descripciones y enlaces de descarga en la interfaz nativa por categorías de TV, comenzando por **Navegadores Web**, seguido de **Redes Sociales** y el resto de categorías.
 * **⌨️ Teclado en Pantalla Automático en Campos de Texto y Búsqueda Web (Excepto YouTube)**: Al hacer clic en cualquier cuadro de búsqueda o campo de texto dentro de páginas web se abre automáticamente el teclado predeterminado para escribir, excepto en **YouTube**, que utiliza su propio teclado integrado.
 * **🔐 Sistema de PIN por Perfil, Confirmación Doble Oculta, Bloqueo de Entrada y `Master PIN` de Administrador**: Sin PIN predeterminado (`1234` eliminado). Antes de bloquear cualquier app, sección o categoría IPTV se debe crear un PIN de 4 dígitos **introduciéndolo dos veces para confirmar**. El PIN nunca se muestra en texto claro (`••••`), cambiarlo o eliminarlo exige el PIN actual, cada perfil cuenta con **Bloqueo de entrada con PIN**, y el perfil **`Main` es el Administrador (`Admin`)** (no eliminable) cuyo PIN actúa como **`Master PIN Code`** para abrir o editar cualquier perfil si se olvida su código.
 * **🎙️ Mayor Fiabilidad en la Búsqueda por Voz en Android TV**: Vinculación directa con el servicio de voz de Android TV (`katniss`) con mayor tolerancia para micrófonos Bluetooth y reintento automático instantáneo.
@@ -153,6 +153,42 @@ La mayoría de los lanzadores de Smart TV actuales están llenos de anuncios for
 * **Actualizaciones OTA Verificadas**: Antes de instalar cualquier actualización de GitHub, `AppUpdateManager` comprueba la firma **SHA-256** (`version.json`), el **nombre del paquete** y el **certificado de firma del APK**.
 * **Sin permisos amplios de todos los archivos (`Sin MANAGE_EXTERNAL_STORAGE`)**: Nunca solicita `MANAGE_EXTERNAL_STORAGE`; combina selectores **SAF** sin permisos con accesos opcionales de medios/almacenamiento (`READ_MEDIA_IMAGES` / `VIDEO` / `AUDIO`, `READ_EXTERNAL_STORAGE` ≤ API 32, `WRITE_EXTERNAL_STORAGE` ≤ API 29) gestionables desde **Ajustes** y el **Centro de Control** para fondos personalizados y descargas.
 * **Uso de permisos**: `INTERNET`/`ACCESS_NETWORK_STATE` (IPTV, paneles, tienda, OTA), `ACCESS_COARSE_LOCATION` opcional (clima aproximado de ciudad), `RECORD_AUDIO` opcional (solo al abrir Búsqueda por Voz `🎤`), `REQUEST_INSTALL_PACKAGES`/`REQUEST_DELETE_PACKAGES` (solo cuando instalas/desinstalas manualmente), `BIND_VPN_SERVICE` (escudo local AdGuard DNS) y `RECEIVE_BOOT_COMPLETED`.
+
+---
+
+## 📱 Capturas de Pantalla
+
+<div align="center">
+
+| Pantalla Principal y Brillo Ambiental | Fondos 4K y Fotos Propias |
+| :---: | :---: |
+| *![Pantalla Principal y Brillo Ambiental](docs/screenshots/home_screen.png)* | *![Fondos 4K y Fotos Propias](docs/screenshots/wallpaper_grid.png)* |
+
+| Reproductor IPTV Integrado | Salsa Store |
+| :---: | :---: |
+| *![Reproductor IPTV Integrado](docs/screenshots/iptv_player.png)* | *![Salsa Store](docs/screenshots/aura_store.png)* |
+
+| Portales de Juegos | Descargador (Downloader) |
+| :---: | :---: |
+| *![Portales de Juegos](docs/screenshots/gaming_portals.png)* | *![Descargador (Downloader)](docs/screenshots/mini_downloader.png)* |
+
+| Ajustes y Accesos del TV | Salvapantallas Ambientales |
+| :---: | :---: |
+| *![Ajustes y Accesos del TV](docs/screenshots/settings_screen.png)* | *![Salvapantallas Ambientales](docs/screenshots/screensaver_modes.jpg)* |
+
+| Centro de Noticias | Centro Deportivo en Vivo |
+| :---: | :---: |
+| *![Centro de Noticias](docs/screenshots/news_center.png)* | *![Centro Deportivo en Vivo](docs/screenshots/sports_hub.png)* |
+
+| Panel Económico | Clima en Vivo |
+| :---: | :---: |
+| *![Panel Económico](docs/screenshots/economic_dashboard.png)* | *![Clima en Vivo](docs/screenshots/weather_screen.png)* |
+
+| Búsqueda Universal y por Voz |
+| :---: |
+| *![Búsqueda Universal y por Voz](docs/screenshots/voice_search.png)* |
+
+</div>
 
 ---
 

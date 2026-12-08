@@ -75,7 +75,7 @@
 
 ### 📦 Điểm Nổi Bật từ Phiên Bản 3.1
 * **🧸 Chế độ Trẻ em (`Kids Mode`) & 4 Chủ đề lưu trữ trên GitHub (`Kỳ lân Cầu vồng`, `Khu vườn Kỳ diệu`, `Nhà thám hiểm Vũ trụ`, `Rừng Khủng long`)**: Tạo hồ sơ riêng cho trẻ em được bảo vệ bằng **mã PIN 4 chữ số bắt buộc** (thiết lập khi tạo) để mở Cài đặt hoặc menu chỉnh sửa. Giao diện vui tươi với thanh trên cùng **chỉ gồm Cài đặt** (chỉ có Đồng hồ, Thời tiết, Ngày và nút Cài đặt), phông chữ **Playpen Sans Arabic** / **Comic Relief**, giữ nguyên biểu tượng ứng dụng & biểu ngữ TV gốc, tự động bật **Bảo vệ Gia đình DNS**, cùng **4 chủ đề trẻ em** có hình nền `1920×1080` tự động tải về từ GitHub (`/kids_themes/`).
-* **🛒 Salsa Store Trực Tuyến 100% Từ `auratv.freedev.app` (Không Lưu Sẵn Tên Ứng Dụng Trong Máy)**: Đã xóa toàn bộ danh sách ứng dụng lưu cục bộ — mỗi lần mở **Salsa Store**, ứng dụng sẽ tải trực tiếp tên, biểu tượng, mô tả và liên kết tải về từ `https://auratv.freedev.app/index.html` và hiển thị theo giao diện phân loại TV gốc: mục đầu tiên là **Trình duyệt Internet**, tiếp theo là **Mạng xã hội**, sau đó là các danh mục còn lại.
+* **🛒 Salsa Store Trực Tuyến 100% (Không Lưu Sẵn Tên Ứng Dụng Trong Máy)**: Đã xóa toàn bộ danh sách ứng dụng lưu cục bộ — mỗi lần mở **Salsa Store**, ứng dụng sẽ tải trực tiếp tên, biểu tượng, mô tả và liên kết tải về trực tuyến và hiển thị theo giao diện phân loại TV gốc: mục đầu tiên là **Trình duyệt Internet**, tiếp theo là **Mạng xã hội**, sau đó là các danh mục còn lại.
 * **⌨️ Tự Động Hiện Bàn Phím Ảo Mặc Định Khi Nhấn Vào Ô Tìm Kiếm / Nhập Chữ Trên Web (Trừ YouTube)**: Khi nhấn vào bất kỳ ô nhập văn bản hoặc ô tìm kiếm nào (`<input>`, `<textarea>`, `contenteditable` hoặc hộp tìm kiếm) trong các trang web và ứng dụng web, hệ thống sẽ mở thanh nhập liệu gốc cùng bàn phím ảo mặc định của Android TV và điền trực tiếp văn bản vào trang web (ngoại trừ **YouTube** vì đã có bàn phím riêng).
 * **🔐 Mã PIN Độc Lập Cho Từng Hồ Sơ (Không Có Mã Mặc Định `1234`), Xác Nhận 2 Lần, Khóa Vào Hồ Sơ & `Master PIN` Quản Trị Viên (`Main`)**: Loại bỏ hoàn toàn mã PIN mặc định `1234` — người dùng phải tạo mã PIN 4 chữ số mới và nhập hai lần để xác nhận trước khi dùng tính năng khóa. Mã PIN luôn được ẩn (`••••`) trong Cài đặt, yêu cầu nhập mã PIN cũ khi đổi hoặc xóa mã PIN; mỗi hồ sơ có mã PIN riêng cùng tùy chọn **Khóa chuyển đổi/đăng nhập hồ sơ bằng mã PIN**. Hồ sơ **`Main` (Admin)** không thể bị xóa và mã PIN của `Main` đóng vai trò là **Master PIN** giúp mở khóa, chỉnh sửa hoặc đặt lại mã PIN cho bất kỳ hồ sơ nào khi quên mã.
 * **🎙️ Tăng Cường Độ Ổn Định Tìm Kiếm Giọng Nói Trên Android TV**: Kết nối trực tiếp với dịch vụ nhận diện giọng nói Android TV (`katniss` / Google Speech Services), kéo dài thời gian chờ micro điều khiển Bluetooth và tự động thử lại khi gặp lỗi tạm thời.
@@ -157,6 +157,30 @@
 * **Trình Quản Lý Dung Lượng Ứng Dụng & 10 Phím Tắt Hệ Thống (Bao Gồm `Launcher Manager`):** Xem tất cả ứng dụng đã cài đặt theo dung lượng (`MB`), mở thông tin hệ thống hoặc **gỡ cài đặt ứng dụng trực tiếp** để giải phóng bộ nhớ TV, cùng 10 phím tắt nhanh (**Wi-Fi, Ethernet, Màn hình, Âm thanh, Ngày/Giờ, Cài đặt, Thông tin ứng dụng, Quản lý bộ nhớ, Launcher Manager (ADB Default Home) và Tùy chọn nhà phát triển**).
 * **Lá Chắn DNS Hai Chế Độ (AdBlock + Bảo Vệ Gia Đình) & Khóa PIN:** Chọn giữa **Chặn Quảng Cáo & Theo Dõi** hoặc **Chế Độ Bảo Vệ Gia Đình** (chặn trang web người lớn trên toàn hệ thống), và bảo vệ ứng dụng hoặc danh mục IPTV bằng mã PIN 4 chữ số.
 * **Tìm Kiếm Giọng Nói (`🎤`), Trợ Lý Giọng Nói Mặc Định Hệ Thống, Dấu Trang Web Thông Minh & Đa Danh Sách IPTV:** Đặt **Salsa TV** làm trợ lý giọng nói mặc định của TV để nút micro trên điều khiển hoạt động trực tiếp; quản lý **nhiều danh sách phát M3U**; dấu trang web tự động tải biểu tượng HD và mở YouTube ở chế độ **YouTube TV Leanback**; hàng ứng dụng gần đây và cập nhật OTA từ GitHub.
+
+---
+
+## 📱 Ảnh Chụp Màn Hình
+
+<div align="center">
+
+| Cài đặt & Phím tắt TV | Chế độ Trình bảo vệ màn hình |
+| :---: | :---: |
+| *![Cài đặt & Phím tắt TV](docs/screenshots/settings_screen.png)* | *![Chế độ Trình bảo vệ màn hình](docs/screenshots/screensaver_modes.jpg)* |
+
+| Trung tâm Tin tức | Trung tâm Thể thao Trực tiếp |
+| :---: | :---: |
+| *![Trung tâm Tin tức](docs/screenshots/news_center.png)* | *![Trung tâm Thể thao Trực tiếp](docs/screenshots/sports_hub.png)* |
+
+| Bảng điều khiển Kinh tế | Thời tiết Trực tiếp |
+| :---: | :---: |
+| *![Bảng điều khiển Kinh tế](docs/screenshots/economic_dashboard.png)* | *![Thời tiết Trực tiếp](docs/screenshots/weather_screen.png)* |
+
+| Tìm kiếm Toàn diện & Giọng nói |
+| :---: |
+| *![Tìm kiếm Toàn diện & Giọng nói](docs/screenshots/voice_search.png)* |
+
+</div>
 
 ---
 
