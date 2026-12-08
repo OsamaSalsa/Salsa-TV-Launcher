@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.19
+# 📺 Salsa TV Launcher v5.20
 
 ![Home Screen](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *The All-in-One TV solution that replaces dozens of separate apps on your device.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.19-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.20-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -39,6 +39,11 @@ Most smart TV launchers today are cluttered with forced ads, heavy video preview
 ---
 
 ## 🌟 New Features & Latest Enhancements
+
+### 🆕 What's New in Version 5.20
+* **🪟 100% Flat Shadowless Design Across All Screens**: Removed all drop shadows, elevation halos, text shadows, and focus glow blurs across every screen, card, dialog, and selected button for crisp, clean flat focus borders.
+* **🔝 Top Bar Labels Setting (Hidden by Default)**: Added an option in **Settings** and **Live UI Settings** to show or hide section/button label popups when focusing top-menu icons, defaulting to hidden.
+* **🎬 YouTube Web Video & Ad Black-Screen Fix**: Added automatic black-curtain removal, hardware compositor surface repaints, dynamic Android Chrome UA, and automatic H.264 / native `SurfaceView` fallback so both pre-roll ads and regular videos render properly with audio and video.
 
 ### 🆕 What's New in Version 5.19
 * **👤 Strict Per-Profile Settings & IPTV Isolation + Compact R8 APK**: Every user profile now keeps completely isolated launcher preferences (wallpaper, theme, clock, weather, shortcuts, Kids Mode, DNS shield, backup/restore) as well as separate IPTV playlists, channels, and favorites, while R8 code shrinking produces a compact **~5.9 MB** release APK.

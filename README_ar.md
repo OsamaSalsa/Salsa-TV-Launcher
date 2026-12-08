@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.19
+# 📺 Salsa TV Launcher v5.20
 
 ![الشاشة الرئيسية](docs/screenshots/home_ar.png)
 
@@ -10,7 +10,7 @@
 *الحل الشامل الذي يغنيك عن عشرات التطبيقات المنفصلة على تلفازك الذكي.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.19-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.20-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -41,6 +41,11 @@
 ---
 
 ## 🌟 أحدث الميزات والإضافات المطوّرة
+
+### 🆕 أبرز إضافات وتحديثات الإصدار 5.20
+* **🪟 تصميم مسطّح بالكامل بدون أي ظلال**: إزالة جميع الظلال والهالات المضيئة وظلال النصوص عبر كافة الشاشات والبطاقات والنوافذ وخاصة الأزرار المختارة لإبراز إطار التركيز بوضوح ونظافة تامة.
+* **🔝 خيار إظهار أو إخفاء أسماء أزرار الشريط العلوي (مخفي افتراضياً)**: إضافة خيار في **الإعدادات** و**الإعدادات الفورية** للتحكم في إظهار اسم القسم عند الوقوف على أزرار القائمة العلوية مع إخفائه افتراضياً.
+* **🎬 إصلاح الشاشة السوداء في فيديو وإعلانات يوتيوب بالويب**: معالجة طبقات الحجب السوداء، وإعادة رسم سطح الفيديو، والتبديل التلقائي لوضع التوافق H.264 / `SurfaceView` لضمان ظهور الصورة مع الصوت سواء في الفيديوهات أو الدعايات.
 
 ### 🆕 أبرز إضافات وتحديثات الإصدار 5.19
 * **👤 عزل كامل لإعدادات وقنوات IPTV لكل مستخدم + نسخة APK مضغوطة**: أصبح كل ملف مستخدم يحتفظ بإعداداته المستقلة بالكامل (الخلفية، السمة، الساعة، الطقس، الاختصارات، وضع الأطفال، حاجب DNS، والنسخ الاحتياطي) إلى جانب قوائم وقنوات ومفضلة IPTV منفصلة تماماً لكل مستخدم مفتوح، مع ضغط وتقليص حجم الحزمة عبر R8 إلى **~5.9 MB**.
