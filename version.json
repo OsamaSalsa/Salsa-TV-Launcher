@@ -1,9 +1,9 @@
 {
-  "versionCode": 44,
-  "versionName": "5.21",
+  "versionCode": 45,
+  "versionName": "5.22",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "019daa26ae5be8c393f17419c56647048ac3f9d0730f622ce442f4aa058eaa38",
-  "changelog": "Salsa TV Launcher v5.21 (Compact) - Reduced APK size to 4.94 MB via asset, font, and packaging optimizations, updated EasyGames portal to easy-games.io, and enhanced YouTube Web TV H.264 video playback.",
+  "sha256": "9c853f1982c4526005d82474588d8f3652e879499b750c21e2961ceafc82b7d1",
+  "changelog": "Salsa TV Launcher v5.22 (Compact - 4.99 MB) - Set Default Launcher button now dynamically switches to Change Default Launcher once active (with system Home Settings + Android TV launcher picker fallback), stern 21-language warning dialog before disabling the stock launcher, per-profile hide/PIN-lock controls for Search, Sports, Weather, News, Economy & Network Settings, hierarchical Add New User hide/lock control inside Profile Settings, reduced outer screen safe-area margins globally, and ON/OFF Settings switches.",
   "mandatory": false,
   "apkChunks": 14
 }

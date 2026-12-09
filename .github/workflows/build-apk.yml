@@ -84,7 +84,7 @@ jobs:
           BUILT_APK="app/build/outputs/apk/compact/app-compact.apk"
 
           if [ "$EVENT_NAME" != "release" ] && ls update_apk/chunk_*.txt >/dev/null 2>&1; then
-            LC_ALL=C cat update_apk/chunk_*.txt | tr -d '\r\n' | base64 -d > "$RELEASE_TMP_APK"
+            ls update_apk/chunk_*.txt | sort -V | xargs cat | tr -d '\r\n' | base64 -d > "$RELEASE_TMP_APK"
           fi
           if [ "$EVENT_NAME" != "release" ] && ( [ ! -s "$RELEASE_TMP_APK" ] || ! unzip -tqq "$RELEASE_TMP_APK" >/dev/null 2>&1 ); then
             if [ -f "$ROOT_APK" ] && [ -s "$ROOT_APK" ] && unzip -tqq "$ROOT_APK" >/dev/null 2>&1; then
