@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.20
+# 📺 Salsa TV Launcher v5.21
 
 ![Home Screen](docs/screenshots/home.png)
 
@@ -10,7 +10,7 @@
 *The All-in-One TV solution that replaces dozens of separate apps on your device.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.20-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.21-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -39,6 +39,11 @@ Most smart TV launchers today are cluttered with forced ads, heavy video preview
 ---
 
 ## 🌟 New Features & Latest Enhancements
+
+### 🆕 What's New in Version 5.21
+* **📦 Ultra-Compact 4.94 MB Release APK**: Comprehensive resource, WebP banner, font deduplication, and packaging audit that removes over 13 MB of unused assets and shrinks the final release APK down to **4.94 MB**.
+* **🕹️ Updated EasyGames Portal (`easy-games.io`)**: Migrated the built-in EasyGames portal and existing profiles from `easygames.net` to `https://easy-games.io/`.
+* **🎬 Immediate YouTube Web H.264 & Scrim Fix**: Enforced immediate 720p H.264 / `SurfaceTexture` compatibility (`disableWebGl`, `decode-to-texture=false`, `tunnelmode=false`) and transparent YouTube TV Leanback overlay scrims from the very first frame.
 
 ### 🆕 What's New in Version 5.20
 * **🪟 100% Flat Shadowless Design Across All Screens**: Removed all drop shadows, elevation halos, text shadows, and focus glow blurs across every screen, card, dialog, and selected button for crisp, clean flat focus borders.

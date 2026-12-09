@@ -1,9 +1,9 @@
 {
-  "versionCode": 43,
-  "versionName": "5.20",
+  "versionCode": 44,
+  "versionName": "5.21",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "d51d434ca237af3e42d772b5f106465f72053c58d31c024301f7a5016101a9a5",
-  "changelog": "Salsa TV Launcher v5.20 (Compact) - 100% flat shadowless UI design, top menu button label visibility toggle (hidden by default), and YouTube Web video & pre-roll ad black-screen recovery.",
+  "sha256": "019daa26ae5be8c393f17419c56647048ac3f9d0730f622ce442f4aa058eaa38",
+  "changelog": "Salsa TV Launcher v5.21 (Compact) - Reduced APK size to 4.94 MB via asset, font, and packaging optimizations, updated EasyGames portal to easy-games.io, and enhanced YouTube Web TV H.264 video playback.",
   "mandatory": false,
-  "apkChunks": 15
+  "apkChunks": 14
 }

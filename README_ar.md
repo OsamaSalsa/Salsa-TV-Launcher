@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.20
+# 📺 Salsa TV Launcher v5.21
 
 ![الشاشة الرئيسية](docs/screenshots/home_ar.png)
 
@@ -10,7 +10,7 @@
 *الحل الشامل الذي يغنيك عن عشرات التطبيقات المنفصلة على تلفازك الذكي.*
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.20-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.21-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -41,6 +41,11 @@
 ---
 
 ## 🌟 أحدث الميزات والإضافات المطوّرة
+
+### 🆕 أبرز إضافات وتحديثات الإصدار 5.21
+* **📦 تقليص حجم التطبيق إلى 4.94 ميجابايت**: فحص شامل وحذف أكثر من 13 ميجابايت من الصور والملفات غير المستعملة، وضغط اللافتات والأيقونات بصيغة WebP، وتوحيد الخطوط لإزالة التكرار ليصبح حجم ملف الـ APK النهائي **4.94 MB** فقط.
+* **🕹️ تحديث بوابة ألعاب EasyGames إلى `easy-games.io`**: استبدال الرابط القديم `easygames.net` بالرابط الجديد `https://easy-games.io/` في قسم الألعاب وجميع ملفات المستخدمين تلقائياً.
+* **🎬 معالجة فورية لمشغل يوتيوب الويب من اللحظة الأولى**: تفعيل توافق `H.264 720p` وإيقاف `decode-to-texture` و`tunnelmode` وإزالة طبقات التعتيم في واجهة YouTube TV منذ الإطار الأول لضمان ظهور صورة الفيديو والإعلانات فوراً.
 
 ### 🆕 أبرز إضافات وتحديثات الإصدار 5.20
 * **🪟 تصميم مسطّح بالكامل بدون أي ظلال**: إزالة جميع الظلال والهالات المضيئة وظلال النصوص عبر كافة الشاشات والبطاقات والنوافذ وخاصة الأزرار المختارة لإبراز إطار التركيز بوضوح ونظافة تامة.
