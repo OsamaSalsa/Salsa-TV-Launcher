@@ -2,15 +2,18 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.21
+# 📺 Salsa TV Launcher v5.22
 
 ![होम स्क्रीन](docs/screenshots/home.png)
 
 **Jetpack Compose के साथ निर्मित एक आधुनिक, कस्टमाइज़ेबल, अत्यंत तेज़ और 100% विज्ञापन-मुक्त Android TV लॉन्चर और मीडिया सेंटर।**  
 *एक ऑल-इन-वन टीवी समाधान जो आपके डिवाइस पर दर्जनों अलग-अलग ऐप्स की जगह लेता है।*
 
+✅ **Android 8.0+ के साथ संगत (Android TV, Google TV और TV Box)**
+
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.21-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
+[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -39,6 +42,11 @@
 ---
 
 ## 🌟 नई सुविधाएँ और नवीनतम सुधार
+
+### 🆕 संस्करण 5.22 में नया क्या है
+- 🔄 **स्मार्ट डिफ़ॉल्ट लॉन्चर बटन (सेट / बदलें)**: Salsa TV Launcher डिफ़ॉल्ट बनते ही यह बटन अपने-आप **डिफ़ॉल्ट लॉन्चर बदलें** में बदल जाता है, जिससे आप कभी भी दूसरा लॉन्चर चुन सकते हैं।
+- ⚠️ **सिस्टम लॉन्चर सुरक्षा चेतावनी (21 भाषाएँ)**: ADB के ज़रिए स्टॉक सिस्टम लॉन्चर बंद करने से पहले स्पष्ट चेतावनी संवाद जोड़ा गया है।
+- 📦 **कॉम्पैक्ट बिल्ड और Android 8.0+ संगतता**: ऑप्टिमाइज़्ड APK (~4.99 MB), **Android 8.0+** (Android TV, Google TV और TV Box) के साथ पूर्णतः संगत।
 
 ### 🆕 संस्करण 5.19 में नया क्या है
 * **👤 प्रति-प्रोफ़ाइल सख्त सेटिंग्स और IPTV अलगाव + कॉम्पैक्ट R8 APK**: अब हर उपयोगकर्ता प्रोफ़ाइल अपनी पूरी तरह अलग लॉन्चर सेटिंग्स (वॉलपेपर, थीम, घड़ी, मौसम, शॉर्टकट, किड्स मोड, DNS शील्ड, बैकअप/रिस्टोर) और अलग IPTV प्लेलिस्ट, चैनल व पसंदीदा सहेजती है, जबकि R8 अनुकूलन से रिलीज़ APK **~5.9 MB** में कॉम्पैक्ट रहता है।

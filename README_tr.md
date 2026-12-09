@@ -2,15 +2,18 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.21
+# 📺 Salsa TV Launcher v5.22
 
 ![Ana Ekran](docs/screenshots/home.png)
 
 **Jetpack Compose ile geliştirilmiş modern, özelleştirilebilir, ultra hızlı ve %100 Reklamsız Android TV Başlatıcısı ve Medya Merkezi.**  
 *Cihazınızdaki onlarca ayrı uygulamanın yerini alan Hepsi Bir Arada TV çözümü.*
 
+✅ **Android 8.0+ ile Uyumlu (Android TV, Google TV ve TV Box)**
+
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.21-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
+[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -39,6 +42,11 @@ Günümüzün çoğu akıllı TV başlatıcısı zorunlu reklamlar, ağır video
 ---
 
 ## 🌟 Yeni Özellikler ve Son Geliştirmeler
+
+### 🆕 Sürüm 5.22 Yenilikleri
+- 🔄 **Akıllı Varsayılan Başlatıcı Düğmesi (Ayarla / Değiştir)**: Salsa TV Launcher varsayılan olduğunda aynı düğme otomatik olarak **Varsayılan Başlatıcıyı Değiştir** seçeneğine dönüşür ve istediğiniz zaman başka bir başlatıcı seçmenizi sağlar.
+- ⚠️ **Sistem Başlatıcı Güvenlik Uyarısı (21 Dil)**: ADB üzerinden stok sistem başlatıcısını devre dışı bırakmadan önce net bir uyarı penceresi eklendi.
+- 📦 **Ultra Kompakt Sürüm & Android 8.0+**: Optimize edilmiş APK (~4,99 MB), **Android 8.0+** (Android TV, Google TV ve TV Box) ile tam uyumlu.
 
 ### 🆕 Sürüm 5.19 Yenilikleri
 * **👤 Profil Bazlı Katı Ayarlar ve IPTV İzolasyonu + Kompakt R8 APK**: Her kullanıcı profili artık tamamen izole başlatıcı tercihlerini (duvar kağıdı, tema, saat, hava durumu, kısayollar, Çocuk Modu, DNS kalkanı, yedekleme/geri yükleme) ve ayrı IPTV oynatma listelerini, kanallarını ve favorilerini saklar; R8 kod küçültme ile yalnızca **~5.9 MB** sürüm APK elde edilir.

@@ -2,15 +2,18 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.21
+# 📺 Salsa TV Launcher v5.22
 
 ![Schermata Principale](docs/screenshots/home.png)
 
 **Un launcher e media center per Android TV moderno, ultra-veloce, leggero, completamente personalizzabile e al 100% senza pubblicità sviluppato con Jetpack Compose.**  
 *La soluzione All-in-One che sostituisce dozzine di app separate sul tuo televisore.*
 
+✅ **Compatibile con Android 8.0+ (Android TV, Google TV & TV Box)**
+
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.21-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
+[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -39,6 +42,11 @@ La maggior parte dei launcher TV attuali è piena di annunci forzati, pesanti an
 ---
 
 ## 🌟 Nuove funzionalità e ultimi miglioramenti
+
+### 🆕 Novità della Versione 5.22
+- 🔄 **Pulsante Intelligente Launcher Predefinito (Imposta / Cambia)**: Una volta impostato Salsa TV Launcher come predefinito, il pulsante diventa automaticamente **Cambia Launcher Predefinito** per passare a un altro launcher in qualsiasi momento.
+- ⚠️ **Avviso di Sicurezza Launcher di Sistema (21 Lingue)**: Aggiunto un avviso chiaro prima di disabilitare il launcher preinstallato tramite ADB.
+- 📦 **Versione Compatta & Android 8.0+**: APK ottimizzato (~4,99 MB) completamente compatibile con **Android 8.0+** (Android TV, Google TV e TV Box).
 
 ### 🆕 Novità della Versione 5.19
 * **👤 Isolamento rigoroso di impostazioni e IPTV per profilo + APK R8 compatto**: Ogni profilo utente mantiene ora preferenze completamente separate (sfondo, tema, orologio, meteo, scorciatoie, Modalità Bambini, scudo DNS, backup/ripristino) insieme a playlist, canali e preferiti IPTV indipendenti, mentre la compressione R8 genera un APK da **~5,9 MB**.

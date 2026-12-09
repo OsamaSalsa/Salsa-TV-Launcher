@@ -2,15 +2,18 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.21
+# 📺 Salsa TV Launcher v5.22
 
 ![ہوم اسکرین](docs/screenshots/home.png)
 
 **Jetpack Compose کے ساتھ تیار کردہ جدید، حسبِ ضرورت، انتہائی تیز اور 100% اشتہارات سے پاک Android TV لانچر اور میڈیا سینٹر۔**  
 *ایک مکمل ٹی وی حل جو آپ کے آلے پر درجنوں الگ ایپس کی جگہ لے لیتا ہے۔*
 
+✅ **Android 8.0+ کے ساتھ مطابقت رکھتا ہے (Android TV، Google TV اور TV Box)**
+
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.21-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
+[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -41,6 +44,11 @@
 ---
 
 ## 🌟 نئی خصوصیات اور تازہ ترین بہتری
+
+### 🆕 ورژن 5.22 میں نیا کیا ہے
+- 🔄 **سمارٹ ڈیفالٹ لانچر بٹن (سیٹ / تبدیل کریں)**: Salsa TV Launcher کے ڈیفالٹ بننے کے بعد وہی بٹن خود بخود **ڈیفالٹ لانچر تبدیل کریں** میں بدل جاتا ہے تاکہ آپ کسی بھی وقت دوسرا لانچر منتخب کر سکیں۔
+- ⚠️ **سسٹم لانچر حفاظتی انتباہ (21 زبانیں)**: ADB کے ذریعے ڈیفالٹ سسٹم لانچر بند کرنے سے پہلے واضح انتباہی پیغام شامل کیا گیا ہے۔
+- 📦 **کمپیکٹ ورژن اور Android 8.0+ مطابقت**: ہلکا پھلکا APK (~4.99 MB) جو **Android 8.0+** (Android TV، Google TV اور TV Box) کے ساتھ مکمل مطابقت رکھتا ہے۔
 
 ### 🆕 ورژن 5.19 میں نیا کیا ہے
 * **👤 ہر پروفائل کے لیے مکمل علیحدہ ترتیبات اور IPTV + مختصر R8 APK**: اب ہر صارف پروفائل اپنی مکمل طور پر علیحدہ لانچر ترجیحات (وال پیپر، تھیم، گھڑی، موسم، شارٹ کٹس، کڈز موڈ، DNS شیلڈ، بیک اپ/ری اسٹور) کے ساتھ ساتھ الگ IPTV پلے لسٹس، چینلز اور پسندیدہ چینلز محفوظ رکھتا ہے، جبکہ R8 کوڈ کمپریشن سے ہلکا پھلکا **~5.9 MB** ریلیز APK تیار ہوتا ہے۔

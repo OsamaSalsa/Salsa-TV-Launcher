@@ -2,15 +2,18 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.21
+# 📺 Salsa TV Launcher v5.22
 
 ![ホーム画面](docs/screenshots/home.png)
 
 **Jetpack Compose で構築された、モダンで高いカスタマイズ性、超高速、そして100%広告なしの Android TV ランチャー＆メディアセンター。**  
 *テレビ上の数十もの個別アプリをひとつに統合するオールインワン TV ソリューション。*
 
+✅ **Android 8.0+ 対応（Android TV / Google TV / TV Box）**
+
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.21-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
+[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -39,6 +42,11 @@
 ---
 
 ## 🌟 新機能と最新の強化点
+
+### 🆕 バージョン 5.22 の新機能
+- 🔄 **スマートなデフォルトランチャーボタン（設定 / 変更）**: Salsa TV Launcher をデフォルトに設定すると、同じボタンが自動的に **デフォルトランチャーを変更** に切り替わり、いつでも他のランチャーへ切り替えられます。
+- ⚠️ **標準ランチャー無効化前の安全警告（21言語対応）**: ADB で標準システムランチャーを無効化する前に明確な警告ダイアログを表示します。
+- 📦 **超軽量ビルド & Android 8.0+ 対応**: 約 4.99 MB に最適化され、**Android 8.0+**（Android TV・Google TV・TV Box）に完全対応。
 
 ### 🆕 バージョン 5.19 の新機能
 * **👤 プロフィールごとの厳格な設定・IPTV分離＆軽量 R8 APK**: 各ユーザープロフィールが設定（壁紙、テーマ、時計、天気、ショートカット、キッズモード、DNS保護、バックアップ/復元）に加え、個別の IPTV プレイリスト・チャンネル・お気に入りを完全に分離して保持。R8 最適化により約 **~5.9 MB** のコンパクトな APK を実現しました。

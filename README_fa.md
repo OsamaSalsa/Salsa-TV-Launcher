@@ -2,15 +2,18 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.21
+# 📺 Salsa TV Launcher v5.22
 
 ![صفحه اصلی](docs/screenshots/home.png)
 
 **یک لانچر و مرکز رسانه‌ای مدرن، فوق‌العاده سریع، سبک، کاملاً قابل شخصی‌سازی و ۱۰۰٪ بدون تبلیغات برای Android TV ساخته شده با Jetpack Compose.**  
 *راه‌حل همه‌کاره تلویزیون که جایگزین ده‌ها برنامه جداگانه در دستگاه شما می‌شود.*
 
+✅ **سازگار با اندروید 8.0+ (Android 8.0+ — Android TV، Google TV و تی‌وی باکس‌ها)**
+
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.21-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
+[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -41,6 +44,11 @@
 ---
 
 ## 🌟 ویژگی‌های جدید و آخرین بهبودها
+
+### 🆕 تازه‌های نسخه 5.22
+- 🔄 **دکمه هوشمند لانچر پیش‌فرض (تنظیم / تغییر)**: پس از فعال‌شدن Salsa TV Launcher به‌عنوان پیش‌فرض، همان دکمه به‌طور خودکار به **تغییر لانچر پیش‌فرض** تبدیل می‌شود تا هر زمان خواستید لانچر دیگری انتخاب کنید.
+- ⚠️ **هشدار ایمنی پیش از غیرفعال‌کردن لانچر سیستم (21 زبان)**: نمایش پیام هشدار واضح قبل از غیرفعال‌سازی لانچر پیش‌فرض دستگاه از طریق ADB.
+- 📦 **نسخه فشرده و سازگاری با Android 8.0+**: فایل APK بهینه‌شده (~4.99 مگابایت) کاملاً سازگار با **Android 8.0+** (Android TV، Google TV و TV Box).
 
 ### 🆕 تازه‌های نسخه 5.19
 * **👤 جداسازی کامل تنظیمات و IPTV برای هر کاربر + فایل APK فشرده R8**: اکنون هر پروفایل کاربری تنظیمات کاملاً جداگانه لانچر (پس‌زمینه، تم، ساعت، آب‌وهوا، میانبرها، حالت کودک، محافظ DNS، پشتیبان‌گیری و بازیابی) و فهرست‌ها، شبکه‌ها و علاقه‌مندی‌های IPTV مستقل خود را نگه می‌دارد؛ با فشرده‌سازی R8 برای حجم سبک **~5.9 MB**.

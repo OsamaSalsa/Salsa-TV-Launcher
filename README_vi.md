@@ -2,15 +2,18 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.21
+# 📺 Salsa TV Launcher v5.22
 
 ![Màn hình chính](docs/screenshots/home.png)
 
 **Trình khởi chạy & Trung tâm Đa phương tiện Android TV hiện đại, tùy biến cao, siêu nhanh và 100% Không Quảng Cáo được xây dựng bằng Jetpack Compose.**  
 *Giải pháp TV Tất-Cả-Trong-Một thay thế hàng chục ứng dụng rời rạc trên thiết bị của bạn.*
 
+✅ **Tương thích với Android 8.0+ (Android TV, Google TV & TV Box)**
+
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.21-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
+[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -39,6 +42,11 @@ Hầu hết các launcher Smart TV hiện nay đều tràn ngập quảng cáo �
 ---
 
 ## 🌟 Tính Năng Mới & Cải Tiến Gần Đây
+
+### 🆕 Điểm Mới Ở Phiên Bản 5.22
+- 🔄 **Nút Launcher Mặc Định Thông Minh (Đặt / Thay Đổi)**: Ngay khi Salsa TV Launcher được đặt làm mặc định, nút này tự động chuyển thành **Đổi Launcher Mặc Định** để bạn dễ dàng chọn launcher khác bất cứ lúc nào.
+- ⚠️ **Cảnh Báo An Toàn (21 Ngôn Ngữ)**: Bổ sung hộp thoại cảnh báo rõ ràng trước khi tắt launcher gốc của hệ thống qua ADB.
+- 📦 **Bản Gọn Nhẹ & Tương Thích Android 8.0+**: APK tối ưu (~4,99 MB), tương thích hoàn toàn với **Android 8.0+** (Android TV, Google TV & TV Box).
 
 ### 🆕 Điểm Mới Ở Phiên Bản 5.19
 * **👤 Cô Lập Tùy Chỉnh & IPTV Nghiêm Ngặt Theo Hồ Sơ + APK R8 Gọn Nhẹ**: Mỗi hồ sơ người dùng giờ đây lưu trữ tách biệt hoàn toàn cài đặt launcher (hình nền, giao diện, đồng hồ, thời tiết, phím tắt, Chế độ Trẻ em, lá chắn DNS, sao lưu/khôi phục) cũng như danh sách phát, kênh và mục yêu thích IPTV riêng biệt; trong khi R8 nén mã tạo ra tệp APK phát hành chỉ **~5.9 MB**.

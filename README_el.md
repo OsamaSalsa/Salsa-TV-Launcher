@@ -2,15 +2,18 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.21
+# 📺 Salsa TV Launcher v5.22
 
 ![Αρχική Οθόνη](docs/screenshots/home.png)
 
 **Ένας σύγχρονος, προσαρμόσιμος, υπερ-γρήγορος και 100% χωρίς διαφημίσεις Android TV Launcher & Κέντρο Πολυμέσων φτιαγμένος με Jetpack Compose.**  
 *Η ολοκληρωμένη λύση TV που αντικαθιστά δεκάδες ξεχωριστές εφαρμογές στη συσκευή σας.*
 
+✅ **Συμβατό με Android 8.0+ (Android TV, Google TV & TV Boxes)**
+
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.21-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
+[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -39,6 +42,11 @@
 ---
 
 ## 🌟 Νέες Δυνατότητες & Τελευταίες Βελτιώσεις
+
+### 🆕 Νέα στην Έκδοση 5.22
+- 🔄 **Έξυπνο Κουμπί Προεπιλεγμένου Launcher (Ορισμός / Αλλαγή)**: Μόλις το Salsa TV Launcher γίνει προεπιλογή, το κουμπί μετατρέπεται αυτόματα σε **Αλλαγή Προεπιλεγμένου Launcher** για εύκολη εναλλαγή σε άλλον launcher.
+- ⚠️ **Προειδοποίηση Ασφαλείας (21 Γλώσσες)**: Προστέθηκε σαφής προειδοποίηση πριν από την απενεργοποίηση του εργοστασιακού launcher μέσω ADB.
+- 📦 **Συμπαγής Έκδοση & Android 8.0+**: Βελτιστοποιημένο APK (~4,99 MB) πλήρως συμβατό με **Android 8.0+** (Android TV, Google TV & TV Boxes).
 
 ### 🆕 Νέα στην Έκδοση 5.19
 * **👤 Αυστηρή Απομόνωση Ρυθμίσεων & IPTV ανά Προφίλ + Συμπιεσμένο R8 APK**: Κάθε προφίλ χρήστη διατηρεί πλέον πλήρως απομονωμένες προτιμήσεις εκκινητή (ταπετσαρία, θέμα, ρολόι, καιρός, συντομεύσεις, Παιδική λειτουργία, ασπίδα DNS, αντίγραφο ασφαλείας/επαναφορά) καθώς και ξεχωριστές λίστες, κανάλια και αγαπημένα IPTV, ενώ η βελτιστοποίηση R8 παράγει ένα συμπαγές APK **~5,9 MB**.

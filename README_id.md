@@ -2,15 +2,18 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.21
+# 📺 Salsa TV Launcher v5.22
 
 ![Layar Utama](docs/screenshots/home.png)
 
 **Launcher Android TV & Pusat Media modern, dapat disesuaikan, sangat cepat, dan 100% Bebas Iklan yang dibangun dengan Jetpack Compose.**  
 *Solusi TV Serba Ada yang menggantikan puluhan aplikasi terpisah di perangkat Anda.*
 
+✅ **Kompatibel dengan Android 8.0+ (Android TV, Google TV & TV Box)**
+
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.21-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
+[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -39,6 +42,11 @@ Sebagian besar launcher Smart TV saat ini dipenuhi iklan paksa, pratinjau video 
 ---
 
 ## 🌟 Fitur Baru & Peningkatan Terbaru
+
+### 🆕 Yang Baru di Versi 5.22
+- 🔄 **Tombol Launcher Default Pintar (Atur / Ubah)**: Setelah Salsa TV Launcher aktif sebagai default, tombol berubah otomatis menjadi **Ubah Launcher Default** agar Anda bisa beralih ke launcher lain kapan saja.
+- ⚠️ **Peringatan Keamanan Launcher Bawaan (21 Bahasa)**: Dialog peringatan jelas sebelum menonaktifkan launcher bawaan sistem melalui ADB.
+- 📦 **Versi Ringkas & Kompatibel Android 8.0+**: APK optimal (~4,99 MB) yang sepenuhnya kompatibel dengan **Android 8.0+** (Android TV, Google TV & TV Box).
 
 ### 🆕 Yang Baru di Versi 5.19
 * **👤 Isolasi Ketat Pengaturan & IPTV per Profil + APK R8 Ringkas**: Setiap profil pengguna kini menyimpan preferensi launcher yang terpisah sepenuhnya (wallpaper, tema, jam, cuaca, pintasan, Mode Anak, perisai DNS, cadangkan/pulihkan) serta daftar putar, saluran, dan favorit IPTV terpisah; kompresi kode R8 menghasilkan APK rilis ringkas **~5,9 MB**.

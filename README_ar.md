@@ -2,15 +2,18 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.21
+# 📺 Salsa TV Launcher v5.22
 
 ![الشاشة الرئيسية](docs/screenshots/home_ar.png)
 
 **لانشر ومركز وسائط حديث، فائق السرعة، خفيف، وقابل للتخصيص بالكامل، وخالٍ من الإعلانات بنسبة 100% لأجهزة Android TV مبني بواسطة Jetpack Compose.**  
 *الحل الشامل الذي يغنيك عن عشرات التطبيقات المنفصلة على تلفازك الذكي.*
 
+✅ **متوافق مع نظام Android 8.0+ (Android TV و Google TV وأجهزة TV Box)**
+
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.21-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
+[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -41,6 +44,11 @@
 ---
 
 ## 🌟 أحدث الميزات والإضافات المطوّرة
+
+### 🆕 أبرز إضافات وتحديثات الإصدار 5.22
+- 🔄 **زر ذكي لتعيين وتغيير اللانشر الافتراضي**: يتحوّل زر **تعيين كافتراضي** تلقائياً بعد تفعيل Salsa TV Launcher إلى **تغيير اللانشر الافتراضي** لتتمكن من اختيار أي لانشر آخر بسهولة عبر إعدادات النظام أو قائمة اللانشرات المثبتة.
+- ⚠️ **تحذير أمان قبل تعطيل اللانشر الأساسي (21 لغة)**: إضافة رسالة تحذير واضحة قبل تعطيل لانشر النظام الافتراضي عبر ADB لحماية المستخدم من أي خطأ غير مقصود.
+- 📦 **نسخة مضغوطة ومتوافقة مع Android 8.0+**: حجم مضغوط فائق الخفة (~4.99 ميجابايت) متوافق بالكامل مع أجهزة **Android 8.0+** (Android TV و Google TV وأجهزة TV Box).
 
 ### 🆕 أبرز إضافات وتحديثات الإصدار 5.21
 * **📦 تقليص حجم التطبيق إلى 4.94 ميجابايت**: فحص شامل وحذف أكثر من 13 ميجابايت من الصور والملفات غير المستعملة، وضغط اللافتات والأيقونات بصيغة WebP، وتوحيد الخطوط لإزالة التكرار ليصبح حجم ملف الـ APK النهائي **4.94 MB** فقط.

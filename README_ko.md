@@ -2,15 +2,18 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.21
+# 📺 Salsa TV Launcher v5.22
 
 ![홈 화면](docs/screenshots/home.png)
 
 **Jetpack Compose로 제작된 현대적이고 사용자 정의가 자유로우며 초고속이고 100% 광고가 없는 Android TV 런처 및 미디어 센터입니다.**  
 *기기에 설치된 수십 개의 개별 앱을 하나로 대체하는 올인원 TV 솔루션입니다.*
 
+✅ **Android 8.0+ 호환 (Android TV, Google TV 및 TV Box)**
+
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.21-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
+[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -39,6 +42,11 @@
 ---
 
 ## 🌟 새로운 기능 및 최신 개선 사항
+
+### 🆕 버전 5.22의 새로운 기능
+- 🔄 **스마트 기본 런처 버튼 (설정 / 변경)**: Salsa TV Launcher가 기본 런처로 활성화되면 같은 버튼이 자동으로 **기본 런처 변경**으로 전환되어 언제든 다른 런처로 쉽게 변경할 수 있습니다.
+- ⚠️ **기본 런처 비활성화 안전 경고 (21개 언어)**: ADB를 통해 기본 시스템 런처를 비활성화하기 전에 명확한 경고 대화상자를 표시합니다.
+- 📦 **초경량 빌드 및 Android 8.0+ 호환**: 최적화된 APK(~4.99 MB)로 **Android 8.0+**(Android TV, Google TV, TV Box)와 완벽 호환됩니다.
 
 ### 🆕 버전 5.19의 새로운 기능
 * **👤 프로필별 엄격한 설정·IPTV 분리 및 컴팩트 R8 APK**: 이제 모든 사용자 프로필이 런처 설정(배경화면, 테마, 시계, 날씨, 바로가기, 키즈 모드, DNS 보호, 백업/복원)뿐 아니라 별도의 IPTV 재생목록, 채널 및 즐겨찾기를 완전히 독립 보관하며 R8 최적화로 약 **~5.9 MB** 크기의 릴리스 APK를 제공합니다.

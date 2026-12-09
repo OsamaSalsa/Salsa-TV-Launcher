@@ -1,39 +1,26 @@
-# Hide Android source code, build configs, and Gradle files from GitHub
-/app/
-/build/
-/config/
-/gradle/
-/public/
-/build.gradle.kts
-/settings.gradle.kts
-/gradle.properties
-/gradlew
-/gradlew.bat
+# Ignore everything in the root by default (keeps source code & Gradle files local only)
+/*
 
-# Hide Gradle, Kotlin, IDE, OS & AI Studio caches/artifacts
-.gradle/
-.kotlin/
-.build-outputs/
-.aistudio/
-.idea/
-*.iml
-.DS_Store
-Thumbs.db
-captures/
+# Allowlist: Gitignore & all 21 README files
+!.gitignore
+!README*.md
 
-# Hide secrets, signing keys & local properties
-.env
-.env.example
-*.env.local
-local.properties
-*.jks
-*.keystore
-debug.keystore.base64
+# Allowlist: README screenshots only
+!docs/
+/docs/*
+!/docs/screenshots/
 
-# Hide legacy CI/dependency files (keep build-apk.yml for automatic GitHub Releases)
-dependabot.yml
-security-ci.yml
+# Allowlist: Kids mode wallpapers
+!kids_themes/
 
-# Ignore AAB binaries and any nested APKs (root /salsa-tv-launcher.apk remains allowed)
-*.aab
-*/*.apk
+# Allowlist: App update manifest, compact APK, and APK chunks
+!version.json
+!salsa-tv-launcher.apk
+!update_apk/
+
+# Allowlist: Automated GitHub Release publishing workflow only
+!.github/
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/build-apk.yml

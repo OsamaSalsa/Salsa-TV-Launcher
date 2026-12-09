@@ -2,15 +2,18 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.21
+# 📺 Salsa TV Launcher v5.22
 
 ![หน้าหลัก](docs/screenshots/home.png)
 
 **Launcher และศูนย์รวมความบันเทิง Android TV ที่ทันสมัย ปรับแต่งได้ รวดเร็วเป็นพิเศษ และไร้โฆษณา 100% พัฒนาด้วย Jetpack Compose**  
 *โซลูชันครบวงจรสำหรับทีวีที่แทนที่แอปพลิเคชันแยกย่อยนับสิบแอปในเครื่องของคุณ*
 
+✅ **รองรับ Android 8.0+ (Android TV, Google TV และกล่องทีวี TV Box)**
+
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.21-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
+[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -39,6 +42,11 @@ Launcher ของสมาร์ตทีวีส่วนใหญ่ใน�
 ---
 
 ## 🌟 ฟีเจอร์ใหม่และการปรับปรุงล่าสุด
+
+### 🆕 มีอะไรใหม่ในเวอร์ชัน 5.22
+- 🔄 **ปุ่มลอนเชอร์เริ่มต้นอัจฉริยะ (ตั้งค่า / เปลี่ยน)**: เมื่อตั้ง Salsa TV Launcher เป็นค่าเริ่มต้นแล้ว ปุ่มเดิมจะเปลี่ยนเป็น **เปลี่ยนลอนเชอร์เริ่มต้น** โดยอัตโนมัติ เพื่อให้เลือกสลับไปใช้ลอนเชอร์อื่นได้ทุกเมื่อ
+- ⚠️ **คำเตือนความปลอดภัยก่อนปิดลอนเชอร์ระบบ (21 ภาษา)**: เพิ่มหน้าต่างแจ้งเตือนชัดเจนก่อนปิดใช้งานลอนเชอร์ดั้งเดิมผ่าน ADB
+- 📦 **ไฟล์ขนาดกะทัดรัด & รองรับ Android 8.0+**: APK ขนาดเบาพิเศษ (~4.99 MB) รองรับ **Android 8.0+** (Android TV, Google TV และ TV Box) เต็มรูปแบบ
 
 ### 🆕 มีอะไรใหม่ในเวอร์ชัน 5.19
 * **👤 แยกการตั้งค่าและ IPTV ต่อโปรไฟล์อย่างสมบูรณ์ + ไฟล์ APK บีบอัด R8**: ทุกโปรไฟล์ผู้ใช้เก็บการตั้งค่า Launcher แยกกันโดยสิ้นเชิง (วอลเปเปอร์ ธีม นาฬิกา สภาพอากาศ ทางลัด โหมดเด็ก โล่ DNS การสำรอง/กู้คืน) รวมถึงเพลย์ลิสต์ ช่อง และรายการโปรด IPTV แยกอิสระ พร้อมการลดขนาดโค้ดด้วย R8 ได้ APK ขนาดกะทัดรัดเพียง **~5.9 MB**

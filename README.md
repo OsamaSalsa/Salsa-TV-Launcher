@@ -2,15 +2,18 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.21
+# 📺 Salsa TV Launcher v5.22
 
 ![Home Screen](docs/screenshots/home.png)
 
 **A modern, customizable, ultra-fast, and 100% Ad-Free Android TV Launcher & Media Center built with Jetpack Compose.**  
 *The All-in-One TV solution that replaces dozens of separate apps on your device.*
 
+✅ **Compatible with Android 8.0+ (Android TV, Google TV & TV Boxes)**
+
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.21-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
+[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -39,6 +42,11 @@ Most smart TV launchers today are cluttered with forced ads, heavy video preview
 ---
 
 ## 🌟 New Features & Latest Enhancements
+
+### 🆕 What's New in Version 5.22
+- 🔄 **Smart Default Launcher Button (Set / Change)**: The **Set as Default Launcher** button automatically transforms into **Change Default Launcher** once Salsa TV Launcher is active, allowing you to switch to another installed launcher anytime via System Home Settings or the built-in Android TV launcher picker.
+- ⚠️ **Stock Launcher Safety Warning (21 Languages)**: Added a clear warning dialog before disabling the stock system launcher via ADB so users never accidentally lock out their TV home screen without confirming.
+- 📦 **Ultra-Compact Build & Android 8.0+ Compatibility**: Optimized release (~4.99 MB) fully compatible with **Android 8.0+** (Android TV, Google TV, and TV Boxes).
 
 ### 🆕 What's New in Version 5.21
 * **📦 Ultra-Compact 4.94 MB Release APK**: Comprehensive resource, WebP banner, font deduplication, and packaging audit that removes over 13 MB of unused assets and shrinks the final release APK down to **4.94 MB**.

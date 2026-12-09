@@ -2,15 +2,18 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.21
+# 📺 Salsa TV Launcher v5.22
 
 ![主屏幕](docs/screenshots/home.png)
 
 **一款基于 Jetpack Compose 构建的现代、高度可定制、超快且 100% 无广告的 Android TV 启动器与媒体中心。**  
 *一体化的电视解决方案，取代设备上数十个独立的应用程序。*
 
+✅ **兼容 Android 8.0+（Android TV、Google TV 及电视盒子）**
+
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.21-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
+[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -39,6 +42,11 @@
 ---
 
 ## 🌟 新特性与最新优化
+
+### 🆕 版本 5.22 全新亮点
+- 🔄 **智能默认桌面按钮（设为默认 / 更改默认）**：当 Salsa TV Launcher 成为默认桌面后，同一按钮会自动切换为 **更改默认桌面**，随时一键切换其他已安装的桌面启动器。
+- ⚠️ **禁用系统原桌面安全警告（21 种语言）**：通过 ADB 禁用系统自带桌面之前弹出明确警示框，防止误操作。
+- 📦 **超轻量精简包 & Android 8.0+ 兼容**：优化后的 APK 仅约 4.99 MB，完整支持 **Android 8.0+**（Android TV、Google TV 与各类电视盒子）。
 
 ### 🆕 版本 5.19 全新亮点
 * **👤 严格的多用户设置与 IPTV 隔离 + R8 精简安装包**：每位用户现在都拥有完全独立的启动器偏好设置（壁纸、主题、时钟、天气、快捷方式、儿童模式、DNS 护盾、备份/恢复）以及各自独立的 IPTV 播放列表、频道与收藏夹；同时经 R8 优化打包出小巧的 **~5.9 MB** 安装包。
