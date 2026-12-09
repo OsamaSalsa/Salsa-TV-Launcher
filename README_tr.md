@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.22
+# 📺 Salsa TV Launcher v5.23
 
 ![Ana Ekran](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,11 @@ Günümüzün çoğu akıllı TV başlatıcısı zorunlu reklamlar, ağır video
 ---
 
 ## 🌟 Yeni Özellikler ve Son Geliştirmeler
+
+### 🆕 Sürüm 5.23 Yenilikleri
+- 📱 **Sağ Kenar Dikey Hızlı Erişim Dock'u (İsteğe Bağlı)**: Ayarlardan açılabilen, sağ kenardan içe kaydırınca açılan yarı saydam dikey dock; Telefon, Mesajlar ve özelleştirilebilir uygulamalar (ekle/kaldır için uzun basın).
+- 🧩 **Çerçevesiz Mobil Uygulama Simgeleri**: TV desteği olmayan mobil uygulamaları dikdörtgen çerçeve olmadan telefon simgesi olarak gösterme seçeneği.
+- 📐 **Minimum Güvenli Ekran Kenar Boşlukları**: Tüm ekranlarda dış güvenlik boşlukları en güvenli minimum düzeye indirildi ve telefonlarda Son Uygulamalar kalıcılığı iyileştirildi.
 
 ### 🆕 Sürüm 5.22 Yenilikleri
 - 🔄 **Akıllı Varsayılan Başlatıcı Düğmesi (Ayarla / Değiştir)**: Salsa TV Launcher varsayılan olduğunda aynı düğme otomatik olarak **Varsayılan Başlatıcıyı Değiştir** seçeneğine dönüşür ve istediğiniz zaman başka bir başlatıcı seçmenizi sağlar.

@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.22
+# 📺 Salsa TV Launcher v5.23
 
 ![主屏幕](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,11 @@
 ---
 
 ## 🌟 新特性与最新优化
+
+### 🆕 版本 5.23 全新亮点
+- 📱 **右侧竖向快捷停靠栏（可选）**：可在设置中开启半透明右侧竖向 Dock，平时隐藏、从右边缘向内滑动呼出，内置电话、短信及常用手机应用，长按图标即可添加/删除。
+- 🧩 **无边框手机应用图标模式**：新增设置选项，将非 TV 手机应用显示为无矩形边框的原生手机图标样式。
+- 📐 **极简安全屏幕边距**：将全部页面的外围安全边距缩减至安全最小值，并优化手机端最近任务列表驻留表现。
 
 ### 🆕 版本 5.22 全新亮点
 - 🔄 **智能默认桌面按钮（设为默认 / 更改默认）**：当 Salsa TV Launcher 成为默认桌面后，同一按钮会自动切换为 **更改默认桌面**，随时一键切换其他已安装的桌面启动器。

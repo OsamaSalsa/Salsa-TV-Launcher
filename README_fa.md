@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.22
+# 📺 Salsa TV Launcher v5.23
 
 ![صفحه اصلی](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -44,6 +44,11 @@
 ---
 
 ## 🌟 ویژگی‌های جدید و آخرین بهبودها
+
+### 🆕 تازه‌های نسخه 5.23
+- 📱 **نوار دسترسی سریع عمودی لبه راست (اختیاری)**: داک نیمه‌شفاف قابل فعال‌سازی در تنظیمات که با کشیدن از لبه راست به داخل ظاهر می‌شود و شامل تلفن، پیام‌ها و برنامه‌های دلخواه با امکان ویرایش با لمس طولانی است.
+- 🧩 **نمایش آیکون برنامه‌های موبایل بدون کادر**: گزینه جدید برای نمایش برنامه‌های غیرتلویزیونی به شکل آیکون استاندارد موبایل بدون قاب مستطیلی.
+- 📐 **حداقل حاشیه امن صفحه**: کاهش حاشیه‌های اطراف صفحه به کمترین میزان ایمن در همه صفحات و بهبود حفظ برنامه در لیست برنامه‌های اخیر موبایل.
 
 ### 🆕 تازه‌های نسخه 5.22
 - 🔄 **دکمه هوشمند لانچر پیش‌فرض (تنظیم / تغییر)**: پس از فعال‌شدن Salsa TV Launcher به‌عنوان پیش‌فرض، همان دکمه به‌طور خودکار به **تغییر لانچر پیش‌فرض** تبدیل می‌شود تا هر زمان خواستید لانچر دیگری انتخاب کنید.

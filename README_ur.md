@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.22
+# 📺 Salsa TV Launcher v5.23
 
 ![ہوم اسکرین](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -44,6 +44,11 @@
 ---
 
 ## 🌟 نئی خصوصیات اور تازہ ترین بہتری
+
+### 🆕 ورژن 5.23 میں نیا کیا ہے
+- 📱 **دائیں کنارے کا عمودی کوئیک ایکسیس ڈاک (اختیاری)**: سیٹنگز سے فعال ہونے والا نیم شفاف ڈاک جو دائیں کنارے سے اندر سوائپ کرنے پر کھلتا ہے اور فون، پیغامات و اہم ایپس دکھاتا ہے (لمبا دباؤ ایپ شامل/حذف کرنے کے لیے)۔
+- 🧩 **بغیر فریم موبائل ایپ آئیکنز**: غیر ٹی وی موبائل ایپس کو مستطیل فریم کے بغیر فون کے اصل آئیکن کی طرح دکھانے کا نیا آپشن۔
+- 📐 **کم از کم محفوظ اسکرین حاشیے**: تمام اسکرینوں پر بیرونی محفوظ فاصلے کم ترین محفوظ حد تک کم کیے گئے اور موبائل ریسنٹس میں ایپ کے برقرار رہنے کو بہتر بنایا گیا۔
 
 ### 🆕 ورژن 5.22 میں نیا کیا ہے
 - 🔄 **سمارٹ ڈیفالٹ لانچر بٹن (سیٹ / تبدیل کریں)**: Salsa TV Launcher کے ڈیفالٹ بننے کے بعد وہی بٹن خود بخود **ڈیفالٹ لانچر تبدیل کریں** میں بدل جاتا ہے تاکہ آپ کسی بھی وقت دوسرا لانچر منتخب کر سکیں۔

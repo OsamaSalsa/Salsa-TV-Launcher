@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.22
+# 📺 Salsa TV Launcher v5.23
 
 ![หน้าหลัก](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,11 @@ Launcher ของสมาร์ตทีวีส่วนใหญ่ใน�
 ---
 
 ## 🌟 ฟีเจอร์ใหม่และการปรับปรุงล่าสุด
+
+### 🆕 มีอะไรใหม่ในเวอร์ชัน 5.23
+- 📱 **แถบ Dock แนวตั้งเข้าถึงด่วนด้านขอบขวา (เลือกเปิดได้)**: แถบโปร่งแสงที่เปิดใช้งานในตั้งค่าและปัดจากขอบขวาเข้ามาเพื่อแสดง โทรศัพท์ ข้อความ และแอปสำคัญ (กดค้างเพื่อเพิ่ม/ลบแอป)
+- 🧩 **โหมดไอคอนแอปมือถือแบบไร้กรอบ**: ตัวเลือกแสดงแอปมือถือที่ไม่รองรับ TV เป็นไอคอนแบบสมาร์ตโฟนโดยไม่มีกรอบสี่เหลี่ยม
+- 📐 **ระยะขอบปลอดภัยต่ำสุดที่ปลอดภัย**: ลดขอบพื้นที่ปลอดภัยรอบหน้าจอให้เหลือน้อยที่สุดอย่างปลอดภัยทุกหน้าจอ พร้อมปรับปรุงการคงอยู่ในรายการแอปล่าสุดบนมือถือ
 
 ### 🆕 มีอะไรใหม่ในเวอร์ชัน 5.22
 - 🔄 **ปุ่มลอนเชอร์เริ่มต้นอัจฉริยะ (ตั้งค่า / เปลี่ยน)**: เมื่อตั้ง Salsa TV Launcher เป็นค่าเริ่มต้นแล้ว ปุ่มเดิมจะเปลี่ยนเป็น **เปลี่ยนลอนเชอร์เริ่มต้น** โดยอัตโนมัติ เพื่อให้เลือกสลับไปใช้ลอนเชอร์อื่นได้ทุกเมื่อ

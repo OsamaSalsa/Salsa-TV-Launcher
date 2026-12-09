@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.22
+# 📺 Salsa TV Launcher v5.23
 
 ![홈 화면](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,11 @@
 ---
 
 ## 🌟 새로운 기능 및 최신 개선 사항
+
+### 🆕 버전 5.23의 새로운 기능
+- 📱 **오른쪽 가장자리 세로 빠른 실행 독(선택 기능)**: 설정에서 활성화하고 오른쪽 가장자리에서 안쪽으로 스와이프하면 반투명 세로 독이 나타나 전화, 메시지 및 즐겨찾는 모바일 앱을 바로 실행(길게 눌러 추가/삭제).
+- 🧩 **프레임 없는 모바일 앱 아이콘 모드**: 비-TV 모바일 앱을 직사각형 프레임 없이 스마트폰과 동일한 깔끔한 아이콘으로 표시하는 옵션 추가.
+- 📐 **초소형 안전 화면 여백**: 모든 화면의 외곽 안전 여백을 최소 안전 범위로 축소하고 모바일 최근 앱 목록 유지 안정성을 개선했습니다.
 
 ### 🆕 버전 5.22의 새로운 기능
 - 🔄 **스마트 기본 런처 버튼 (설정 / 변경)**: Salsa TV Launcher가 기본 런처로 활성화되면 같은 버튼이 자동으로 **기본 런처 변경**으로 전환되어 언제든 다른 런처로 쉽게 변경할 수 있습니다.

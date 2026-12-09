@@ -1,9 +1,9 @@
 {
-  "versionCode": 45,
-  "versionName": "5.22",
+  "versionCode": 46,
+  "versionName": "5.23",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "9c853f1982c4526005d82474588d8f3652e879499b750c21e2961ceafc82b7d1",
-  "changelog": "Salsa TV Launcher v5.22 (Compact - 4.99 MB) - Set Default Launcher button now dynamically switches to Change Default Launcher once active (with system Home Settings + Android TV launcher picker fallback), stern 21-language warning dialog before disabling the stock launcher, per-profile hide/PIN-lock controls for Search, Sports, Weather, News, Economy & Network Settings, hierarchical Add New User hide/lock control inside Profile Settings, reduced outer screen safe-area margins globally, and ON/OFF Settings switches.",
+  "sha256": "d61f1e79b51ae6de43d90cbb447c1d8f8c35bd747da173402bf364abc123d832",
+  "changelog": "Salsa TV Launcher v5.23 (Compact - 5.02 MB) - Added optional translucent right-edge vertical Quick Access Dock (swipe inward from the right edge to reveal Phone, Messages & customizable favorite phone apps, with long-press to open/remove/add apps), optional frameless mobile icon style for non-TV phone apps, ultra-compact minimal safe-area screen margins across all screens, and improved mobile Recents task retention.",
   "mandatory": false,
-  "apkChunks": 14
+  "apkChunks": 15
 }

@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.22
+# 📺 Salsa TV Launcher v5.23
 
 ![Home Screen](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,11 @@ Most smart TV launchers today are cluttered with forced ads, heavy video preview
 ---
 
 ## 🌟 New Features & Latest Enhancements
+
+### 🆕 What's New in Version 5.23
+- 📱 **Right-Edge Vertical Quick Access Dock (Optional)**: Enable a sleek translucent vertical dock on the right edge in **Settings**. Hidden while browsing and revealed with an inward swipe from the right edge, featuring Phone, Messages, and customizable key mobile apps shown with native phone icons—long-press any icon to open, remove, or add/edit dock apps.
+- 🧩 **Frameless Mobile App Icon Mode**: Optional setting to display non-TV mobile apps as clean frameless phone icons without the rectangular TV banner box, matching a native smartphone home screen look.
+- 📐 **Ultra-Compact Safe-Area Edge Margins**: Tightened outer screen margins to the minimum safe clearance across all screens while preserving system cutout and focus-zoom safety, plus improved mobile Recents task retention.
 
 ### 🆕 What's New in Version 5.22
 - 🔄 **Smart Default Launcher Button (Set / Change)**: The **Set as Default Launcher** button automatically transforms into **Change Default Launcher** once Salsa TV Launcher is active, allowing you to switch to another installed launcher anytime via System Home Settings or the built-in Android TV launcher picker.

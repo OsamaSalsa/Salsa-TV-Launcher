@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.22
+# 📺 Salsa TV Launcher v5.23
 
 ![Αρχική Οθόνη](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,11 @@
 ---
 
 ## 🌟 Νέες Δυνατότητες & Τελευταίες Βελτιώσεις
+
+### 🆕 Νέα στην Έκδοση 5.23
+- 📱 **Κάθετο Dock Γρήγορης Πρόσβασης στη Δεξιά Άκρη (Προαιρετικό)**: Ημιδιαφανές dock με σύρσιμο από τη δεξιά άκρη για Τηλέφωνο, Μηνύματα και προσαρμόσιμες εφαρμογές (παρατεταμένο πάτημα για προσθήκη/αφαίρεση).
+- 🧩 **Εικονίδια Κινητού Χωρίς Πλαίσιο**: Νέα ρύθμιση για εμφάνιση εφαρμογών κινητού χωρίς το ορθογώνιο πλαίσιο TV.
+- 📐 **Ελάχιστα Ασφαλή Περιθώρια Οθόνης**: Μειωμένα περιθώρια στο ασφαλέστερο ελάχιστο σε όλες τις οθόνες και βελτιωμένη διατήρηση στη λίστα πρόσφατων εφαρμογών κινητού.
 
 ### 🆕 Νέα στην Έκδοση 5.22
 - 🔄 **Έξυπνο Κουμπί Προεπιλεγμένου Launcher (Ορισμός / Αλλαγή)**: Μόλις το Salsa TV Launcher γίνει προεπιλογή, το κουμπί μετατρέπεται αυτόματα σε **Αλλαγή Προεπιλεγμένου Launcher** για εύκολη εναλλαγή σε άλλον launcher.

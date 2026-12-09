@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.22
+# 📺 Salsa TV Launcher v5.23
 
 ![Pantalla Principal](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,11 @@ La mayoría de los lanzadores de Smart TV actuales están llenos de anuncios for
 ---
 
 ## 🌟 Novedades y últimas mejoras destacadas
+
+### 🆕 Novedades de la Versión 5.23
+- 📱 **Dock Vertical de Acceso Rápido en el Borde Derecho (Opcional)**: Dock translúcido activable en Ajustes que aparece al deslizar desde el borde derecho hacia adentro, con Teléfono, Mensajes y apps personalizables (pulsación larga para añadir/quitar).
+- 🧩 **Iconos Móviles Sin Marco**: Ajuste opcional para mostrar apps móviles que no son de TV como iconos limpios sin marco rectangular.
+- 📐 **Márgenes Seguros Ultracompactos**: Márgenes exteriores reducidos al mínimo seguro en todas las pantallas y mejor permanencia en Recientes en móviles.
 
 ### 🆕 Novedades de la Versión 5.22
 - 🔄 **Botón Inteligente de Launcher Predeterminado (Establecer / Cambiar)**: Una vez activo Salsa TV Launcher, el botón cambia automáticamente a **Cambiar Launcher Predeterminado** para elegir otro launcher en cualquier momento.

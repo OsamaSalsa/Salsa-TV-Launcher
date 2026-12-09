@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.22
+# 📺 Salsa TV Launcher v5.23
 
 ![الشاشة الرئيسية](docs/screenshots/home_ar.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -44,6 +44,11 @@
 ---
 
 ## 🌟 أحدث الميزات والإضافات المطوّرة
+
+### 🆕 أبرز إضافات وتحديثات الإصدار 5.23
+- 📱 **قائمة الوصول السريع الجانبية (Dock) الاختيارية**: شريط عمودي شبه شفاف على الحافة اليمنى يمكن تفعيله من الإعدادات، يبقى مخفياً ويظهر عند السحب من الحافة اليمنى للداخل ويضم الهاتف والرسائل والتطبيقات المهمة بأيقونات الهاتف مع إمكانية الإضافة والحذف والتعديل بالضغط الطويل.
+- 🧩 **عرض تطبيقات الهاتف بدون إطار مستطيل**: خيار جديد في الإعدادات لعرض تطبيقات الهاتف التي لا تدعم التلفاز كأيقونات هاتف نظيفة بدون إطار مستطيل تماماً كما تظهر على الهاتف.
+- 📐 **تقليل الهوامش الآمنة للأطراف للحد الأدنى**: تقليص المساحات الجانبية والعلوية والسفلية إلى أقل درجة آمنة عبر كافة الشاشات مع الحفاظ على أمان التركيز وحواف النظام، بالإضافة لتحسين بقاء التطبيق في قائمة التطبيقات الحديثة على الهواتف.
 
 ### 🆕 أبرز إضافات وتحديثات الإصدار 5.22
 - 🔄 **زر ذكي لتعيين وتغيير اللانشر الافتراضي**: يتحوّل زر **تعيين كافتراضي** تلقائياً بعد تفعيل Salsa TV Launcher إلى **تغيير اللانشر الافتراضي** لتتمكن من اختيار أي لانشر آخر بسهولة عبر إعدادات النظام أو قائمة اللانشرات المثبتة.

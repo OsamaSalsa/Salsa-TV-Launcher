@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.22
+# 📺 Salsa TV Launcher v5.23
 
 ![Màn hình chính](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,11 @@ Hầu hết các launcher Smart TV hiện nay đều tràn ngập quảng cáo �
 ---
 
 ## 🌟 Tính Năng Mới & Cải Tiến Gần Đây
+
+### 🆕 Điểm Mới Ở Phiên Bản 5.23
+- 📱 **Thanh Dock Truy Cập Nhanh Dọc Cạnh Phải (Tùy chọn)**: Dock bán trong suốt bật trong Cài đặt, vuốt từ cạnh phải vào để mở Điện thoại, Tin nhắn và các ứng dụng tùy chỉnh (nhấn giữ để thêm/xóa).
+- 🧩 **Chế Độ Biểu Tượng Di Động Không Khung**: Tùy chọn hiển thị ứng dụng điện thoại không hỗ trợ TV dưới dạng biểu tượng gọn gàng không có khung chữ nhật.
+- 📐 **Viền An Toàn Màn Hình Tối Thiểu**: Thu gọn lề an toàn ngoài cùng xuống mức tối thiểu an toàn trên mọi màn hình và cải thiện khả năng giữ ứng dụng trong Đa nhiệm trên điện thoại.
 
 ### 🆕 Điểm Mới Ở Phiên Bản 5.22
 - 🔄 **Nút Launcher Mặc Định Thông Minh (Đặt / Thay Đổi)**: Ngay khi Salsa TV Launcher được đặt làm mặc định, nút này tự động chuyển thành **Đổi Launcher Mặc Định** để bạn dễ dàng chọn launcher khác bất cứ lúc nào.

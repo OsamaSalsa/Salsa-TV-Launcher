@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.22
+# 📺 Salsa TV Launcher v5.23
 
 ![Startscherm](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.22-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,11 @@ De meeste Smart TV-launchers zitten tegenwoordig vol opgedrongen reclame, zware 
 ---
 
 ## 🌟 Nieuwe Functies & Laatste Verbeteringen
+
+### 🆕 Nieuw in Versie 5.23
+- 📱 **Verticaal Snelle-Toegang-Dock aan de Rechterrand (Optioneel)**: Semitransparant dock vanuit Instellingen, zichtbaar door vanaf de rechterrand naar binnen te vegen, met Telefoon, Berichten & aanpasbare apps (lang indrukken om te bewerken/verwijderen).
+- 🧩 **Kaderloze Mobiele App-Pictogrammen**: Optie om niet-TV mobiele apps als schone smartphonepictogrammen zonder rechthoekig kader te tonen.
+- 📐 **Minimaal Veilige Schermmarges**: Buitenste veiligheidsmarges op alle schermen verkleind tot het veilige minimum plus verbeterd behoud in Recente apps op telefoons.
 
 ### 🆕 Nieuw in Versie 5.22
 - 🔄 **Slimme Standaard-Launcher-Knop (Instellen / Wijzigen)**: Zodra Salsa TV Launcher actief is als standaard, verandert de knop automatisch in **Standaardlauncher wijzigen** om op elk moment een andere launcher te kiezen.
