@@ -1,26 +1,64 @@
-# Ignore everything in the root by default (keeps source code & Gradle files local only)
-/*
+# ==============================================================================
+# Keep all Android source code, Gradle build files, secrets & internal files
+# strictly local (NOT pushed to GitHub).
+#
+# Explicit ignore rules (instead of `/*` + `!dir/`) ensure AI Studio's GitHub
+# exporter includes all documentation (`README*.md`, `CHANGELOG.md`,
+# `docs/screenshots/`), `kids_themes/`, update files (`version.json`,
+# `salsa-tv-launcher.apk`, `update_apk/`), and `.github/workflows/build-apk.yml`
+# while keeping all source code, Gradle, configs, and keystores local only.
+# ==============================================================================
 
-# Allowlist: Gitignore & all 21 README files
-!.gitignore
-!README*.md
+# Android & Kotlin source code + build/tool directories
+/app/
+/build/
+/gradle/
+/config/
+/public/
+/.aistudio/
+/.build-outputs/
+/.gradle/
+/.kotlin/
+/.idea/
+/.vscode/
+/captures/
 
-# Allowlist: README screenshots only
-!docs/
-/docs/*
-!/docs/screenshots/
+# Root Gradle & project configuration files
+/build.gradle
+/build.gradle.kts
+/settings.gradle
+/settings.gradle.kts
+/gradle.properties
+/local.properties
+/gradlew
+/gradlew.bat
+/metadata.json
 
-# Allowlist: Kids mode wallpapers
-!kids_themes/
+# Secrets, environment files & signing keystores
+.env
+.env.*
+.env.example
+/debug.keystore
+/debug.keystore.base64
+*.jks
+*.keystore
+*.p12
 
-# Allowlist: App update manifest, compact APK, and APK chunks
-!version.json
-!salsa-tv-launcher.apk
-!update_apk/
+# Internal GitHub CI/Dependabot files (keep only build-apk.yml for Releases)
+.github/dependabot.yml
+.github/workflows/security-ci.yml
+dependabot.yml
+security-ci.yml
 
-# Allowlist: Automated GitHub Release publishing workflow only
-!.github/
-/.github/*
-!/.github/workflows/
-/.github/workflows/*
-!/.github/workflows/build-apk.yml
+# Prevent accidental upload of standalone source/IDE/OS files
+*.kt
+*.kts
+*.java
+*.xml
+*.pro
+*.iml
+*.hprof
+*.log
+*.aab
+.DS_Store
+Thumbs.db

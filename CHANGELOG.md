@@ -1,0 +1,101 @@
+# 📜 Salsa TV Launcher — Changelog
+
+[← Back to README](README.md) • [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
+
+---
+
+## Version 5.27
+- 📱 **One-Time Full-Screen Device Mode Selector (TV vs Mobile)**: First launch presents a full-screen choice between **TV Mode** and **Mobile Mode** before the Default Launcher prompt, automatically setting Mobile Mode defaults to **Auto** orientation and **Left** Quick Access Dock side.
+- 👆 **Mobile Drag-to-Dock & Top 4 Action Drop Targets**: In Mobile Mode, long-press any app icon to drag and drop it directly into the Quick Access Dock, or drag any app or channel onto the top 4 action targets (**App Info**, **Hide**, **PIN Lock**, **Delete**) to trigger that action on release, plus long-press empty Home desktop space to open **Live UI Settings**.
+- 📺 **Direct IPTV Channels, YouTube TV Touch Control & Uniform Mobile UI**: Built-in IPTV channels open directly without pressing 3 times, YouTube TV web supports touch/swipe navigation with hidden mouse pointer in Mobile Mode, all Mobile Mode home icons display as uniform square phone icons, portrait Info Cards render in a 2×2 grid, and enlarged Live UI Settings block background taps while open.
+
+## Version 5.26
+- 📱 **Persistent Portrait Mobile Bottom Dock**: In portrait orientation, the Quick Access Dock transforms into a sleek frosted mobile-style horizontal bar fixed at the bottom in its own non-overlapping region above system insets, with horizontal long-press drag-to-reorder.
+- 📐 **Adaptive Portrait Screens & Collapsible Mobile Settings**: Added full responsive portrait layouts across **Settings** (with a bottom navigation bar), **Weather**, **Economic Dashboard**, **Sports Hub**, and **News Center**, moved **Apps Per Row** inside **Mobile Settings** so extra mobile controls appear only when Mobile Mode is enabled, and slightly expanded Home screen safe-area margins.
+
+## Version 5.25
+- 🔄 **Screen Orientation Control (Mobile Mode)**: When **Mobile Mode** is enabled, switch app orientation between **Landscape**, **Portrait**, or **Auto (Phone Sensor)** directly from **Settings**, with responsive portrait layouts across Home, Kids Mode, and Quick Access Dock.
+- 📱 **3-Icons-Per-Row Layout Option**: Expanded the Home Grid density selector to **3–7 icons per row**, ideal for narrow smartphone portrait screens.
+
+## Version 5.24
+- 📱 **Unified Mobile Mode Switch + Touch Drag-to-Reorder**: Consolidated all mobile phone adaptations under a single **Mobile Mode** switch in a highlighted cyan-teal Mobile Settings card (enabling the Side Quick Access Dock, phone apps on Home, frameless phone icons, and direct touch long-press drag-to-reorder on both Quick Access Dock and Home grid icons).
+- ↔️ **Movable Quick Access Dock (Right or Left Edge)**: Switch the Quick Access Dock between the **Right** and **Left** screen edges, automatically reversing the inward/outward swipe gesture and slide animation.
+
+## Version 5.23
+- 📱 **Right-Edge Vertical Quick Access Dock (Optional)**: Enable a sleek translucent vertical dock on the right edge in **Settings**. Hidden while browsing and revealed with an inward swipe from the right edge, featuring Phone, Messages, and customizable key mobile apps shown with native phone icons—long-press any icon to open, remove, or add/edit dock apps.
+- 🧩 **Frameless Mobile App Icon Mode**: Optional setting to display non-TV mobile apps as clean frameless phone icons without the rectangular TV banner box, matching a native smartphone home screen look.
+- 📐 **Ultra-Compact Safe-Area Edge Margins**: Tightened outer screen margins to the minimum safe clearance across all screens while preserving system cutout and focus-zoom safety, plus improved mobile Recents task retention.
+
+## Version 5.22
+- 🔄 **Smart Default Launcher Button (Set / Change)**: The **Set as Default Launcher** button automatically transforms into **Change Default Launcher** once Salsa TV Launcher is active, allowing you to switch to another installed launcher anytime via System Home Settings or the built-in Android TV launcher picker.
+- ⚠️ **Stock Launcher Safety Warning (21 Languages)**: Added a clear warning dialog before disabling the stock system launcher via ADB so users never accidentally lock out their TV home screen without confirming.
+- 📦 **Ultra-Compact Build & Android 8.0+ Compatibility**: Optimized release (~4.99 MB) fully compatible with **Android 8.0+** (Android TV, Google TV, and TV Boxes).
+
+## Version 5.21
+- 📦 **Compact 4.94 MB Release APK**: Comprehensive resource, WebP banner, font deduplication, and packaging audit that removed over 13 MB of unused assets and shrank the release APK to **4.94 MB**.
+- 🕹️ **Updated EasyGames Portal (`easy-games.io`)**: Migrated the built-in EasyGames portal and existing profiles from `easygames.net` to `https://easy-games.io/`.
+- 🎬 **Immediate YouTube Web H.264 & Scrim Fix**: Enforced immediate 720p H.264 / `SurfaceTexture` compatibility (`disableWebGl`, `decode-to-texture=false`, `tunnelmode=false`) and transparent YouTube TV Leanback overlay scrims from the very first frame.
+
+## Version 5.20
+- 🪟 **Flat Shadowless Design Across All Screens**: Removed drop shadows, elevation halos, text shadows, and focus glow blurs across every screen, card, dialog, and selected button for crisp, clean flat focus borders.
+- 🔝 **Top Bar Labels Setting (Hidden by Default)**: Added an option in **Settings** and **Live UI Settings** to show or hide section/button label popups when focusing top-menu icons, defaulting to hidden.
+- 🎬 **YouTube Web Video & Ad Black-Screen Fix**: Added automatic black-curtain removal, hardware compositor surface repaints, dynamic Android Chrome UA, and automatic H.264 / native `SurfaceView` fallback so both pre-roll ads and regular videos render properly with audio and video.
+
+## Version 5.19
+- 👤 **Strict Per-Profile Settings & IPTV Isolation + Compact R8 APK**: Every user profile keeps isolated launcher preferences (wallpaper, theme, clock, weather, shortcuts, Kids Mode, DNS shield, backup/restore) as well as separate IPTV playlists, channels, and favorites, while R8 code shrinking produces a compact **~5.9 MB** release APK.
+- 📺 **More Reliable IPTV M3U Parsing & Localized Errors**: Follows up to 5 cross-protocol (`http`/`https`) and relative redirects manually, strips UTF-8 BOM headers, preserves commas inside channel names, supports `#EXTGRP:` and `#EXTVLCOPT`, and surfaces clear HTTP/playlist error messages in all 21 languages.
+- 🧭 **Seamless Language Switching & Lifecycle Stability**: Activity-scoped ViewModels with proper cleanup, preserved active screen and Settings section when switching languages without resetting UI state, once-per-process auto-update check, and reliable D-pad reorder interception.
+- 📦 **Updatable v5.19 Release via GitHub Releases**: Automatic OTA updates via **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)** without cluttering the repository root.
+
+## Version 5.13
+- 🌍 **Dynamic 21-Language Names & Banners for YouTube & Downloader**: Renamed `Mini Downloader` officially to **Downloader** (`داونلودر`, `Téléchargeur`, `Descargador`, `Загрузчик`, etc.), and localized both **YouTube** and **Downloader** names and home tiles dynamically according to the active language.
+- 🧠 **Smarter Multilingual, Typo-Tolerant & Similar-Word Search**: Unified fuzzy search across Apps, Voice Search, Store, and IPTV channels understands all 21 language variants, cross-script transliterations, spelling typos (`yutube`, `downloder`, `يوتوب`, `دنلودر`), and related terms (`sporting` → `sports`, `مسلسلات` → `drama`, `ytb` → `YouTube`).
+- 📦 **Clean GitHub Releases Distribution & Auto-Update**: APK downloads and OTA auto-updates fetch directly from **GitHub Releases (`releases/latest/download/salsa-tv-launcher.apk`)**.
+
+## Version 5.12
+- 🔢 **Smart Numeric Channel Zap (`0–9` on Home & IPTV)**: Press single or multi-digit channel numbers (e.g., `12`) directly from the Home Screen or inside IPTV with a smooth 1.1-second auto-commit window (or instant `OK`).
+- 🌦️ **Live Animated Weather Scenes & Full Localization**: Restored continuous sun, cloud, rain, snow, and wind animations across the Weather hub and fully translated weather metrics/descriptions into Arabic and all supported languages.
+- 🔄 **Verified GitHub Auto-Update (`releases/latest`)**: Built-in OTA updater checks `version.json` and GitHub Releases with SHA-256 and APK signature verification.
+
+## Version 5.10
+- 🏠 **Clean Default Launcher Startup Prompt (ADB Strictly in Settings)**: On first launch, Salsa TV asks to set it as your **Default Launcher** using standard Android system dialogs — with no ADB prompt on startup. The local ADB **Launcher Manager** remains dedicated strictly inside **Settings > System & TV Shortcuts**.
+- 🧸 **Kids Mode Double-Tap (`2×`) Protection & Remote Guide Update**: Inside Kids Mode, a single press on Settings, Menu (`☰`), Account Switcher, IPTV, or Long-Press `OK` shows a calm **2-second** parental lock hint; double-tapping within 2 seconds opens the PIN prompt, and the **TV Remote Controls Guide** documents **Double-Tap (`2×`)** across all 21 languages.
+- 📁 **File & Storage Permissions, Custom Wallpapers & General Downloads**: Manage **Files & Storage Permission** and pick a **Custom Wallpaper** from device files inside both **Settings** and **Quick Control Center**, plus expanded **Downloader** support for saving files to `Downloads`.
+
+## Version 3.4
+- 🎨 **New Glowing SalsaTV Mobile Icon & HD TV Banner / Splash**: Refreshed app branding with a glowing adaptive SalsaTV icon for mobile devices and a 16:9 HD banner used for both the Android TV Leanback tile and startup splash screen.
+- 🧸 **Full Arabic Kids Mode Font (`Playpen Sans Arabic`) & Adjustable Apps Start Position**: Upgraded Kids Mode Arabic typography to the full variable-weight **Playpen Sans Arabic** font, aligned the default Kids Mode apps starting offset with Standard Mode (`450dp`) with smooth top-bar shrinking on scroll, and added live **Apps Start Position** control inside Kids Live UI Settings.
+- 🎛️ **Compact Quick Control Center & Polished Selection Menus**: Streamlined Quick Control Center into a clean, compact single-screen layout without long inline color/theme sub-panels while keeping instant one-click Wallpaper Style and Screensaver Mode cycling.
+- 🏆 **Focused 9-Sport Live Sports Hub**: Streamlined the live Sports Hub from 10 sports down to **9 core sports** (Football, Basketball, Tennis, Handball, Volleyball, American Football, Ice Hockey, Baseball, and Rugby; Cricket removed).
+- ⚡ **Lighter ~5.4 MB APK, Smoother 60fps Engine & Security Hardening**: Shrunk the APK to **~5.4 MB** through WebP asset compression and removing 2,100+ unused strings and dead code; moved Voice Search animations to the draw phase and keyed lists for smooth scrolling; hardened WebViews, backup validation (PINs excluded unless password-encrypted, 5 MB limit), and installer checks.
+
+## Version 3.2
+- 🕒 **Unified Clock Screensaver with 8 Themes (Including 4 Kids Kawaii Alarm Themes)**: Classic Minimalist, Emerald Aurora Reflection (baseline-aligned vertically mirrored live reflection), Tech Activity Rings, Royal Gold Chronograph, and 4 Kids Kawaii Alarm Clock themes matched 1-to-1 with each Kids Mode background.
+- 🔐 **Granular Per-Profile Settings & Live Appearance Permissions**: Independently configure **Settings & Control Center** and **Live Appearance Settings** per profile as **Open**, **PIN-Locked**, or **Hidden**.
+- 🎛️ **Full-Screen Control Center & Default Animated Aurora**: Dynamic Animated Aurora and both Settings + Control Center top bar icons enabled by default; Control Center adds TV Inputs Switcher (HDMI / Tuner / AV), Bluetooth toggle & paired devices, and Essential App Settings across all 21 languages.
+- 👤 **Complete Per-Profile Isolation**: Every profile preserves its own Screensaver, Weather manual city & °C/°F unit, and Sports favorite leagues & clubs.
+- ⚡ **60fps Engine, Hardened WebViews & Smooth `m.youtube.com` Playback**: Eliminated recomposition leaks across screensavers, paused hidden Aurora layers when covered, reduced Chromium DOM overhead on `m.youtube.com`, prevented offline retry loops, and completed all 21 language translations (~5.6 MB APK).
+
+## Version 3.15
+- 🏆 **Multi-Sport Live Sports Hub (Initially 10 Sports — Powered by 365Scores)**: Expanded the single Football dashboard into a multi-sport hub (Football, Basketball, Tennis, Handball, Volleyball, American Football, Ice Hockey, Baseball, Rugby, plus Cricket — later streamlined to 9 core sports in v3.4) with live scores, standings, top players, headlines, per-sport animated backgrounds, and Sports Dashboard Screensaver support.
+- 🌌 **Dynamic Animated Backgrounds & 9 Selectable Aurora Palettes**: Upgraded GPU-accelerated Dynamic Aurora backgrounds with 9 selectable color palettes across Home, Kids Mode, News, Sports Hub, Economy, and Broadcast Text.
+- 🧸 **Kids Mode Polish, Pastel Channel Cards & Compact IPTV Controls**: Kept circular profile avatar visible on scroll, pastel-tinted favorite channel cards, streamlined Kids Live UI Settings, and arrow-only previous/next channel buttons in the Kids IPTV HUD.
+- 📊 **Live System Tech Info Bar & Compact Scroll Top-Bar Summary**: Added customizable frosted-glass hardware telemetry strip and compact scroll summary in the top bar.
+- 🌤️ **Progressive 3-Stage Weather Screen & Clean City Search**: 3-stage vertical Weather screen with live backdrop, 7-day forecast, hourly forecasts, direct city search, and GPS auto-detection.
+- 📰 **Expanded Full-Card News Center & Screensaver Voice Reader**: Full-card editorial news layout with D-Pad navigation and News Voice Reader (TTS).
+- 🎬 **YouTube Screensaver Official Localized Titles & 5 Ambient Presets**: 5 ambient video presets via `m.youtube.com` plus local USB/device video via Media3 / ExoPlayer with cached official YouTube titles.
+- 🌐 **Expanded Web Presets & Zero-Key Security**: Added **TechnoBaldy** and **YouTube Kids TV** web presets alongside YouTube TV, Google, and 4 gaming portals, with no embedded API keys in `BuildConfig`.
+
+## Version 3.1
+- 🧸 **Kids Mode Profiles & 4 GitHub-Hosted Kids Themes**: Dedicated Kids Mode profiles with mandatory 4-digit PIN, Settings-only top bar, Playpen Sans Arabic / Comic Relief typography, locked Family Protection DNS, and 4 cached GitHub themes (`Rainbow Unicorn`, `Magic Garden`, `Space Explorer`, `Dino Jungle`).
+- 🛒 **Live `Store` Catalog & Native TV Category Sidebar**: Fetches live app names, icons, descriptions, and download links online in a native Android TV categorized layout led by Web Browsers and Social Media.
+- ⌨️ **Automatic Soft Keyboard for Web & App Inputs**: Native TV text bar & system IME trigger when clicking inputs inside websites/portals/Downloader while leaving YouTube's native keyboard intact.
+- 🔐 **Per-Profile PIN System & Admin `Master PIN` Recovery**: Removed default `1234` PIN, added masked double-entry PIN setup, optional Profile Entry Lock, and `Main` Admin `Master PIN` recovery.
+- 🎙️ **Enhanced Android TV Voice Search Reliability**: Direct `RecognitionService` binding (`katniss` / Google TV Speech Services) with extended Bluetooth mic silence thresholds and instant-retry fallback.
+- 🏠 **Built-in `Launcher Manager` (Local ADB Default HOME Setup)**: Set Salsa TV Launcher as persistent default HOME launcher directly over local ADB (`127.0.0.1:5555`) inside **Settings > System & TV Shortcuts**.
+- 👤 **Multi-User Profiles & Per-User Dynamic Accent Color**: 8 TV-tuned high-contrast accent shades, per-profile layouts, IPTV playlists/favorites, and Show/Lock/Hide section permissions.
+- 🔢 **Quick Numeric Channel Zap (`0–9`) & High-Contrast Channel Badges**: Direct remote channel entry from Home, Channel Browser, and live Player.
+- 🎞️ **Local Device / USB Video Screensaver (`Media3 / ExoPlayer`)**: Play local looping video files via Android's Storage Access Framework alongside clean fullscreen `m.youtube.com` streams.
+- 📡 **Broadcast Text Showcase (12 Animated Themes & Voice Reader)**: 12 presentation themes with dynamic dark backdrops, custom lines, TTS narration, and ambient music.
+- 📺 **IPTV Smart Error Recovery & Secret 3× OK Gift Unlock**: Next Channel overlay with 15-second auto-retry, plus pressing `OK` 3 times on the empty IPTV card to reveal curated built-in playlists.
+- 🎨 **Live UI Settings HUD & Smart Dashboard Screensaver**: Direct 12h/24h Clock toggle in Live UI HUD, Smart Dashboard Screensaver auto-cycling News / Weather / Economy / Sports with TTS and background music, 10-minute default screensaver timeout, edge-to-edge virtual mouse, context-aware `☰` Menu button, and GitHub OTA auto-updates with SHA-256 and APK signature verification.
