@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.24
+# 📺 Salsa TV Launcher v5.26
 
 ![Schermata Principale](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,14 @@ La maggior parte dei launcher TV attuali è piena di annunci forzati, pesanti an
 ---
 
 ## 🌟 Nuove funzionalità e ultimi miglioramenti
+
+### 🆕 Novità della Versione 5.26
+- 📱 **Dock Inferiore Fisso per Smartphone in Verticale**: In orientamento verticale, la Dock di Accesso Rapido diventa una barra orizzontale satinata fissa in basso in un'area dedicata senza sovrapposizioni sopra i margini di sistema, con riordino orizzontale tramite pressione prolungata e trascinamento.
+- 📐 **Schermate Verticali Adattive e Impostazioni Mobile Richiudibili**: Aggiunti layout verticali completi per **Impostazioni** (con barra di navigazione inferiore), **Meteo**, **Dashboard Economica**, **Sport** e **Notizie**, spostato **App per Riga** dentro **Impostazioni Mobile** così i controlli extra compaiono solo con la Modalità Mobile attiva, e ampliati leggermente i margini sicuri della schermata Home.
+
+### 🆕 Novità della Versione 5.25
+- 🔄 **Controllo Orientamento Schermo (Modalità Mobile)**: Con la **Modalità Mobile** attiva, passa tra **Orizzontale**, **Verticale** o **Auto (Sensore telefono)** dalle Impostazioni con layout ottimizzato per il formato verticale.
+- 📱 **Opzione 3 Icone per Riga**: Densità della griglia estesa a **3–7 icone per riga**, ideale per smartphone in verticale.
 
 ### 🆕 Novità della Versione 5.24
 - ↔️ **Posizione Dock Accesso Rapido (Destra o Sinistra)**: Nuova impostazione mobile per spostare il Dock sul bordo destro o sinistro con direzione di scorrimento adattata automaticamente.

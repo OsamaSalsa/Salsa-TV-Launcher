@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.24
+# 📺 Salsa TV Launcher v5.26
 
 ![홈 화면](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,14 @@
 ---
 
 ## 🌟 새로운 기능 및 최신 개선 사항
+
+### 🆕 버전 5.26의 새로운 기능
+- 📱 **세로 모드 고정 모바일 하단 독**: 세로 방향에서는 빠른 실행 독이 시스템 여백 위 겹치지 않는 전용 영역에 고정된 반투명 가로형 모바일 하단 바로 전환되며, 길게 눌러 좌우로 드래그해 순서를 바꿀 수 있습니다.
+- 📐 **적응형 세로 화면 및 접이식 모바일 설정**: **설정**(하단 내비게이션 바 포함), **날씨**, **경제 대시보드**, **스포츠 허브**, **뉴스 센터**에 완전한 반응형 세로 레이아웃을 추가하고, **줄당 앱 수** 옵션을 **모바일 설정** 안으로 이동해 모바일 모드를 켠 경우에만 추가 설정이 표시되도록 했으며 홈 화면 안전 여백을 소폭 확장했습니다.
+
+### 🆕 버전 5.25의 새로운 기능
+- 🔄 **화면 방향 제어(모바일 모드)**: **모바일 모드**가 켜져 있을 때 설정에서 **가로**, **세로**, 또는 **자동(폰 센서)** 중 선택할 수 있으며 세로 화면 맞춤 레이아웃을 지원합니다.
+- 📱 **한 줄에 3개 아이콘 옵션**: 홈 그리드 밀도를 **3~7개/줄**로 확장하여 세로 스마트폰 화면에 최적화했습니다.
 
 ### 🆕 버전 5.24의 새로운 기능
 - ↔️ **빠른 실행 독 위치 전환(오른쪽 / 왼쪽)**: 독을 화면 오른쪽 또는 왼쪽 가장자리로 이동할 수 있는 모바일 설정을 추가했으며 스와이프 방향도 자동 전환됩니다.

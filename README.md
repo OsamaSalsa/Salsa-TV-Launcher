@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.24
+# 📺 Salsa TV Launcher v5.26
 
 ![Home Screen](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,14 @@ Most smart TV launchers today are cluttered with forced ads, heavy video preview
 ---
 
 ## 🌟 New Features & Latest Enhancements
+
+### 🆕 What's New in Version 5.26
+- 📱 **Persistent Portrait Mobile Bottom Dock**: In portrait orientation, the Quick Access Dock transforms into a sleek frosted mobile-style horizontal bar fixed at the bottom in its own non-overlapping region above system insets, with horizontal long-press drag-to-reorder.
+- 📐 **Adaptive Portrait Screens & Collapsible Mobile Settings**: Added full responsive portrait layouts across **Settings** (with a bottom navigation bar), **Weather**, **Economic Dashboard**, **Sports Hub**, and **News Center**, moved **Apps Per Row** inside **Mobile Settings** so extra mobile controls appear only when Mobile Mode is enabled, and slightly expanded Home screen safe-area margins.
+
+### 🆕 What's New in Version 5.25
+- 🔄 **Screen Orientation Control (Mobile Mode)**: When **Mobile Mode** is enabled, switch app orientation between **Landscape**, **Portrait**, or **Auto (Phone Sensor)** directly from **Settings**, with responsive portrait layouts across Home, Kids Mode, and Quick Access Dock.
+- 📱 **3-Icons-Per-Row Layout Option**: Expanded the Home Grid density selector to **3–7 icons per row**, ideal for narrow smartphone portrait screens.
 
 ### 🆕 What's New in Version 5.24
 - 📱 **Unified Mobile Mode Switch + Touch Drag-to-Reorder**: Consolidated all mobile phone adaptations under a single **Mobile Mode** switch in a highlighted cyan-teal Mobile Settings card (enabling the Side Quick Access Dock, phone apps on Home, frameless phone icons, and direct touch long-press drag-to-reorder on both Quick Access Dock and Home grid icons).

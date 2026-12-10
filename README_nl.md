@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.24
+# 📺 Salsa TV Launcher v5.26
 
 ![Startscherm](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,14 @@ De meeste Smart TV-launchers zitten tegenwoordig vol opgedrongen reclame, zware 
 ---
 
 ## 🌟 Nieuwe Functies & Laatste Verbeteringen
+
+### 🆕 Nieuw in Versie 5.26
+- 📱 **Vaste Mobiele Dock Onderaan in Staande Weergave**: In staande weergave verandert het Snelle Toegangsdock in een strakke matte horizontale balk die vast onderaan in een eigen, niet-overlappend gebied boven de systeeminsets staat, met horizontaal slepen na lang indrukken om te herschikken.
+- 📐 **Adaptieve Staande Schermen & Inklapbare Mobiele Instellingen**: Volledige responsieve staande indelingen toegevoegd voor **Instellingen** (met onderste navigatiebalk), **Weer**, **Economisch Dashboard**, **Sport Hub** en **Nieuwscentrum**, **Apps per Rij** verplaatst naar **Mobiele Instellingen** zodat extra mobiele opties pas zichtbaar worden zodra Mobiele Modus actief is, en de veilige marge op het startscherm iets vergroot.
+
+### 🆕 Nieuw in Versie 5.25
+- 🔄 **Schermoriëntatie (Mobiele Modus)**: Wanneer **Mobiele Modus** actief is, schakel tussen **Liggend**, **Staand** of **Automatisch (Telefoonsensor)** vanuit Instellingen, met responsieve staande lay-out.
+- 📱 **3 Pictogrammen per Rij**: De rasterdichtheid is uitgebreid naar **3–7 pictogrammen per rij**, ideaal voor smalle telefoonschermen in staande modus.
 
 ### 🆕 Nieuw in Versie 5.24
 - ↔️ **Verplaatsbaar Snelle-Toegang-Dock (Rechts of Links)**: Nieuwe mobiele optie om het Dock naar de rechter- of linkerrand te verplaatsen met automatische veegrichting.

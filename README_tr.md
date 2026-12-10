@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.24
+# 📺 Salsa TV Launcher v5.26
 
 ![Ana Ekran](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,14 @@ Günümüzün çoğu akıllı TV başlatıcısı zorunlu reklamlar, ağır video
 ---
 
 ## 🌟 Yeni Özellikler ve Son Geliştirmeler
+
+### 🆕 Sürüm 5.26 Yenilikleri
+- 📱 **Dikey Modda Sabit Alt Mobil Dock**: Dikey yönlendirmede Hızlı Erişim Dock'u, sistem boşluklarının üzerinde çakışmayan kendi özel alanında alta sabitlenmiş şık buzlu yatay bir çubuğa dönüşür; uzun basıp yatay sürükleyerek simgeler yeniden sıralanabilir.
+- 📐 **Uyarlanabilir Dikey Ekranlar ve Daraltılabilir Mobil Ayarlar**: **Ayarlar** (alt gezinme çubuğuyla), **Hava Durumu**, **Ekonomi Paneli**, **Spor Merkezi** ve **Haber Merkezi** için tam dikey düzenler eklendi, **Satır Başına Uygulama** seçeneği **Mobil Ayarlar** içine taşındı (ek mobil kontroller yalnızca Mobil Mod açıkken görünür) ve Ana Ekran güvenli alan boşlukları biraz artırıldı.
+
+### 🆕 Sürüm 5.25 Yenilikleri
+- 🔄 **Ekran Yönü Kontrolü (Mobil Mod)**: **Mobil Mod** etkinken Ayarlar'dan **Yatay**, **Dikey** veya **Otomatik (Telefon Sensörü)** arasında geçiş yapın; dikey ekranlar için duyarlı düzenlerle birlikte.
+- 📱 **Satır Başına 3 Simge Seçeneği**: Izgara yoğunluğu **satır başına 3–7 simge** aralığına genişletildi; dikey telefon ekranları için idealdir.
 
 ### 🆕 Sürüm 5.24 Yenilikleri
 - 📱 **Birleşik Mobil Mod Anahtarı + Dokunarak Sürükle-Bırak Sıralama**: Tüm mobil özellikler vurgulanmış özel Mobil Ayarlar kartındaki tek bir **Mobil Mod** anahtarında birleştirildi; yan Hızlı Erişim Dock'u ve Ana Ekran simgelerinde uzun basıp parmakla sürükleyerek sıralama eklendi.

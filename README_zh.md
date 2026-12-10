@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.24
+# 📺 Salsa TV Launcher v5.26
 
 ![主屏幕](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,14 @@
 ---
 
 ## 🌟 新特性与最新优化
+
+### 🆕 版本 5.26 全新亮点
+- 📱 **竖屏底部固定手机停靠栏 (Dock)**：在竖屏模式下，快捷访问停靠栏自动切换为固定在底部的磨砂玻璃风格横向栏，位于系统边距上方且不与内容区域重叠，支持长按横向拖拽排序。
+- 📐 **全界面竖屏适配与折叠式手机设置**：为**设置**（配底部导航栏）、**天气**、**经济面板**、**体育中心**与**新闻中心**全面适配竖屏响应式布局，将**每行应用数**移入**手机设置**中且仅在开启手机模式后展示额外选项，并略微增大了主屏安全边距。
+
+### 🆕 版本 5.25 全新亮点
+- 🔄 **屏幕方向控制（手机模式）**：开启**手机模式**后，可在设置中自由切换**横屏**、**竖屏**或**自动（跟随手机传感器）**，并适配竖屏响应式布局。
+- 📱 **每行 3 个图标选项**：主屏网格密度扩展至**每行 3–7 个图标**，更贴合窄屏竖屏手机体验。
 
 ### 🆕 版本 5.24 全新亮点
 - 📱 **统一「手机模式」开关 + 长按触控拖拽排序**：将手机专属设置整合至突出显示的青蓝色**手机模式**总开关（同时启用侧边快捷停靠栏、主屏手机应用显示、无边框手机图标及侧边栏与主屏图标长按手指拖拽排序）。

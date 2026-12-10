@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.24
+# 📺 Salsa TV Launcher v5.26
 
 ![Écran d'accueil](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,14 @@ La plupart des lanceurs Android TV actuels sont saturés de publicités imposée
 ---
 
 ## 🌟 Nouvelles fonctionnalités et améliorations récentes
+
+### 🆕 Nouveautés de la version 5.26
+- 📱 **Dock mobile inférieur fixe en mode portrait** : En orientation portrait, le Dock d'accès rapide se transforme en une barre horizontale vitrée fixe en bas de l'écran dans sa propre zone sans chevauchement au-dessus des marges système, avec réorganisation horizontale par appui long et glisser-déposer.
+- 📐 **Écrans portrait adaptatifs et paramètres mobiles repliables** : Ajout de mises en page portrait complètes pour **Paramètres** (avec barre de navigation inférieure), **Météo**, **Tableau économique**, **Sports** et **Actualités**, déplacement de **Applications par ligne** dans **Paramètres mobiles** (les contrôles supplémentaires n'apparaissent qu'en Mode Mobile activé) et léger agrandissement de la zone de sécurité de l'écran d'accueil.
+
+### 🆕 Nouveautés de la version 5.25
+- 🔄 **Contrôle d'Orientation (Mode Mobile)** : Lorsque le **Mode Mobile** est actif, basculez entre **Paysage**, **Portrait** ou **Auto (Capteur téléphone)** dans les Paramètres, avec mise en page adaptée au mode portrait.
+- 📱 **Option 3 Icônes par Ligne** : La densité de la grille passe de **3 à 7 icônes par ligne**, idéale pour les écrans de smartphone en portrait.
 
 ### 🆕 Nouveautés de la version 5.24
 - ↔️ **Position du Dock d'Accès Rapide (Droite ou Gauche)** : Nouveau paramètre mobile pour déplacer le Dock sur le bord droit ou gauche avec inversion automatique du geste.

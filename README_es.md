@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.24
+# 📺 Salsa TV Launcher v5.26
 
 ![Pantalla Principal](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,14 @@ La mayoría de los lanzadores de Smart TV actuales están llenos de anuncios for
 ---
 
 ## 🌟 Novedades y últimas mejoras destacadas
+
+### 🆕 Novedades de la Versión 5.26
+- 📱 **Dock Inferior Fijo para Móvil en Modo Vertical**: En orientación vertical, el Dock de Acceso Rápido se transforma en una barra horizontal translúcida fija en la parte inferior dentro de su propia zona sin superposición sobre los márgenes del sistema, con reordenación horizontal mediante pulsación larga y arrastre.
+- 📐 **Pantallas Verticales Adaptables y Ajustes Móviles Plegables**: Se añadieron diseños verticales responsivos en **Ajustes** (con barra de navegación inferior), **Clima**, **Panel Económico**, **Centro Deportivo** y **Centro de Noticias**, se movió **Aplicaciones por fila** dentro de **Ajustes Móviles** para mostrar los controles adicionales solo al activar el Modo Móvil, y se ampliaron ligeramente los márgenes seguros de la pantalla de inicio.
+
+### 🆕 Novedades de la Versión 5.25
+- 🔄 **Control de Orientación (Modo Móvil)**: Con el **Modo Móvil** activado, alterna entre orientación **Horizontal**, **Vertical** o **Automática (Sensor del teléfono)** desde Ajustes, con diseño adaptado al modo vertical.
+- 📱 **Opción de 3 Iconos por Fila**: Ampliada la densidad de la cuadrícula de **3 a 7 iconos por fila**, ideal para pantallas estrechas en vertical.
 
 ### 🆕 Novedades de la Versión 5.24
 - ↔️ **Dock de Acceso Rápido Móvil (Derecha o Izquierda)**: Nueva opción para mover el Dock al borde derecho o izquierdo de la pantalla con gestos invertidos automáticamente.

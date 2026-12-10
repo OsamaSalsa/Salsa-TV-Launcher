@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.24
+# 📺 Salsa TV Launcher v5.26
 
 ![Layar Utama](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,14 @@ Sebagian besar launcher Smart TV saat ini dipenuhi iklan paksa, pratinjau video 
 ---
 
 ## 🌟 Fitur Baru & Peningkatan Terbaru
+
+### 🆕 Yang Baru di Versi 5.26
+- 📱 **Dock Bawah Ponsel Tetap di Mode Potret**: Dalam orientasi potret, Dock Akses Cepat berubah menjadi bilah horizontal bergaya kaca buram yang tetap di bagian bawah pada area khusus tanpa tumpang tindih di atas inset sistem, dengan seret horizontal tekan-lama untuk mengurutkan ulang.
+- 📐 **Layar Potret Adaptif & Pengaturan Ponsel Ringkas**: Menambahkan tata letak potret responsif penuh di **Pengaturan** (dengan bilah navigasi bawah), **Cuaca**, **Dasbor Ekonomi**, **Pusat Olahraga**, dan **Pusat Berita**, memindahkan **Aplikasi per Baris** ke dalam **Pengaturan Ponsel** sehingga kontrol tambahan hanya tampil saat Mode Ponsel aktif, serta sedikit memperluas margin area aman Layar Utama.
+
+### 🆕 Yang Baru di Versi 5.25
+- 🔄 **Kontrol Orientasi Layar (Mode Ponsel)**: Saat **Mode Ponsel** aktif, ubah orientasi aplikasi antara **Lanskap**, **Potret**, atau **Otomatis (Sensor Ponsel)** di Pengaturan dengan tata letak responsif untuk mode potret.
+- 📱 **Opsi 3 Ikon per Baris**: Pilihan kepadatan kisi kini mendukung **3–7 ikon per baris**, ideal untuk layar ponsel vertikal.
 
 ### 🆕 Yang Baru di Versi 5.24
 - ↔️ **Posisi Dock Akses Cepat (Kanan atau Kiri)**: Pengaturan baru untuk memindahkan Dock ke tepi kanan atau kiri layar dengan arah usapan otomatis.

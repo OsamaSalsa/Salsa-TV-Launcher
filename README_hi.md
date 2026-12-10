@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.24
+# 📺 Salsa TV Launcher v5.26
 
 ![होम स्क्रीन](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,14 @@
 ---
 
 ## 🌟 नई सुविधाएँ और नवीनतम सुधार
+
+### 🆕 संस्करण 5.26 में नया क्या है
+- 📱 **पोर्ट्रेट में स्थिर मोबाइल बॉटम डॉक**: पोर्ट्रेट मोड में क्विक एक्सेस डॉक नीचे एक स्लीक फ्रॉस्टेड क्षैतिज बार में बदल जाता है, जो सिस्टम इनसेट्स के ऊपर अपनी अलग नॉन-ओवरलैपिंग जगह में स्थिर रहता है और लॉन्ग-प्रेस ड्रैग से आइकन क्रम बदलने की सुविधा देता है।
+- 📐 **अडैप्टिव पोर्ट्रेट स्क्रीन और कोलैप्सिबल मोबाइल सेटिंग्स**: **सेटिंग्स** (नीचे नेविगेशन बार सहित), **मौसम**, **आर्थिक डैशबोर्ड**, **स्पोर्ट्स हब** और **न्यूज़ सेंटर** के लिए पूर्ण पोर्ट्रेट लेआउट जोड़े गए, **प्रति पंक्ति ऐप्स** को **मोबाइल सेटिंग्स** के अंदर ले जाया गया ताकि अतिरिक्त विकल्प केवल मोबाइल मोड चालू होने पर दिखें, और होम स्क्रीन के सेफ़-एरिया मार्जिन को थोड़ा बढ़ाया गया।
+
+### 🆕 संस्करण 5.25 में नया क्या है
+- 🔄 **स्क्रीन ओरिएंटेशन नियंत्रण (मोबाइल मोड)**: **मोबाइल मोड** चालू होने पर सेटिंग्स से **लैंडस्केप**, **पोर्ट्रेट** या **ऑटो (फ़ोन सेंसर)** के बीच स्विच करें, पोर्ट्रेट-अनुकूलित लेआउट के साथ।
+- 📱 **प्रति पंक्ति 3 आइकन विकल्प**: ग्रिड घनत्व विकल्प को **3 से 7 आइकन प्रति पंक्ति** तक बढ़ाया गया है, जो संकरी फ़ोन स्क्रीन के लिए उपयुक्त है।
 
 ### 🆕 संस्करण 5.24 में नया क्या है
 - ↔️ **क्विक एक्सेस डॉक की स्थिति (दाएँ या बाएँ)**: डॉक को स्क्रीन के दाएँ या बाएँ किनारे पर ले जाने का नया मोबाइल विकल्प, स्वाइप दिशा के स्वचालित बदलाव के साथ।

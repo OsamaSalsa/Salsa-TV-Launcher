@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.24
+# 📺 Salsa TV Launcher v5.26
 
 ![หน้าหลัก](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,14 @@ Launcher ของสมาร์ตทีวีส่วนใหญ่ใน�
 ---
 
 ## 🌟 ฟีเจอร์ใหม่และการปรับปรุงล่าสุด
+
+### 🆕 มีอะไรใหม่ในเวอร์ชัน 5.26
+- 📱 **Dock มือถือด้านล่างแบบคงที่ในแนวตั้ง**: เมื่อใช้งานแนวตั้ง แถบเข้าถึงด่วนจะเปลี่ยนเป็นบาร์แนวนอนสไตล์กระจกฝ้าที่ตรึงไว้ด้านล่างในพื้นที่เฉพาะซึ่งไม่ทับซ้อนกับรายการแอป และกดค้างลากแนวนอนเพื่อจัดเรียงไอคอนได้
+- 📐 **หน้าจอแนวตั้งแบบปรับอัตโนมัติ & จัดกลุ่มการตั้งค่ามือถือ**: ปรับเลย์เอาต์แนวตั้งครบถ้วนสำหรับ **การตั้งค่า** (พร้อมแถบนำทางด้านล่าง), **สภาพอากาศ**, **แดชบอร์ดเศรษฐกิจ**, **ศูนย์กีฬา** และ **ศูนย์ข่าว**, ย้ายตัวเลือก **จำนวนแอปต่อแถว** เข้าไปใน **การตั้งค่ามือถือ** โดยจะแสดงตัวเลือกเสริมเมื่อเปิดโหมดมือถือเท่านั้น และเพิ่มขอบระยะปลอดภัยบนหน้าหลักเล็กน้อย
+
+### 🆕 มีอะไรใหม่ในเวอร์ชัน 5.25
+- 🔄 **การควบคุมการหมุนหน้าจอ (โหมดมือถือ)**: เมื่อเปิด **โหมดมือถือ** สามารถสลับระหว่าง **แนวนอน**, **แนวตั้ง** หรือ **อัตโนมัติ (เซนเซอร์มือถือ)** จากการตั้งค่า พร้อมเลย์เอาต์ที่เหมาะกับแนวตั้ง
+- 📱 **ตัวเลือก 3 ไอคอนต่อแถว**: ขยายตัวเลือกความหนาแน่นเป็น **3–7 ไอคอนต่อแถว** เหมาะสำหรับหน้าจอมือถือแนวตั้ง
 
 ### 🆕 มีอะไรใหม่ในเวอร์ชัน 5.24
 - 📱 **สวิตช์โหมดมือถือแบบรวม + ลากจัดเรียงด้วยนิ้ว**: รวมฟีเจอร์สำหรับมือถือไว้ในปุ่ม **โหมดมือถือ** เดียว (เปิด Dock ด่วนด้านข้าง แสดงแอปมือถือ ไอคอนมือถือแบบไร้กรอบ และกดค้างลากจัดเรียงตำแหน่งไอคอนบน Dock และหน้าหลักได้โดยตรง)

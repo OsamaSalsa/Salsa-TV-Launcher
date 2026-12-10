@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.24
+# 📺 Salsa TV Launcher v5.26
 
 ![ہوم اسکرین](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -44,6 +44,14 @@
 ---
 
 ## 🌟 نئی خصوصیات اور تازہ ترین بہتری
+
+### 🆕 ورژن 5.26 میں نیا کیا ہے
+- 📱 **پورٹریٹ موڈ میں مستقل نچلا موبائل ڈاک**: عمودی رخ میں فوری رسائی ڈاک نیچے سسٹم مارجن کے اوپر اپنے علیحدہ غیر متصادم حصے میں ایک خوبصورت نیم شفاف افقی بار کی شکل میں فکس رہتا ہے، اور طویل دباؤ کے ساتھ افقی کھینچ کر آئیکنز ترتیب دیے جا سکتے ہیں۔
+- 📐 **ہم آہنگ پورٹریٹ اسکرینز اور فولڈ ایبل موبائل سیٹنگز**: **سیٹنگز** (نچلے نیویگیشن بار کے ساتھ)، **موسم**، **اقتصادی ڈیش بورڈ**، **اسپورٹس ہب** اور **نیوز سینٹر** کے لیے مکمل پورٹریٹ لے آؤٹ شامل کیے گئے، **فی قطار ایپس کی تعداد** کو **موبائل سیٹنگز** کے اندر منتقل کیا گیا تاکہ اضافی موبائل اختیارات صرف موبائل موڈ آن ہونے پر ظاہر ہوں، اور ہوم اسکرین کا محفوظ حاشیہ تھوڑا بڑھایا گیا۔
+
+### 🆕 ورژن 5.25 میں نیا کیا ہے
+- 🔄 **اسکرین اورینٹیشن کنٹرول (موبائل موڈ)**: **موبائل موڈ** فعال ہونے پر سیٹنگز سے ایپ کی سمت **افقی**، **عمودی** یا **آٹو (فون سینسر)** پر منتقل کریں، عمودی اسکرینوں کے لیے بہتر لے آؤٹ کے ساتھ۔
+- 📱 **فی قطار 3 آئیکنز کا آپشن**: ہوم گرڈ میں فی قطار آئیکنز کی حد **3 سے 7** تک بڑھا دی گئی ہے جو عمودی فون اسکرین کے لیے موزوں ہے۔
 
 ### 🆕 ورژن 5.24 میں نیا کیا ہے
 - 📱 **یکجا موبائل موڈ بٹن + انگلی سے ڈریگ ری آرڈر**: موبائل کے تمام فیچرز کو ایک نمایاں **موبائل موڈ** بٹن میں یکجا کر دیا گیا ہے، جس سے سائیڈ ڈاک اور ہوم اسکرین کے آئیکنز کو لمبا دبا کر انگلی سے نئی جگہ پر منتقل کیا جا سکتا ہے۔

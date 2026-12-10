@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.24
+# 📺 Salsa TV Launcher v5.26
 
 ![Startbildschirm](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,14 @@ Die meisten Smart-TV-Launcher sind heute mit erzwungener Werbung, schweren Video
 ---
 
 ## 🌟 Neue Funktionen & aktuelle Verbesserungen
+
+### 🆕 Neu in Version 5.26
+- 📱 **Fixiertes mobiles Bottom-Dock im Hochformat**: Im Hochformat verwandelt sich das Schnellzugriffs-Dock in eine elegante, milchglasartige horizontale Leiste, die fest am unteren Bildschirmrand in einem eigenen Bereich ohne Überlappung über den System-Insets sitzt – inklusive horizontalem Drag-and-Drop per langem Drücken.
+- 📐 **Adaptive Hochformat-Ansichten & kompakte Mobileinstellungen**: Vollständige Hochformat-Layouts für **Einstellungen** (mit unterer Navigationsleiste), **Wetter**, **Wirtschafts-Dashboard**, **Sport-Hub** und **Nachrichtenzentrum** hinzugefügt, **Apps pro Reihe** in die **Mobileinstellungen** verschoben (zusätzliche Mobiloptionen erscheinen erst bei aktiviertem Mobilmodus) und den sicheren Randabstand auf dem Startbildschirm leicht vergrößert.
+
+### 🆕 Neu in Version 5.25
+- 🔄 **Bildschirmausrichtung im Mobil-Modus**: Bei aktiviertem **Mobil-Modus** lässt sich die Ausrichtung zwischen **Querformat**, **Hochformat** oder **Automatisch (Sensor)** direkt in den Einstellungen umschalten, inklusive angepasstem Hochformat-Layout.
+- 📱 **3 Symbole pro Zeile**: Die Rasterdichte wurde auf **3–7 Symbole pro Zeile** erweitert – ideal für schmale Smartphone-Bildschirme im Hochformat.
 
 ### 🆕 Neu in Version 5.24
 - ↔️ **Verschiebbares Schnellzugriffs-Dock (Rechts oder Links)**: Neue Einstellung zum Wechsel zwischen rechtem und linkem Bildschirmrand inklusive automatischer Anpassung der Wischrichtung.

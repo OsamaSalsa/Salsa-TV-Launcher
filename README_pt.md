@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.24
+# 📺 Salsa TV Launcher v5.26
 
 ![Tela Inicial](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,14 @@ O **Salsa TV Launcher** foi criado para ser exatamente o oposto. Ele não é ape
 ---
 
 ## 🌟 Novos Recursos e Últimas Melhorias
+
+### 🆕 Novidades da Versão 5.26
+- 📱 **Dock Inferior Fixo para Celular no Modo Retrato**: Na orientação retrato, o Dock de Acesso Rápido transforma-se em uma barra horizontal translúcida fixa na parte inferior em sua própria área sem sobreposição acima das margens do sistema, com reordenação horizontal por toque longo e arraste.
+- 📐 **Telas Retrato Adaptativas e Configurações Móveis Recolhíveis**: Adicionados layouts retrato completos em **Configurações** (com barra de navegação inferior), **Clima**, **Painel Econômico**, **Central de Esportes** e **Central de Notícias**, movido **Apps por Linha** para dentro de **Configurações Móveis** para exibir os controles extras somente com o Modo Celular ativado, e ampliada levemente a área segura da tela inicial.
+
+### 🆕 Novidades da Versão 5.25
+- 🔄 **Controle de Orientação (Modo Móvel)**: Com o **Modo Móvel** ativado, alterne entre **Paisagem**, **Retrato** ou **Automático (Sensor do celular)** nas Configurações com layout responsivo em retrato.
+- 📱 **Opção de 3 Ícones por Linha**: Densidade da grade expandida para **3–7 ícones por linha**, ideal para telas estreitas em retrato.
 
 ### 🆕 Novidades da Versão 5.24
 - ↔️ **Posição do Dock de Acesso Rápido (Direita ou Esquerda)**: Nova opção móvel para mover o Dock para a borda direita ou esquerda com inversão automática do gesto.

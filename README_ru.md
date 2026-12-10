@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.24
+# 📺 Salsa TV Launcher v5.26
 
 ![Главный экран](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,14 @@
 ---
 
 ## 🌟 Новые возможности и последние улучшения
+
+### 🆕 Новое в версии 5.26
+- 📱 **Фиксированный нижний мобильный док в портретном режиме**: В вертикальной ориентации панель быстрого доступа превращается в аккуратную полупрозрачную горизонтальную панель, закреплённую внизу в собственной неперекрывающейся области над системными отступами, с горизонтальным перетаскиванием иконок по долгому нажатию.
+- 📐 **Адаптивные портретные экраны и компактные мобильные настройки**: Добавлена полная портретная вёрстка для **Настроек** (с нижней панелью навигации), **Погоды**, **Экономики**, **Спорта** и **Новостей**, параметр **Приложений в ряду** перенесён в **Мобильные настройки** (дополнительные опции появляются только при включённом Мобильном режиме), а безопасные отступы на главном экране немного увеличены.
+
+### 🆕 Новое в версии 5.25
+- 🔄 **Управление ориентацией экрана (Мобильный режим)**: Когда включен **Мобильный режим**, переключайтесь между **Альбомной**, **Книжной** и **Авто (Датчик телефона)** в Настройках с адаптивной книжной разметкой.
+- 📱 **Вариант 3 иконки в ряду**: Плотность сетки расширена до **3–7 иконок в ряду**, что отлично подходит для узких экранов смартфонов в книжной ориентации.
 
 ### 🆕 Новое в версии 5.24
 - ↔️ **Перемещение панели быстрого доступа (справа или слева)**: Новая мобильная настройка для выбора правого или левого края экрана с автоматической сменой направления свайпа.

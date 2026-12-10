@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.24
+# 📺 Salsa TV Launcher v5.26
 
 ![صفحه اصلی](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -44,6 +44,14 @@
 ---
 
 ## 🌟 ویژگی‌های جدید و آخرین بهبودها
+
+### 🆕 تازه‌های نسخه 5.26
+- 📱 **داک پایین ثابت موبایل در حالت عمودی**: در جهت عمودی، داک دسترسی سریع به یک نوار افقی شیشه‌ای و ثابت در پایین صفحه در ناحیه اختصاصی بدون همپوشانی بالای حاشیه سیستم تبدیل می‌شود و با لمس طولانی و کشیدن افقی می‌توان آیکون‌ها را مرتب کرد.
+- 📐 **طراحی عمودی واکنش‌گرا و تنظیمات تاشوی موبایل**: چیدمان کامل عمودی برای **تنظیمات** (با نوار ناوبری پایین)، **آب‌وهوا**، **داشبورد اقتصادی**، **ورزش** و **اخبار** اضافه شد، گزینه **تعداد برنامه در هر ردیف** به داخل **تنظیمات موبایل** منتقل شد تا گزینه‌های اضافه فقط هنگام فعال بودن حالت موبایل نمایش داده شوند و فضای امن صفحه اصلی کمی بزرگ‌تر شد.
+
+### 🆕 تازه‌های نسخه 5.25
+- 🔄 **کنترل جهت صفحه (حالت موبایل)**: با فعال بودن **حالت موبایل** می‌توانید جهت برنامه را بین **افقی**، **عمودی** یا **خودکار (حسگر گوشی)** تغییر دهید، همراه با چیدمان واکنش‌گرا در حالت عمودی.
+- 📱 **گزینه ۳ آیکون در هر ردیف**: محدوده تعداد آیکون‌ها در هر ردیف به **۳ تا ۷ آیکون** گسترش یافت که برای نمایش عمودی روی گوشی بسیار مناسب است.
 
 ### 🆕 تازه‌های نسخه 5.24
 - ↔️ **انتقال نوار دسترسی سریع (راست یا چپ)**: گزینه جدید در تنظیمات موبایل برای انتخاب نمایش نوار دسترسی سریع در لبه راست یا چپ صفحه با تغییر خودکار جهت کشیدن.

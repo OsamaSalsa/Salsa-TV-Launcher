@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.24
+# 📺 Salsa TV Launcher v5.26
 
 ![Ekran Główny](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,14 @@ Większość dzisiejszych launcherów Smart TV jest przeładowana wymuszonymi re
 ---
 
 ## 🌟 Nowe Funkcje i Najnowsze Ulepszenia
+
+### 🆕 Nowości w Wersji 5.26
+- 📱 **Stały Dolny Dock Mobilny w Orientacji Pionowej**: W układzie pionowym Pasek Szybkiego Dostępu zmienia się w elegancki, półprzezroczysty poziomy dock przypięty na dole we własnej, nienachodzącej na treści strefie nad marginesami systemowymi, z poziomym przeciąganiem po przytrzymaniu.
+- 📐 **Responsywne Ekrany Pionowe i Zwinięte Ustawienia Mobilne**: Dodano pełne układy pionowe dla **Ustawień** (z dolnym paskiem nawigacji), **Pogody**, **Panelu Ekonomicznego**, **Centrum Sportu** i **Centrum Wiadomości**, przeniesiono **Aplikacje w rzędzie** do **Ustawień Mobilnych** (dodatkowe opcje pokazują się dopiero po włączeniu Trybu Mobilnego) oraz lekko powiększono bezpieczne marginesy ekranu głównego.
+
+### 🆕 Nowości w Wersji 5.25
+- 🔄 **Kontrola Orientacji Ekranu (Tryb Mobilny)**: Gdy włączony jest **Tryb Mobilny**, przełączaj między **Poziomo**, **Pionowo** lub **Auto (Czujnik telefonu)** w Ustawieniach wraz z responsywnym układem pionowym.
+- 📱 **Opcja 3 Ikon w Wierszu**: Rozszerzono gęstość siatki do **3–7 ikon w wierszu**, idealnej dla wąskich ekranów smartfonów w pionie.
 
 ### 🆕 Nowości w Wersji 5.24
 - ↔️ **Pozycja Docka Szybkiego Dostępu (Prawa lub Lewa krawędź)**: Nowe ustawienie mobilne przenoszące Dock na prawą lub lewą krawędź ekranu z automatycznym kierunkiem gestu.

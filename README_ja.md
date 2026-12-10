@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.24
+# 📺 Salsa TV Launcher v5.26
 
 ![ホーム画面](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,14 @@
 ---
 
 ## 🌟 新機能と最新の強化点
+
+### 🆕 バージョン 5.26 の新機能
+- 📱 **縦画面固定のモバイルボトムドック**: 縦向き表示では、クイックアクセスドックがシステム余白の上にある専用の重ならない領域に固定されたフロストガラス調の横型ボトムバーへ変化し、長押しドラッグで横方向に並び替えできます。
+- 📐 **縦画面最適化と折りたたみ式モバイル設定**: **設定**（下部ナビゲーションバー付き）、**天気**、**経済ダッシュボード**、**スポーツ**、**ニュース**の縦画面レスポンシブレイアウトを追加し、**1行あたりのアプリ数**を**モバイル設定**内へ移動してモバイルモード有効時のみ追加設定を表示するよう整理、さらにホーム画面のセーフエリア余白を少し広げました。
+
+### 🆕 バージョン 5.25 の新機能
+- 🔄 **画面回転制御（モバイルモード）**: **モバイルモード**有効時、設定から**横向き**・**縦向き**・**自動（端末センサー）**を切り替え可能になり、縦画面向けレイアウトにも対応しました。
+- 📱 **1行3アイコン表示オプション**: ホーム画面のアイコン列数を **3〜7列** に拡張し、縦向きスマートフォンでも見やすく配置できます。
 
 ### 🆕 バージョン 5.24 の新機能
 - ↔️ **クイックアクセスドックの位置切替（右端・左端）**: ドックを画面右端または左端へ移動できるモバイル設定を追加し、スワイプ方向も自動反転します。

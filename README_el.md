@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.24
+# 📺 Salsa TV Launcher v5.26
 
 ![Αρχική Οθόνη](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,14 @@
 ---
 
 ## 🌟 Νέες Δυνατότητες & Τελευταίες Βελτιώσεις
+
+### 🆕 Νέα στην Έκδοση 5.26
+- 📱 **Σταθερό Κάτω Dock Κινητού σε Κατακόρυφο Προσανατολισμό**: Σε κατακόρυφο προσανατολισμό, το Dock Γρήγορης Πρόσβασης μετατρέπεται σε κομψή ημιδιαφανή οριζόντια μπάρα σταθερή στο κάτω μέρος σε δική της περιοχή χωρίς επικάλυψη πάνω από τα περιθώρια συστήματος, με οριζόντια αναδιάταξη μέσω παρατεταμένου πατήματος.
+- 📐 **Προσαρμοστικές Κατακόρυφες Οθόνες & Πτυσσόμενες Ρυθμίσεις Κινητού**: Προστέθηκαν πλήρεις κατακόρυφες διατάξεις για **Ρυθμίσεις** (με κάτω μπάρα πλοήγησης), **Καιρό**, **Οικονομικό Πίνακα**, **Αθλητικό Κέντρο** και **Κέντρο Ειδήσεων**, η επιλογή **Εφαρμογές ανά σειρά** μετακινήθηκε στις **Ρυθμίσεις Κινητού** (οι επιπλέον επιλογές εμφανίζονται μόνο όταν είναι ενεργή η Λειτουργία Κινητού) και αυξήθηκαν ελαφρώς τα ασφαλή περιθώρια της αρχικής οθόνης.
+
+### 🆕 Νέα στην Έκδοση 5.25
+- 🔄 **Έλεγχος Προσανατολισμού Οθόνης (Λειτουργία Κινητού)**: Όταν είναι ενεργή η **Λειτουργία Κινητού**, αλλάξτε μεταξύ **Οριζόντιου**, **Κατακόρυφου** ή **Αυτόματου (Αισθητήρας Κινητού)** από τις Ρυθμίσεις, με προσαρμοσμένη διάταξη για κατακόρυφη προβολή.
+- 📱 **Επιλογή 3 Εικονιδίων ανά Σειρά**: Επέκταση της πυκνότητας πλέγματος σε **3–7 εικονίδια ανά σειρά**, ιδανική για στενές οθόνες κινητών.
 
 ### 🆕 Νέα στην Έκδοση 5.24
 - ↔️ **Θέση Dock Γρήγορης Πρόσβασης (Δεξιά ή Αριστερά)**: Νέα ρύθμιση κινητού για μετακίνηση του Dock στη δεξιά ή αριστερή άκρη της οθόνης με αυτόματη προσαρμογή κίνησης.

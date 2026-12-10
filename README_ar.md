@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.24
+# 📺 Salsa TV Launcher v5.26
 
 ![الشاشة الرئيسية](docs/screenshots/home_ar.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -44,6 +44,14 @@
 ---
 
 ## 🌟 أحدث الميزات والإضافات المطوّرة
+
+### 🆕 أبرز إضافات وتحديثات الإصدار 5.26
+- 📱 **شريط وصول سريع (Dock) سفلي ثابت للموبايل في الوضع العمودي**: عند استخدام الاتجاه الطولي يتحول شريط الوصول السريع إلى Dock موبايل زجاجي أنيق وثابت بالأسفل ضمن منطقة مخصصة لا تتداخل مع تصفح التطبيقات، مع دعم السحب الأفقي بالضغط الطويل لترتيب الأيقونات.
+- 📐 **توافق عمودي شامل للشاشات + تنظيم إعدادات الموبايل**: معالجة شاملة للعرض العمودي في صفحات **الإعدادات** (مع شريط تنقل سفلي)، و**الطقس**، و**الاقتصاد**، و**الرياضة**، و**الأخبار**، مع وضع خيار عدد التطبيقات في كل سطر داخل **إعدادات الموبايل** وإظهار الإعدادات الإضافية بعد تفعيل «وضع الموبايل»، وتكبير المساحة الآمنة قليلاً في الشاشة الرئيسية.
+
+### 🆕 أبرز إضافات وتحديثات الإصدار 5.25
+- 🔄 **التحكم باتجاه الشاشة (في وضع الموبايل)**: عند تفعيل **وضع الموبايل** يمكن تحويل اتجاه التطبيق بين **أفقي** أو **عمودي** أو **تلقائي حسب اتجاه الموبايل** من الإعدادات، مع تحسين تخطيط الشاشة الرئيسية ووضع الأطفال ومنيو الوصول السريع للوضع العمودي.
+- 📱 **خيار 3 أيقونات في الصف**: توسيع خيارات عدد الأيقونات في الصف ليبدأ من **3 إلى 7 أيقونات** مما يناسب شاشات الهواتف بالوضع العمودي.
 
 ### 🆕 أبرز إضافات وتحديثات الإصدار 5.24
 - 📱 **زر «وضع الموبايل» الموحّد + السحب والترتيب بالإصبع**: تجميع ميزات الهاتف ضمن زر واحد باسم **وضع الموبايل** داخل بطاقة إعدادات الموبايل المميزة بلون سماوي-فيروزي، ليفعّل منيو الوصول السريع الجانبي وإظهار تطبيقات الهاتف بأيقونات الهاتف مع إمكانية إعادة ترتيب أيقونات المنيو الجانبي وأيقونات الشاشة الرئيسية الأساسية بالضغط الطويل والسحب بالإصبع.
