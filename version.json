@@ -2,7 +2,7 @@
   "versionCode": 49,
   "versionName": "5.26",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "b9705ded02604d922951b53973f86aa2466f0b880de9ee65dfd930342e8a4c60",
+  "sha256": "4b79fc2e5ae30e05519f5f4648bfa8100936778de60d4c277d2187649ccba0ab",
   "changelog": "Salsa TV Launcher v5.26 (Compact - 5.09 MB) - Added persistent non-overlapping mobile-style Bottom Dock in Portrait, full Portrait support across Settings (with bottom navigation bar), Weather, Economic Dashboard, Sports Hub, and News Center, collapsible Mobile Settings with Apps Per Row inside, and slightly expanded Home screen safe area.",
   "mandatory": false,
   "apkChunks": 15
