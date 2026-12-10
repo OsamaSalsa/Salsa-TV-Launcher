@@ -2,16 +2,16 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.26
+# 📺 Salsa TV Launcher
 
-![ہوم اسکرین](docs/screenshots/home.png)
+![ہوم اسکرین](docs/screenshots/home.jpg)
 
-**Jetpack Compose کے ساتھ تیار کردہ جدید، حسبِ ضرورت، انتہائی تیز اور 100% اشتہارات سے پاک Android TV لانچر اور میڈیا سینٹر۔**  
-*ایک مکمل ٹی وی حل جو آپ کے آلے پر درجنوں الگ ایپس کی جگہ لے لیتا ہے۔*
+**Jetpack Compose کے ساتھ تیار کردہ جدید، حسبِ ضرورت، انتہائی تیز اور 100% اشتہارات سے پاک Android TV اور موبائل لانچر اور میڈیا سینٹر۔**  
+*ایک مکمل ٹی وی اور موبائل حل جو آپ کے آلے پر درجنوں الگ ایپس کی جگہ لے لیتا ہے۔*
 
-✅ **Android 8.0+ کے ساتھ مطابقت رکھتا ہے (Android TV، Google TV اور TV Box)**
+✅ **Android 8.0+ کے ساتھ مطابقت رکھتا ہے (Android TV، Google TV، TV Box اور موبائل فون/ٹیبلٹ)**
 
-[![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
+[![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
 [![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
@@ -237,6 +237,10 @@ Salsa TV Launcher کو سخت رازداری اور صفر ٹیلی میٹری �
 | یونیورسل اور وائس سرچ |
 | :---: |
 | *![وائس سرچ](docs/screenshots/voice_search.png)* |
+
+| موبائل موڈ کی سیٹنگز | موبائل موڈ میں لانچر |
+| :---: | :---: |
+| <img src="docs/screenshots/mobile_settings.png" width="280" alt="موبائل موڈ کی سیٹنگز" /> | <img src="docs/screenshots/mobile_home.png" width="280" alt="موبائل موڈ میں لانچر" /> |
 
 </div>
 

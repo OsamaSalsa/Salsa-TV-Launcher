@@ -2,16 +2,16 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.26
+# 📺 Salsa TV Launcher
 
-![Home Screen](docs/screenshots/home.png)
+![Home Screen](docs/screenshots/home.jpg)
 
-**A modern, customizable, ultra-fast, and 100% Ad-Free Android TV Launcher & Media Center built with Jetpack Compose.**  
-*The All-in-One TV solution that replaces dozens of separate apps on your device.*
+**A modern, customizable, ultra-fast, and 100% Ad-Free Android TV & Mobile Launcher & Media Center built with Jetpack Compose.**  
+*The All-in-One TV & Mobile solution that replaces dozens of separate apps on your device.*
 
-✅ **Compatible with Android 8.0+ (Android TV, Google TV & TV Boxes)**
+✅ **Compatible with Android 8.0+ (Android TV, Google TV, TV Boxes & Mobile Phones/Tablets)**
 
-[![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
+[![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
 [![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
@@ -243,6 +243,10 @@ Salsa TV Launcher is built with a strict privacy-first, zero-telemetry architect
 | Universal & Voice Search |
 | :---: |
 | *![Universal & Voice Search](docs/screenshots/voice_search.png)* |
+
+| Mobile Mode Settings | Launcher in Mobile Mode |
+| :---: | :---: |
+| <img src="docs/screenshots/mobile_settings.png" width="280" alt="Mobile Mode Settings" /> | <img src="docs/screenshots/mobile_home.png" width="280" alt="Launcher in Mobile Mode" /> |
 
 </div>
 

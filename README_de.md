@@ -2,16 +2,16 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.26
+# 📺 Salsa TV Launcher
 
-![Startbildschirm](docs/screenshots/home.png)
+![Startbildschirm](docs/screenshots/home.jpg)
 
-**Ein moderner, anpassbarer, ultraschneller und zu 100 % werbefreier Android TV Launcher & Media Center auf Basis von Jetpack Compose.**  
-*Die All-in-One-TV-Lösung, die Dutzende einzelner Apps auf Ihrem Gerät ersetzt.*
+**Ein moderner, anpassbarer, ultraschneller und zu 100 % werbefreier Android TV & Mobile Launcher & Media Center auf Basis von Jetpack Compose.**  
+*Die All-in-One-TV- und Mobil-Lösung, die Dutzende einzelner Apps auf Ihrem Gerät ersetzt.*
 
-✅ **Kompatibel mit Android 8.0+ (Android TV, Google TV & TV-Boxen)**
+✅ **Kompatibel mit Android 8.0+ (Android TV, Google TV, TV-Boxen & Smartphones/Tablets)**
 
-[![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
+[![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
 [![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
@@ -234,6 +234,10 @@ Salsa TV Launcher verfolgt eine strikte Datenschutz-Architektur ohne Tracking od
 | Universelle & Sprachsuche |
 | :---: |
 | *![Universelle & Sprachsuche](docs/screenshots/voice_search.png)* |
+
+| Einstellungen für den Mobilmodus | Launcher im Mobilmodus |
+| :---: | :---: |
+| <img src="docs/screenshots/mobile_settings.png" width="280" alt="Einstellungen für den Mobilmodus" /> | <img src="docs/screenshots/mobile_home.png" width="280" alt="Launcher im Mobilmodus" /> |
 
 </div>
 

@@ -2,16 +2,16 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.26
+# 📺 Salsa TV Launcher
 
-![主屏幕](docs/screenshots/home.png)
+![主屏幕](docs/screenshots/home.jpg)
 
-**一款基于 Jetpack Compose 构建的现代、高度可定制、超快且 100% 无广告的 Android TV 启动器与媒体中心。**  
-*一体化的电视解决方案，取代设备上数十个独立的应用程序。*
+**一款基于 Jetpack Compose 构建的现代、高度可定制、超快且 100% 无广告的 Android TV 与手机启动器及媒体中心。**  
+*一体化的电视与手机解决方案，取代设备上数十个独立的应用程序。*
 
-✅ **兼容 Android 8.0+（Android TV、Google TV 及电视盒子）**
+✅ **兼容 Android 8.0+（Android TV、Google TV、电视盒子及手机/平板）**
 
-[![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
+[![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
 [![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
@@ -234,6 +234,10 @@ Salsa TV Launcher 采用严格隐私优先与零遥测架构打造：
 | 全局与语音搜索 |
 | :---: |
 | *![全局与语音搜索](docs/screenshots/voice_search.png)* |
+
+| 手机模式设置 | 手机模式下的启动器 |
+| :---: | :---: |
+| <img src="docs/screenshots/mobile_settings.png" width="280" alt="手机模式设置" /> | <img src="docs/screenshots/mobile_home.png" width="280" alt="手机模式下的启动器" /> |
 
 </div>
 

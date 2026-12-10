@@ -2,16 +2,16 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.26
+# 📺 Salsa TV Launcher
 
-![होम स्क्रीन](docs/screenshots/home.png)
+![होम स्क्रीन](docs/screenshots/home.jpg)
 
-**Jetpack Compose के साथ निर्मित एक आधुनिक, कस्टमाइज़ेबल, अत्यंत तेज़ और 100% विज्ञापन-मुक्त Android TV लॉन्चर और मीडिया सेंटर।**  
-*एक ऑल-इन-वन टीवी समाधान जो आपके डिवाइस पर दर्जनों अलग-अलग ऐप्स की जगह लेता है।*
+**Jetpack Compose के साथ निर्मित एक आधुनिक, कस्टमाइज़ेबल, अत्यंत तेज़ और 100% विज्ञापन-मुक्त Android TV और मोबाइल लॉन्चर तथा मीडिया सेंटर।**  
+*एक ऑल-इन-वन टीवी और मोबाइल समाधान जो आपके डिवाइस पर दर्जनों अलग-अलग ऐप्स की जगह लेता है।*
 
-✅ **Android 8.0+ के साथ संगत (Android TV, Google TV और TV Box)**
+✅ **Android 8.0+ के साथ संगत (Android TV, Google TV, TV Box और मोबाइल फ़ोन/टैबलेट)**
 
-[![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
+[![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
 [![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
@@ -234,6 +234,10 @@ Salsa TV Launcher बिना किसी ट्रैकिंग या ड�
 | यूनिवर्सल और वॉइस सर्च |
 | :---: |
 | *![यूनिवर्सल और वॉइस सर्च](docs/screenshots/voice_search.png)* |
+
+| मोबाइल मोड सेटिंग्स | मोबाइल मोड में लॉन्चर |
+| :---: | :---: |
+| <img src="docs/screenshots/mobile_settings.png" width="280" alt="मोबाइल मोड सेटिंग्स" /> | <img src="docs/screenshots/mobile_home.png" width="280" alt="मोबाइल मोड में लॉन्चर" /> |
 
 </div>
 

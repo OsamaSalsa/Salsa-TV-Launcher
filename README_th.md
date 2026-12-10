@@ -2,16 +2,16 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.26
+# 📺 Salsa TV Launcher
 
-![หน้าหลัก](docs/screenshots/home.png)
+![หน้าหลัก](docs/screenshots/home.jpg)
 
-**Launcher และศูนย์รวมความบันเทิง Android TV ที่ทันสมัย ปรับแต่งได้ รวดเร็วเป็นพิเศษ และไร้โฆษณา 100% พัฒนาด้วย Jetpack Compose**  
-*โซลูชันครบวงจรสำหรับทีวีที่แทนที่แอปพลิเคชันแยกย่อยนับสิบแอปในเครื่องของคุณ*
+**Launcher และศูนย์รวมความบันเทิงสำหรับ Android TV และมือถือที่ทันสมัย ปรับแต่งได้ รวดเร็วเป็นพิเศษ และไร้โฆษณา 100% พัฒนาด้วย Jetpack Compose**  
+*โซลูชันครบวงจรสำหรับทีวีและมือถือที่แทนที่แอปพลิเคชันแยกย่อยนับสิบแอปในเครื่องของคุณ*
 
-✅ **รองรับ Android 8.0+ (Android TV, Google TV และกล่องทีวี TV Box)**
+✅ **รองรับ Android 8.0+ (Android TV, Google TV, กล่องทีวี TV Box และมือถือ/แท็บเล็ต)**
 
-[![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
+[![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
 [![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
@@ -233,6 +233,10 @@ Salsa TV Launcher สร้างขึ้นบนสถาปัตยกร�
 | ค้นหาสากลและค้นหาด้วยเสียง |
 | :---: |
 | *![ค้นหาด้วยเสียง](docs/screenshots/voice_search.png)* |
+
+| การตั้งค่าโหมดมือถือ | หน้าหลักในโหมดมือถือ |
+| :---: | :---: |
+| <img src="docs/screenshots/mobile_settings.png" width="280" alt="การตั้งค่าโหมดมือถือ" /> | <img src="docs/screenshots/mobile_home.png" width="280" alt="หน้าหลักในโหมดมือถือ" /> |
 
 </div>
 

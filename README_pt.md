@@ -2,16 +2,16 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.26
+# 📺 Salsa TV Launcher
 
-![Tela Inicial](docs/screenshots/home.png)
+![Tela Inicial](docs/screenshots/home.jpg)
 
-**Um Launcher e Centro de Mídia para Android TV moderno, personalizável, ultrarrápido e 100% sem anúncios, desenvolvido com Jetpack Compose.**  
-*A solução completa para TV que substitui dezenas de aplicativos separados no seu dispositivo.*
+**Um Launcher e Centro de Mídia para Android TV e Celular moderno, personalizável, ultrarrápido e 100% sem anúncios, desenvolvido com Jetpack Compose.**  
+*A solução completa para TV e celular que substitui dezenas de aplicativos separados no seu dispositivo.*
 
-✅ **Compatível com Android 8.0+ (Android TV, Google TV e TV Box)**
+✅ **Compatível com Android 8.0+ (Android TV, Google TV, TV Box e Celulares/Tablets)**
 
-[![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
+[![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
 [![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
@@ -233,6 +233,10 @@ O Salsa TV Launcher foi construído com uma arquitetura estrita de privacidade e
 | Busca Universal e por Voz |
 | :---: |
 | *![Busca Universal e por Voz](docs/screenshots/voice_search.png)* |
+
+| Configurações do Modo Celular | Launcher no Modo Celular |
+| :---: | :---: |
+| <img src="docs/screenshots/mobile_settings.png" width="280" alt="Configurações do Modo Celular" /> | <img src="docs/screenshots/mobile_home.png" width="280" alt="Launcher no Modo Celular" /> |
 
 </div>
 

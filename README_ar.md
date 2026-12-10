@@ -2,16 +2,16 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.26
+# 📺 Salsa TV Launcher
 
-![الشاشة الرئيسية](docs/screenshots/home_ar.png)
+![الشاشة الرئيسية](docs/screenshots/home.jpg)
 
-**لانشر ومركز وسائط حديث، فائق السرعة، خفيف، وقابل للتخصيص بالكامل، وخالٍ من الإعلانات بنسبة 100% لأجهزة Android TV مبني بواسطة Jetpack Compose.**  
-*الحل الشامل الذي يغنيك عن عشرات التطبيقات المنفصلة على تلفازك الذكي.*
+**لانشر ومركز وسائط حديث، فائق السرعة، خفيف، وقابل للتخصيص بالكامل، وخالٍ من الإعلانات بنسبة 100% لأجهزة Android TV والموبايل مبني بواسطة Jetpack Compose.**  
+*الحل الشامل للتلفاز والموبايل الذي يغنيك عن عشرات التطبيقات المنفصلة على جهازك.*
 
-✅ **متوافق مع نظام Android 8.0+ (Android TV و Google TV وأجهزة TV Box)**
+✅ **متوافق مع نظام Android 8.0+ (Android TV و Google TV وأجهزة TV Box وهواتف وأجهزة الموبايل)**
 
-[![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
+[![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
 [![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
@@ -247,6 +247,10 @@
 | البحث الشامل والبحث الصوتي |
 | :---: |
 | *![البحث الشامل والبحث الصوتي](docs/screenshots/voice_search.png)* |
+
+| إعدادات وضع الموبايل | اللانشر في وضع الموبايل |
+| :---: | :---: |
+| <img src="docs/screenshots/mobile_settings.png" width="280" alt="إعدادات وضع الموبايل" /> | <img src="docs/screenshots/mobile_home.png" width="280" alt="اللانشر في وضع الموبايل" /> |
 
 </div>
 

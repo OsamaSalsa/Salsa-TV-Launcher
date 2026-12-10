@@ -2,16 +2,16 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.26
+# 📺 Salsa TV Launcher
 
-![ホーム画面](docs/screenshots/home.png)
+![ホーム画面](docs/screenshots/home.jpg)
 
-**Jetpack Compose で構築された、モダンで高いカスタマイズ性、超高速、そして100%広告なしの Android TV ランチャー＆メディアセンター。**  
-*テレビ上の数十もの個別アプリをひとつに統合するオールインワン TV ソリューション。*
+**Jetpack Compose で構築された、モダンで高いカスタマイズ性、超高速、そして100%広告なしの Android TV＆モバイル向けランチャー＆メディアセンター。**  
+*端末上の数十もの個別アプリをひとつに統合するオールインワン TV＆モバイル ソリューション。*
 
-✅ **Android 8.0+ 対応（Android TV / Google TV / TV Box）**
+✅ **Android 8.0+ 対応（Android TV / Google TV / TV Box / スマートフォン・タブレット）**
 
-[![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
+[![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
 [![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
@@ -234,6 +234,10 @@ Salsa TV Launcher はトラッキングやデータ収集を一切行わない�
 | ユニバーサル・音声検索 |
 | :---: |
 | *![ユニバーサル・音声検索](docs/screenshots/voice_search.png)* |
+
+| モバイルモード設定 | モバイルモードのランチャー |
+| :---: | :---: |
+| <img src="docs/screenshots/mobile_settings.png" width="280" alt="モバイルモード設定" /> | <img src="docs/screenshots/mobile_home.png" width="280" alt="モバイルモードのランチャー" /> |
 
 </div>
 

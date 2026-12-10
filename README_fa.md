@@ -2,16 +2,16 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.26
+# 📺 Salsa TV Launcher
 
-![صفحه اصلی](docs/screenshots/home.png)
+![صفحه اصلی](docs/screenshots/home.jpg)
 
-**یک لانچر و مرکز رسانه‌ای مدرن، فوق‌العاده سریع، سبک، کاملاً قابل شخصی‌سازی و ۱۰۰٪ بدون تبلیغات برای Android TV ساخته شده با Jetpack Compose.**  
-*راه‌حل همه‌کاره تلویزیون که جایگزین ده‌ها برنامه جداگانه در دستگاه شما می‌شود.*
+**یک لانچر و مرکز رسانه‌ای مدرن، فوق‌العاده سریع، سبک، کاملاً قابل شخصی‌سازی و ۱۰۰٪ بدون تبلیغات برای Android TV و موبایل ساخته شده با Jetpack Compose.**  
+*راه‌حل همه‌کاره تلویزیون و موبایل که جایگزین ده‌ها برنامه جداگانه در دستگاه شما می‌شود.*
 
-✅ **سازگار با اندروید 8.0+ (Android 8.0+ — Android TV، Google TV و تی‌وی باکس‌ها)**
+✅ **سازگار با اندروید 8.0+ (Android 8.0+ — Android TV، Google TV، تی‌وی باکس‌ها و گوشی‌های موبایل)**
 
-[![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
+[![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
 [![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
@@ -237,6 +237,10 @@ Salsa TV Launcher با معماری سخت‌گیرانه حریم خصوصی و
 | جستجوی جامع و صوتی |
 | :---: |
 | *![جستجوی صوتی](docs/screenshots/voice_search.png)* |
+
+| تنظیمات حالت موبایل | لانچر در حالت موبایل |
+| :---: | :---: |
+| <img src="docs/screenshots/mobile_settings.png" width="280" alt="تنظیمات حالت موبایل" /> | <img src="docs/screenshots/mobile_home.png" width="280" alt="لانچر در حالت موبایل" /> |
 
 </div>
 

@@ -2,16 +2,16 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.26
+# 📺 Salsa TV Launcher
 
-![Màn hình chính](docs/screenshots/home.png)
+![Màn hình chính](docs/screenshots/home.jpg)
 
-**Trình khởi chạy & Trung tâm Đa phương tiện Android TV hiện đại, tùy biến cao, siêu nhanh và 100% Không Quảng Cáo được xây dựng bằng Jetpack Compose.**  
-*Giải pháp TV Tất-Cả-Trong-Một thay thế hàng chục ứng dụng rời rạc trên thiết bị của bạn.*
+**Trình khởi chạy & Trung tâm Đa phương tiện cho Android TV và Điện thoại hiện đại, tùy biến cao, siêu nhanh và 100% Không Quảng Cáo được xây dựng bằng Jetpack Compose.**  
+*Giải pháp TV & Điện thoại Tất-Cả-Trong-Một thay thế hàng chục ứng dụng rời rạc trên thiết bị của bạn.*
 
-✅ **Tương thích với Android 8.0+ (Android TV, Google TV & TV Box)**
+✅ **Tương thích với Android 8.0+ (Android TV, Google TV, TV Box & Điện thoại/Máy tính bảng)**
 
-[![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
+[![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
 [![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
@@ -233,6 +233,10 @@ Salsa TV Launcher được xây dựng theo kiến trúc ưu tiên quyền riên
 | Tìm Kiếm Toàn Diện & Giọng Nói |
 | :---: |
 | *![Tìm Kiếm Giọng Nói](docs/screenshots/voice_search.png)* |
+
+| Cài Đặt Chế Độ Điện Thoại | Trình Khởi Chạy Ở Chế Độ Điện Thoại |
+| :---: | :---: |
+| <img src="docs/screenshots/mobile_settings.png" width="280" alt="Cài Đặt Chế Độ Điện Thoại" /> | <img src="docs/screenshots/mobile_home.png" width="280" alt="Trình Khởi Chạy Ở Chế Độ Điện Thoại" /> |
 
 </div>
 

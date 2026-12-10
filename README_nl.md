@@ -2,16 +2,16 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.26
+# 📺 Salsa TV Launcher
 
-![Startscherm](docs/screenshots/home.png)
+![Startscherm](docs/screenshots/home.jpg)
 
-**Een moderne, aanpasbare, ultrasnelle en 100% advertentievrije Android TV Launcher & Mediacentrum gebouwd met Jetpack Compose.**  
-*De alles-in-één TV-oplossing die tientallen afzonderlijke apps op uw apparaat vervangt.*
+**Een moderne, aanpasbare, ultrasnelle en 100% advertentievrije Android TV & Mobiele Launcher & Mediacentrum gebouwd met Jetpack Compose.**  
+*De alles-in-één TV- en mobiele oplossing die tientallen afzonderlijke apps op uw apparaat vervangt.*
 
-✅ **Compatibel met Android 8.0+ (Android TV, Google TV & TV-boxen)**
+✅ **Compatibel met Android 8.0+ (Android TV, Google TV, TV-boxen & Smartphones/Tablets)**
 
-[![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
+[![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
 [![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
@@ -233,6 +233,10 @@ Salsa TV Launcher is gebouwd met strikte privacy zonder tracking of telemetrie:
 | Universeel & Spraakzoeken |
 | :---: |
 | *![Spraakzoeken](docs/screenshots/voice_search.png)* |
+
+| Instellingen Mobiele Modus | Launcher in Mobiele Modus |
+| :---: | :---: |
+| <img src="docs/screenshots/mobile_settings.png" width="280" alt="Instellingen Mobiele Modus" /> | <img src="docs/screenshots/mobile_home.png" width="280" alt="Launcher in Mobiele Modus" /> |
 
 </div>
 

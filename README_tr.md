@@ -2,16 +2,16 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.26
+# 📺 Salsa TV Launcher
 
-![Ana Ekran](docs/screenshots/home.png)
+![Ana Ekran](docs/screenshots/home.jpg)
 
-**Jetpack Compose ile geliştirilmiş modern, özelleştirilebilir, ultra hızlı ve %100 Reklamsız Android TV Başlatıcısı ve Medya Merkezi.**  
-*Cihazınızdaki onlarca ayrı uygulamanın yerini alan Hepsi Bir Arada TV çözümü.*
+**Jetpack Compose ile geliştirilmiş modern, özelleştirilebilir, ultra hızlı ve %100 Reklamsız Android TV ve Mobil Başlatıcısı ve Medya Merkezi.**  
+*Cihazınızdaki onlarca ayrı uygulamanın yerini alan Hepsi Bir Arada TV ve Mobil çözümü.*
 
-✅ **Android 8.0+ ile Uyumlu (Android TV, Google TV ve TV Box)**
+✅ **Android 8.0+ ile Uyumlu (Android TV, Google TV, TV Box ve Akıllı Telefon/Tabletler)**
 
-[![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
+[![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
 [![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
@@ -233,6 +233,10 @@ Salsa TV Launcher katı bir gizlilik odaklı, sıfır telemetri mimarisiyle olu�
 | Evrensel ve Sesli Arama |
 | :---: |
 | *![Sesli Arama](docs/screenshots/voice_search.png)* |
+
+| Mobil Mod Ayarları | Mobil Modda Başlatıcı |
+| :---: | :---: |
+| <img src="docs/screenshots/mobile_settings.png" width="280" alt="Mobil Mod Ayarları" /> | <img src="docs/screenshots/mobile_home.png" width="280" alt="Mobil Modda Başlatıcı" /> |
 
 </div>
 

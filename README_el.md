@@ -2,16 +2,16 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.26
+# 📺 Salsa TV Launcher
 
-![Αρχική Οθόνη](docs/screenshots/home.png)
+![Αρχική Οθόνη](docs/screenshots/home.jpg)
 
-**Ένας σύγχρονος, προσαρμόσιμος, υπερ-γρήγορος και 100% χωρίς διαφημίσεις Android TV Launcher & Κέντρο Πολυμέσων φτιαγμένος με Jetpack Compose.**  
-*Η ολοκληρωμένη λύση TV που αντικαθιστά δεκάδες ξεχωριστές εφαρμογές στη συσκευή σας.*
+**Ένας σύγχρονος, προσαρμόσιμος, υπερ-γρήγορος και 100% χωρίς διαφημίσεις Android TV & Mobile Launcher & Κέντρο Πολυμέσων φτιαγμένος με Jetpack Compose.**  
+*Η ολοκληρωμένη λύση TV & Κινητού που αντικαθιστά δεκάδες ξεχωριστές εφαρμογές στη συσκευή σας.*
 
-✅ **Συμβατό με Android 8.0+ (Android TV, Google TV & TV Boxes)**
+✅ **Συμβατό με Android 8.0+ (Android TV, Google TV, TV Boxes & Κινητά/Tablet)**
 
-[![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
+[![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
 [![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
@@ -233,6 +233,10 @@
 | Καθολική & Φωνητική Αναζήτηση |
 | :---: |
 | *![Φωνητική Αναζήτηση](docs/screenshots/voice_search.png)* |
+
+| Ρυθμίσεις Λειτουργίας Κινητού | Launcher σε Λειτουργία Κινητού |
+| :---: | :---: |
+| <img src="docs/screenshots/mobile_settings.png" width="280" alt="Ρυθμίσεις Λειτουργίας Κινητού" /> | <img src="docs/screenshots/mobile_home.png" width="280" alt="Launcher σε Λειτουργία Κινητού" /> |
 
 </div>
 

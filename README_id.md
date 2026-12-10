@@ -2,16 +2,16 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.26
+# 📺 Salsa TV Launcher
 
-![Layar Utama](docs/screenshots/home.png)
+![Layar Utama](docs/screenshots/home.jpg)
 
-**Launcher Android TV & Pusat Media modern, dapat disesuaikan, sangat cepat, dan 100% Bebas Iklan yang dibangun dengan Jetpack Compose.**  
-*Solusi TV Serba Ada yang menggantikan puluhan aplikasi terpisah di perangkat Anda.*
+**Launcher Android TV & Ponsel serta Pusat Media modern, dapat disesuaikan, sangat cepat, dan 100% Bebas Iklan yang dibangun dengan Jetpack Compose.**  
+*Solusi TV & Ponsel Serba Ada yang menggantikan puluhan aplikasi terpisah di perangkat Anda.*
 
-✅ **Kompatibel dengan Android 8.0+ (Android TV, Google TV & TV Box)**
+✅ **Kompatibel dengan Android 8.0+ (Android TV, Google TV, TV Box & Ponsel/Tablet)**
 
-[![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
+[![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
 [![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
@@ -233,6 +233,10 @@ Salsa TV Launcher dibangun dengan arsitektur privasi ketat dan tanpa telemetri:
 | Pencarian Universal & Suara |
 | :---: |
 | *![Pencarian Suara](docs/screenshots/voice_search.png)* |
+
+| Pengaturan Mode Ponsel | Launcher dalam Mode Ponsel |
+| :---: | :---: |
+| <img src="docs/screenshots/mobile_settings.png" width="280" alt="Pengaturan Mode Ponsel" /> | <img src="docs/screenshots/mobile_home.png" width="280" alt="Launcher dalam Mode Ponsel" /> |
 
 </div>
 

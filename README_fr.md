@@ -2,16 +2,16 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.26
+# 📺 Salsa TV Launcher
 
-![Écran d'accueil](docs/screenshots/home.png)
+![Écran d'accueil](docs/screenshots/home.jpg)
 
-**Un lanceur et centre multimédia moderne, ultra-rapide, léger, hautement personnalisable et 100% sans publicité pour Android TV développé avec Jetpack Compose.**  
-*La solution tout-en-un qui remplace des dizaines d'applications séparées sur votre téléviseur.*
+**Un lanceur et centre multimédia moderne, ultra-rapide, léger, hautement personnalisable et 100% sans publicité pour Android TV et Mobile développé avec Jetpack Compose.**  
+*La solution tout-en-un pour TV et mobile qui remplace des dizaines d'applications séparées sur votre appareil.*
 
-✅ **Compatible avec Android 8.0+ (Android TV, Google TV & TV Box)**
+✅ **Compatible avec Android 8.0+ (Android TV, Google TV, TV Box et Smartphones/Tablettes)**
 
-[![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
+[![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
 [![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
@@ -234,6 +234,10 @@ Salsa TV Launcher repose sur une architecture stricte axée sur la confidentiali
 | Recherche Universelle & Vocale |
 | :---: |
 | *![Recherche Universelle & Vocale](docs/screenshots/voice_search.png)* |
+
+| Paramètres du Mode Mobile | Lanceur en Mode Mobile |
+| :---: | :---: |
+| <img src="docs/screenshots/mobile_settings.png" width="280" alt="Paramètres du Mode Mobile" /> | <img src="docs/screenshots/mobile_home.png" width="280" alt="Lanceur en Mode Mobile" /> |
 
 </div>
 

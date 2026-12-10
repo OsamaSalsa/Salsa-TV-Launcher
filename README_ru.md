@@ -2,16 +2,16 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.26
+# 📺 Salsa TV Launcher
 
-![Главный экран](docs/screenshots/home.png)
+![Главный экран](docs/screenshots/home.jpg)
 
-**Современный, сверхбыстрый, легкий, полностью настраиваемый и 100% свободный от рекламы лаунчер и медиацентр для Android TV на базе Jetpack Compose.**  
-*Универсальное решение «Всё в одном», заменяющее десятки отдельных приложений на вашем телевизоре.*
+**Современный, сверхбыстрый, легкий, полностью настраиваемый и 100% свободный от рекламы лаунчер и медиацентр для Android TV и смартфонов на базе Jetpack Compose.**  
+*Универсальное решение «Всё в одном» для ТВ и телефона, заменяющее десятки отдельных приложений на вашем устройстве.*
 
-✅ **Совместимо с Android 8.0+ (Android TV, Google TV и ТВ-приставки)**
+✅ **Совместимо с Android 8.0+ (Android TV, Google TV, ТВ-приставки и смартфоны/планшеты)**
 
-[![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
+[![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
 [![Version](https://img.shields.io/badge/Version-5.26-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
@@ -234,6 +234,10 @@ Salsa TV Launcher создан по принципу строгой приват
 | Универсальный и голосовой поиск |
 | :---: |
 | *![Универсальный и голосовой поиск](docs/screenshots/voice_search.png)* |
+
+| Настройки мобильного режима | Лаунчер в мобильном режиме |
+| :---: | :---: |
+| <img src="docs/screenshots/mobile_settings.png" width="280" alt="Настройки мобильного режима" /> | <img src="docs/screenshots/mobile_home.png" width="280" alt="Лаунчер в мобильном режиме" /> |
 
 </div>
 
