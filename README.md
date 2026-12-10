@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.23
+# 📺 Salsa TV Launcher v5.24
 
 ![Home Screen](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,10 @@ Most smart TV launchers today are cluttered with forced ads, heavy video preview
 ---
 
 ## 🌟 New Features & Latest Enhancements
+
+### 🆕 What's New in Version 5.24
+- 📱 **Unified Mobile Mode Switch + Touch Drag-to-Reorder**: Consolidated all mobile phone adaptations under a single **Mobile Mode** switch in a highlighted cyan-teal Mobile Settings card (enabling the Side Quick Access Dock, phone apps on Home, frameless phone icons, and direct touch long-press drag-to-reorder on both Quick Access Dock and Home grid icons).
+- ↔️ **Movable Quick Access Dock (Right or Left Edge)**: Switch the Quick Access Dock between the **Right** and **Left** screen edges, automatically reversing the inward/outward swipe gesture and slide animation.
 
 ### 🆕 What's New in Version 5.23
 - 📱 **Right-Edge Vertical Quick Access Dock (Optional)**: Enable a sleek translucent vertical dock on the right edge in **Settings**. Hidden while browsing and revealed with an inward swipe from the right edge, featuring Phone, Messages, and customizable key mobile apps shown with native phone icons—long-press any icon to open, remove, or add/edit dock apps.

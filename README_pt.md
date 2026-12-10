@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.23
+# 📺 Salsa TV Launcher v5.24
 
 ![Tela Inicial](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,10 @@ O **Salsa TV Launcher** foi criado para ser exatamente o oposto. Ele não é ape
 ---
 
 ## 🌟 Novos Recursos e Últimas Melhorias
+
+### 🆕 Novidades da Versão 5.24
+- ↔️ **Posição do Dock de Acesso Rápido (Direita ou Esquerda)**: Nova opção móvel para mover o Dock para a borda direita ou esquerda com inversão automática do gesto.
+- 🎨 **Cartão Destacado para as 4 Configurações Móveis**: Fundo ciano-turquesa exclusivo e selo **Mobile Only** para diferenciar claramente as opções de celular.
 
 ### 🆕 Novidades da Versão 5.23
 - 📱 **Dock Vertical de Acesso Rápido na Borda Direita (Opcional)**: Dock translúcido ativável nas Configurações, revelado ao deslizar da borda direita para dentro, com Telefone, Mensagens e apps personalizáveis (toque longo para adicionar/remover).

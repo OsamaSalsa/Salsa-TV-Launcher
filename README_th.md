@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.23
+# 📺 Salsa TV Launcher v5.24
 
 ![หน้าหลัก](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,10 @@ Launcher ของสมาร์ตทีวีส่วนใหญ่ใน�
 ---
 
 ## 🌟 ฟีเจอร์ใหม่และการปรับปรุงล่าสุด
+
+### 🆕 มีอะไรใหม่ในเวอร์ชัน 5.24
+- 📱 **สวิตช์โหมดมือถือแบบรวม + ลากจัดเรียงด้วยนิ้ว**: รวมฟีเจอร์สำหรับมือถือไว้ในปุ่ม **โหมดมือถือ** เดียว (เปิด Dock ด่วนด้านข้าง แสดงแอปมือถือ ไอคอนมือถือแบบไร้กรอบ และกดค้างลากจัดเรียงตำแหน่งไอคอนบน Dock และหน้าหลักได้โดยตรง)
+- ↔️ **ย้ายตำแหน่ง Dock ด่วน (ขวา หรือ ซ้าย)**: เลือกให้แถบเข้าถึงด่วนแสดงที่ขอบ **ขวา** หรือ **ซ้าย** ของหน้าจอ พร้อมสลับทิศทางการปัดโดยอัตโนมัติ
 
 ### 🆕 มีอะไรใหม่ในเวอร์ชัน 5.23
 - 📱 **แถบ Dock แนวตั้งเข้าถึงด่วนด้านขอบขวา (เลือกเปิดได้)**: แถบโปร่งแสงที่เปิดใช้งานในตั้งค่าและปัดจากขอบขวาเข้ามาเพื่อแสดง โทรศัพท์ ข้อความ และแอปสำคัญ (กดค้างเพื่อเพิ่ม/ลบแอป)

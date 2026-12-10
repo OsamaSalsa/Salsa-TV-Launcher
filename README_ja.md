@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.23
+# 📺 Salsa TV Launcher v5.24
 
 ![ホーム画面](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,10 @@
 ---
 
 ## 🌟 新機能と最新の強化点
+
+### 🆕 バージョン 5.24 の新機能
+- ↔️ **クイックアクセスドックの位置切替（右端・左端）**: ドックを画面右端または左端へ移動できるモバイル設定を追加し、スワイプ方向も自動反転します。
+- 🎨 **モバイル専用4設定の視認性強化**: 4つのスマホ専用設定を独自のシアン系背景と **Mobile Only** バッジで明確に区別しました。
 
 ### 🆕 バージョン 5.23 の新機能
 - 📱 **右端縦型クイックアクセスドック（任意設定）**: 設定から有効化し、画面右端から内側へスワイプすると半透明の縦型ドックを表示。電話・メッセージ・お気に入りアプリをスマホアイコンで表示し、長押しで追加・削除可能。

@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.23
+# 📺 Salsa TV Launcher v5.24
 
 ![主屏幕](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,10 @@
 ---
 
 ## 🌟 新特性与最新优化
+
+### 🆕 版本 5.24 全新亮点
+- 📱 **统一「手机模式」开关 + 长按触控拖拽排序**：将手机专属设置整合至突出显示的青蓝色**手机模式**总开关（同时启用侧边快捷停靠栏、主屏手机应用显示、无边框手机图标及侧边栏与主屏图标长按手指拖拽排序）。
+- ↔️ **可移动侧边快捷停靠栏（右侧或左侧）**：支持将快捷停靠栏切换至屏幕**右边缘**或**左边缘**，并自动适配向内滑动呼出方向。
 
 ### 🆕 版本 5.23 全新亮点
 - 📱 **右侧竖向快捷停靠栏（可选）**：可在设置中开启半透明右侧竖向 Dock，平时隐藏、从右边缘向内滑动呼出，内置电话、短信及常用手机应用，长按图标即可添加/删除。

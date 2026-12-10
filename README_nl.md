@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.23
+# 📺 Salsa TV Launcher v5.24
 
 ![Startscherm](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,10 @@ De meeste Smart TV-launchers zitten tegenwoordig vol opgedrongen reclame, zware 
 ---
 
 ## 🌟 Nieuwe Functies & Laatste Verbeteringen
+
+### 🆕 Nieuw in Versie 5.24
+- ↔️ **Verplaatsbaar Snelle-Toegang-Dock (Rechts of Links)**: Nieuwe mobiele optie om het Dock naar de rechter- of linkerrand te verplaatsen met automatische veegrichting.
+- 🎨 **Onderscheidende Mobiele Instellingenkaart**: Alle 4 mobiele instellingen zijn nu visueel onderscheiden met een eigen cyaan-turquoise achtergrond en **Mobile Only**-badge.
 
 ### 🆕 Nieuw in Versie 5.23
 - 📱 **Verticaal Snelle-Toegang-Dock aan de Rechterrand (Optioneel)**: Semitransparant dock vanuit Instellingen, zichtbaar door vanaf de rechterrand naar binnen te vegen, met Telefoon, Berichten & aanpasbare apps (lang indrukken om te bewerken/verwijderen).

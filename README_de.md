@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.23
+# 📺 Salsa TV Launcher v5.24
 
 ![Startbildschirm](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,10 @@ Die meisten Smart-TV-Launcher sind heute mit erzwungener Werbung, schweren Video
 ---
 
 ## 🌟 Neue Funktionen & aktuelle Verbesserungen
+
+### 🆕 Neu in Version 5.24
+- ↔️ **Verschiebbares Schnellzugriffs-Dock (Rechts oder Links)**: Neue Einstellung zum Wechsel zwischen rechtem und linkem Bildschirmrand inklusive automatischer Anpassung der Wischrichtung.
+- 🎨 **Abgehobene Mobil-Einstellungen**: Alle 4 mobilspezifischen Einstellungen sind jetzt mit eigenem Hintergrund, Rahmen und **Mobile Only**-Abzeichen klar hervorgehoben.
 
 ### 🆕 Neu in Version 5.23
 - 📱 **Vertikales Schnellzugriffs-Dock am rechten Rand (Optional)**: Transparentes Seiten-Dock in den Einstellungen aktivierbar, per Wischgeste vom rechten Rand einblendbar, mit Telefon, Nachrichten & anpassbaren Apps (Langer Druck zum Bearbeiten/Entfernen).

@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.23
+# 📺 Salsa TV Launcher v5.24
 
 ![होम स्क्रीन](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,10 @@
 ---
 
 ## 🌟 नई सुविधाएँ और नवीनतम सुधार
+
+### 🆕 संस्करण 5.24 में नया क्या है
+- ↔️ **क्विक एक्सेस डॉक की स्थिति (दाएँ या बाएँ)**: डॉक को स्क्रीन के दाएँ या बाएँ किनारे पर ले जाने का नया मोबाइल विकल्प, स्वाइप दिशा के स्वचालित बदलाव के साथ।
+- 🎨 **अलग बैकग्राउंड वाले 4 मोबाइल सेटिंग्स**: चारों मोबाइल-विशेष सेटिंग्स को अलग सियान-टील बैकग्राउंड और **Mobile Only** बैज के साथ स्पष्ट रूप से अलग किया गया।
 
 ### 🆕 संस्करण 5.23 में नया क्या है
 - 📱 **दाएँ किनारे का वर्टिकल क्विक एक्सेस डॉक (वैकल्पिक)**: सेटिंग्स से चालू करें और दाएँ किनारे से अंदर स्वाइप करके फ़ोन, संदेश और पसंदीदा मोबाइल ऐप्स खोलें (लॉन्ग-प्रेस से जोड़ें/हटाएँ)।

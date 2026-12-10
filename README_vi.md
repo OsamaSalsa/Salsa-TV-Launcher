@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.23
+# 📺 Salsa TV Launcher v5.24
 
 ![Màn hình chính](docs/screenshots/home.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,6 +42,10 @@ Hầu hết các launcher Smart TV hiện nay đều tràn ngập quảng cáo �
 ---
 
 ## 🌟 Tính Năng Mới & Cải Tiến Gần Đây
+
+### 🆕 Điểm Mới Ở Phiên Bản 5.24
+- 📱 **Nút Chế Độ Điện Thoại Hợp Nhất + Kéo Thả Sắp Xếp Bằng Ngón Tay**: Gom toàn bộ tính năng điện thoại vào một công tắc **Chế Độ Điện Thoại** duy nhất (bật Dock cạnh màn hình, hiển thị ứng dụng di động không khung và nhấn giữ kéo thả sắp xếp trực tiếp trên cả Dock và Màn hình chính).
+- ↔️ **Chuyển Vị Trí Dock Truy Cập Nhanh (Phải hoặc Trái)**: Chọn đặt Dock ở cạnh **Phải** hoặc **Trái** màn hình với hướng vuốt tự động đảo chiều.
 
 ### 🆕 Điểm Mới Ở Phiên Bản 5.23
 - 📱 **Thanh Dock Truy Cập Nhanh Dọc Cạnh Phải (Tùy chọn)**: Dock bán trong suốt bật trong Cài đặt, vuốt từ cạnh phải vào để mở Điện thoại, Tin nhắn và các ứng dụng tùy chỉnh (nhấn giữ để thêm/xóa).

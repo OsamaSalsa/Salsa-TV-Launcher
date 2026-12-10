@@ -1,9 +1,9 @@
 {
-  "versionCode": 46,
-  "versionName": "5.23",
+  "versionCode": 47,
+  "versionName": "5.24",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "d61f1e79b51ae6de43d90cbb447c1d8f8c35bd747da173402bf364abc123d832",
-  "changelog": "Salsa TV Launcher v5.23 (Compact - 5.02 MB) - Added optional translucent right-edge vertical Quick Access Dock (swipe inward from the right edge to reveal Phone, Messages & customizable favorite phone apps, with long-press to open/remove/add apps), optional frameless mobile icon style for non-TV phone apps, ultra-compact minimal safe-area screen margins across all screens, and improved mobile Recents task retention.",
+  "sha256": "b12015c241edcb724bf347a8a8b174c9ba449974d0664bf3fb50b0548ef67922",
+  "changelog": "Salsa TV Launcher v5.24 (Compact - 5.03 MB) - Unified Mobile Mode toggle in a highlighted Mobile Settings card (enabling the Quick Access Edge Dock, non-TV phone apps on Home, frameless phone icons, and touch long-press drag-to-reorder on both the Quick Access Dock and Home icons), plus Right/Left edge dock position selector.",
   "mandatory": false,
   "apkChunks": 15
 }

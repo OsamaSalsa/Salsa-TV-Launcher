@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 📺 Salsa TV Launcher v5.23
+# 📺 Salsa TV Launcher v5.24
 
 ![الشاشة الرئيسية](docs/screenshots/home_ar.png)
 
@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.24-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Blazing%20Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Experience-100%25%20Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -44,6 +44,10 @@
 ---
 
 ## 🌟 أحدث الميزات والإضافات المطوّرة
+
+### 🆕 أبرز إضافات وتحديثات الإصدار 5.24
+- 📱 **زر «وضع الموبايل» الموحّد + السحب والترتيب بالإصبع**: تجميع ميزات الهاتف ضمن زر واحد باسم **وضع الموبايل** داخل بطاقة إعدادات الموبايل المميزة بلون سماوي-فيروزي، ليفعّل منيو الوصول السريع الجانبي وإظهار تطبيقات الهاتف بأيقونات الهاتف مع إمكانية إعادة ترتيب أيقونات المنيو الجانبي وأيقونات الشاشة الرئيسية الأساسية بالضغط الطويل والسحب بالإصبع.
+- ↔️ **نقل منيو الوصول السريع (يمين أو يسار)**: خيار مستقل لاختيار ظهور شريط الوصول السريع على الحافة **اليمنى** أو **اليسرى** للشاشة مع عكس اتجاه السحب والحركة تلقائياً.
 
 ### 🆕 أبرز إضافات وتحديثات الإصدار 5.23
 - 📱 **قائمة الوصول السريع الجانبية (Dock) الاختيارية**: شريط عمودي شبه شفاف على الحافة اليمنى يمكن تفعيله من الإعدادات، يبقى مخفياً ويظهر عند السحب من الحافة اليمنى للداخل ويضم الهاتف والرسائل والتطبيقات المهمة بأيقونات الهاتف مع إمكانية الإضافة والحذف والتعديل بالضغط الطويل.
