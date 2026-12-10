@@ -7,8 +7,8 @@
 
 # Allowlist: README screenshots only
 !docs/
-!docs/screenshots/
-!docs/screenshots/*
+/docs/*
+!/docs/screenshots/
 
 # Allowlist: Kids mode wallpapers
 !kids_themes/
