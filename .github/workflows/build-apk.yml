@@ -3,6 +3,8 @@ name: Build & Publish Salsa TV Launcher APK Release
 on:
   push:
     branches: [ main, master ]
+    tags:
+      - 'v*'
     paths-ignore:
       - 'README*.md'
       - 'docs/**'
@@ -98,10 +100,10 @@ jobs:
             SHA256=$(sha256sum "$RELEASE_TMP_APK" | awk '{print $1}')
             RELEASE_NOTES=$(printf 'Salsa TV Launcher %s (versionCode %s)\nSHA-256: %s' "$TAG" "$VERSION_CODE" "$SHA256")
             if gh release view "$TAG" >/dev/null 2>&1; then
-              gh release upload "$TAG" "$RELEASE_TMP_APK" --clobber
+              gh release upload "$TAG" "$RELEASE_TMP_APK" version.json --clobber
               gh release edit "$TAG" --notes "$RELEASE_NOTES" --latest
             else
-              gh release create "$TAG" "$RELEASE_TMP_APK" \
+              gh release create "$TAG" "$RELEASE_TMP_APK" version.json \
                 --target "$GITHUB_SHA" \
                 --title "Salsa TV Launcher $TAG" \
                 --notes "$RELEASE_NOTES" \

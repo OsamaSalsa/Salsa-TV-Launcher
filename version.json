@@ -2,8 +2,8 @@
   "versionCode": 52,
   "versionName": "5.30",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "64edb0ea5dd150f37139ab9d9e8eeef832e4f44cf99bf284b23bafc2208f6e15",
-  "changelog": "Salsa TV Launcher v5.30 (Compact - 5.19 MB) - YouTube TV experience in Mobile Mode with a transparent bottom-right floating D-pad + Back button overlay, non-blocking touch pass-through, bottom 15% Skip Ad exclusion zone, instant auto-hide on video/ad playback, 10-second inactivity auto-hide with touch re-wake, navigation bar safe padding, Play-compliant zero-permission Photo Picker & SAF media selection, portrait Weather & top-bar Downloader layout polish, ISO-8601 sports timestamp parsing, WebView renderer/codec stability hardening, cleaned translations, and modularized Weather & Home internals.",
+  "sha256": "5d61034143fa0f49e7747eecef513feba61dc9d2b91596250a7761eb241df9a2",
+  "changelog": "Salsa TV Launcher v5.30 (Compact - 5.22 MB) - Enhanced multi-language sports results syncing, background downloads retention, clean responsive downloads manager, and latest stability improvements.",
   "mandatory": false,
   "apkChunks": 15
 }
