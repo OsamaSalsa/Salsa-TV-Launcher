@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.27-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.30-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -29,7 +29,7 @@
 대부분의 스마트 TV 인터페이스는 프로모션 배너, 자동 재생 예고편, 스폰서 추천 목록으로 복잡합니다. **Salsa TV Launcher**는 런처 자체에 광고가 없고(분석 및 추적 SDK 미포함) TV와 모바일의 일상 필수 기능을 가벼운 하나의 허브로 통합한 런처입니다:
 
 1. **📺 통합 IPTV 및 즐겨찾기 행**: 멀티 M3U/XMLTV EPG 플레이어를 통해 홈 화면에서 원클릭 즐겨찾기 재생, `0–9` 숫자 채널 재핑, 스마트 오류 복구(`다음 채널` + 15초 자동 재시도), 빈 IPTV 카드 **3× `OK` 선물 잠금 해제** 이스터 에그를 지원합니다.
-2. **🎥 다국어 지원 YouTube TV**: `m.youtube.com` 기반의 전체 Leanback 환경과 H.264 / `SurfaceView` 안정화, 투명 오버레이, 21개 언어 자동 번역을 제공합니다.
+2. **🎥 다국어 지원 YouTube TV**: TV 모드와 모바일 모드 모두에서 완전한 Leanback(`YouTube TV`) 환경을 제공하며 H.264 / `SurfaceView` 안정화, 모바일용 스마트 투명 플로팅 **D-Pad + 뒤로가기** 오버레이(재생 시 자동 숨김, 광고 건너뛰기용 하단 15% 터치 영역 보호), 21개 언어 자동 번역을 지원합니다.
 3. **📥 Downloader**: APK 및 파일을 고속으로 다운로드하고 원클릭 APK 설치 및 `Downloads` 직접 저장을 지원하며 21개 언어로 로컬라이즈되었습니다(예: **Downloader** / **داونلودر**).
 4. **🛒 라이브 스토어 (`Store`)**: 9개 카테고리에 걸쳐 **웹 브라우저**, **소셜 미디어**, 플레이어 및 유틸리티를 제공하는 실시간 온라인 카탈로그입니다(고정 번들 앱 목록 없음).
 5. **🕹️ 4개 즉시 실행 게임 포털**: **CrazyGames**, **Poki**, **Playhop**, **EasyGames** (`easy-games.io`)에서 가상 마우스 지원으로 HTML5 웹 게임을 플레이할 수 있으며, 웹 북마크(**TechnoBaldy**, **YouTube Kids TV**, **Google**, 사용자 지정 사이트)에 고해상도 아이콘 자동 가져오기 및 입력 시 자동 IME 키보드 호출을 지원합니다.
@@ -40,6 +40,10 @@
 
 ## 🆕 최신 릴리스 소식
 
+### 버전 5.30
+* 🎥 **모바일 모드 YouTube TV 및 스마트 플로팅 D-Pad**: 모바일 모드에서도 **YouTube TV** 인터페이스로 열리며, 우측 하단 투명 플로팅 **D-Pad + 뒤로가기** 컨트롤이 영상·광고 재생 시 자동으로 숨겨지고 상단 터치 시 10초간 다시 표시되며, 하단 15% 영역은 **광고 건너뛰기(Skip Ad)**를 막힘없이 탭할 수 있도록 비워둡니다.
+* 🛡️ **권한 없는 포토 피커 및 콤팩트 빌드 (5.12 MB)**: 광범위한 `READ_MEDIA_*` 권한을 제거하고 Android 무권한 **Photo Picker**와 **SAF**로 전면 교체했으며, RTL 화살표 방향을 수정하고 깔끔한 5.12 MB 콤팩트 APK를 빌드했습니다.
+
 ### 버전 5.27
 * 📱 **통일된 모바일 아이콘 및 세로 모드 2×2 정보 카드**: 모바일 모드 활성화 시 모든 아이콘이 직사각형 TV 배너 없는 정사각형 모바일 아이콘으로 표시되며, 세로 모드 정보 카드는 처음 4개 항목을 2줄(줄당 2개)로 아이콘과 겹치지 않게 표시합니다.
 * 🎛️ **세로 모드 Live 설정 단일 창 전환 및 제어 센터 개선**: 세로 모드에서 Live 설정의 보조 창을 열면 메인 창이 자동으로 숨겨져 겹침을 방지하며, 블루투스 패널 정렬과 설정 탭의 노란색 활성 강조 표시를 수정했습니다.
@@ -48,11 +52,7 @@
 * 📱 **세로 모드 고정형 모바일 하단 독(Dock)**: 세로 화면 방향에서 빠른 실행 독이 시스템 인셋 위 하단에 고정된 반투명 가로 막대로 전환되며, 길게 눌러 가로 드래그로 순서를 변경할 수 있습니다.
 * 📐 **세로 화면 반응형 레이아웃 및 모바일 설정 정리**: **설정**(하단 내비게이션 바), **날씨**, **경제 대시보드**, **스포츠 허브**, **뉴스 센터** 전반에 세로 반응형 레이아웃을 추가했으며, **행당 앱 수** 옵션을 **모바일 설정** 안으로 이동해 모바일 모드가 켜진 경우에만 표시되도록 정리했습니다.
 
-### 버전 5.25
-* 🔄 **화면 방향 제어 (모바일 모드)**: 모바일 모드가 활성화되면 **설정**에서 **가로**, **세로**, **자동(휴대폰 센서)** 간 화면 방향을 직접 전환할 수 있으며 홈, 키즈 모드, 빠른 실행 독이 세로 화면에 맞춰 반응합니다.
-* 📱 **행당 3개 아이콘 레이아웃**: 소형 스마트폰 화면에 맞춰 홈 그리드 밀도를 **행당 3–7개 아이콘**으로 확장했습니다.
-
-> 📜 **v3.1부터 v5.27까지**의 전체 릴리스 기록은 **[CHANGELOG.md](CHANGELOG.md)** 및 **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**에서 확인하세요.
+> 📜 **v3.1부터 v5.30까지**의 전체 릴리스 기록은 **[CHANGELOG.md](CHANGELOG.md)** 및 **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**에서 확인하세요.
 
 ---
 
@@ -70,7 +70,7 @@
 
 * **고속 병렬 프리로딩**: 시작 시 멀티 코어 CPU에서 앱 패키지, 아이콘, 배너를 병렬 디코딩하여 UI 끊김 없이 빠르게 실행됩니다.
 * **GPU 가속 60fps 전환**: 하드웨어 `graphicsLayer` 포커스 전환(110ms)과 가벼운 방사형 배경 그라데이션으로 보급형 TV 박스에서도 부드러운 스크롤을 유지합니다.
-* **콤팩트 빌드 (~5.4 MB)**: R8 코드 축소, WebP 배너 최적화, 불필요한 에셋 제거로 설치 용량을 작게 유지하며 백그라운드 분석이나 추적 서비스가 전혀 없습니다.
+* **콤팩트 빌드 (~5.1 MB)**: R8 코드 축소, WebP 배너 최적화, 불필요한 에셋 제거로 설치 용량을 작게 유지하며 백그라운드 분석이나 추적 서비스가 전혀 없습니다.
 
 ---
 
@@ -113,7 +113,7 @@ Salsa TV Launcher는 **분석 및 추적 SDK를 포함하지 않으며** 엄격�
 * **기본 HTTPS 적용 (`network_security_config.xml`)**: 전역 비암호화 HTTP 트래픽을 차단하고(`cleartextTrafficPermitted="false"`), 꼭 필요한 레거시 예외만 제한적으로 허용합니다.
 * **WebView 세이프 브라우징 활성화**: 내장 WebView에서 Google 세이프 브라우징(`EnableSafeBrowsing=true`)을 켜고 측정 보고(`MetricsOptOut=true`)를 비활성화합니다.
 * **검증된 OTA 자동 업데이트**: `AppUpdateManager`가 `version.json` 및 GitHub Releases를 확인하고 업데이트 실행 전 **SHA-256 체크섬**, **패키지 이름**, **APK 서명 인증서** 일치 여부를 검증합니다.
-* **광범위한 저장소 권한 미사용 (`No MANAGE_EXTERNAL_STORAGE`)**: 권한 없는 Android **SAF** 선택기와 설정·제어 센터에서 관리할 수 있는 선택적 미디어 권한만 사용합니다.
+* **광범위한 저장소/미디어 권한 미사용 (`No MANAGE_EXTERNAL_STORAGE`, `No READ_MEDIA_*`)**: 권한이 필요 없는 Android **Photo Picker**와 **SAF** 선택기 및 앱 전용 다운로드 저장소(Android 10+에서는 `MediaStore`를 통해 `Downloads`에 미러링)를 사용합니다.
 
 | 권한 | 필요한 이유 |
 | :--- | :--- |

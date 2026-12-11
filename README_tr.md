@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.27-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.30-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -29,7 +29,7 @@
 Günümüzdeki akıllı TV arayüzlerinin çoğu tanıtım afişleri, otomatik video önizlemeleri ve sponsorlu satırlarla doludur. **Salsa TV Launcher**, kendi içinde reklam barındırmayan ve analiz ya da takip SDK'sı içermeyen hafif bir merkezdir:
 
 1. **📺 Entegre IPTV ve Favoriler Satırı**: Çoklu M3U / `XMLTV EPG` oynatıcı, ana ekranda tek tıkla favoriler, `0–9` sayısal kanal geçişi, akıllı hata kurtarma (`Sonraki Kanal` + 15sn otomatik deneme) ve boş IPTV kartında **3× `OK` Hediye Kilidi**.
-2. **🎥 Yerelleştirilmiş YouTube TV**: H.264 / `SurfaceView` kararlılığı, şeffaf katmanlar ve 21 dilde dinamik adlandırma ile `m.youtube.com` üzerinden Leanback deneyimi.
+2. **🎥 Yerelleştirilmiş YouTube TV**: Hem TV Modunda hem de Mobil Modda H.264 / `SurfaceView` kararlılığı, mobilde akıllı şeffaf yüzen **D-Pad + Geri** kontrolü (video/reklam oynarken otomatik gizlenir ve Skip Ad için alt %15'i boş bırakır) ve 21 dilde dinamik adlandırma ile eksiksiz `YouTube TV` Leanback deneyimi.
 3. **📥 İndirici (`Downloader`)**: 21 dilde yerelleştirilmiş hızlı APK/dosya indirici, tek tıkla kurulum ve `Downloads` klasörüne doğrudan kaydetme.
 4. **🛒 Canlı Mağaza (`Store`)**: APK içine gömülü sabit listeler olmadan 9 kategoride **Web Tarayıcıları**, **Sosyal Medya**, oynatıcılar ve araçlar sunan dinamik çevrimiçi katalog.
 5. **🕹️ 4 Anında Oyun Portalı**: Sanal fare destekli **CrazyGames**, **Poki**, **Playhop** ve **EasyGames** (`easy-games.io`) HTML5 oyunları ile otomatik HD simgeli ve akıllı klavye tetiklemeli web yer imleri (**TechnoBaldy**, **YouTube Kids TV**, **Google**, özel siteler).
@@ -40,6 +40,10 @@ Günümüzdeki akıllı TV arayüzlerinin çoğu tanıtım afişleri, otomatik v
 
 ## 🆕 Yenilikler (Son Sürümler)
 
+### Sürüm 5.30
+* 🎥 **Mobil Modda YouTube TV ve Akıllı Yüzen D-Pad**: YouTube artık Mobil Modda da **YouTube TV** arayüzünü açar; sağ alttaki şeffaf yüzen **D-Pad + Geri** kumandası video veya reklam başladığında otomatik gizlenir, üst bölüme dokunulunca 10 saniyeliğine geri gelir ve **Reklamı Atla (Skip Ad)** tuşuna engelsiz basılabilmesi için ekranın alt %15'ini tamamen serbest bırakır.
+* 🛡️ **İzinsiz Fotoğraf Seçici ve Kompakt APK (5,12 MB)**: Geniş `READ_MEDIA_*` izinleri kaldırılarak Android'in izin gerektirmeyen **Photo Picker** ve **SAF** araçlarına geçildi, RTL ok simgeleri düzeltildi ve temiz 5,12 MB kompakt APK oluşturuldu.
+
 ### Sürüm 5.27
 * 📱 **Standart Mobil İkonlar ve Dikey 2×2 Bilgi Kartları**: Mobil Modda tüm simgeler dikdörtgen TV afişi olmadan kare mobil ikon olarak görünür; dikey modda Bilgi Kartı ilk 4 seçimi 2 satırda çakışmadan gösterir ve saat küçüldüğünde üst bilgi özetini gizler.
 * 🎛️ **Dikey Live Ayarlarda Tek Pencere ve Kontrol Merkezi İyileştirmeleri**: Dikey modda Live ayarlarında ikincil pencere açıldığında ana pencere otomatik gizlenir; dar ekranlarda Bluetooth paneli dikey hizalanır ve Ayarlar sekme vurgusu seçili bölüme göre güncellenir.
@@ -48,11 +52,7 @@ Günümüzdeki akıllı TV arayüzlerinin çoğu tanıtım afişleri, otomatik v
 * 📱 **Dikey Mobil Modda Kalıcı Alt Dock**: Dikey yönde Hızlı Erişim Çubuğu, sistem boşluklarının üzerinde altta sabitlenen buzlu bir yatay çubuğa dönüşür ve uzun basıp sürükleyerek sıralamayı destekler.
 * 📐 **Uyarlanabilir Dikey Ekranlar ve Mobil Ayarlar**: **Ayarlar** (alt gezinme çubuğu), **Hava Durumu**, **Ekonomi**, **Spor Merkezi** ve **Haberler** için tam dikey düzenler; **Satır Başına Uygulama** seçeneği **Mobil Ayarlar** içine taşındı.
 
-### Sürüm 5.25
-* 🔄 **Ekran Yönü Kontrolü (Mobil Mod)**: Mobil Mod etkinken **Ayarlar** içinden **Yatay**, **Dikey** veya **Otomatik (Telefon Sensörü)** arasında geçiş yapın.
-* 📱 **Satır Başına 3 Simge**: Dar akıllı telefon ekranları için ızgara yoğunluğu **satır başına 3–7 simgeye** genişletildi.
-
-> 📜 **v3.1'den v5.27'ya** kadar tüm sürüm geçmişi için **[CHANGELOG.md](CHANGELOG.md)** ve **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** sayfalarına göz atın.
+> 📜 **v3.1'den v5.30'a** kadar tüm sürüm geçmişi için **[CHANGELOG.md](CHANGELOG.md)** ve **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** sayfalarına göz atın.
 
 ---
 
@@ -70,7 +70,7 @@ Günümüzdeki akıllı TV arayüzlerinin çoğu tanıtım afişleri, otomatik v
 
 * **Paralel Simge Ön Yüklemesi**: Uygulama paketleri, simgeler ve afişler başlangıçta çoklu CPU çekirdeklerinde paralel olarak çözülür.
 * **GPU Hızlandırmalı 60fps Geçişler**: Donanım `graphicsLayer` animasyonları (110ms) ve hafif radyal gradyanlar giriş seviyesi TV kutularında bile akıcılık sağlar.
-* **Kompakt Boyut (~5,4 MB)**: R8 kod küçültme ve WebP optimizasyonu ile reklam veya izleme SDK'ları olmadan düşük kurulum boyutu.
+* **Kompakt Boyut (~5,1 MB)**: R8 kod küçültme ve WebP optimizasyonu ile reklam veya izleme SDK'ları olmadan düşük kurulum boyutu.
 
 ---
 
@@ -113,7 +113,7 @@ Salsa TV Launcher **hiçbir analiz veya takip SDK'sı içermez** ve cihaz içi g
 * **Varsayılan HTTPS (`network_security_config.xml`)**: Şifresiz HTTP trafiği genel olarak kapalıdır (`cleartextTrafficPermitted="false"`), yalnızca gereken eski hizmetler için dar istisnalar tanınır.
 * **WebView Güvenli Tarama**: Tüm gömülü WebView'lerde Google Safe Browsing etkindir (`EnableSafeBrowsing=true`, `MetricsOptOut=true`).
 * **Doğrulanmış OTA Güncellemeleri**: `AppUpdateManager`, kurulumdan önce **SHA-256** özetini (`version.json`), **paket adını** ve **APK imza sertifikasını** doğrular.
-* **Geniş Dosya İzni Yok (`MANAGE_EXTERNAL_STORAGE` Yok)**: Android'in **SAF** seçicilerini ve Ayarlardan yönetilebilen isteğe bağlı medya izinlerini kullanır.
+* **Geniş Depolama/Medya İzni Yok (`MANAGE_EXTERNAL_STORAGE` Yok, `READ_MEDIA_*` Yok)**: Android'in izinsiz **Photo Picker** ve **SAF** seçicileri ile uygulama içi indirme alanını (Android 10+ üzerinde `MediaStore` ile `Downloads` klasörüne yansıtılır) kullanır.
 
 | İzin | Kullanım Nedeni |
 | :--- | :--- |

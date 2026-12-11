@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.27-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.30-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -29,7 +29,7 @@
 現在のスマート TV ランチャーの多くはプロモーションバナーや自動動画プレビュー、広告枠で混雑しています。**Salsa TV Launcher** はランチャー自体に広告がなく、分析・トラッキング SDK も一切含まない軽量なハブです：
 
 1. **📺 統合 IPTV＆お気に入り行**: 複数の M3U / `XMLTV EPG` に対応し、ホームからワンクリック再生、数字キー `0–9` 選局、エラー自動復旧（`次のチャンネル` + 15秒自動リトライ）、空の IPTV カードでの **3回 `OK` ギフト解除** を備えています。
-2. **🎥 ローカライズ済み YouTube TV**: `m.youtube.com` による Leanback 体験。H.264 / `SurfaceView` の安定再生、透明オーバーレイ、21言語での動的表示名に対応。
+2. **🎥 ローカライズ済み YouTube TV**: TV モード・モバイルモード両対応の Leanback 体験（`YouTube TV`）。H.264 / `SurfaceView` の安定再生、モバイル用スマート半透明フローティング **D-Pad＋戻る**（再生中は自動非表示、下部15%は広告スキップ用に解放）、21言語での動的表示名に対応。
 3. **📥 ダウンローダー (`Downloader`)**: 21言語対応の高速 APK・ファイルダウンローダー。ワンクリックインストールと `Downloads` 保存に対応。
 4. **🛒 ライブストア (`Store`)**: APK 内に固定リストを持たない動的オンラインカタログ。**Web ブラウザ**、**SNS**、プレーヤー、ツールなど 9 カテゴリーを搭載。
 5. **🕹️ 4つのインスタントゲームポータル**: 仮想マウス対応の HTML5 ゲーム（**CrazyGames**、**Poki**、**Playhop**、**EasyGames** `easy-games.io`）と、高解像度アイコン自動取得＆入力欄での自動 IME キーボード表示を備えた Web ブックマーク（**TechnoBaldy**、**YouTube Kids TV**、**Google**、カスタムサイト）。
@@ -40,6 +40,10 @@
 
 ## 🆕 新機能（最新リリース）
 
+### バージョン 5.30
+* 🎥 **モバイルモードの YouTube TV＆スマートフローティング D-Pad**：モバイルモードでも **YouTube TV** インターフェースを開き、右下に半透明の **D-Pad＋戻る** パッドを表示。動画や広告の再生開始と同時に自動非表示となり、画面上部タップで10秒間再表示、さらに画面下部15%は **広告をスキップ（Skip Ad）** を直接タップできるよう常に解放されます。
+* 🛡️ **権限不要フォトピッカー＆コンパクトビルド（5.12 MB）**：広範な `READ_MEDIA_*` 権限を廃止して Android 標準の権限不要 **Photo Picker** と **SAF** に完全移行し、RTL 矢印アイコンを修正したクリーンな 5.12 MB コンパクト APK を構築しました。
+
 ### バージョン 5.27
 * 📱 **統一されたモバイルアイコンと縦画面 2×2 情報カード**：モバイルモード有効時はすべてのアイコンが長方形のTVバナーなしのモバイルアイコンで表示され、縦画面の情報カードは最初の4項目を2行（各行2つ）でアイコンと重ならずに表示します。
 * 🎛️ **縦画面 Live 設定の単一ウィンドウ表示とコントロールセンター改善**：縦画面で Live 設定のサブウィンドウを開くとメインウィンドウを自動的に隠して重なりを防ぎ、Bluetoothパネルの縦並び配置と設定タブのハイライト表示も修正しました。
@@ -48,11 +52,7 @@
 * 📱 **縦向きモバイル用の常時表示ボトムドック**: 縦画面ではクイックアクセスドックがシステムバー上の下部に固定されたすりガラス調の水平バーになり、長押しドラッグで並べ替えられます。
 * 📐 **縦画面対応＆モバイル設定の整理**: **設定**（下部ナビゲーションバー）、**天気**、**経済**、**スポーツハブ**、**ニュース** を縦画面に最適化し、**1行あたりのアプリ数** を **モバイル設定** 内に移動しました。
 
-### バージョン 5.25
-* 🔄 **画面の向きコントロール（モバイルモード）**: モバイルモード有効時、**設定** から直接 **横向き**、**縦向き**、または **自動（センサー）** に切り替えられます。
-* 📱 **1行3アイコン設定**: スマートフォンの縦画面向けにグリッド密度を **1行 3〜7 アイコン** に拡張しました。
-
-> 📜 **v3.1 から v5.27** までの全変更履歴は **[CHANGELOG.md](CHANGELOG.md)** および **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** をご覧ください。
+> 📜 **v3.1 から v5.30** までの全変更履歴は **[CHANGELOG.md](CHANGELOG.md)** および **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** をご覧ください。
 
 ---
 
@@ -70,7 +70,7 @@
 
 * **並列アイコン事前読み込み**: 起動時にマルチコア CPU でアプリアイコンやバナーを並列デコードし、待ち時間なく表示します。
 * **GPU アクセラレーション 60fps 遷移**: `graphicsLayer`（110ms）と軽量な放射状グラデーションにより、エントリークラスの TV Box でも滑らかに動作。
-* **コンパクトな APK（約 5.4 MB）**: R8 コード縮小と WebP 最適化により、広告やトラッキング SDK なしで軽量化を実現。
+* **コンパクトな APK（約 5.1 MB）**: R8 コード縮小と WebP 最適化により、広告やトラッキング SDK なしで軽量化を実現。
 
 ---
 
@@ -113,7 +113,7 @@ Salsa TV Launcher は **分析・トラッキング SDK を一切含まず**、�
 * **HTTPS デフォルト（`network_security_config.xml`）**: 非暗号化 HTTP 通信を原則無効化（`cleartextTrafficPermitted="false"`）し、レガシーサービス向けの最小限の例外のみ許可。
 * **WebView セーフブラウジング**: すべての WebView で Google Safe Browsing を有効化（`EnableSafeBrowsing=true`、`MetricsOptOut=true`）。
 * **検証済み OTA 自動更新**: `AppUpdateManager` が `version.json` の **SHA-256 ハッシュ**、**パッケージ名**、**APK 署名証明書** を検証してから更新を起動。
-* **広範なファイルアクセス権限不要（`MANAGE_EXTERNAL_STORAGE` なし）**: Android の **SAF** ピッカーと設定から管理可能なオプションのメディア権限を使用。
+* **広範なストレージ／メディア権限不要（`MANAGE_EXTERNAL_STORAGE`・`READ_MEDIA_*` なし）**: Android 標準の権限不要 **Photo Picker** と **SAF** ピッカー、およびアプリ専用ダウンロード領域（Android 10+ では `MediaStore` 経由で `Downloads` へ保存）を使用。
 
 | 権限 | 必要な理由 |
 | :--- | :--- |

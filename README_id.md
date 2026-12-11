@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.27-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.30-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -29,7 +29,7 @@
 Sebagian besar antarmuka Smart TV penuh dengan banner promosi, pratinjau video otomatis, dan baris bersponsor. **Salsa TV Launcher** adalah launcher bebas iklan (tanpa iklan dari launcher itu sendiri dan tanpa SDK analitik atau pelacakan) yang menggabungkan kebutuhan TV dan ponsel dalam satu pusat ringan:
 
 1. **📺 IPTV Terintegrasi & Baris Favorit**: Pemutar multi-daftar M3U / `XMLTV EPG` dengan favorit 1-klik di Beranda, perpindahan angka `0–9`, pemulihan error (`Saluran Berikutnya` + coba ulang 15d), dan kejutan **3× `OK`** pada kartu IPTV kosong.
-2. **🎥 YouTube TV Terlokalisasi**: Pengalaman Leanback di `m.youtube.com` dengan stabilitas H.264 / `SurfaceView`, overlay transparan, dan penamaan dinamis dalam 21 bahasa.
+2. **🎥 YouTube TV Terlokalisasi**: Pengalaman Leanback penuh (`YouTube TV`) di Mode TV maupun Mode Seluler dengan stabilitas H.264 / `SurfaceView`, overlay mengambang transparan **D-Pad + Kembali** di ponsel (sembunyi otomatis saat video/iklan diputar, menyisakan 15% bawah bebas untuk Skip Ad), dan penamaan dinamis dalam 21 bahasa.
 3. **📥 Downloader**: Pengunduh file dan APK cepat dalam 21 bahasa dengan pemasangan 1-klik dan penyimpanan langsung ke `Downloads`.
 4. **🛒 Toko Langsung (`Store`)**: Katalog online dinamis (tanpa daftar aplikasi statis bawaan) berisi **Browser Web**, **Media Sosial**, pemutar, dan utilitas dalam 9 kategori.
 5. **🕹️ 4 Portal Game Instan**: Game HTML5 dengan dukungan mouse virtual di **CrazyGames**, **Poki**, **Playhop**, dan **EasyGames** (`easy-games.io`), ditambah bookmark web (**TechnoBaldy**, **YouTube Kids TV**, **Google**, situs kustom) dengan ikon HD dan keyboard IME otomatis.
@@ -40,6 +40,10 @@ Sebagian besar antarmuka Smart TV penuh dengan banner promosi, pratinjau video o
 
 ## 🆕 Yang Baru (Rilis Terbaru)
 
+### Versi 5.30
+* 🎥 **YouTube TV di Mode Seluler & D-Pad Mengambang Cerdas**: YouTube kini membuka antarmuka **YouTube TV** juga di Mode Seluler, dilengkapi kontrol mengambang transparan **D-Pad + Kembali** di kanan bawah yang otomatis sembunyi saat video/iklan mulai diputar, muncul kembali 10 detik saat bagian atas disentuh, dan membiarkan 15% bagian bawah tetap bebas agar **Lewati Iklan (Skip Ad)** bisa langsung diketuk.
+* 🛡️ **Photo Picker Tanpa Izin & APK Ringkas (5,12 MB)**: Menghapus izin luas `READ_MEDIA_*` dan menggantinya dengan **Photo Picker** serta **SAF** Android tanpa izin, memperbaiki pencerminan ikon RTL, dan menghadirkan build ringkas 5,12 MB yang bersih.
+
 ### Versi 5.27
 * 📱 **Ikon Mobile Seragam & Kartu Info 2×2 di Mode Potret**: Dalam Mode Mobile semua ikon tampil sebagai ikon persegi tanpa banner TV persegi panjang, sementara Kartu Info potret menampilkan 4 kartu pertama dalam 2 baris tanpa tumpang tindih dengan ikon.
 * 🎛️ **Jendela Tunggal Pengaturan Live di Potret & Perbaikan Pusat Kontrol**: Dalam mode potret, membuka jendela sekunder di Pengaturan Live otomatis menyembunyikan jendela utama, ditambah tata letak Bluetooth vertikal dan sorotan tab aktif yang akurat di Pengaturan.
@@ -48,11 +52,7 @@ Sebagian besar antarmuka Smart TV penuh dengan banner promosi, pratinjau video o
 * 📱 **Dock Bawah Persisten di Mode Potret Seluler**: Dalam orientasi potret, Dock Akses Cepat menjadi bilah horizontal buram yang tetap di bagian bawah di atas area sistem, mendukung seret-untuk-mengurutkan dengan tekan lama.
 * 📐 **Layar Potret Adaptif & Pengaturan Seluler**: Tata letak potret responsif di **Pengaturan** (bilah navigasi bawah), **Cuaca**, **Ekonomi**, **Olahraga**, dan **Berita**; opsi **Aplikasi Per Baris** dipindahkan ke dalam **Pengaturan Seluler**.
 
-### Versi 5.25
-* 🔄 **Kontrol Orientasi Layar (Mode Seluler)**: Saat Mode Seluler aktif, ganti orientasi antara **Lanskap**, **Potret**, atau **Otomatis (Sensor)** langsung dari **Pengaturan**.
-* 📱 **Opsi 3 Ikon Per Baris**: Kepadatan kisi beranda diperluas menjadi **3–7 ikon per baris** untuk layar ponsel yang sempit.
-
-> 📜 Lihat riwayat rilis lengkap dari **v3.1 hingga v5.27** di **[CHANGELOG.md](CHANGELOG.md)** dan **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 Lihat riwayat rilis lengkap dari **v3.1 hingga v5.30** di **[CHANGELOG.md](CHANGELOG.md)** dan **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 
@@ -70,7 +70,7 @@ Sebagian besar antarmuka Smart TV penuh dengan banner promosi, pratinjau video o
 
 * **Pramuat Ikon Paralel**: Paket aplikasi, ikon, dan banner didekode secara paralel di banyak inti CPU saat startup.
 * **Transisi GPU 60fps**: Animasi fokus `graphicsLayer` (110ms) dan gradien radial ringan menjaga pengguliran tetap mulus bahkan di TV Box hemat.
-* **APK Ringkas (~5,4 MB)**: Pengurangan kode R8 dan optimasi WebP tanpa SDK iklan atau pelacakan latar belakang.
+* **APK Ringkas (~5,1 MB)**: Pengurangan kode R8 dan optimasi WebP tanpa SDK iklan atau pelacakan latar belakang.
 
 ---
 
@@ -113,7 +113,7 @@ Salsa TV Launcher **tidak memiliki SDK analitik atau pelacakan** dan menjaga pri
 * **HTTPS Secara Default (`network_security_config.xml`)**: Lalu lintas HTTP tidak terenkripsi dinonaktifkan secara global (`cleartextTrafficPermitted="false"`), dengan pengecualian terbatas hanya bila diperlukan.
 * **WebView Safe Browsing**: Google Safe Browsing aktif di seluruh WebView (`EnableSafeBrowsing=true`, `MetricsOptOut=true`).
 * **Pembaruan OTA Terverifikasi**: `AppUpdateManager` memeriksa **hash SHA-256** (`version.json`), **nama paket**, dan **sertifikat penandatanganan APK** sebelum memasang pembaruan.
-* **Tanpa Izin Semua File (`Tanpa MANAGE_EXTERNAL_STORAGE`)**: Menggunakan pemilih **SAF** Android bersama izin media opsional yang dapat dikelola di Pengaturan.
+* **Tanpa Izin Penyimpanan/Media Luas (`Tanpa MANAGE_EXTERNAL_STORAGE`, `Tanpa READ_MEDIA_*`)**: Menggunakan **Photo Picker** dan pemilih **SAF** Android tanpa izin serta unduhan dalam ruang aplikasi (dicerminkan ke `Downloads` melalui `MediaStore` di Android 10+).
 
 | Izin | Alasan Diperlukan |
 | :--- | :--- |

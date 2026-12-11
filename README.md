@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.27-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.30-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -29,7 +29,7 @@
 Most smart TV interfaces are crowded with promotional banners, video auto-previews, and sponsored rows. **Salsa TV Launcher** is an ad-free launcher (no ads from the launcher itself, and no analytics or tracking SDKs) combining your everyday TV and mobile essentials in one lightweight hub:
 
 1. **📺 Integrated IPTV & Favorites Row**: Multi-playlist M3U/XMLTV EPG player with 1-click favorites right on Home, numeric `0–9` channel zapping, smart error recovery (`Next Channel` + 15s auto-retry), and an Easter-egg **3× `OK` Gift Unlock** on the empty IPTV card.
-2. **🎥 Localized YouTube TV**: Full Leanback experience on `m.youtube.com` with H.264 / `SurfaceView` stability, transparent overlays, and dynamic localized naming across all 21 languages.
+2. **🎥 Localized YouTube TV (TV & Mobile)**: Full YouTube TV Leanback experience across both TV Mode and Mobile Mode (`SurfaceView` / H.264 stability, transparent overlays, 21-language naming), paired in Mobile Mode with a transparent bottom-right floating **D-Pad + Back** overlay that auto-hides during playback and leaves the bottom 15% clear for **Skip Ad** and player controls.
 3. **📥 Downloader**: High-speed APK and file downloader localized in all 21 languages (e.g., **Downloader** / **داونلودر**) with 1-click APK installation and direct saving to `Downloads`.
 4. **🛒 Live Store**: Dynamic online catalog (no hardcoded bundled app lists) featuring **Web Browsers**, **Social Media**, players, and utilities across 9 categories.
 5. **🕹️ 4 Instant Gaming Portals**: Play HTML5 web games with virtual mouse support on **CrazyGames**, **Poki**, **Playhop**, and **EasyGames** (`easy-games.io`), plus web bookmarks (**TechnoBaldy**, **YouTube Kids TV**, **Google**, custom sites) with auto-fetched high-res icons and automatic IME keyboard triggers on inputs.
@@ -40,6 +40,10 @@ Most smart TV interfaces are crowded with promotional banners, video auto-previe
 
 ## 🆕 What's New (Latest Releases)
 
+### Version 5.30
+* 🎥 **YouTube TV in Mobile Mode + Smart Floating D-Pad Overlay**: Opens the full **YouTube TV** interface in Mobile Mode too, paired with a compact transparent bottom-right **D-Pad + Back** overlay featuring non-blocking touch pass-through, navigation-bar safe padding, a **bottom 15% exclusion zone** so tapping **Skip Ad** never triggers the overlay, instant auto-hide as soon as a video or ad starts playing, and 10-second inactivity hide with tap-to-wake on the upper 85% of the screen.
+* 🔒 **Zero-Permission Photo Picker & Scoped Storage (5.12 MB Build)**: Removed broad storage/media permissions (`READ_MEDIA_*`, `READ_EXTERNAL_STORAGE`, `WRITE_EXTERNAL_STORAGE`) in favor of Android's zero-permission **Photo Picker** and **Storage Access Framework (SAF)** with automatic app-private persistence, scoped downloads in **Store** and **Downloader**, cleaned translations/warnings, and a lighter **5.12 MB** compact APK.
+
 ### Version 5.27
 * 📱 **One-Time Startup Mode Selector, Drag-to-Dock & Top 4 Action Targets**: Choose **TV Mode** or **Mobile Mode** on a one-time full-screen startup screen before the Default Launcher prompt (with Mobile Mode defaulting to **Auto** orientation and **Left** dock); drag apps directly into the Quick Access Dock, drag apps or channels onto the top 4 action icons (**App Info, Hide, PIN Lock, Delete**), or long-press the empty Home desktop to open **Live UI Settings**.
 * 📺 **Direct IPTV Channels & Uniform Mobile UI**: Open built-in IPTV channels directly without pressing 3 times, hide the virtual mouse pointer in Mobile Mode web portals, and enjoy uniform square mobile icons, 2×2 portrait Info Cards, and enlarged Live UI Settings that block background app taps.
@@ -48,11 +52,7 @@ Most smart TV interfaces are crowded with promotional banners, video auto-previe
 * 📱 **Persistent Portrait Mobile Bottom Dock**: In portrait orientation, the Quick Access Dock turns into a frosted horizontal bar fixed at the bottom above system insets, with horizontal long-press drag-to-reorder.
 * 📐 **Adaptive Portrait Layouts & Collapsible Mobile Settings**: Added responsive portrait layouts across **Settings** (bottom navigation bar), **Weather**, **Economic Dashboard**, **Sports Hub**, and **News Center**; moved **Apps Per Row** inside **Mobile Settings** so extra phone options appear only when Mobile Mode is active.
 
-### Version 5.25
-* 🔄 **Screen Orientation Control (Mobile Mode)**: Switch between **Landscape**, **Portrait**, or **Auto (Phone Sensor)** directly in **Settings** when Mobile Mode is enabled, with responsive portrait support on Home, Kids Mode, and Quick Access Dock.
-* 📱 **3-Icons-Per-Row Layout**: Expanded Home grid density to **3–7 icons per row** for compact smartphone screens.
-
-> 📜 See the full release history from **v3.1 to v5.27** in **[CHANGELOG.md](CHANGELOG.md)** and on **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 See the full release history from **v3.1 to v5.30** in **[CHANGELOG.md](CHANGELOG.md)** and on **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 
@@ -70,7 +70,7 @@ Most smart TV interfaces are crowded with promotional banners, video auto-previe
 
 * **Fast Parallel Preloading**: App packages, icons, and banners are decoded concurrently across multi-core CPUs at startup for responsive launch without UI stalls.
 * **GPU-Accelerated 60fps Transitions**: Hardware `graphicsLayer` focus transitions (110ms) and lightweight radial ambient gradients maintain smooth scrolling even on entry-level TV boxes.
-* **Compact Build (~5.4 MB)**: R8 code shrinking, WebP banner optimization, and zero unused assets keep the install footprint small with no background analytics or tracking services.
+* **Compact Build (~5.1 MB)**: R8 code shrinking, WebP banner optimization, and zero unused assets keep the install footprint small with no background analytics or tracking services.
 
 ---
 
@@ -113,7 +113,7 @@ Salsa TV Launcher contains **no analytics or tracking SDKs** and follows strict 
 * **HTTPS-By-Default (`network_security_config.xml`)**: Global cleartext HTTP traffic is disabled (`cleartextTrafficPermitted="false"`), allowing only narrowly scoped legacy exceptions where required.
 * **WebView Safe Browsing Enabled**: Google Safe Browsing is active across embedded WebViews (`EnableSafeBrowsing=true`) with metrics opt-out (`MetricsOptOut=true`).
 * **Verified OTA Auto-Updates**: `AppUpdateManager` checks `version.json` and GitHub Releases, verifying **SHA-256 checksum**, **package name**, and matching **APK signing certificate** before launching an update.
-* **No Broad Storage Permission (`No MANAGE_EXTERNAL_STORAGE`)**: Uses Android's zero-permission **SAF** pickers alongside optional runtime media permissions manageable in Settings and Quick Control Center.
+* **Zero Broad Storage/Media Permissions (`No MANAGE_EXTERNAL_STORAGE`, `No READ_MEDIA_*`)**: Uses Android's zero-permission **Photo Picker** and **Storage Access Framework (SAF)** for wallpapers, slideshows, videos, and audio, plus app-scoped downloads (mirrored to `Downloads` via MediaStore on Android 10+).
 
 | Permission | Why It Is Needed |
 | :--- | :--- |

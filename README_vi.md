@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.27-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.30-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -29,7 +29,7 @@
 Hầu hết giao diện Smart TV hiện nay chứa đầy biểu ngữ quảng cáo, video xem trước tự động và các hàng được tài trợ. **Salsa TV Launcher** là trình khởi chạy không quảng cáo (bản thân trình khởi chạy không hiển thị quảng cáo và không chứa SDK phân tích hay theo dõi) hợp nhất các tiện ích TV và di động trong một trung tâm gọn nhẹ:
 
 1. **📺 IPTV Tích hợp & Hàng Yêu Thích**: Trình phát đa danh sách M3U / `XMLTV EPG` với mục yêu thích 1 chạm trên Màn hình chính, chuyển kênh bằng phím số `0–9`, tự động khôi phục lỗi (`Kênh tiếp theo` + thử lại 15 giây) và mở khóa bí mật **3× `OK`** trên thẻ IPTV trống.
-2. **🎥 YouTube TV Bản Địa Hóa**: Trải nghiệm Leanback trên `m.youtube.com` ổn định H.264 / `SurfaceView`, lớp phủ trong suốt và tên gọi theo 21 ngôn ngữ.
+2. **🎥 YouTube TV Bản Địa Hóa**: Trải nghiệm Leanback đầy đủ (`YouTube TV`) ở cả Chế độ TV và Chế độ Di động với độ ổn định H.264 / `SurfaceView`, cụm nút nổi trong suốt thông minh **D-Pad + Quay lại** trên điện thoại (tự ẩn khi phát video/quảng cáo, giữ trống 15% dưới cùng cho Skip Ad) và tên gọi theo 21 ngôn ngữ.
 3. **📥 Downloader**: Trình tải APK và tệp tốc độ cao hỗ trợ 21 ngôn ngữ với cài đặt 1 chạm và lưu vào `Downloads`.
 4. **🛒 Cửa Hàng Trực Tuyến (`Store`)**: Danh mục trực tuyến động (không lưu sẵn danh sách tĩnh trong APK) gồm **Trình duyệt web**, **Mạng xã hội**, trình phát và tiện ích qua 9 danh mục.
 5. **🕹️ 4 Cổng Trò Chơi Tức Thì**: Game web HTML5 hỗ trợ chuột ảo trên **CrazyGames**, **Poki**, **Playhop** và **EasyGames** (`easy-games.io`), cùng dấu trang web (**TechnoBaldy**, **YouTube Kids TV**, **Google**, trang tùy chỉnh) với biểu tượng HD và bàn phím IME tự động.
@@ -40,6 +40,10 @@ Hầu hết giao diện Smart TV hiện nay chứa đầy biểu ngữ quảng c
 
 ## 🆕 Có Gì Mới (Phiên Bản Gần Đây)
 
+### Phiên bản 5.30
+* 🎥 **YouTube TV Ở Chế Độ Di Động & Cụm D-Pad Nổi Thông Minh**: YouTube nay mở giao diện **YouTube TV** ngay cả trong Chế độ Di động kèm cụm nút nổi trong suốt **D-Pad + Quay lại** ở góc dưới bên phải — tự động ẩn khi video hoặc quảng cáo bắt đầu phát, hiện lại 10 giây khi chạm vùng phía trên và giữ trống hoàn toàn 15% màn hình dưới cùng để chạm **Bỏ qua quảng cáo (Skip Ad)** dễ dàng.
+* 🛡️ **Bộ Chọn Ảnh Không Cần Quyền & APK Nhỏ Gọn (5,12 MB)**: Gỡ bỏ hoàn toàn các quyền rộng `READ_MEDIA_*` và thay bằng **Photo Picker** cùng **SAF** không cần quyền của Android, sửa hướng mũi tên RTL và hoàn thiện bản APK gọn nhẹ 5,12 MB.
+
 ### Phiên bản 5.27
 * 📱 **Biểu tượng di động đồng nhất & Thẻ thông tin 2×2 ở chế độ dọc**: Trong Chế độ Di động, tất cả biểu tượng hiển thị dạng vuông không có khung chữ nhật TV, và Thẻ thông tin ở chế độ dọc hiển thị 4 mục đầu tiên trên 2 hàng không đè lên biểu tượng.
 * 🎛️ **Cửa sổ đơn cho Cài đặt Live dọc & Cải thiện Trung tâm điều khiển**: Ở chế độ dọc, khi mở cửa sổ phụ trong Cài đặt Live thì cửa sổ chính tự động ẩn đi, cùng bố cục Bluetooth gọn gàng và tô sáng đúng tab đang chọn trong Cài đặt.
@@ -48,11 +52,7 @@ Hầu hết giao diện Smart TV hiện nay chứa đầy biểu ngữ quảng c
 * 📱 **Thanh Dock Đáy Cố Định Cho Di Động Dọc**: Ở hướng dọc, Dock Truy Cập Nhanh chuyển thành thanh ngang cố định ở đáy phía trên phần lề hệ thống, hỗ trợ nhấn giữ kéo để sắp xếp.
 * 📐 **Màn Hình Dọc Thích Ứng & Cài Đặt Di Động**: Bố cục dọc đầy đủ cho **Cài đặt** (thanh điều hướng dưới), **Thời tiết**, **Kinh tế**, **Thể thao** và **Tin tức**; chuyển **Số ứng dụng mỗi hàng** vào **Cài đặt Di động**.
 
-### Phiên bản 5.25
-* 🔄 **Điều Khiển Hướng Màn Hình (Chế độ Di động)**: Khi bật Chế độ Di động, chuyển đổi **Ngang**, **Dọc** hoặc **Tự động (Cảm biến)** ngay trong **Cài đặt**.
-* 📱 **Tùy chọn 3 Biểu Tượng Mỗi Hàng**: Mở rộng mật độ lưới lên **3–7 biểu tượng mỗi hàng** cho màn hình điện thoại hẹp.
-
-> 📜 Xem toàn bộ lịch sử từ **v3.1 đến v5.27** tại **[CHANGELOG.md](CHANGELOG.md)** và **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 Xem toàn bộ lịch sử từ **v3.1 đến v5.30** tại **[CHANGELOG.md](CHANGELOG.md)** và **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 
@@ -70,7 +70,7 @@ Hầu hết giao diện Smart TV hiện nay chứa đầy biểu ngữ quảng c
 
 * **Tải Trước Biểu Tượng Song Song**: Giải mã đồng thời gói ứng dụng, biểu tượng và banner trên nhiều nhân CPU khi khởi động.
 * **Chuyển Cảnh GPU 60fps**: Hiệu ứng `graphicsLayer` (110ms) và nền tỏa sáng nhẹ giúp cuộn mượt mà trên cả TV Box cấu hình thấp.
-* **APK Nhỏ Gọn (~5,4 MB)**: Thu gọn mã R8 và tối ưu ảnh WebP, không chứa thư viện quảng cáo hay theo dõi.
+* **APK Nhỏ Gọn (~5,1 MB)**: Thu gọn mã R8 và tối ưu ảnh WebP, không chứa thư viện quảng cáo hay theo dõi.
 
 ---
 
@@ -113,7 +113,7 @@ Salsa TV Launcher **không chứa SDK phân tích hay theo dõi** và bảo vệ
 * **HTTPS Mặc Định (`network_security_config.xml`)**: Tắt lưu lượng HTTP không mã hóa trên toàn ứng dụng (`cleartextTrafficPermitted="false"`), chỉ cho phép ngoại lệ hẹp cho dịch vụ cũ.
 * **WebView Safe Browsing**: Kích hoạt Google Safe Browsing trên mọi WebView (`EnableSafeBrowsing=true`, `MetricsOptOut=true`).
 * **Cập Nhật OTA Đã Xác Minh**: `AppUpdateManager` kiểm tra **mã băm SHA-256** (`version.json`), **tên gói** và **chứng chỉ ký APK** trước khi cài đặt.
-* **Không Xin Quyền Toàn Bộ Tệp (`Không MANAGE_EXTERNAL_STORAGE`)**: Sử dụng trình chọn **SAF** của Android cùng quyền phương tiện tùy chọn quản lý trong Cài đặt.
+* **Không Xin Quyền Lưu Trữ/Phương Tiện Rộng (`Không MANAGE_EXTERNAL_STORAGE`, `Không READ_MEDIA_*`)**: Sử dụng **Photo Picker** và trình chọn **SAF** không cần quyền của Android cùng vùng tải xuống riêng của ứng dụng (đồng bộ sang `Downloads` qua `MediaStore` trên Android 10+).
 
 | Quyền | Lý Do Cần Thiết |
 | :--- | :--- |

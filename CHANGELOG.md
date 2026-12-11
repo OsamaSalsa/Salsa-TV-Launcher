@@ -4,6 +4,11 @@
 
 ---
 
+## Version 5.30
+- 🎥 **YouTube TV in Mobile Mode + Smart Floating D-Pad Overlay**: Opens the full **YouTube TV** interface in Mobile Mode too, paired with a compact, semi-transparent bottom-right D-Pad + Back overlay with non-blocking touch pass-through, navigation-bar safe padding, a **bottom 15% exclusion zone** so tapping **Skip Ad** or player controls never summons the overlay, instant auto-hide as soon as a video or ad starts playing, and automatic 10-second inactivity hide with tap-to-wake on the upper 85% of the screen.
+- 🔒 **Zero-Permission Play-Compliant Media & Scoped Downloads**: Removed broad storage/media permissions (`READ_MEDIA_IMAGES`, `READ_MEDIA_VIDEO`, `READ_MEDIA_AUDIO`, `READ_EXTERNAL_STORAGE`, `WRITE_EXTERNAL_STORAGE`), migrating wallpaper, slideshow, screensaver video, audio, and folder selection to Android's zero-permission **Photo Picker** and **Storage Access Framework (SAF)** with automatic app-private persistence, while **Store** and **Downloader** save cleanly to app-scoped storage (with MediaStore mirroring on Android 10+).
+- ⚡ **Cleaner, Smaller 5.12 MB Compact Build & Modular Architecture**: Removed 100 orphaned localized string entries across 20 languages, resolved compiler/focus deprecations, extracted dedicated `WeatherModels` and `HomeScreenHelpers` modules, and trimmed the compact R8 APK to **5.12 MB**.
+
 ## Version 5.27
 - 📱 **One-Time Full-Screen Device Mode Selector (TV vs Mobile)**: First launch presents a full-screen choice between **TV Mode** and **Mobile Mode** before the Default Launcher prompt, automatically setting Mobile Mode defaults to **Auto** orientation and **Left** Quick Access Dock side.
 - 👆 **Mobile Drag-to-Dock & Top 4 Action Drop Targets**: In Mobile Mode, long-press any app icon to drag and drop it directly into the Quick Access Dock, or drag any app or channel onto the top 4 action targets (**App Info**, **Hide**, **PIN Lock**, **Delete**) to trigger that action on release, plus long-press empty Home desktop space to open **Live UI Settings**.

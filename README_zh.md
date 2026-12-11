@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.27-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.30-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -29,7 +29,7 @@
 如今大多数智能电视桌面充斥着推广横幅、自动播放的视频预览和赞助推荐。**Salsa TV Launcher** 是一款无广告启动器（启动器本身不展示任何广告，也不包含任何分析或追踪 SDK），在一个轻量中心内满足电视与移动日常需求：
 
 1. **📺 内置 IPTV 与收藏行**：支持多 M3U 播放列表 / `XMLTV EPG`，主页一键播放收藏频道、`0–9` 数字快捷换台、智能错误恢复（`下一频道` + 15 秒自动重试）以及空白 IPTV 卡片上连按 **3 次 `OK` 的彩蛋解锁**。
-2. **🎥 本地化 YouTube TV**：基于 `m.youtube.com` 的 Leanback 体验，支持 H.264 / `SurfaceView` 稳定渲染、透明遮罩和全部 21 种语言动态命名。
+2. **🎥 本地化 YouTube TV**：在电视模式与移动模式下均提供完整 Leanback（`YouTube TV`）体验，支持 H.264 / `SurfaceView` 稳定渲染、移动模式智能透明悬浮 **方向键 (D-Pad) + 返回** 控制（播放时自动隐藏，底部 15% 留空便于直接点击跳过广告）及全部 21 种语言动态命名。
 3. **📥 下载器 (`Downloader`)**：支持 21 种语言的高速 APK 与文件下载器，支持一键安装与直接保存至 `Downloads`。
 4. **🛒 在线商店 (`Store`)**：动态在线应用目录（APK 内不捆绑静态应用列表），涵盖 **浏览器**、**社交媒体**、播放器和实用工具共 9 大分类。
 5. **🕹️ 4 大即时游戏门户**：支持虚拟鼠标的 HTML5 网页游戏（**CrazyGames**、**Poki**、**Playhop**、**EasyGames** `easy-games.io`），以及自动获取高清图标并支持输入框自动弹出输入法的网页书签（**TechnoBaldy**、**YouTube Kids TV**、**Google** 及自定义网站）。
@@ -40,6 +40,10 @@
 
 ## 🆕 最新更新（近期版本）
 
+### 版本 5.30
+* 🎥 **移动模式 YouTube TV 与智能悬浮方向键**：现在移动模式下也默认以 **YouTube TV** 界面打开，右下角配有透明悬浮 **D-Pad + 返回** 控件——视频或广告一开始播放即自动隐藏，轻触屏幕上方可重新呼出 10 秒，同时屏幕底部 15% 保持完全无遮挡，方便直接点击 **跳过广告 (Skip Ad)**。
+* 🛡️ **零权限照片选择器与紧凑构建（5.12 MB）**：彻底移除宽泛的 `READ_MEDIA_*` 权限并改用 Android 零权限 **Photo Picker** 与 **SAF** 选择器，修复 RTL 箭头镜像，产出干净无警告的 5.12 MB 紧凑版 APK。
+
 ### 版本 5.27
 * 📱 **统一手机图标样式与竖屏 2×2 信息卡片**：开启手机模式后所有图标均以标准方形手机图标显示（无矩形电视横幅）；竖屏模式下信息卡片仅以两行显示前 4 项（每行 2 个），避免与抬高的图标重叠，并在时钟缩小后隐藏顶部信息摘要。
 * 🎛️ **竖屏实时设置 (Live) 单窗口切换与控制中心优化**：竖屏下在实时设置中打开二级子窗口时自动隐藏主窗口以避免并排拥挤，同时优化了窄屏蓝牙面板排版及设置页底部当前标签的黄色高亮状态。
@@ -48,11 +52,7 @@
 * 📱 **竖屏移动模式常驻底部快捷栏**：在竖屏方向下，快速访问栏会变为固定在底部系统边距上方的磨砂水平栏，支持长按水平拖拽排序。
 * 📐 **自适应竖屏页面与移动设置整理**：为 **设置**（底部导航栏）、**天气**、**经济看板**、**体育中心** 和 **新闻中心** 全面适配竖屏布局，并将 **每行应用数** 移入 **移动设置** 中按需显示。
 
-### 版本 5.25
-* 🔄 **屏幕方向控制（移动模式）**：开启移动模式后，可在 **设置** 中直接切换 **横屏**、**竖屏** 或 **自动（手机传感器）**，主页、儿童模式与快捷栏均完整适配竖屏。
-* 📱 **每行 3 图标布局**：主页网格密度扩展至 **每行 3–7 个图标**，适合窄屏手机竖屏使用。
-
-> 📜 查看从 **v3.1 到 v5.27** 的完整更新记录，请参阅 **[CHANGELOG.md](CHANGELOG.md)** 及 **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**。
+> 📜 查看从 **v3.1 到 v5.30** 的完整更新记录，请参阅 **[CHANGELOG.md](CHANGELOG.md)** 及 **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**。
 
 ---
 
@@ -70,7 +70,7 @@
 
 * **多线程并行预加载**：启动时在多核 CPU 上并发解码应用包、图标与横幅，避免界面卡顿。
 * **GPU 加速 60fps 动效**：硬件级 `graphicsLayer` 焦点过渡（110ms）与轻量径向渐变确保入门级电视盒子也能流畅滚动。
-* **紧凑安装包（约 5.4 MB）**：经过 R8 代码精简与 WebP 资源压缩，无任何广告或后台追踪库。
+* **紧凑安装包（约 5.1 MB）**：经过 R8 代码精简与 WebP 资源压缩，无任何广告或后台追踪库。
 
 ---
 
@@ -113,7 +113,7 @@ Salsa TV Launcher **不包含任何分析或追踪 SDK**，严格遵循本地隐
 * **默认 HTTPS (`network_security_config.xml`)**：全局禁用明文 HTTP 流量（`cleartextTrafficPermitted="false"`），仅对极少数不支持 HTTPS 的旧服务保留受限例外。
 * **WebView 安全浏览**：所有内置 WebView 均开启 Google Safe Browsing（`EnableSafeBrowsing=true`）并关闭指标上报（`MetricsOptOut=true`）。
 * **经验证的 OTA 自动更新**：`AppUpdateManager` 在安装前校验 `version.json` 中的 **SHA-256 校验和**、**包名** 及匹配的 **APK 签名证书**。
-* **无宽泛全文件权限 (`无 MANAGE_EXTERNAL_STORAGE`)**：采用 Android 零权限 **SAF** 选择器与可在设置中管理的常规媒体权限。
+* **无宽泛存储/媒体权限 (`无 MANAGE_EXTERNAL_STORAGE`、`无 READ_MEDIA_*`)**：采用 Android 零权限 **Photo Picker** 与 **SAF** 选择器以及应用专属下载存储（在 Android 10+ 上通过 `MediaStore` 同步至 `Downloads`）。
 
 | 权限 | 用途说明 |
 | :--- | :--- |

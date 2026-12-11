@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.27-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.30-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -29,7 +29,7 @@
 La mayoría de los lanzadores de Smart TV están saturados de banners promocionales, vistas previas de vídeo y filas patrocinadas. **Salsa TV Launcher** es un lanzador sin anuncios (sin publicidad generada por el propio lanzador y sin SDKs de analítica o rastreo) que reúne todo en un centro ligero:
 
 1. **📺 IPTV integrado y Fila de Favoritos**: Reproductor multi-lista M3U / `XMLTV EPG` con favoritos en 1 clic en Inicio, zapping numérico `0–9`, recuperación de errores (`Siguiente Canal` + reintento 15s) y desbloqueo secreto **3× `OK`** en la tarjeta IPTV vacía.
-2. **🎥 YouTube TV localizado**: Experiencia Leanback en `m.youtube.com` con estabilidad H.264 / `SurfaceView`, superposiciones limpias y nombres traducidos en los 21 idiomas.
+2. **🎥 YouTube TV localizado**: Experiencia Leanback completa (`YouTube TV`) en Modo TV y Modo Móvil con estabilidad H.264 / `SurfaceView`, superposición flotante transparente **D-Pad + Atrás** en móvil (se oculta al reproducir y deja libre el 15% inferior para Skip Ad) y nombres traducidos en los 21 idiomas.
 3. **📥 Downloader**: Descargador rápido de APK y archivos en 21 idiomas (p. ej. **Descargador**) con instalación en 1 clic y guardado en `Downloads`.
 4. **🛒 Tienda en vivo (`Store`)**: Catálogo en línea dinámico (sin listas estáticas integradas) con **Navegadores Web**, **Redes Sociales**, reproductores y utilidades en 9 categorías.
 5. **🕹️ 4 Portales de Juegos Instantáneos**: Juegos HTML5 con ratón virtual en **CrazyGames**, **Poki**, **Playhop** y **EasyGames** (`easy-games.io`), además de marcadores web (**TechnoBaldy**, **YouTube Kids TV**, **Google**, sitios propios) con iconos HD automáticos y teclado IME automático en campos de entrada.
@@ -40,6 +40,10 @@ La mayoría de los lanzadores de Smart TV están saturados de banners promociona
 
 ## 🆕 Novedades (Últimas Versiones)
 
+### Versión 5.30
+* 🎥 **YouTube TV en Modo Móvil y D-Pad flotante inteligente**: YouTube abre ahora la interfaz **YouTube TV** también en Modo Móvil con un control flotante transparente **D-Pad + Atrás** abajo a la derecha que se oculta automáticamente al iniciar un vídeo o anuncio, reaparece 10 segundos al tocar la parte superior y mantiene despejado el 15% inferior para pulsar **Omitir anuncio (Skip Ad)** sin bloqueos.
+* 🛡️ **Selector de Fotos sin permisos y APK Compacto (5,12 MB)**: Se eliminaron los permisos amplios `READ_MEDIA_*` sustituyéndolos por **Photo Picker** y **SAF** de Android sin permisos, se corrigió el reflejo de flechas RTL y se compiló una versión compacta limpia de 5,12 MB.
+
 ### Versión 5.27
 * 📱 **Iconos móviles uniformes y Tarjetas Info 2×2 en vertical**: En Modo Móvil, todos los iconos se muestran como iconos móviles cuadrados sin banners rectangulares de TV, mientras que las tarjetas de información en vertical muestran las primeras 4 tarjetas en 2 filas sin solaparse con los iconos y sin resumen superior al reducirse el reloj.
 * 🎛️ **Ventana única en Ajustes Live verticales y mejoras en Centro de Control**: En modo vertical, abrir una ventana secundaria en Ajustes Live oculta automáticamente la ventana principal, además de organizar verticalmente el panel Bluetooth y resaltar correctamente la pestaña activa en Ajustes.
@@ -48,11 +52,7 @@ La mayoría de los lanzadores de Smart TV están saturados de banners promociona
 * 📱 **Dock inferior persistente en vertical móvil**: En orientación vertical, el Dock de Acceso Rápido se convierte en una barra horizontal fija en la parte inferior sobre los márgenes del sistema, con reordenación táctil manteniendo pulsado.
 * 📐 **Pantallas verticales adaptativas y Ajustes Móviles**: Diseño vertical completo en **Ajustes** (barra inferior), **Clima**, **Economía**, **Deportes** y **Noticias**; **Apps por fila** se trasladó a **Ajustes Móviles**.
 
-### Versión 5.25
-* 🔄 **Control de Orientación (Modo Móvil)**: Con el Modo Móvil activo, alterna entre **Horizontal**, **Vertical** o **Auto (Sensor)** desde **Ajustes**, con soporte vertical en Inicio, Modo Niños y Dock.
-* 📱 **3 iconos por fila**: Densidad ampliada a **3–7 iconos por fila** para pantallas de teléfono.
-
-> 📜 Consulta el historial completo desde la **v3.1 hasta la v5.27** en **[CHANGELOG.md](CHANGELOG.md)** y en **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 Consulta el historial completo desde la **v3.1 hasta la v5.30** en **[CHANGELOG.md](CHANGELOG.md)** y en **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 
@@ -70,7 +70,7 @@ La mayoría de los lanzadores de Smart TV están saturados de banners promociona
 
 * **Precarga Paralela de Iconos**: Decodificación simultánea de paquetes, iconos y banners en múltiples núcleos CPU al iniciar.
 * **Transiciones GPU a 60fps**: Animaciones `graphicsLayer` de 110ms y gradientes radiales ligeros para desplazarse con fluidez incluso en TV Box básicos.
-* **APK Compacto (~5,4 MB)**: Optimización R8 y banners WebP sin bibliotecas publicitarias ni telemetría.
+* **APK Compacto (~5,1 MB)**: Optimización R8 y banners WebP sin bibliotecas publicitarias ni telemetría.
 
 ---
 
@@ -113,7 +113,7 @@ Salsa TV Launcher **no incluye SDKs de analítica ni rastreo** y prioriza la pri
 * **HTTPS por defecto (`network_security_config.xml`)**: Tráfico HTTP sin cifrar deshabilitado globalmente (`cleartextTrafficPermitted="false"`), salvo excepciones acotadas para servicios heredados.
 * **WebView Safe Browsing**: Google Safe Browsing activo en todas las WebViews (`EnableSafeBrowsing=true`, `MetricsOptOut=true`).
 * **Actualizaciones OTA Verificadas**: `AppUpdateManager` valida **hash SHA-256** (`version.json`), **nombre del paquete** y **certificado de firma APK** antes de instalar.
-* **Sin acceso total a archivos (`Sin MANAGE_EXTERNAL_STORAGE`)**: Emplea selectores **SAF** de Android y permisos multimedia opcionales configurables desde Ajustes.
+* **Sin permisos amplios de almacenamiento/medios (`Sin MANAGE_EXTERNAL_STORAGE`, `Sin READ_MEDIA_*`)**: Emplea el **Photo Picker** y los selectores **SAF** de Android sin permisos, junto con descargas en el espacio de la app (reflejadas en `Downloads` vía `MediaStore` en Android 10+).
 
 | Permiso | Para qué se necesita |
 | :--- | :--- |

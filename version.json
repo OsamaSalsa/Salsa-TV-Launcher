@@ -1,9 +1,9 @@
 {
-  "versionCode": 50,
-  "versionName": "5.27",
+  "versionCode": 52,
+  "versionName": "5.30",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "43dc8a861df15fae9004a7533168a796071f699ae989c101b21f0c9775de22ac",
-  "changelog": "Salsa TV Launcher v5.27 (Compact - 5.17 MB) - Added one-time full-screen TV vs Mobile Mode startup selector before Default Launcher prompt (with Mobile Mode defaulting to Auto orientation and Left Quick Access Dock), drag-and-drop apps directly into Quick Access Dock, top 4 drag-and-drop action targets (App Info, Hide, PIN Lock, Delete) for apps and channels, desktop long-press to open Live UI Settings, direct IPTV channel opening without 3 presses, hidden mouse pointer in Mobile Mode web portals, uniform mobile icons, 2x2 portrait Info Cards, and enlarged Live UI Settings.",
+  "sha256": "700008e7c83dea0b36fdc178b77c87764f00953c131ca9edb743574944be1f95",
+  "changelog": "Salsa TV Launcher v5.30 (Compact - 5.12 MB) - YouTube TV experience in Mobile Mode with a transparent bottom-right floating D-pad + Back button overlay, non-blocking touch pass-through, bottom 15% Skip Ad exclusion zone, instant auto-hide on video/ad playback, 10-second inactivity auto-hide with touch re-wake, navigation bar safe padding, Play-compliant zero-permission Photo Picker & SAF media selection (broad storage permissions removed), cleaned build/translation resources, and modularized Weather & Home internals.",
   "mandatory": false,
   "apkChunks": 15
 }

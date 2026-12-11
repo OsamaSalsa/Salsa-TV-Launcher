@@ -13,7 +13,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.27-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.30-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -29,7 +29,7 @@
 Veel smart-tv-interfaces staan vol reclamebanners, automatische videopreviews en gesponsorde rijen. **Salsa TV Launcher** is een reclamevrije launcher (geen advertenties vanuit de launcher zelf en geen analyse- of tracking-SDK's) die al uw dagelijkse functies bundelt:
 
 1. **📺 Geïntegreerde IPTV & Favorietenrij**: Multi-playlist M3U / `XMLTV EPG`-speler met favorieten op het startscherm, numeriek zappen `0–9`, slim errorherstel (`Volgende zender` + 15s) en een geheime **3× `OK` verrassing** op de lege IPTV-kaart.
-2. **🎥 Gelokaliseerde YouTube TV**: Leanback-ervaring via `m.youtube.com` met H.264 / `SurfaceView`-stabiliteit, transparante overlays en vertaalde namen in 21 talen.
+2. **🎥 Gelokaliseerde YouTube TV**: Volledige Leanback-ervaring (`YouTube TV`) in zowel TV-modus als Mobiele Modus met H.264 / `SurfaceView`-stabiliteit, slimme transparante zwevende **D-Pad + Terug**-overlay op mobiel (verbergt automatisch tijdens afspelen en houdt de onderste 15% vrij voor Skip Ad) en vertaalde namen in 21 talen.
 3. **📥 Downloader**: Snelle APK- en bestandsdownloader in 21 talen met installatie in 1 klik en direct opslaan in `Downloads`.
 4. **🛒 Live Store**: Dynamische online catalogus (geen vooraf opgeslagen lijsten) met **Webbrowsers**, **Sociale media**, spelers en tools in 9 categorieën.
 5. **🕹️ 4 Directe Spelportalen**: HTML5-webgames met virtuele muis op **CrazyGames**, **Poki**, **Playhop** en **EasyGames** (`easy-games.io`), plus webbladwijzers (**TechnoBaldy**, **YouTube Kids TV**, **Google**, eigen sites) met HD-pictogrammen en automatisch IME-toetsenbord.
@@ -40,6 +40,10 @@ Veel smart-tv-interfaces staan vol reclamebanners, automatische videopreviews en
 
 ## 🆕 Wat is nieuw (Laatste Versies)
 
+### Versie 5.30
+* 🎥 **YouTube TV in Mobiele Modus & Slimme zwevende D-Pad**: YouTube opent nu ook in Mobiele Modus de **YouTube TV**-interface met een transparante zwevende **D-Pad + Terug**-bediening rechtsonder die automatisch verdwijnt zodra een video of advertentie start, 10 seconden terugkeert bij aanraken van het bovenste deel en de onderste 15% volledig vrijhoudt om direct op **Advertentie overslaan (Skip Ad)** te tikken.
+* 🛡️ **Toestemmingsvrije Photo Picker & Compacte APK (5,12 MB)**: Brede `READ_MEDIA_*`-rechten verwijderd en vervangen door Androids toestemmingsvrije **Photo Picker** en **SAF**, RTL-pijliconen gecorrigeerd en een schone compacte APK van 5,12 MB gebouwd.
+
 ### Versie 5.27
 * 📱 **Uniforme mobiele iconen & 2×2 Info-kaarten in portretstand**: In Mobiele Modus worden alle pictogrammen als vierkante telefooniconen getoond zonder rechthoekige TV-banners, en toont de infokaart in portretstand de eerste 4 kaarten op 2 rijen zonder overlap.
 * 🎛️ **Enkel venster voor Live UI in portretstand & Controlecentrum-verbeteringen**: In portretstand wordt het hoofdvenster van Live-instellingen automatisch verborgen zodra een subvenster opent, inclusief nette Bluetooth-uitlijning en juiste tabmarkering in Instellingen.
@@ -48,11 +52,7 @@ Veel smart-tv-interfaces staan vol reclamebanners, automatische videopreviews en
 * 📱 **Vaste portret-dock onderaan voor mobiel**: In portretstand wordt het Sneltoegangsdock een horizontale balk onderaan boven de systeemmarges, met slepen om te herschikken.
 * 📐 **Adaptieve portretschermen & Mobiele Instellingen**: Volledige portretlay-outs voor **Instellingen** (onderste navigatiebalk), **Weer**, **Economie**, **Sport** en **Nieuws**; **Apps per rij** verplaatst naar **Mobiele Instellingen**.
 
-### Versie 5.25
-* 🔄 **Schermoriëntatie (Mobiele Modus)**: Wissel direct in **Instellingen** tussen **Liggend**, **Staand** of **Auto (Telefoonsensor)** wanneer Mobiele Modus aan staat.
-* 📱 **3 pictogrammen per rij**: Rasterdichtheid uitgebreid naar **3–7 pictogrammen per rij** voor smalle smartphoneschermen.
-
-> 📜 Bekijk het volledige versieoverzicht van **v3.1 t/m v5.27** in **[CHANGELOG.md](CHANGELOG.md)** en bij **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 Bekijk het volledige versieoverzicht van **v3.1 t/m v5.30** in **[CHANGELOG.md](CHANGELOG.md)** en bij **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 
@@ -70,7 +70,7 @@ Veel smart-tv-interfaces staan vol reclamebanners, automatische videopreviews en
 
 * **Parallel Voorladen van Pictogrammen**: Pakketten, pictogrammen en banners worden parallel over meerdere CPU-kernen gedecodeerd bij opstarten.
 * **GPU-versnelde 60fps-overgangen**: Hardwarematige `graphicsLayer`-animaties (110ms) en lichte radiale verlopen houden het scrollen soepel op elke TV-box.
-* **Compacte APK (~5,4 MB)**: R8-optimalisatie en WebP-compressie zonder reclame- of trackingbibliotheken.
+* **Compacte APK (~5,1 MB)**: R8-optimalisatie en WebP-compressie zonder reclame- of trackingbibliotheken.
 
 ---
 
@@ -113,7 +113,7 @@ Salsa TV Launcher bevat **geen analyse- of tracking-SDK's** en beschermt uw priv
 * **Standaard HTTPS (`network_security_config.xml`)**: Onversleuteld HTTP-verkeer is globaal uitgeschakeld (`cleartextTrafficPermitted="false"`), behoudens strikte uitzonderingen voor oudere diensten.
 * **WebView Safe Browsing**: Google Safe Browsing actief op alle WebViews (`EnableSafeBrowsing=true`, `MetricsOptOut=true`).
 * **Geverifieerde OTA-updates**: `AppUpdateManager` controleert **SHA-256-hash** (`version.json`), **pakketnaam** en **APK-handtekeningcertificaat**.
-* **Geen brede bestandsrechten (`Geen MANAGE_EXTERNAL_STORAGE`)**: Gebruikt Androids **SAF**-kiezers en optionele mediarechten uit Instellingen.
+* **Geen brede opslag-/mediarechten (`Geen MANAGE_EXTERNAL_STORAGE`, `Geen READ_MEDIA_*`)**: Gebruikt Androids toestemmingsvrije **Photo Picker** en **SAF**-kiezers plus app-gebonden downloads (gespiegeld naar `Downloads` via `MediaStore` op Android 10+).
 
 | Machtiging | Waarom nodig |
 | :--- | :--- |
