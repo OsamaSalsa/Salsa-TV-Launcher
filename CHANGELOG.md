@@ -7,7 +7,7 @@
 ## Version 5.27
 - 📱 **One-Time Full-Screen Device Mode Selector (TV vs Mobile)**: First launch presents a full-screen choice between **TV Mode** and **Mobile Mode** before the Default Launcher prompt, automatically setting Mobile Mode defaults to **Auto** orientation and **Left** Quick Access Dock side.
 - 👆 **Mobile Drag-to-Dock & Top 4 Action Drop Targets**: In Mobile Mode, long-press any app icon to drag and drop it directly into the Quick Access Dock, or drag any app or channel onto the top 4 action targets (**App Info**, **Hide**, **PIN Lock**, **Delete**) to trigger that action on release, plus long-press empty Home desktop space to open **Live UI Settings**.
-- 📺 **Direct IPTV Channels, YouTube TV Touch Control & Uniform Mobile UI**: Built-in IPTV channels open directly without pressing 3 times, YouTube TV web supports touch/swipe navigation with hidden mouse pointer in Mobile Mode, all Mobile Mode home icons display as uniform square phone icons, portrait Info Cards render in a 2×2 grid, and enlarged Live UI Settings block background taps while open.
+- 📺 **Direct IPTV Channels & Uniform Mobile UI**: Built-in IPTV channels open directly without pressing 3 times, web portals hide the virtual mouse pointer in Mobile Mode, all Mobile Mode home icons display as uniform square phone icons, portrait Info Cards render in a 2×2 grid, and enlarged Live UI Settings block background taps while open.
 
 ## Version 5.26
 - 📱 **Persistent Portrait Mobile Bottom Dock**: In portrait orientation, the Quick Access Dock transforms into a sleek frosted mobile-style horizontal bar fixed at the bottom in its own non-overlapping region above system insets, with horizontal long-press drag-to-reorder.

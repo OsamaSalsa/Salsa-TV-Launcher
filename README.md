@@ -42,7 +42,7 @@ Most smart TV interfaces are crowded with promotional banners, video auto-previe
 
 ### Version 5.27
 * 📱 **One-Time Startup Mode Selector, Drag-to-Dock & Top 4 Action Targets**: Choose **TV Mode** or **Mobile Mode** on a one-time full-screen startup screen before the Default Launcher prompt (with Mobile Mode defaulting to **Auto** orientation and **Left** dock); drag apps directly into the Quick Access Dock, drag apps or channels onto the top 4 action icons (**App Info, Hide, PIN Lock, Delete**), or long-press the empty Home desktop to open **Live UI Settings**.
-* 📺 **Direct IPTV Channels, YouTube TV Touch Control & Uniform Mobile UI**: Open built-in IPTV channels directly without pressing 3 times; YouTube TV web supports touch/swipe control with hidden mouse pointer in Mobile Mode, paired with uniform square mobile icons, 2×2 portrait Info Cards, and enlarged Live UI Settings that block background app taps.
+* 📺 **Direct IPTV Channels & Uniform Mobile UI**: Open built-in IPTV channels directly without pressing 3 times, hide the virtual mouse pointer in Mobile Mode web portals, and enjoy uniform square mobile icons, 2×2 portrait Info Cards, and enlarged Live UI Settings that block background app taps.
 
 ### Version 5.26
 * 📱 **Persistent Portrait Mobile Bottom Dock**: In portrait orientation, the Quick Access Dock turns into a frosted horizontal bar fixed at the bottom above system insets, with horizontal long-press drag-to-reorder.
