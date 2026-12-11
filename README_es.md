@@ -42,7 +42,7 @@ La mayoría de los lanzadores de Smart TV están saturados de banners promociona
 
 ### Versión 5.30
 * 🎥 **YouTube TV en Modo Móvil y D-Pad flotante inteligente**: YouTube abre ahora la interfaz **YouTube TV** también en Modo Móvil con un control flotante transparente **D-Pad + Atrás** abajo a la derecha que se oculta automáticamente al iniciar un vídeo o anuncio, reaparece 10 segundos al tocar la parte superior y mantiene despejado el 15% inferior para pulsar **Omitir anuncio (Skip Ad)** sin bloqueos.
-* 🛡️ **Selector de Fotos sin permisos y APK Compacto (5,12 MB)**: Se eliminaron los permisos amplios `READ_MEDIA_*` sustituyéndolos por **Photo Picker** y **SAF** de Android sin permisos, se corrigió el reflejo de flechas RTL y se compiló una versión compacta limpia de 5,12 MB.
+* 🛡️ **Selector de Fotos sin permisos y APK Compacto (5,19 MB)**: Se eliminaron los permisos amplios `READ_MEDIA_*` sustituyéndolos por **Photo Picker** y **SAF** de Android sin permisos, se corrigió el reflejo de flechas RTL y se compiló una versión compacta limpia de 5,19 MB.
 
 ### Versión 5.27
 * 📱 **Iconos móviles uniformes y Tarjetas Info 2×2 en vertical**: En Modo Móvil, todos los iconos se muestran como iconos móviles cuadrados sin banners rectangulares de TV, mientras que las tarjetas de información en vertical muestran las primeras 4 tarjetas en 2 filas sin solaparse con los iconos y sin resumen superior al reducirse el reloj.
@@ -70,7 +70,7 @@ La mayoría de los lanzadores de Smart TV están saturados de banners promociona
 
 * **Precarga Paralela de Iconos**: Decodificación simultánea de paquetes, iconos y banners en múltiples núcleos CPU al iniciar.
 * **Transiciones GPU a 60fps**: Animaciones `graphicsLayer` de 110ms y gradientes radiales ligeros para desplazarse con fluidez incluso en TV Box básicos.
-* **APK Compacto (~5,1 MB)**: Optimización R8 y banners WebP sin bibliotecas publicitarias ni telemetría.
+* **APK Compacto (~5,2 MB)**: Optimización R8 y banners WebP sin bibliotecas publicitarias ni telemetría.
 
 ---
 

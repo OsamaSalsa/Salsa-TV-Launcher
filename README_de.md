@@ -42,7 +42,7 @@ Viele Smart-TV-Oberflächen sind mit Werbebannern, automatischen Videovorschauen
 
 ### Version 5.30
 * 🎥 **YouTube TV im Mobile-Modus & Intelligentes schwebendes D-Pad**: Öffnet **YouTube TV** nun auch im Mobile-Modus mit einem transparenten **D-Pad + Zurück**-Steuerkreuz unten rechts, das bei Video-/Werbungsstart automatisch verschwindet, bei Berührung des oberen Bereichs für 10 Sekunden erscheint und die unteren 15% für direktes Tippen auf **Überspringen (Skip Ad)** freihält.
-* 🛡️ **Foto-Auswahl ohne Berechtigungen & Schlanker Build (5,12 MB)**: Breite `READ_MEDIA_*`-Berechtigungen wurden vollständig durch Androids **Photo Picker** und **SAF** ersetzt, RTL-Pfeilsymbole korrigiert und eine saubere, fehlerfreie 5,12-MB-Kompakt-APK erstellt.
+* 🛡️ **Foto-Auswahl ohne Berechtigungen & Schlanker Build (5,19 MB)**: Breite `READ_MEDIA_*`-Berechtigungen wurden vollständig durch Androids **Photo Picker** und **SAF** ersetzt, RTL-Pfeilsymbole korrigiert und eine saubere, fehlerfreie 5,19-MB-Kompakt-APK erstellt.
 
 ### Version 5.27
 * 📱 **Einheitliche Mobile-Icons & 2×2-Info-Karten im Hochformat**: Im Mobile-Modus werden alle Startbildschirm-Symbole als einheitliche quadratische Mobile-Icons ohne rechteckige TV-Banner dargestellt; Info-Karten zeigen im Hochformat die ersten 4 ausgewählten Karten in 2 Reihen ohne Überlappung und blenden obere Info-Pillen nach dem Verkleinern der Uhr aus.
@@ -70,7 +70,7 @@ Viele Smart-TV-Oberflächen sind mit Werbebannern, automatischen Videovorschauen
 
 * **Paralleles Vorladen von Icons**: App-Pakete, Icons und Banner werden beim Start parallel auf mehreren CPU-Kernen geladen, um Verzögerungen zu vermeiden.
 * **GPU-beschleunigte 60fps-Übergänge**: Schnelle `graphicsLayer`-Fokusanimationen (110ms) und leichte radiale Hintergründe sorgen auch auf einfacher TV-Hardware für flüssiges Scrollen.
-* **Kompakte APK (~5,1 MB)**: R8-Code-Minimierung und WebP-Optimierung ohne eingebettete Werbe-, Analyse- oder Tracking-Bibliotheken.
+* **Kompakte APK (~5,2 MB)**: R8-Code-Minimierung und WebP-Optimierung ohne eingebettete Werbe-, Analyse- oder Tracking-Bibliotheken.
 
 ---
 

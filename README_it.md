@@ -42,7 +42,7 @@ Molte interfacce Smart TV sono piene di banner promozionali, anteprime video aut
 
 ### Versione 5.30
 * 🎥 **YouTube TV in Modalità Mobile & D-Pad flottante intelligente**: YouTube apre ora l'interfaccia **YouTube TV** anche in Modalità Mobile con un controllo flottante trasparente **D-Pad + Indietro** in basso a destra che si nasconde automaticamente all'avvio di video o pubblicità, riappare per 10 secondi toccando la parte superiore e lascia libero il 15% inferiore per toccare **Salta annuncio (Skip Ad)** senza ostacoli.
-* 🛡️ **Photo Picker senza permessi & APK Compatto (5,12 MB)**: Rimossi i permessi estesi `READ_MEDIA_*` a favore di **Photo Picker** e **SAF** di Android senza permessi, corretto il mirroring delle frecce RTL e compilata una build compatta pulita da 5,12 MB.
+* 🛡️ **Photo Picker senza permessi & APK Compatto (5,19 MB)**: Rimossi i permessi estesi `READ_MEDIA_*` a favore di **Photo Picker** e **SAF** di Android senza permessi, corretto il mirroring delle frecce RTL e compilata una build compatta pulita da 5,19 MB.
 
 ### Versione 5.27
 * 📱 **Icone mobili uniformi e Schede Info 2×2 in verticale**: In Modalità Mobile tutte le icone vengono mostrate come icone mobili quadrate senza banner TV rettangolari, mentre le schede info in verticale mostrano le prime 4 schede su 2 righe senza sovrapporsi alle icone e senza pillole superiori quando l'orologio si riduce.
@@ -70,7 +70,7 @@ Molte interfacce Smart TV sono piene di banner promozionali, anteprime video aut
 
 * **Precaricamento Parallelo delle Icone**: Pacchetti, icone e banner vengono caricati in parallelo su più core CPU all'avvio.
 * **Transizioni GPU a 60fps**: Animazioni di focus `graphicsLayer` da 110ms e gradienti radiali leggeri per uno scorrimento fluido su qualsiasi TV Box.
-* **APK Compatto (~5,1 MB)**: Ottimizzazione R8 e banner WebP senza SDK pubblicitari o di telemetria.
+* **APK Compatto (~5,2 MB)**: Ottimizzazione R8 e banner WebP senza SDK pubblicitari o di telemetria.
 
 ---
 

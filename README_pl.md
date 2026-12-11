@@ -42,7 +42,7 @@ Większość interfejsów Smart TV jest przeładowana banerami promocyjnymi, aut
 
 ### Wersja 5.30
 * 🎥 **YouTube TV w Trybie Mobilnym i inteligentny pływający D-Pad**: YouTube otwiera teraz interfejs **YouTube TV** również w Trybie Mobilnym z przezroczystym pływającym kontrolerem **D-Pad + Wstecz** w prawym dolnym rogu, który automatycznie znika przy starcie wideo lub reklamy, pojawia się na 10 sekund po dotknięciu górnej części ekranu i pozostawia dolne 15% wolne dla przycisku **Pomiń reklamę (Skip Ad)**.
-* 🛡️ **Selektor zdjęć bez uprawnień i Kompaktowy APK (5,12 MB)**: Usunięto szerokie uprawnienia `READ_MEDIA_*` na rzecz bezuprawnieniowego **Photo Pickera** i **SAF** systemu Android, poprawiono kierunek ikon strzałek RTL oraz zbudowano czysty kompaktowy plik APK o rozmiarze 5,12 MB.
+* 🛡️ **Selektor zdjęć bez uprawnień i Kompaktowy APK (5,19 MB)**: Usunięto szerokie uprawnienia `READ_MEDIA_*` na rzecz bezuprawnieniowego **Photo Pickera** i **SAF** systemu Android, poprawiono kierunek ikon strzałek RTL oraz zbudowano czysty kompaktowy plik APK o rozmiarze 5,19 MB.
 
 ### Wersja 5.27
 * 📱 **Jednolite ikony mobilne i karty informacji 2×2 w pionie**: W trybie mobilnym wszystkie ikony wyświetlają się jako kwadratowe ikony telefonu bez prostokątnych banerów TV, a karty informacji w pionie pokazują pierwsze 4 pozycje w 2 wierszach bez nachodzenia na ikony.
@@ -70,7 +70,7 @@ Większość interfejsów Smart TV jest przeładowana banerami promocyjnymi, aut
 
 * **Równoległe ładowanie ikon**: Pakiety, ikony i banery dekodują się współbieżnie na wielu rdzeniach CPU przy starcie.
 * **Przejścia GPU 60fps**: Animacje `graphicsLayer` (110ms) i lekkie gradienty radialne zapewniają płynność nawet na podstawowych TV Boxach.
-* **Kompaktowy APK (~5,1 MB)**: Optymalizacja R8 i banery WebP bez jakichkolwiek bibliotek reklamowych czy telemetrycznych.
+* **Kompaktowy APK (~5,2 MB)**: Optymalizacja R8 i banery WebP bez jakichkolwiek bibliotek reklamowych czy telemetrycznych.
 
 ---
 

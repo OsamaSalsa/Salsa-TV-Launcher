@@ -42,7 +42,7 @@ Veel smart-tv-interfaces staan vol reclamebanners, automatische videopreviews en
 
 ### Versie 5.30
 * 🎥 **YouTube TV in Mobiele Modus & Slimme zwevende D-Pad**: YouTube opent nu ook in Mobiele Modus de **YouTube TV**-interface met een transparante zwevende **D-Pad + Terug**-bediening rechtsonder die automatisch verdwijnt zodra een video of advertentie start, 10 seconden terugkeert bij aanraken van het bovenste deel en de onderste 15% volledig vrijhoudt om direct op **Advertentie overslaan (Skip Ad)** te tikken.
-* 🛡️ **Toestemmingsvrije Photo Picker & Compacte APK (5,12 MB)**: Brede `READ_MEDIA_*`-rechten verwijderd en vervangen door Androids toestemmingsvrije **Photo Picker** en **SAF**, RTL-pijliconen gecorrigeerd en een schone compacte APK van 5,12 MB gebouwd.
+* 🛡️ **Toestemmingsvrije Photo Picker & Compacte APK (5,19 MB)**: Brede `READ_MEDIA_*`-rechten verwijderd en vervangen door Androids toestemmingsvrije **Photo Picker** en **SAF**, RTL-pijliconen gecorrigeerd en een schone compacte APK van 5,19 MB gebouwd.
 
 ### Versie 5.27
 * 📱 **Uniforme mobiele iconen & 2×2 Info-kaarten in portretstand**: In Mobiele Modus worden alle pictogrammen als vierkante telefooniconen getoond zonder rechthoekige TV-banners, en toont de infokaart in portretstand de eerste 4 kaarten op 2 rijen zonder overlap.
@@ -70,7 +70,7 @@ Veel smart-tv-interfaces staan vol reclamebanners, automatische videopreviews en
 
 * **Parallel Voorladen van Pictogrammen**: Pakketten, pictogrammen en banners worden parallel over meerdere CPU-kernen gedecodeerd bij opstarten.
 * **GPU-versnelde 60fps-overgangen**: Hardwarematige `graphicsLayer`-animaties (110ms) en lichte radiale verlopen houden het scrollen soepel op elke TV-box.
-* **Compacte APK (~5,1 MB)**: R8-optimalisatie en WebP-compressie zonder reclame- of trackingbibliotheken.
+* **Compacte APK (~5,2 MB)**: R8-optimalisatie en WebP-compressie zonder reclame- of trackingbibliotheken.
 
 ---
 

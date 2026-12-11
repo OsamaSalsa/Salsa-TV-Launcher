@@ -42,7 +42,7 @@ Hầu hết giao diện Smart TV hiện nay chứa đầy biểu ngữ quảng c
 
 ### Phiên bản 5.30
 * 🎥 **YouTube TV Ở Chế Độ Di Động & Cụm D-Pad Nổi Thông Minh**: YouTube nay mở giao diện **YouTube TV** ngay cả trong Chế độ Di động kèm cụm nút nổi trong suốt **D-Pad + Quay lại** ở góc dưới bên phải — tự động ẩn khi video hoặc quảng cáo bắt đầu phát, hiện lại 10 giây khi chạm vùng phía trên và giữ trống hoàn toàn 15% màn hình dưới cùng để chạm **Bỏ qua quảng cáo (Skip Ad)** dễ dàng.
-* 🛡️ **Bộ Chọn Ảnh Không Cần Quyền & APK Nhỏ Gọn (5,12 MB)**: Gỡ bỏ hoàn toàn các quyền rộng `READ_MEDIA_*` và thay bằng **Photo Picker** cùng **SAF** không cần quyền của Android, sửa hướng mũi tên RTL và hoàn thiện bản APK gọn nhẹ 5,12 MB.
+* 🛡️ **Bộ Chọn Ảnh Không Cần Quyền & APK Nhỏ Gọn (5,19 MB)**: Gỡ bỏ hoàn toàn các quyền rộng `READ_MEDIA_*` và thay bằng **Photo Picker** cùng **SAF** không cần quyền của Android, sửa hướng mũi tên RTL và hoàn thiện bản APK gọn nhẹ 5,19 MB.
 
 ### Phiên bản 5.27
 * 📱 **Biểu tượng di động đồng nhất & Thẻ thông tin 2×2 ở chế độ dọc**: Trong Chế độ Di động, tất cả biểu tượng hiển thị dạng vuông không có khung chữ nhật TV, và Thẻ thông tin ở chế độ dọc hiển thị 4 mục đầu tiên trên 2 hàng không đè lên biểu tượng.
@@ -70,7 +70,7 @@ Hầu hết giao diện Smart TV hiện nay chứa đầy biểu ngữ quảng c
 
 * **Tải Trước Biểu Tượng Song Song**: Giải mã đồng thời gói ứng dụng, biểu tượng và banner trên nhiều nhân CPU khi khởi động.
 * **Chuyển Cảnh GPU 60fps**: Hiệu ứng `graphicsLayer` (110ms) và nền tỏa sáng nhẹ giúp cuộn mượt mà trên cả TV Box cấu hình thấp.
-* **APK Nhỏ Gọn (~5,1 MB)**: Thu gọn mã R8 và tối ưu ảnh WebP, không chứa thư viện quảng cáo hay theo dõi.
+* **APK Nhỏ Gọn (~5,2 MB)**: Thu gọn mã R8 và tối ưu ảnh WebP, không chứa thư viện quảng cáo hay theo dõi.
 
 ---
 

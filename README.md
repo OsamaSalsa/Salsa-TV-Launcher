@@ -42,7 +42,7 @@ Most smart TV interfaces are crowded with promotional banners, video auto-previe
 
 ### Version 5.30
 * 🎥 **YouTube TV in Mobile Mode + Smart Floating D-Pad Overlay**: Opens the full **YouTube TV** interface in Mobile Mode too, paired with a compact transparent bottom-right **D-Pad + Back** overlay featuring non-blocking touch pass-through, navigation-bar safe padding, a **bottom 15% exclusion zone** so tapping **Skip Ad** never triggers the overlay, instant auto-hide as soon as a video or ad starts playing, and 10-second inactivity hide with tap-to-wake on the upper 85% of the screen.
-* 🔒 **Zero-Permission Photo Picker & Scoped Storage (5.12 MB Build)**: Removed broad storage/media permissions (`READ_MEDIA_*`, `READ_EXTERNAL_STORAGE`, `WRITE_EXTERNAL_STORAGE`) in favor of Android's zero-permission **Photo Picker** and **Storage Access Framework (SAF)** with automatic app-private persistence, scoped downloads in **Store** and **Downloader**, cleaned translations/warnings, and a lighter **5.12 MB** compact APK.
+* 🔒 **Zero-Permission Photo Picker & Scoped Storage (5.19 MB Build)**: Removed broad storage/media permissions (`READ_MEDIA_*`, `READ_EXTERNAL_STORAGE`, `WRITE_EXTERNAL_STORAGE`) in favor of Android's zero-permission **Photo Picker** and **Storage Access Framework (SAF)** with automatic app-private persistence, scoped downloads in **Store** and **Downloader**, cleaned translations/warnings, and a lighter **5.19 MB** compact APK.
 
 ### Version 5.27
 * 📱 **One-Time Startup Mode Selector, Drag-to-Dock & Top 4 Action Targets**: Choose **TV Mode** or **Mobile Mode** on a one-time full-screen startup screen before the Default Launcher prompt (with Mobile Mode defaulting to **Auto** orientation and **Left** dock); drag apps directly into the Quick Access Dock, drag apps or channels onto the top 4 action icons (**App Info, Hide, PIN Lock, Delete**), or long-press the empty Home desktop to open **Live UI Settings**.
@@ -70,7 +70,7 @@ Most smart TV interfaces are crowded with promotional banners, video auto-previe
 
 * **Fast Parallel Preloading**: App packages, icons, and banners are decoded concurrently across multi-core CPUs at startup for responsive launch without UI stalls.
 * **GPU-Accelerated 60fps Transitions**: Hardware `graphicsLayer` focus transitions (110ms) and lightweight radial ambient gradients maintain smooth scrolling even on entry-level TV boxes.
-* **Compact Build (~5.1 MB)**: R8 code shrinking, WebP banner optimization, and zero unused assets keep the install footprint small with no background analytics or tracking services.
+* **Compact Build (~5.2 MB)**: R8 code shrinking, WebP banner optimization, and zero unused assets keep the install footprint small with no background analytics or tracking services.
 
 ---
 

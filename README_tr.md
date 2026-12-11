@@ -42,7 +42,7 @@ Günümüzdeki akıllı TV arayüzlerinin çoğu tanıtım afişleri, otomatik v
 
 ### Sürüm 5.30
 * 🎥 **Mobil Modda YouTube TV ve Akıllı Yüzen D-Pad**: YouTube artık Mobil Modda da **YouTube TV** arayüzünü açar; sağ alttaki şeffaf yüzen **D-Pad + Geri** kumandası video veya reklam başladığında otomatik gizlenir, üst bölüme dokunulunca 10 saniyeliğine geri gelir ve **Reklamı Atla (Skip Ad)** tuşuna engelsiz basılabilmesi için ekranın alt %15'ini tamamen serbest bırakır.
-* 🛡️ **İzinsiz Fotoğraf Seçici ve Kompakt APK (5,12 MB)**: Geniş `READ_MEDIA_*` izinleri kaldırılarak Android'in izin gerektirmeyen **Photo Picker** ve **SAF** araçlarına geçildi, RTL ok simgeleri düzeltildi ve temiz 5,12 MB kompakt APK oluşturuldu.
+* 🛡️ **İzinsiz Fotoğraf Seçici ve Kompakt APK (5,19 MB)**: Geniş `READ_MEDIA_*` izinleri kaldırılarak Android'in izin gerektirmeyen **Photo Picker** ve **SAF** araçlarına geçildi, RTL ok simgeleri düzeltildi ve temiz 5,19 MB kompakt APK oluşturuldu.
 
 ### Sürüm 5.27
 * 📱 **Standart Mobil İkonlar ve Dikey 2×2 Bilgi Kartları**: Mobil Modda tüm simgeler dikdörtgen TV afişi olmadan kare mobil ikon olarak görünür; dikey modda Bilgi Kartı ilk 4 seçimi 2 satırda çakışmadan gösterir ve saat küçüldüğünde üst bilgi özetini gizler.
@@ -70,7 +70,7 @@ Günümüzdeki akıllı TV arayüzlerinin çoğu tanıtım afişleri, otomatik v
 
 * **Paralel Simge Ön Yüklemesi**: Uygulama paketleri, simgeler ve afişler başlangıçta çoklu CPU çekirdeklerinde paralel olarak çözülür.
 * **GPU Hızlandırmalı 60fps Geçişler**: Donanım `graphicsLayer` animasyonları (110ms) ve hafif radyal gradyanlar giriş seviyesi TV kutularında bile akıcılık sağlar.
-* **Kompakt Boyut (~5,1 MB)**: R8 kod küçültme ve WebP optimizasyonu ile reklam veya izleme SDK'ları olmadan düşük kurulum boyutu.
+* **Kompakt Boyut (~5,2 MB)**: R8 kod küçültme ve WebP optimizasyonu ile reklam veya izleme SDK'ları olmadan düşük kurulum boyutu.
 
 ---
 

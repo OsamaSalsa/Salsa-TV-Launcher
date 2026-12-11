@@ -42,7 +42,7 @@ Sebagian besar antarmuka Smart TV penuh dengan banner promosi, pratinjau video o
 
 ### Versi 5.30
 * 🎥 **YouTube TV di Mode Seluler & D-Pad Mengambang Cerdas**: YouTube kini membuka antarmuka **YouTube TV** juga di Mode Seluler, dilengkapi kontrol mengambang transparan **D-Pad + Kembali** di kanan bawah yang otomatis sembunyi saat video/iklan mulai diputar, muncul kembali 10 detik saat bagian atas disentuh, dan membiarkan 15% bagian bawah tetap bebas agar **Lewati Iklan (Skip Ad)** bisa langsung diketuk.
-* 🛡️ **Photo Picker Tanpa Izin & APK Ringkas (5,12 MB)**: Menghapus izin luas `READ_MEDIA_*` dan menggantinya dengan **Photo Picker** serta **SAF** Android tanpa izin, memperbaiki pencerminan ikon RTL, dan menghadirkan build ringkas 5,12 MB yang bersih.
+* 🛡️ **Photo Picker Tanpa Izin & APK Ringkas (5,19 MB)**: Menghapus izin luas `READ_MEDIA_*` dan menggantinya dengan **Photo Picker** serta **SAF** Android tanpa izin, memperbaiki pencerminan ikon RTL, dan menghadirkan build ringkas 5,19 MB yang bersih.
 
 ### Versi 5.27
 * 📱 **Ikon Mobile Seragam & Kartu Info 2×2 di Mode Potret**: Dalam Mode Mobile semua ikon tampil sebagai ikon persegi tanpa banner TV persegi panjang, sementara Kartu Info potret menampilkan 4 kartu pertama dalam 2 baris tanpa tumpang tindih dengan ikon.
@@ -70,7 +70,7 @@ Sebagian besar antarmuka Smart TV penuh dengan banner promosi, pratinjau video o
 
 * **Pramuat Ikon Paralel**: Paket aplikasi, ikon, dan banner didekode secara paralel di banyak inti CPU saat startup.
 * **Transisi GPU 60fps**: Animasi fokus `graphicsLayer` (110ms) dan gradien radial ringan menjaga pengguliran tetap mulus bahkan di TV Box hemat.
-* **APK Ringkas (~5,1 MB)**: Pengurangan kode R8 dan optimasi WebP tanpa SDK iklan atau pelacakan latar belakang.
+* **APK Ringkas (~5,2 MB)**: Pengurangan kode R8 dan optimasi WebP tanpa SDK iklan atau pelacakan latar belakang.
 
 ---
 

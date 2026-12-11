@@ -42,7 +42,7 @@ La plupart des interfaces Smart TV sont encombrées de bannières promotionnelle
 
 ### Version 5.30
 * 🎥 **YouTube TV en Mode Mobile & D-Pad flottant intelligent**: YouTube ouvre désormais l'expérience **YouTube TV** même en Mode Mobile avec un pavé flottant transparent **D-Pad + Retour** en bas à droite qui se masque automatiquement au début d'une vidéo ou publicité, réapparaît 10 secondes en touchant le haut de l'écran et laisse les 15% inférieurs totalement libres pour toucher **Ignorer l'annonce (Skip Ad)**.
-* 🛡️ **Sélecteur de photos sans permission & APK Compact (5,12 Mo)**: Suppression des permissions étendues `READ_MEDIA_*` au profit du **Photo Picker** et du **SAF** Android sans permission, correction du miroir d'icônes RTL et compilation compacte propre de 5,12 Mo.
+* 🛡️ **Sélecteur de photos sans permission & APK Compact (5,19 Mo)**: Suppression des permissions étendues `READ_MEDIA_*` au profit du **Photo Picker** et du **SAF** Android sans permission, correction du miroir d'icônes RTL et compilation compacte propre de 5,19 Mo.
 
 ### Version 5.27
 * 📱 **Icônes mobiles uniformes & Cartes Info 2×2 en portrait**: En Mode Mobile, toutes les icônes s'affichent au format mobile carré uniforme sans bannières TV rectangulaires, tandis que les cartes d'info en portrait affichent les 4 premières cartes sur 2 lignes sans chevauchement et masquent le résumé supérieur après réduction de l'horloge.
@@ -70,7 +70,7 @@ La plupart des interfaces Smart TV sont encombrées de bannières promotionnelle
 
 * **Préchargement parallèle des icônes**: Décodage simultané des paquets, icônes et bannières sur plusieurs cœurs CPU au démarrage.
 * **Transitions GPU 60fps**: Animations `graphicsLayer` réactives (110ms) et dégradés radiaux légers pour une fluidité constante même sur TV Box d'entrée de gamme.
-* **Format compact (~5,1 Mo)**: Réduction R8, compression WebP et absence totale de bibliothèques publicitaires ou de télémétrie.
+* **Format compact (~5,2 Mo)**: Réduction R8, compression WebP et absence totale de bibliothèques publicitaires ou de télémétrie.
 
 ---
 
