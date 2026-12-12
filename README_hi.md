@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,21 +40,7 @@
 
 ---
 
-## 🆕 नवीनतम रिलीज़ अपडेट
-
-### संस्करण 5.30
-* 🎥 **मोबाइल मोड में YouTube TV और स्मार्ट फ़्लोटिंग D-Pad**: अब मोबाइल मोड में भी YouTube सीधे **YouTube TV** इंटरफ़ेस खोलता है, जिसमें नीचे दाईं ओर पारदर्शी **D-Pad + Back** ओवरले है जो वीडियो या विज्ञापन शुरू होते ही अपने आप छिप जाता है, ऊपरी हिस्से को छूने पर 10 सेकंड के लिए लौट आता है और **Skip Ad** टैप करने के लिए स्क्रीन का निचला 15% हिस्सा पूरी तरह खुला रखता है।
-* 🛡️ **बिना अनुमति Photo Picker और कॉम्पैक्ट बिल्ड (5.19 MB)**: व्यापक `READ_MEDIA_*` अनुमतियों को Android के बिना-अनुमति **Photo Picker** और **SAF** से बदला गया, RTL आइकन दिशा ठीक की गई और स्वच्छ 5.19 MB कॉम्पैक्ट APK तैयार किया गया।
-
-### संस्करण 5.27
-* 📱 **एकरूप मोबाइल आइकन और पोर्ट्रेट 2×2 इन्फो कार्ड**: मोबाइल मोड में सभी आइकन बिना आयताकार टीवी बैनर के मोबाइल आइकन के रूप में दिखते हैं, और पोर्ट्रेट मोड में इन्फो कार्ड पहले 4 चयनित कार्डों को 2 पंक्तियों में बिना आइकन से टकराए दिखाता है।
-* 🎛️ **पोर्ट्रेट Live सेटिंग्स में सिंगल-विंडो और कंट्रोल सेंटर सुधार**: पोर्ट्रेट मोड में Live सेटिंग्स की सेकेंडरी विंडो खुलने पर मुख्य विंडो अपने आप छिप जाती है, साथ ही ब्लूटूथ पैनल लेआउट और सेटिंग्स के सक्रिय टैब हाइलाइट को सुधारा गया है।
-
-### संस्करण 5.26
-* 📱 **पोर्ट्रेट मोड में स्थायी मोबाइल बॉटम डॉक**: पोर्ट्रेट ओरिएंटेशन में क्विक एक्सेस डॉक सिस्टम इनसेट्स के ठीक ऊपर नीचे की ओर एक फ्रॉस्टेड क्षैतिज पट्टी में बदल जाता है, जिसमें लॉन्ग-प्रेस हॉरिजॉन्टल ड्रैग-टू-रीऑर्डर शामिल है।
-* 📐 **अनुकूली पोर्ट्रेट लेआउट और मोबाइल सेटिंग्स व्यवस्था**: **सेटिंग्स** (बॉटम नेविगेशन बार), **मौसम**, **आर्थिक डैशबोर्ड**, **स्पोर्ट्स हब** और **समाचार केंद्र** में पूर्ण पोर्ट्रेट लेआउट जोड़ा गया; **प्रति पंक्ति ऐप्स** विकल्प को **मोबाइल सेटिंग्स** के भीतर रखा गया ताकि अतिरिक्त फ़ोन विकल्प केवल मोबाइल मोड सक्रिय होने पर ही दिखें।
-
-> 📜 **v3.1 से v5.30 तक** का पूरा संस्करण इतिहास **[CHANGELOG.md](CHANGELOG.md)** और **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** पर देखें।
+> 📜 **v3.1 से v5.32 तक** का पूरा संस्करण इतिहास **[CHANGELOG.md](CHANGELOG.md)** और **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** पर देखें।
 
 ---
 

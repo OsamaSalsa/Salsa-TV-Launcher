@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,21 +40,7 @@ Most smart TV interfaces are crowded with promotional banners, video auto-previe
 
 ---
 
-## 🆕 What's New (Latest Releases)
-
-### Version 5.30
-* 🎥 **YouTube TV in Mobile Mode + Smart Floating D-Pad Overlay**: Opens the full **YouTube TV** interface in Mobile Mode too, paired with a compact transparent bottom-right **D-Pad + Back** overlay featuring non-blocking touch pass-through, navigation-bar safe padding, a **bottom 15% exclusion zone** so tapping **Skip Ad** never triggers the overlay, instant auto-hide as soon as a video or ad starts playing, and 10-second inactivity hide with tap-to-wake on the upper 85% of the screen.
-* 🔒 **Zero-Permission Photo Picker & Scoped Storage (5.19 MB Build)**: Removed broad storage/media permissions (`READ_MEDIA_*`, `READ_EXTERNAL_STORAGE`, `WRITE_EXTERNAL_STORAGE`) in favor of Android's zero-permission **Photo Picker** and **Storage Access Framework (SAF)** with automatic app-private persistence, scoped downloads in **Store** and **Downloader**, cleaned translations/warnings, and a lighter **5.19 MB** compact APK.
-
-### Version 5.27
-* 📱 **One-Time Startup Mode Selector, Drag-to-Dock & Top 4 Action Targets**: Choose **TV Mode** or **Mobile Mode** on a one-time full-screen startup screen before the Default Launcher prompt (with Mobile Mode defaulting to **Auto** orientation and **Left** dock); drag apps directly into the Quick Access Dock, drag apps or channels onto the top 4 action icons (**App Info, Hide, PIN Lock, Delete**), or long-press the empty Home desktop to open **Live UI Settings**.
-* 📺 **Direct IPTV Channels & Uniform Mobile UI**: Open built-in IPTV channels directly without pressing 3 times, hide the virtual mouse pointer in Mobile Mode web portals, and enjoy uniform square mobile icons, 2×2 portrait Info Cards, and enlarged Live UI Settings that block background app taps.
-
-### Version 5.26
-* 📱 **Persistent Portrait Mobile Bottom Dock**: In portrait orientation, the Quick Access Dock turns into a frosted horizontal bar fixed at the bottom above system insets, with horizontal long-press drag-to-reorder.
-* 📐 **Adaptive Portrait Layouts & Collapsible Mobile Settings**: Added responsive portrait layouts across **Settings** (bottom navigation bar), **Weather**, **Economic Dashboard**, **Sports Hub**, and **News Center**; moved **Apps Per Row** inside **Mobile Settings** so extra phone options appear only when Mobile Mode is active.
-
-> 📜 See the full release history from **v3.1 to v5.30** in **[CHANGELOG.md](CHANGELOG.md)** and on **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 See the full release history from **v3.1 to v5.32** in **[CHANGELOG.md](CHANGELOG.md)** and on **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 

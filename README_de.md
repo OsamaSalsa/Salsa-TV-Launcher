@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,21 +40,7 @@ Viele Smart-TV-Oberflächen sind mit Werbebannern, automatischen Videovorschauen
 
 ---
 
-## 🆕 Neuigkeiten (Aktuelle Versionen)
-
-### Version 5.30
-* 🎥 **YouTube TV im Mobile-Modus & Intelligentes schwebendes D-Pad**: Öffnet **YouTube TV** nun auch im Mobile-Modus mit einem transparenten **D-Pad + Zurück**-Steuerkreuz unten rechts, das bei Video-/Werbungsstart automatisch verschwindet, bei Berührung des oberen Bereichs für 10 Sekunden erscheint und die unteren 15% für direktes Tippen auf **Überspringen (Skip Ad)** freihält.
-* 🛡️ **Foto-Auswahl ohne Berechtigungen & Schlanker Build (5,19 MB)**: Breite `READ_MEDIA_*`-Berechtigungen wurden vollständig durch Androids **Photo Picker** und **SAF** ersetzt, RTL-Pfeilsymbole korrigiert und eine saubere, fehlerfreie 5,19-MB-Kompakt-APK erstellt.
-
-### Version 5.27
-* 📱 **Einheitliche Mobile-Icons & 2×2-Info-Karten im Hochformat**: Im Mobile-Modus werden alle Startbildschirm-Symbole als einheitliche quadratische Mobile-Icons ohne rechteckige TV-Banner dargestellt; Info-Karten zeigen im Hochformat die ersten 4 ausgewählten Karten in 2 Reihen ohne Überlappung und blenden obere Info-Pillen nach dem Verkleinern der Uhr aus.
-* 🎛️ **Einzelfenster-Live-Einstellungen im Hochformat & Kontrollzentrum-Optimierung**: Im Hochformat wird das Hauptfenster der Live-UI-Einstellungen automatisch ausgeblendet, sobald ein sekundäres Optionsfenster geöffnet wird; dazu gestapelte Bluetooth-Elemente auf schmalen Displays und präzise aktive Tab-Markierung in den Einstellungen.
-
-### Version 5.26
-* 📱 **Dauerhaftes Hochformat-Dock für Mobilgeräte**: Im Hochformat verwandelt sich das Schnellzugriffs-Dock in eine feste, abgesetzte horizontale Leiste unten oberhalb der Systemleisten — inklusive horizontalem Drag-and-Drop per langem Druck.
-* 📐 **Adaptive Hochformat-Ansichten & Mobile-Einstellungen**: Vollständige Hochformat-Layouts für **Einstellungen** (untere Navigationsleiste), **Wetter**, **Wirtschaft**, **Sport-Hub** und **Nachrichten**; **Apps pro Reihe** wurde in **Mobile-Einstellungen** verschoben, sodass Handy-Optionen nur bei aktivem Mobile-Modus erscheinen.
-
-> 📜 Die vollständige Versionshistorie von **v3.1 bis v5.30** findest du in **[CHANGELOG.md](CHANGELOG.md)** und unter **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 Die vollständige Versionshistorie von **v3.1 bis v5.32** findest du in **[CHANGELOG.md](CHANGELOG.md)** und unter **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 

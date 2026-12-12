@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,21 +40,7 @@ Günümüzdeki akıllı TV arayüzlerinin çoğu tanıtım afişleri, otomatik v
 
 ---
 
-## 🆕 Yenilikler (Son Sürümler)
-
-### Sürüm 5.30
-* 🎥 **Mobil Modda YouTube TV ve Akıllı Yüzen D-Pad**: YouTube artık Mobil Modda da **YouTube TV** arayüzünü açar; sağ alttaki şeffaf yüzen **D-Pad + Geri** kumandası video veya reklam başladığında otomatik gizlenir, üst bölüme dokunulunca 10 saniyeliğine geri gelir ve **Reklamı Atla (Skip Ad)** tuşuna engelsiz basılabilmesi için ekranın alt %15'ini tamamen serbest bırakır.
-* 🛡️ **İzinsiz Fotoğraf Seçici ve Kompakt APK (5,19 MB)**: Geniş `READ_MEDIA_*` izinleri kaldırılarak Android'in izin gerektirmeyen **Photo Picker** ve **SAF** araçlarına geçildi, RTL ok simgeleri düzeltildi ve temiz 5,19 MB kompakt APK oluşturuldu.
-
-### Sürüm 5.27
-* 📱 **Standart Mobil İkonlar ve Dikey 2×2 Bilgi Kartları**: Mobil Modda tüm simgeler dikdörtgen TV afişi olmadan kare mobil ikon olarak görünür; dikey modda Bilgi Kartı ilk 4 seçimi 2 satırda çakışmadan gösterir ve saat küçüldüğünde üst bilgi özetini gizler.
-* 🎛️ **Dikey Live Ayarlarda Tek Pencere ve Kontrol Merkezi İyileştirmeleri**: Dikey modda Live ayarlarında ikincil pencere açıldığında ana pencere otomatik gizlenir; dar ekranlarda Bluetooth paneli dikey hizalanır ve Ayarlar sekme vurgusu seçili bölüme göre güncellenir.
-
-### Sürüm 5.26
-* 📱 **Dikey Mobil Modda Kalıcı Alt Dock**: Dikey yönde Hızlı Erişim Çubuğu, sistem boşluklarının üzerinde altta sabitlenen buzlu bir yatay çubuğa dönüşür ve uzun basıp sürükleyerek sıralamayı destekler.
-* 📐 **Uyarlanabilir Dikey Ekranlar ve Mobil Ayarlar**: **Ayarlar** (alt gezinme çubuğu), **Hava Durumu**, **Ekonomi**, **Spor Merkezi** ve **Haberler** için tam dikey düzenler; **Satır Başına Uygulama** seçeneği **Mobil Ayarlar** içine taşındı.
-
-> 📜 **v3.1'den v5.30'a** kadar tüm sürüm geçmişi için **[CHANGELOG.md](CHANGELOG.md)** ve **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** sayfalarına göz atın.
+> 📜 **v3.1'den v5.32'ye** kadar tüm sürüm geçmişi için **[CHANGELOG.md](CHANGELOG.md)** ve **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** sayfalarına göz atın.
 
 ---
 

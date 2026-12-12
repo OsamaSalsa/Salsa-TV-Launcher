@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,21 +40,7 @@ Veel smart-tv-interfaces staan vol reclamebanners, automatische videopreviews en
 
 ---
 
-## 🆕 Wat is nieuw (Laatste Versies)
-
-### Versie 5.30
-* 🎥 **YouTube TV in Mobiele Modus & Slimme zwevende D-Pad**: YouTube opent nu ook in Mobiele Modus de **YouTube TV**-interface met een transparante zwevende **D-Pad + Terug**-bediening rechtsonder die automatisch verdwijnt zodra een video of advertentie start, 10 seconden terugkeert bij aanraken van het bovenste deel en de onderste 15% volledig vrijhoudt om direct op **Advertentie overslaan (Skip Ad)** te tikken.
-* 🛡️ **Toestemmingsvrije Photo Picker & Compacte APK (5,19 MB)**: Brede `READ_MEDIA_*`-rechten verwijderd en vervangen door Androids toestemmingsvrije **Photo Picker** en **SAF**, RTL-pijliconen gecorrigeerd en een schone compacte APK van 5,19 MB gebouwd.
-
-### Versie 5.27
-* 📱 **Uniforme mobiele iconen & 2×2 Info-kaarten in portretstand**: In Mobiele Modus worden alle pictogrammen als vierkante telefooniconen getoond zonder rechthoekige TV-banners, en toont de infokaart in portretstand de eerste 4 kaarten op 2 rijen zonder overlap.
-* 🎛️ **Enkel venster voor Live UI in portretstand & Controlecentrum-verbeteringen**: In portretstand wordt het hoofdvenster van Live-instellingen automatisch verborgen zodra een subvenster opent, inclusief nette Bluetooth-uitlijning en juiste tabmarkering in Instellingen.
-
-### Versie 5.26
-* 📱 **Vaste portret-dock onderaan voor mobiel**: In portretstand wordt het Sneltoegangsdock een horizontale balk onderaan boven de systeemmarges, met slepen om te herschikken.
-* 📐 **Adaptieve portretschermen & Mobiele Instellingen**: Volledige portretlay-outs voor **Instellingen** (onderste navigatiebalk), **Weer**, **Economie**, **Sport** en **Nieuws**; **Apps per rij** verplaatst naar **Mobiele Instellingen**.
-
-> 📜 Bekijk het volledige versieoverzicht van **v3.1 t/m v5.30** in **[CHANGELOG.md](CHANGELOG.md)** en bij **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 Bekijk het volledige versieoverzicht van **v3.1 t/m v5.32** in **[CHANGELOG.md](CHANGELOG.md)** en bij **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 

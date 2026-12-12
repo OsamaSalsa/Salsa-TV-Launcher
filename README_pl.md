@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,21 +40,7 @@ Większość interfejsów Smart TV jest przeładowana banerami promocyjnymi, aut
 
 ---
 
-## 🆕 Co nowego (ostatnie wydania)
-
-### Wersja 5.30
-* 🎥 **YouTube TV w Trybie Mobilnym i inteligentny pływający D-Pad**: YouTube otwiera teraz interfejs **YouTube TV** również w Trybie Mobilnym z przezroczystym pływającym kontrolerem **D-Pad + Wstecz** w prawym dolnym rogu, który automatycznie znika przy starcie wideo lub reklamy, pojawia się na 10 sekund po dotknięciu górnej części ekranu i pozostawia dolne 15% wolne dla przycisku **Pomiń reklamę (Skip Ad)**.
-* 🛡️ **Selektor zdjęć bez uprawnień i Kompaktowy APK (5,19 MB)**: Usunięto szerokie uprawnienia `READ_MEDIA_*` na rzecz bezuprawnieniowego **Photo Pickera** i **SAF** systemu Android, poprawiono kierunek ikon strzałek RTL oraz zbudowano czysty kompaktowy plik APK o rozmiarze 5,19 MB.
-
-### Wersja 5.27
-* 📱 **Jednolite ikony mobilne i karty informacji 2×2 w pionie**: W trybie mobilnym wszystkie ikony wyświetlają się jako kwadratowe ikony telefonu bez prostokątnych banerów TV, a karty informacji w pionie pokazują pierwsze 4 pozycje w 2 wierszach bez nachodzenia na ikony.
-* 🎛️ **Pojedyncze okno Live UI w pionie i poprawki Centrum sterowania**: W orientacji pionowej otwarcie okna dodatkowego w Live UI automatycznie ukrywa okno główne; poprawiono też układ panelu Bluetooth oraz podświetlenie aktywnej karty w Ustawieniach.
-
-### Wersja 5.26
-* 📱 **Stały dolny dok w pionowym trybie mobilnym**: W orientacji pionowej dok szybkiego dostępu zmienia się w nieruchomy poziomy pasek u dołu nad paskiem systemowym, z możliwością zmiany kolejności przez przytrzymanie i przeciągnięcie.
-* 📐 **Adaptacyjne ekrany pionowe i Ustawienia mobilne**: Pełne układy pionowe w **Ustawieniach** (dolny pasek nawigacji), **Pogodzie**, **Ekonomii**, **Sporcie** i **Wiadomościach**; opcja **Aplikacji w rzędzie** przeniesiona do **Ustawień mobilnych**.
-
-> 📜 Pełną historię zmian od **v3.1 do v5.30** znajdziesz w **[CHANGELOG.md](CHANGELOG.md)** oraz w **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 Pełną historię zmian od **v3.1 do v5.32** znajdziesz w **[CHANGELOG.md](CHANGELOG.md)** oraz w **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 

@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,21 +40,7 @@
 
 ---
 
-## 🆕 Τι Νέο Υπάρχει (Τελευταίες Εκδόσεις)
-
-### Έκδοση 5.30
-* 🎥 **YouTube TV σε Λειτουργία Κινητού & Έξυπνο Αιωρούμενο D-Pad**: Το YouTube ανοίγει πλέον την εμπειρία **YouTube TV** και σε Λειτουργία Κινητού με διαφανές αιωρούμενο **D-Pad + Πίσω** κάτω δεξιά, που κρύβεται αυτόματα μόλις ξεκινήσει βίντεο ή διαφήμιση, επανεμφανίζεται για 10 δευτ. με άγγιγμα στο επάνω μέρος και αφήνει ανεμπόδιστο το κάτω 15% για άμεσο πάτημα **Παράλειψη διαφήμισης (Skip Ad)**.
-* 🛡️ **Επιλογέας Φωτογραφιών χωρίς άδειες & Συμπαγές APK (5,19 MB)**: Αφαιρέθηκαν οι ευρείες άδειες `READ_MEDIA_*` υπέρ των **Photo Picker** και **SAF** του Android χωρίς άδειες, διορθώθηκαν τα εικονίδια RTL και δημιουργήθηκε καθαρό συμπαγές APK 5,19 MB.
-
-### Έκδοση 5.27
-* 📱 **Ομοιόμορφα εικονίδια κινητού & Κάρτες πληροφοριών 2×2 σε κάθετη προβολή**: Στη Λειτουργία Κινητού όλα τα εικονίδια εμφανίζονται ως τετράγωνα εικονίδια χωρίς ορθογώνια banner TV, ενώ οι κάρτες πληροφοριών σε κάθετη προβολή δείχνουν τις 4 πρώτες επιλογές σε 2 σειρές χωρίς επικάλυψη.
-* 🎛️ **Μονό παράθυρο Live UI σε κάθετη προβολή & βελτιώσεις Κέντρου Ελέγχου**: Σε κάθετη προβολή, το άνοιγμα δευτερεύοντος παραθύρου στο Live UI κρύβει αυτόματα το κύριο παράθυρο, μαζί με βελτιωμένη διάταξη Bluetooth και σωστή επισήμανση ενεργής καρτέλας στις Ρυθμίσεις.
-
-### Έκδοση 5.26
-* 📱 **Μόνιμο Κάτω Dock σε Κατακόρυφη Λειτουργία Κινητού**: Στον κατακόρυφο προσανατολισμό, η μπάρα Γρήγορης Πρόσβασης μετατρέπεται σε σταθερή οριζόντια μπάρα στο κάτω μέρος πάνω από τα περιθώρια συστήματος, με μεταφορά/αναδιάταξη.
-* 📐 **Προσαρμοστικές Κατακόρυφες Οθόνες & Ρυθμίσεις Κινητού**: Πλήρεις κατακόρυφες διατάξεις για **Ρυθμίσεις** (κάτω γραμμή πλοήγησης), **Καιρό**, **Οικονομία**, **Αθλητικά** και **Ειδήσεις**· η επιλογή **Εφαρμογές ανά σειρά** μεταφέρθηκε στις **Ρυθμίσεις Κινητού**.
-
-> 📜 Δείτε το πλήρες ιστορικό από την **v3.1 έως την v5.30** στο **[CHANGELOG.md](CHANGELOG.md)** και στο **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 Δείτε το πλήρες ιστορικό από την **v3.1 έως την v5.32** στο **[CHANGELOG.md](CHANGELOG.md)** και στο **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 

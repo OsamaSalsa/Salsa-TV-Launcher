@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,21 +40,7 @@ Sebagian besar antarmuka Smart TV penuh dengan banner promosi, pratinjau video o
 
 ---
 
-## 🆕 Yang Baru (Rilis Terbaru)
-
-### Versi 5.30
-* 🎥 **YouTube TV di Mode Seluler & D-Pad Mengambang Cerdas**: YouTube kini membuka antarmuka **YouTube TV** juga di Mode Seluler, dilengkapi kontrol mengambang transparan **D-Pad + Kembali** di kanan bawah yang otomatis sembunyi saat video/iklan mulai diputar, muncul kembali 10 detik saat bagian atas disentuh, dan membiarkan 15% bagian bawah tetap bebas agar **Lewati Iklan (Skip Ad)** bisa langsung diketuk.
-* 🛡️ **Photo Picker Tanpa Izin & APK Ringkas (5,19 MB)**: Menghapus izin luas `READ_MEDIA_*` dan menggantinya dengan **Photo Picker** serta **SAF** Android tanpa izin, memperbaiki pencerminan ikon RTL, dan menghadirkan build ringkas 5,19 MB yang bersih.
-
-### Versi 5.27
-* 📱 **Ikon Mobile Seragam & Kartu Info 2×2 di Mode Potret**: Dalam Mode Mobile semua ikon tampil sebagai ikon persegi tanpa banner TV persegi panjang, sementara Kartu Info potret menampilkan 4 kartu pertama dalam 2 baris tanpa tumpang tindih dengan ikon.
-* 🎛️ **Jendela Tunggal Pengaturan Live di Potret & Perbaikan Pusat Kontrol**: Dalam mode potret, membuka jendela sekunder di Pengaturan Live otomatis menyembunyikan jendela utama, ditambah tata letak Bluetooth vertikal dan sorotan tab aktif yang akurat di Pengaturan.
-
-### Versi 5.26
-* 📱 **Dock Bawah Persisten di Mode Potret Seluler**: Dalam orientasi potret, Dock Akses Cepat menjadi bilah horizontal buram yang tetap di bagian bawah di atas area sistem, mendukung seret-untuk-mengurutkan dengan tekan lama.
-* 📐 **Layar Potret Adaptif & Pengaturan Seluler**: Tata letak potret responsif di **Pengaturan** (bilah navigasi bawah), **Cuaca**, **Ekonomi**, **Olahraga**, dan **Berita**; opsi **Aplikasi Per Baris** dipindahkan ke dalam **Pengaturan Seluler**.
-
-> 📜 Lihat riwayat rilis lengkap dari **v3.1 hingga v5.30** di **[CHANGELOG.md](CHANGELOG.md)** dan **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 Lihat riwayat rilis lengkap dari **v3.1 hingga v5.32** di **[CHANGELOG.md](CHANGELOG.md)** dan **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 

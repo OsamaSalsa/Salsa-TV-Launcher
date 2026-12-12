@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,21 +40,7 @@ Hầu hết giao diện Smart TV hiện nay chứa đầy biểu ngữ quảng c
 
 ---
 
-## 🆕 Có Gì Mới (Phiên Bản Gần Đây)
-
-### Phiên bản 5.30
-* 🎥 **YouTube TV Ở Chế Độ Di Động & Cụm D-Pad Nổi Thông Minh**: YouTube nay mở giao diện **YouTube TV** ngay cả trong Chế độ Di động kèm cụm nút nổi trong suốt **D-Pad + Quay lại** ở góc dưới bên phải — tự động ẩn khi video hoặc quảng cáo bắt đầu phát, hiện lại 10 giây khi chạm vùng phía trên và giữ trống hoàn toàn 15% màn hình dưới cùng để chạm **Bỏ qua quảng cáo (Skip Ad)** dễ dàng.
-* 🛡️ **Bộ Chọn Ảnh Không Cần Quyền & APK Nhỏ Gọn (5,19 MB)**: Gỡ bỏ hoàn toàn các quyền rộng `READ_MEDIA_*` và thay bằng **Photo Picker** cùng **SAF** không cần quyền của Android, sửa hướng mũi tên RTL và hoàn thiện bản APK gọn nhẹ 5,19 MB.
-
-### Phiên bản 5.27
-* 📱 **Biểu tượng di động đồng nhất & Thẻ thông tin 2×2 ở chế độ dọc**: Trong Chế độ Di động, tất cả biểu tượng hiển thị dạng vuông không có khung chữ nhật TV, và Thẻ thông tin ở chế độ dọc hiển thị 4 mục đầu tiên trên 2 hàng không đè lên biểu tượng.
-* 🎛️ **Cửa sổ đơn cho Cài đặt Live dọc & Cải thiện Trung tâm điều khiển**: Ở chế độ dọc, khi mở cửa sổ phụ trong Cài đặt Live thì cửa sổ chính tự động ẩn đi, cùng bố cục Bluetooth gọn gàng và tô sáng đúng tab đang chọn trong Cài đặt.
-
-### Phiên bản 5.26
-* 📱 **Thanh Dock Đáy Cố Định Cho Di Động Dọc**: Ở hướng dọc, Dock Truy Cập Nhanh chuyển thành thanh ngang cố định ở đáy phía trên phần lề hệ thống, hỗ trợ nhấn giữ kéo để sắp xếp.
-* 📐 **Màn Hình Dọc Thích Ứng & Cài Đặt Di Động**: Bố cục dọc đầy đủ cho **Cài đặt** (thanh điều hướng dưới), **Thời tiết**, **Kinh tế**, **Thể thao** và **Tin tức**; chuyển **Số ứng dụng mỗi hàng** vào **Cài đặt Di động**.
-
-> 📜 Xem toàn bộ lịch sử từ **v3.1 đến v5.30** tại **[CHANGELOG.md](CHANGELOG.md)** và **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 Xem toàn bộ lịch sử từ **v3.1 đến v5.32** tại **[CHANGELOG.md](CHANGELOG.md)** và **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 

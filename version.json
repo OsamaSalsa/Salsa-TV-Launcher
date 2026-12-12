@@ -1,9 +1,9 @@
 {
-  "versionCode": 53,
-  "versionName": "5.31",
+  "versionCode": 54,
+  "versionName": "5.32",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "62162278107b486065806e8cd03243d23f30656650e4851f7182f84ff5576999",
-  "changelog": "Salsa TV Launcher v5.31 (Compact) - Background downloads retention across apps, instant launcher return without splash screen flash, verified multi-language sports results syncing, and stability updates.",
+  "sha256": "b9e45e6a2628f233cd3e7e865d3ca3e22b63dd64f6191f5b56299e0bb4077e08",
+  "changelog": "Salsa TV Launcher v5.32 (Compact) - Localized Ambient Color Spill across all screens except Kids Mode, 10 Dark Velvet Wall themes for Default Dark Theme, unified shared sequential download queue between Salsa Store and Downloader with Start Now override and reliable background saving, shared dimmed wallpaper in Store and Downloader with toned-down rose accents, high-blur volumetric clouds and soft-blur snow on Weather/Screensaver, Economic Back button, and profile switch header collapse fix.",
   "mandatory": false,
   "apkChunks": 3
 }

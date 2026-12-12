@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,21 +40,7 @@ Molte interfacce Smart TV sono piene di banner promozionali, anteprime video aut
 
 ---
 
-## 🆕 Novità (Ultime Versioni)
-
-### Versione 5.30
-* 🎥 **YouTube TV in Modalità Mobile & D-Pad flottante intelligente**: YouTube apre ora l'interfaccia **YouTube TV** anche in Modalità Mobile con un controllo flottante trasparente **D-Pad + Indietro** in basso a destra che si nasconde automaticamente all'avvio di video o pubblicità, riappare per 10 secondi toccando la parte superiore e lascia libero il 15% inferiore per toccare **Salta annuncio (Skip Ad)** senza ostacoli.
-* 🛡️ **Photo Picker senza permessi & APK Compatto (5,19 MB)**: Rimossi i permessi estesi `READ_MEDIA_*` a favore di **Photo Picker** e **SAF** di Android senza permessi, corretto il mirroring delle frecce RTL e compilata una build compatta pulita da 5,19 MB.
-
-### Versione 5.27
-* 📱 **Icone mobili uniformi e Schede Info 2×2 in verticale**: In Modalità Mobile tutte le icone vengono mostrate come icone mobili quadrate senza banner TV rettangolari, mentre le schede info in verticale mostrano le prime 4 schede su 2 righe senza sovrapporsi alle icone e senza pillole superiori quando l'orologio si riduce.
-* 🎛️ **Finestra singola Live UI in verticale e Centro di Controllo ottimizzato**: In verticale l'apertura di una finestra secondaria in Live UI nasconde automaticamente la finestra principale, con disposizione verticale del pannello Bluetooth ed evidenziazione precisa della scheda attiva nelle Impostazioni.
-
-### Versione 5.26
-* 📱 **Dock inferiore persistente in verticale su Mobile**: In orientamento verticale, la Dock di Accesso Rapido si trasforma in una barra orizzontale fissa in basso sopra le aree di sistema, con trascinamento orizzontale per riordinare.
-* 📐 **Schermate verticali adattive & Impostazioni Mobile**: Layout verticale completo per **Impostazioni** (barra inferiore), **Meteo**, **Dashboard Economica**, **Hub Sportivo** e **Notizie**; l'opzione **App per riga** è stata spostata in **Impostazioni Mobile**.
-
-> 📜 Consulta la cronologia completa dalla **v3.1 alla v5.30** in **[CHANGELOG.md](CHANGELOG.md)** e su **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 Consulta la cronologia completa dalla **v3.1 alla v5.32** in **[CHANGELOG.md](CHANGELOG.md)** e su **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 

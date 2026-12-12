@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,21 +40,7 @@
 
 ---
 
-## 🆕 最新更新（近期版本）
-
-### 版本 5.30
-* 🎥 **移动模式 YouTube TV 与智能悬浮方向键**：现在移动模式下也默认以 **YouTube TV** 界面打开，右下角配有透明悬浮 **D-Pad + 返回** 控件——视频或广告一开始播放即自动隐藏，轻触屏幕上方可重新呼出 10 秒，同时屏幕底部 15% 保持完全无遮挡，方便直接点击 **跳过广告 (Skip Ad)**。
-* 🛡️ **零权限照片选择器与紧凑构建（5.19 MB）**：彻底移除宽泛的 `READ_MEDIA_*` 权限并改用 Android 零权限 **Photo Picker** 与 **SAF** 选择器，修复 RTL 箭头镜像，产出干净无警告的 5.19 MB 紧凑版 APK。
-
-### 版本 5.27
-* 📱 **统一手机图标样式与竖屏 2×2 信息卡片**：开启手机模式后所有图标均以标准方形手机图标显示（无矩形电视横幅）；竖屏模式下信息卡片仅以两行显示前 4 项（每行 2 个），避免与抬高的图标重叠，并在时钟缩小后隐藏顶部信息摘要。
-* 🎛️ **竖屏实时设置 (Live) 单窗口切换与控制中心优化**：竖屏下在实时设置中打开二级子窗口时自动隐藏主窗口以避免并排拥挤，同时优化了窄屏蓝牙面板排版及设置页底部当前标签的黄色高亮状态。
-
-### 版本 5.26
-* 📱 **竖屏移动模式常驻底部快捷栏**：在竖屏方向下，快速访问栏会变为固定在底部系统边距上方的磨砂水平栏，支持长按水平拖拽排序。
-* 📐 **自适应竖屏页面与移动设置整理**：为 **设置**（底部导航栏）、**天气**、**经济看板**、**体育中心** 和 **新闻中心** 全面适配竖屏布局，并将 **每行应用数** 移入 **移动设置** 中按需显示。
-
-> 📜 查看从 **v3.1 到 v5.30** 的完整更新记录，请参阅 **[CHANGELOG.md](CHANGELOG.md)** 及 **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**。
+> 📜 查看从 **v3.1 到 v5.32** 的完整更新记录，请参阅 **[CHANGELOG.md](CHANGELOG.md)** 及 **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**。
 
 ---
 

@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,21 +40,7 @@
 
 ---
 
-## 🆕 Что нового (последние версии)
-
-### Версия 5.30
-* 🎥 **YouTube TV в мобильном режиме и умный плавающий D-Pad**: YouTube теперь открывает интерфейс **YouTube TV** и в мобильном режиме с прозрачным плавающим блоком **D-Pad + Назад** в правом нижнем углу — он автоматически скрывается при запуске видео или рекламы, появляется на 10 секунд по касанию верхней части экрана и оставляет нижние 15% свободными для нажатия **Пропустить (Skip Ad)**.
-* 🛡️ **Выбор фото без разрешений и компактный APK (5,19 МБ)**: Широкие разрешения `READ_MEDIA_*` полностью заменены на системные **Photo Picker** и **SAF** без запроса разрешений, исправлено отражение стрелок RTL и собрана чистая компактная версия APK размером 5,19 МБ.
-
-### Версия 5.27
-* 📱 **Единые мобильные иконки и инфо-карточки 2×2 в портретном режиме**: В мобильном режиме все иконки отображаются как квадратные мобильные значки без прямоугольных ТВ-баннеров, а панель информации в портрете показывает первые 4 карточки в 2 ряда без наложения на иконки и скрывает верхнюю сводку после уменьшения часов.
-* 🎛️ **Одиночное окно Live UI в портрете и улучшенный Центр управления**: В портретном режиме при открытии дополнительного окна в Live UI основное окно автоматически скрывается; также исправлено наложение текста Bluetooth и подсветка активной вкладки в Настройках.
-
-### Версия 5.26
-* 📱 **Фиксированный нижний док в портретном мобильном режиме**: В портретной ориентации док быстрого доступа превращается в горизонтальную панель внизу над системными отступами с перетаскиванием по долгому нажатию.
-* 📐 **Адаптивные портретные экраны и мобильные настройки**: Полная портретная вёрстка для **Настроек** (нижняя навигация), **Погоды**, **Экономики**, **Спорта** и **Новостей**; параметр **Приложений в ряду** перенесён в **Мобильные настройки**.
-
-> 📜 Полную историю версий от **v3.1 до v5.30** смотрите в **[CHANGELOG.md](CHANGELOG.md)** и на **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 Полную историю версий от **v3.1 до v5.32** смотрите в **[CHANGELOG.md](CHANGELOG.md)** и на **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 

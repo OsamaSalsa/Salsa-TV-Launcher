@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,21 +40,7 @@
 
 ---
 
-## 🆕 최신 릴리스 소식
-
-### 버전 5.30
-* 🎥 **모바일 모드 YouTube TV 및 스마트 플로팅 D-Pad**: 모바일 모드에서도 **YouTube TV** 인터페이스로 열리며, 우측 하단 투명 플로팅 **D-Pad + 뒤로가기** 컨트롤이 영상·광고 재생 시 자동으로 숨겨지고 상단 터치 시 10초간 다시 표시되며, 하단 15% 영역은 **광고 건너뛰기(Skip Ad)**를 막힘없이 탭할 수 있도록 비워둡니다.
-* 🛡️ **권한 없는 포토 피커 및 콤팩트 빌드 (5.19 MB)**: 광범위한 `READ_MEDIA_*` 권한을 제거하고 Android 무권한 **Photo Picker**와 **SAF**로 전면 교체했으며, RTL 화살표 방향을 수정하고 깔끔한 5.19 MB 콤팩트 APK를 빌드했습니다.
-
-### 버전 5.27
-* 📱 **통일된 모바일 아이콘 및 세로 모드 2×2 정보 카드**: 모바일 모드 활성화 시 모든 아이콘이 직사각형 TV 배너 없는 정사각형 모바일 아이콘으로 표시되며, 세로 모드 정보 카드는 처음 4개 항목을 2줄(줄당 2개)로 아이콘과 겹치지 않게 표시합니다.
-* 🎛️ **세로 모드 Live 설정 단일 창 전환 및 제어 센터 개선**: 세로 모드에서 Live 설정의 보조 창을 열면 메인 창이 자동으로 숨겨져 겹침을 방지하며, 블루투스 패널 정렬과 설정 탭의 노란색 활성 강조 표시를 수정했습니다.
-
-### 버전 5.26
-* 📱 **세로 모드 고정형 모바일 하단 독(Dock)**: 세로 화면 방향에서 빠른 실행 독이 시스템 인셋 위 하단에 고정된 반투명 가로 막대로 전환되며, 길게 눌러 가로 드래그로 순서를 변경할 수 있습니다.
-* 📐 **세로 화면 반응형 레이아웃 및 모바일 설정 정리**: **설정**(하단 내비게이션 바), **날씨**, **경제 대시보드**, **스포츠 허브**, **뉴스 센터** 전반에 세로 반응형 레이아웃을 추가했으며, **행당 앱 수** 옵션을 **모바일 설정** 안으로 이동해 모바일 모드가 켜진 경우에만 표시되도록 정리했습니다.
-
-> 📜 **v3.1부터 v5.30까지**의 전체 릴리스 기록은 **[CHANGELOG.md](CHANGELOG.md)** 및 **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**에서 확인하세요.
+> 📜 **v3.1부터 v5.32까지**의 전체 릴리스 기록은 **[CHANGELOG.md](CHANGELOG.md)** 및 **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**에서 확인하세요.
 
 ---
 

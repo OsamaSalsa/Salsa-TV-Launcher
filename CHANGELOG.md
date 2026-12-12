@@ -4,6 +4,14 @@
 
 ---
 
+## Version 5.32
+- 🎨 **Localized Ambient Color Spill (App-Wide Except Kids Mode)**: Replaced full-screen dynamic background color shifts with a smooth, localized ambient color spill radiating softly behind focused cards across all screens and pages (excluding Kids Mode) over every wallpaper type.
+- 🌑 **10 Dark Velvet Wall Themes (Default Dark Theme)**: Added 10 curated dark velvet architectural wall presets integrated natively with the Default Dark Theme for an OLED-friendly cinematic backdrop.
+- 📥 **Unified Shared Sequential Download Queue (Store & Downloader)**: Merged active and completed downloads into a single shared queue and file list across **Salsa Store** and **Downloader**, ensuring files that complete after leaving the screen remain reliably saved and visible when returning. Queue multiple files sequentially (auto-starting the next file after the active one finishes) with a manual **Start Now** override to prioritize any queued item immediately, plus improved TV D-pad focus inside download dialogs.
+- 🎭 **Shared Dimmed Wallpaper in Store & Downloader**: Both **Salsa Store** and **Downloader** now share your selected wallpaper with a comfortable dimmed overlay, paired with toned-down rose accents in Downloader for balanced readability.
+- ☁️ **High-Blur Volumetric Clouds & Soft-Blur Snow (Weather & Screensaver)**: Enhanced Weather clouds with high-blur volumetric softness and added subtle depth-of-field blur to snow particles across Weather and Screensaver scenes for a more realistic atmospheric look.
+- 🛠️ **Profile Switch Header Fix & Economic Back Button**: Fixed a layout bug where switching user profiles prevented the Home top header and clock from collapsing when scrolling apps (eliminating app/clock overlap), and added a dedicated Back button to the Economic Dashboard.
+
 ## Version 5.30
 - 🎥 **YouTube TV in Mobile Mode + Smart Floating D-Pad Overlay**: Opens the full **YouTube TV** interface in Mobile Mode too, paired with a compact, semi-transparent bottom-right D-Pad + Back overlay with non-blocking touch pass-through, navigation-bar safe padding, a **bottom 15% exclusion zone** so tapping **Skip Ad** or player controls never summons the overlay, instant auto-hide as soon as a video or ad starts playing, and automatic 10-second inactivity hide with tap-to-wake on the upper 85% of the screen.
 - 🔒 **Zero-Permission Play-Compliant Media & Scoped Downloads**: Removed broad storage/media permissions (`READ_MEDIA_IMAGES`, `READ_MEDIA_VIDEO`, `READ_MEDIA_AUDIO`, `READ_EXTERNAL_STORAGE`, `WRITE_EXTERNAL_STORAGE`), migrating wallpaper, slideshow, screensaver video, audio, and folder selection to Android's zero-permission **Photo Picker** and **Storage Access Framework (SAF)** with automatic app-private persistence, while **Store** and **Downloader** save cleanly to app-scoped storage (with MediaStore mirroring on Android 10+).

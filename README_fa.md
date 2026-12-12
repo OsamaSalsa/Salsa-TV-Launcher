@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,21 +42,7 @@
 
 ---
 
-## 🆕 تازه‌های آخرین نسخه‌ها
-
-### نسخه 5.30
-* 🎥 **یوتیوب TV در حالت موبایل و کنترلر شناور هوشمند D-Pad**: یوتیوب اکنون در حالت موبایل نیز با رابط **YouTube TV** و یک کنترلر شناور شفاف **D-Pad + بازگشت** در گوشه پایین سمت راست باز می‌شود که با شروع پخش ویدیو یا تبلیغ به‌طور خودکار پنهان می‌شود، با لمس بخش بالایی به مدت 10 ثانیه ظاهر می‌گردد و 15% پایین صفحه را برای لمس مستقیم دکمه **رد کردن تبلیغ (Skip Ad)** کاملاً آزاد نگه می‌دارد.
-* 🛡️ **انتخابگر عکس بدون نیاز به مجوز و ساخت فشرده (5.19 مگابایت)**: مجوزهای گسترده `READ_MEDIA_*` حذف و با **Photo Picker** و **SAF** بدون مجوز اندروید جایگزین شدند؛ جهت آیکون‌های راست‌به‌چپ (RTL) اصلاح شد و نسخه فشرده و تمیز 5.19 مگابایتی آماده گردید.
-
-### نسخه 5.27
-* 📱 **آیکون‌های یکپارچه موبایل و کارت‌های اطلاعات ۲×۲ در حالت عمودی**: در حالت موبایل همه آیکون‌ها بدون بنر مستطیلی تلویزیون به شکل آیکون موبایل نمایش داده می‌شوند و کارت اطلاعات در حالت عمودی ۴ مورد اول را در ۲ سطر بدون تداخل با آیکون‌ها نشان می‌دهد.
-* 🎛️ **پنجره تکی در تنظیمات زنده (Live) عمودی و بهبود مرکز کنترل**: در حالت عمودی با باز شدن پنجره فرعی در تنظیمات Live، پنجره اصلی به‌طور خودکار پنهان می‌شود؛ همچنین چیدمان بخش بلوتوث و هایلایت زرد تب فعال در تنظیمات اصلاح شده است.
-
-### نسخه 5.26
-* 📱 **داک پایینی ثابت موبایل در حالت عمودی**: در جهت عمودی (Portrait)، داک دسترسی سریع به یک نوار افقی مات در پایین صفحه (بالای نوارهای سیستم) تبدیل می‌شود و از جابه‌جایی افقی با لمس طولانی پشتیبانی می‌کند.
-* 📐 **چیدمان عمودی تطبیقی و ساماندهی تنظیمات موبایل**: چیدمان کامل عمودی به **تنظیمات** (نوار ناوبری پایین)، **آب‌وهوا**، **داشبورد اقتصاد**، **مرکز ورزش** و **مرکز اخبار** اضافه شد؛ گزینه **تعداد برنامه‌ها در هر ردیف** به درون **تنظیمات موبایل** منتقل شد تا گزینه‌های اضافه گوشی تنها هنگام فعال بودن حالت موبایل نمایش داده شوند.
-
-> 📜 تاریخچه کامل انتشارها از **v3.1 تا v5.30** را در **[CHANGELOG.md](CHANGELOG.md)** و **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** ببینید.
+> 📜 تاریخچه کامل انتشارها از **v3.1 تا v5.32** را در **[CHANGELOG.md](CHANGELOG.md)** و **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** ببینید.
 
 ---
 

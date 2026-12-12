@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,21 +42,7 @@
 
 ---
 
-## 🆕 أحدث الميزات والإصدارات
-
-### الإصدار 5.30
-* 🎥 **يوتيوب TV في وضع الموبايل + أسهم تنقل عائمة ذكية**: فتح واجهة **YouTube TV** الكاملة حتى في وضع الموبايل، مع أسهم تنقل شفافة مدمجة وزر **رجوع** بالزاوية السفلية اليمنى بتمرير كامل للمسات دون حجب الصفحة، وهامش أمان لشريط النظام، و**منطقة استثناء 15% بالأسفل** للضغط على **Skip Ad** بحرية، واختفاء فوري بمجرد تشغيل الفيديو أو الإعلان، واختفاء تلقائي بعد 10 ثوانٍ من عدم اللمس مع إعادة إظهارها بلمس الجزء العلوي (85%) من الشاشة.
-* 🔒 **اختيار الوسائط بدون أذونات وتخزين معزول (حجم 5.19 ميجابايت)**: إزالة أذونات التخزين والوسائط الواسعة (`READ_MEDIA_*` و `READ_EXTERNAL_STORAGE` و `WRITE_EXTERNAL_STORAGE`) والانتقال بالكامل لمنتقي الصور الرسمي (**Photo Picker**) و**SAF** مع حفظ تلقائي للملفات المختارة داخل التطبيق، وتحميل معزول في **المتجر** و**داونلودر**، وتنظيف الترجمات اليتيمة وتقليص الحزمة إلى **5.19 ميجابايت**.
-
-### الإصدار 5.27
-* 📱 **شاشة اختيار الوضع عند البدء + السحب إلى Dock وشريط الإجراءات العلوي**: نافذة بملء الشاشة تظهر مرة واحدة عند أول تشغيل لاختيار **وضع التلفاز** أو **وضع الموبايل** قبل نافذة اللانشر الافتراضي (مع ضبط افتراضي للموبايل على اتجاه **Auto** وشريط الوصول السريع على **اليسار**)، مع إمكانية سحب أي تطبيق وإفلاته مباشرة داخل **Dock**، أو سحب التطبيق/القناة إلى الأيقونات الأربع بالأعلى (**معلومات التطبيق، الإخفاء، القفل بـ PIN، الحذف**)، والضغط المطول على سطح المكتب لفتح الإعدادات الحية **Live**.
-* 📺 **فتح القنوات مباشرة وتوحيد واجهة الموبايل**: فتح القنوات المدمجة مباشرة بدون الضغط 3 مرات، إخفاء مؤشر الماوس الافتراضي في تطبيقات الويب بوضع الموبايل، عرض أيقونات الموبايل المربعة الموحدة وبطاقات المعلومات 2×2 بالوضع الطولي، وتكبير نافذة الإعدادات الحية مع منع فتح أي تطبيق بالخلفية أثناء فتحها.
-
-### الإصدار 5.26
-* 📱 **شريط وصول سريع (Dock) سفلي ثابت للموبايل في الوضع العمودي**: يتحول شريط الوصول السريع في الاتجاه الطولي إلى شريط زجاجي ثابت بالأسفل ضمن منطقة مخصصة لا تتداخل مع التطبيقات، مع دعم السحب الأفقي بالضغط الطويل لترتيب الأيقونات.
-* 📐 **توافق عمودي شامل للشاشات + تنظيم إعدادات الموبايل**: تخطيط عمودي كامل في **الإعدادات** (مع شريط تنقل سفلي)، و**الطقس**، و**الاقتصاد**، و**الرياضة**، و**الأخبار**؛ ونقل خيار **عدد التطبيقات في الصف** داخل **إعدادات الموبايل** لإظهار خيارات الهاتف فقط عند تفعيل وضع الموبايل.
-
-> 📜 للاطلاع على سجل التحديثات الكامل من **الإصدار 3.1 حتى 5.30**، راجع **[CHANGELOG.md](CHANGELOG.md)** أو صفحة **[إصدارات GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 للاطلاع على سجل التحديثات الكامل من **الإصدار 3.1 حتى 5.32**، راجع **[CHANGELOG.md](CHANGELOG.md)** أو صفحة **[إصدارات GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 

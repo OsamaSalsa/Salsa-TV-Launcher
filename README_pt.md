@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,21 +40,7 @@ A maioria das interfaces de Smart TV está lotada de banners promocionais, pré-
 
 ---
 
-## 🆕 Novidades (Últimas Versões)
-
-### Versão 5.30
-* 🎥 **YouTube TV no Modo Mobile e D-Pad flutuante inteligente**: O YouTube agora abre a interface **YouTube TV** também no Modo Mobile, com um controle flutuante transparente **D-Pad + Voltar** no canto inferior direito que se oculta automaticamente ao iniciar um vídeo ou anúncio, reaparece por 10 segundos ao tocar na parte superior e deixa os 15% inferiores livres para tocar em **Pular anúncio (Skip Ad)** sem bloqueios.
-* 🛡️ **Seletor de Fotos sem permissões e APK Compacto (5,19 MB)**: Permissões amplas `READ_MEDIA_*` removidas e substituídas pelo **Photo Picker** e **SAF** do Android sem permissões, setas RTL corrigidas e compilação compacta limpa de 5,19 MB.
-
-### Versão 5.27
-* 📱 **Ícones móveis uniformes e Cartões Info 2×2 em retrato**: No Modo Mobile todos os ícones aparecem no formato quadrado móvel sem banners retangulares de TV, enquanto os cartões de informação em retrato exibem os 4 primeiros cartões em 2 linhas sem sobreposição e ocultam o resumo superior após reduzir o relógio.
-* 🎛️ **Janela única no Live UI em retrato e Central de Controle ajustada**: Em retrato, abrir uma janela secundária nas configurações Live oculta automaticamente a janela principal, além de alinhar verticalmente o painel Bluetooth e destacar corretamente a aba ativa nas Configurações.
-
-### Versão 5.26
-* 📱 **Dock Inferior Fixo em Retrato no Celular**: Na orientação retrato, a Dock de Acesso Rápido vira uma barra horizontal fixa na base acima dos controles do sistema, com reordenação por toque longo e arrasto.
-* 📐 **Telas Verticais Adaptativas e Ajustes Móveis**: Layouts em retrato completos em **Configurações** (barra inferior), **Clima**, **Economia**, **Esportes** e **Notícias**; **Apps por linha** movido para **Ajustes Móveis**.
-
-> 📜 Veja o histórico completo da **v3.1 à v5.30** em **[CHANGELOG.md](CHANGELOG.md)** e no **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 Veja o histórico completo da **v3.1 à v5.32** em **[CHANGELOG.md](CHANGELOG.md)** e no **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 

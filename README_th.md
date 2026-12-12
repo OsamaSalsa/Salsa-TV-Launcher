@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,21 +40,7 @@
 
 ---
 
-## 🆕 มีอะไรใหม่ (เวอร์ชันล่าสุด)
-
-### เวอร์ชัน 5.30
-* 🎥 **YouTube TV ในโหมดมือถือ & ปุ่มลอย D-Pad อัจฉริยะ**: เปิดใช้งานอินเทอร์เฟซ **YouTube TV** ในโหมดมือถือด้วย พร้อมแผงควบคุมลอยโปร่งแสง **D-Pad + ย้อนกลับ** ที่มุมขวาล่างซึ่งซ่อนตัวอัตโนมัติทันทีที่วิดีโอหรือโฆษณาเริ่มเล่น แสดงกลับมา 10 วินาทีเมื่อแตะส่วนบน และเว้นพื้นที่ด้านล่าง 15% ให้แตะ **ข้ามโฆษณา (Skip Ad)** ได้โดยตรงไม่ถูกบัง
-* 🛡️ **ตัวเลือกรูปภาพแบบไม่ขอสิทธิ์ & APK กะทัดรัด (5.19 MB)**: ลบสิทธิ์สื่อวงกว้าง `READ_MEDIA_*` ออกทั้งหมดและเปลี่ยนมาใช้ **Photo Picker** และ **SAF** ของ Android แบบไม่ต้องขอสิทธิ์ พร้อมแก้ไขไอคอนลูกศร RTL และสร้างไฟล์ APK กะทัดรัดขนาด 5.19 MB ที่สะอาดสมบูรณ์
-
-### เวอร์ชัน 5.27
-* 📱 **ไอคอนมือถือรูปแบบเดียวกันและการ์ดข้อมูล 2×2 ในแนวตั้ง**: ในโหมดมือถือ ไอคอนทั้งหมดจะแสดงเป็นไอคอนมือถือทรงสี่เหลี่ยมจัตุรัสโดยไม่มีแบนเนอร์ทีวีทรงผืนผ้า และการ์ดข้อมูลแนวตั้งจะแสดง 4 รายการแรกใน 2 แถวโดยไม่ทับซ้อนกับไอคอน
-* 🎛️ **หน้าต่างเดี่ยวในตั้งค่า Live แนวตั้งและปรับปรุงศูนย์ควบคุม**: ในแนวตั้ง เมื่อเปิดหน้าต่างย่อยในตั้งค่า Live หน้าต่างหลักจะซ่อนอัตโนมัติ พร้อมจัดเรียงปุ่มบลูทูธใหม่และไฮไลต์แท็บที่เลือกในหน้าการตั้งค่าอย่างถูกต้อง
-
-### เวอร์ชัน 5.26
-* 📱 **แถบ Dock ด้านล่างแบบถาวรสำหรับมือถือแนวตั้ง**: ในแนวตั้ง แถบเข้าถึงด่วนจะเปลี่ยนเป็นแถบแนวนอนโปร่งแสงติดด้านล่างเหนือขอบระบบ พร้อมรองรับการกดค้างแล้วลากเพื่อจัดเรียง
-* 📐 **หน้าจอแนวตั้งอัตโนมัติ & การจัดหมวดการตั้งค่ามือถือ**: เพิ่มเลย์เอาต์แนวตั้งเต็มรูปแบบใน **การตั้งค่า** (แถบนำทางด้านล่าง), **สภาพอากาศ**, **เศรษฐกิจ**, **กีฬา** และ **ข่าวสาร** พร้อมย้าย **จำนวนแอปต่อแถว** เข้าไปใน **การตั้งค่ามือถือ**
-
-> 📜 ดูประวัติเวอร์ชันทั้งหมดตั้งแต่ **v3.1 ถึง v5.30** ได้ใน **[CHANGELOG.md](CHANGELOG.md)** และ **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**
+> 📜 ดูประวัติเวอร์ชันทั้งหมดตั้งแต่ **v3.1 ถึง v5.32** ได้ใน **[CHANGELOG.md](CHANGELOG.md)** และ **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**
 
 ---
 

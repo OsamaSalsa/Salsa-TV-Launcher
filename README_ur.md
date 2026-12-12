@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,21 +42,7 @@
 
 ---
 
-## 🆕 تازہ ترین ریلیزز اور فیچرز
-
-### ورژن 5.30
-* 🎥 **موبائل موڈ میں YouTube TV اور اسمارٹ فلوٹنگ D-Pad**: اب موبائل موڈ میں بھی YouTube براہِ راست **YouTube TV** انٹرفیس کھولتا ہے، جس میں نیچے دائیں جانب شفاف فلوٹنگ **D-Pad + واپسی** کنٹرول موجود ہے جو ویڈیو یا اشتہار شروع ہوتے ہی خودکار غائب ہو جاتا ہے، اوپری حصے کو چھونے پر 10 سیکنڈ کے لیے واپس آتا ہے اور **اشتہار چھوڑیں (Skip Ad)** دبانے کے لیے اسکرین کا نچلا 15% حصہ مکمل طور پر آزاد رکھتا ہے۔
-* 🛡️ **بغیر اجازت فوٹو پکر اور مختصر بلڈ (5.19 MB)**: وسیع `READ_MEDIA_*` اجازتیں ہٹا کر Android کے صفر-اجازت **Photo Picker** اور **SAF** سے بدل دی گئیں، RTL تیر کے آئیکنز درست کیے گئے اور صاف 5.19 MB مختصر APK تیار کیا گیا۔
-
-### ورژن 5.27
-* 📱 **یکساں موبائل آئیکنز اور عمودی 2×2 انفو کارڈز**: موبائل موڈ میں تمام آئیکنز مستطیل ٹی وی بینر کے بغیر یکساں موبائل آئیکنز کے طور پر نظر آتے ہیں، اور عمودی موڈ میں انفو کارڈ پہلے 4 منتخب کارڈز کو دو سطروں میں بغیر آئیکنز سے ٹکرائے دکھاتا ہے۔
-* 🎛️ **عمودی Live سیٹنگز میں سنگل ونڈو اور کنٹرول سینٹر میں بہتری**: عمودی موڈ میں Live سیٹنگز کی ذیلی ونڈو کھلنے پر مرکزی ونڈو خودکار طور پر چھپ جاتی ہے، نیز بلوٹوتھ پینل کی ترتیب اور سیٹنگز میں منتخب ٹیب کے پیلے ہائی لائٹ کو درست کیا گیا ہے۔
-
-### ورژن 5.26
-* 📱 **پورٹریٹ موڈ میں مستقل موبائل باٹم ڈاک**: عمودی (Portrait) حالت میں کوئیک ایکسیس ڈاک سسٹم انسیٹس کے اوپر نیچے ایک مستقل دھندلی افقی پٹی میں تبدیل ہو جاتا ہے، جس میں طویل دباؤ کے ساتھ افقی ڈریگ ری آرڈرنگ شامل ہے۔
-* 📐 **موافقت پذیر پورٹریٹ لے آؤٹ اور موبائل سیٹنگز کی ترتیب**: **سیٹنگز** (نیچے نیویگیشن بار)، **موسم**، **اقتصادی ڈیش بورڈ**، **اسپورٹس ہب** اور **نیوز سینٹر** میں مکمل پورٹریٹ لے آؤٹ شامل کیا گیا؛ **فی قطار ایپس کی تعداد** کو **موبائل سیٹنگز** کے اندر منتقل کیا گیا تاکہ اضافی فون آپشنز صرف موبائل موڈ آن ہونے پر نظر آئیں۔
-
-> 📜 **v3.1 سے v5.30 تک** کی مکمل ریلیز ہسٹری **[CHANGELOG.md](CHANGELOG.md)** اور **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** پر ملاحظہ کریں۔
+> 📜 **v3.1 سے v5.32 تک** کی مکمل ریلیز ہسٹری **[CHANGELOG.md](CHANGELOG.md)** اور **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** پر ملاحظہ کریں۔
 
 ---
 
