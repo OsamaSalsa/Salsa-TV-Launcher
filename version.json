@@ -1,9 +1,9 @@
 {
-  "versionCode": 52,
-  "versionName": "5.30",
+  "versionCode": 53,
+  "versionName": "5.31",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "5d61034143fa0f49e7747eecef513feba61dc9d2b91596250a7761eb241df9a2",
-  "changelog": "Salsa TV Launcher v5.30 (Compact - 5.22 MB) - Enhanced multi-language sports results syncing, background downloads retention, clean responsive downloads manager, and latest stability improvements.",
+  "sha256": "c300f0d16b9a3fef011c0f6eebaf84ca5c4dc0d298eedcd04aa3ad0d88f5fb68",
+  "changelog": "Salsa TV Launcher v5.31 (Compact) - Background downloads retention across apps, instant launcher return without splash screen flash, verified multi-language sports results syncing, and stability updates.",
   "mandatory": false,
   "apkChunks": 15
 }
