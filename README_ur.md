@@ -161,13 +161,9 @@ Salsa TV Launcher میں **کوئی اینالیٹکس یا ٹریکنگ SDK ن�
 | :---: | :---: |
 | ![اقتصادی ڈیش بورڈ](docs/screenshots/economic_dashboard.png) | ![لائیو موسم](docs/screenshots/weather_screen.png) |
 
-| یونیورسل اور وائس سرچ |
-| :---: |
-| ![یونیورسل اور وائس سرچ](docs/screenshots/voice_search.png) |
-
-| اپنے تجربے کا موڈ منتخب کریں (ٹی وی / موبائل) |
-| :---: |
-| ![اپنے تجربے کا موڈ منتخب کریں (ٹی وی / موبائل)](docs/screenshots/mode_selection.png) |
+| یونیورسل اور وائس سرچ | اپنے تجربے کا موڈ منتخب کریں (ٹی وی / موبائل) |
+| :---: | :---: |
+| ![یونیورسل اور وائس سرچ](docs/screenshots/voice_search.png) | ![اپنے تجربے کا موڈ منتخب کریں (ٹی وی / موبائل)](docs/screenshots/mode_selection.png) |
 
 | موبائل موڈ کی سیٹنگز | موبائل موڈ میں لانچر |
 | :---: | :---: |

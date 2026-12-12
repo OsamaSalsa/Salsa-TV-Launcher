@@ -157,13 +157,9 @@ O Salsa TV Launcher **não possui SDKs de análise ou rastreamento** e adota rig
 | :---: | :---: |
 | ![Painel Econômico](docs/screenshots/economic_dashboard.png) | ![Clima ao Vivo](docs/screenshots/weather_screen.png) |
 
-| Busca Universal e por Voz |
-| :---: |
-| ![Busca Universal e por Voz](docs/screenshots/voice_search.png) |
-
-| Escolha seu Modo de Experiência (TV / Celular) |
-| :---: |
-| ![Escolha seu Modo de Experiência (TV / Celular)](docs/screenshots/mode_selection.png) |
+| Busca Universal e por Voz | Escolha seu Modo de Experiência (TV / Celular) |
+| :---: | :---: |
+| ![Busca Universal e por Voz](docs/screenshots/voice_search.png) | ![Escolha seu Modo de Experiência (TV / Celular)](docs/screenshots/mode_selection.png) |
 
 | Configurações Modo Mobile | Launcher no Modo Mobile |
 | :---: | :---: |

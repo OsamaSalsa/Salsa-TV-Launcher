@@ -161,13 +161,9 @@
 | :---: | :---: |
 | ![لوحة الاقتصاد والأسواق](docs/screenshots/economic_dashboard.png) | ![شاشة الطقس الحية](docs/screenshots/weather_screen.png) |
 
-| البحث الشامل والبحث الصوتي |
-| :---: |
-| ![البحث الشامل والبحث الصوتي](docs/screenshots/voice_search.png) |
-
-| اختر وضع التجربة (تلفاز / موبايل) |
-| :---: |
-| ![اختر وضع التجربة (تلفاز / موبايل)](docs/screenshots/mode_selection.png) |
+| البحث الشامل والبحث الصوتي | اختر وضع التجربة (تلفاز / موبايل) |
+| :---: | :---: |
+| ![البحث الشامل والبحث الصوتي](docs/screenshots/voice_search.png) | ![اختر وضع التجربة (تلفاز / موبايل)](docs/screenshots/mode_selection.png) |
 
 | إعدادات وضع الموبايل | اللانشر في وضع الموبايل |
 | :---: | :---: |

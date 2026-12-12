@@ -157,13 +157,9 @@ Salsa TV Launcher bevat **geen analyse- of tracking-SDK's** en beschermt uw priv
 | :---: | :---: |
 | ![Economisch Dashboard](docs/screenshots/economic_dashboard.png) | ![Live Weer](docs/screenshots/weather_screen.png) |
 
-| Universeel & Spraakzoeken |
-| :---: |
-| ![Universeel & Spraakzoeken](docs/screenshots/voice_search.png) |
-
-| Kies uw ervaringsmodus (TV / Mobiel) |
-| :---: |
-| ![Kies uw ervaringsmodus (TV / Mobiel)](docs/screenshots/mode_selection.png) |
+| Universeel & Spraakzoeken | Kies uw ervaringsmodus (TV / Mobiel) |
+| :---: | :---: |
+| ![Universeel & Spraakzoeken](docs/screenshots/voice_search.png) | ![Kies uw ervaringsmodus (TV / Mobiel)](docs/screenshots/mode_selection.png) |
 
 | Mobiele Modus Instellingen | Launcher in Mobiele Modus |
 | :---: | :---: |

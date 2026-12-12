@@ -157,13 +157,9 @@ Salsa TV Launcher は **分析・トラッキング SDK を一切含まず**、�
 | :---: | :---: |
 | ![経済ダッシュボード](docs/screenshots/economic_dashboard.png) | ![ライブ天気](docs/screenshots/weather_screen.png) |
 
-| ユニバーサル＆音声検索 |
-| :---: |
-| ![ユニバーサル＆音声検索](docs/screenshots/voice_search.png) |
-
-| 使用モードの選択（テレビ / モバイル） |
-| :---: |
-| ![使用モードの選択（テレビ / モバイル）](docs/screenshots/mode_selection.png) |
+| ユニバーサル＆音声検索 | 使用モードの選択（テレビ / モバイル） |
+| :---: | :---: |
+| ![ユニバーサル＆音声検索](docs/screenshots/voice_search.png) | ![使用モードの選択（テレビ / モバイル）](docs/screenshots/mode_selection.png) |
 
 | モバイルモード設定 | モバイルモードのランチャー |
 | :---: | :---: |

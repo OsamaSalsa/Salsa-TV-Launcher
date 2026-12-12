@@ -157,13 +157,9 @@ Salsa TV Launcher **no incluye SDKs de analítica ni rastreo** y prioriza la pri
 | :---: | :---: |
 | ![Panel Económico](docs/screenshots/economic_dashboard.png) | ![Clima en Vivo](docs/screenshots/weather_screen.png) |
 
-| Búsqueda Universal y por Voz |
-| :---: |
-| ![Búsqueda Universal y por Voz](docs/screenshots/voice_search.png) |
-
-| Elige tu modo de experiencia (TV / Móvil) |
-| :---: |
-| ![Elige tu modo de experiencia (TV / Móvil)](docs/screenshots/mode_selection.png) |
+| Búsqueda Universal y por Voz | Elige tu modo de experiencia (TV / Móvil) |
+| :---: | :---: |
+| ![Búsqueda Universal y por Voz](docs/screenshots/voice_search.png) | ![Elige tu modo de experiencia (TV / Móvil)](docs/screenshots/mode_selection.png) |
 
 | Ajustes Modo Móvil | Lanzador en Modo Móvil |
 | :---: | :---: |

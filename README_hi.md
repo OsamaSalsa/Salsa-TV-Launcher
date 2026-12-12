@@ -157,13 +157,9 @@ Salsa TV Launcher में **कोई एनालिटिक्स या �
 | :---: | :---: |
 | ![आर्थिक डैशबोर्ड](docs/screenshots/economic_dashboard.png) | ![लाइव मौसम](docs/screenshots/weather_screen.png) |
 
-| यूनिवर्सल और वॉइस सर्च |
-| :---: |
-| ![यूनिवर्सल और वॉइस सर्च](docs/screenshots/voice_search.png) |
-
-| अपना अनुभव मोड चुनें (टीवी / मोबाइल) |
-| :---: |
-| ![अपना अनुभव मोड चुनें (टीवी / मोबाइल)](docs/screenshots/mode_selection.png) |
+| यूनिवर्सल और वॉइस सर्च | अपना अनुभव मोड चुनें (टीवी / मोबाइल) |
+| :---: | :---: |
+| ![यूनिवर्सल और वॉइस सर्च](docs/screenshots/voice_search.png) | ![अपना अनुभव मोड चुनें (टीवी / मोबाइल)](docs/screenshots/mode_selection.png) |
 
 | मोबाइल मोड सेटिंग्स | मोबाइल मोड में लॉन्चर |
 | :---: | :---: |

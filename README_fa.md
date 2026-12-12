@@ -161,13 +161,9 @@ Salsa TV Launcher **هیچ SDK تحلیل یا ردیابی ندارد** و از
 | :---: | :---: |
 | ![داشبورد اقتصاد](docs/screenshots/economic_dashboard.png) | ![آب‌وهوای زنده](docs/screenshots/weather_screen.png) |
 
-| جستجوی فراگیر و صوتی |
-| :---: |
-| ![جستجوی فراگیر و صوتی](docs/screenshots/voice_search.png) |
-
-| انتخاب حالت تجربه (تلویزیون / موبایل) |
-| :---: |
-| ![انتخاب حالت تجربه (تلویزیون / موبایل)](docs/screenshots/mode_selection.png) |
+| جستجوی فراگیر و صوتی | انتخاب حالت تجربه (تلویزیون / موبایل) |
+| :---: | :---: |
+| ![جستجوی فراگیر و صوتی](docs/screenshots/voice_search.png) | ![انتخاب حالت تجربه (تلویزیون / موبایل)](docs/screenshots/mode_selection.png) |
 
 | تنظیمات حالت موبایل | لانچر در حالت موبایل |
 | :---: | :---: |

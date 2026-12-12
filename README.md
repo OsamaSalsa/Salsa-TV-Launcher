@@ -157,13 +157,9 @@ Salsa TV Launcher contains **no analytics or tracking SDKs** and follows strict 
 | :---: | :---: |
 | ![Economic Dashboard](docs/screenshots/economic_dashboard.png) | ![Live Weather](docs/screenshots/weather_screen.png) |
 
-| Universal & Voice Search |
-| :---: |
-| ![Universal & Voice Search](docs/screenshots/voice_search.png) |
-
-| Choose Your Experience Mode (TV / Mobile) |
-| :---: |
-| ![Choose Your Experience Mode (TV / Mobile)](docs/screenshots/mode_selection.png) |
+| Universal & Voice Search | Choose Your Experience Mode (TV / Mobile) |
+| :---: | :---: |
+| ![Universal & Voice Search](docs/screenshots/voice_search.png) | ![Choose Your Experience Mode (TV / Mobile)](docs/screenshots/mode_selection.png) |
 
 | Mobile Mode Settings | Launcher in Mobile Mode |
 | :---: | :---: |

@@ -157,13 +157,9 @@ Salsa TV Launcher **tidak memiliki SDK analitik atau pelacakan** dan menjaga pri
 | :---: | :---: |
 | ![Dasbor Ekonomi](docs/screenshots/economic_dashboard.png) | ![Cuaca Langsung](docs/screenshots/weather_screen.png) |
 
-| Pencarian Universal & Suara |
-| :---: |
-| ![Pencarian Universal & Suara](docs/screenshots/voice_search.png) |
-
-| Pilih Mode Pengalaman (TV / Seluler) |
-| :---: |
-| ![Pilih Mode Pengalaman (TV / Seluler)](docs/screenshots/mode_selection.png) |
+| Pencarian Universal & Suara | Pilih Mode Pengalaman (TV / Seluler) |
+| :---: | :---: |
+| ![Pencarian Universal & Suara](docs/screenshots/voice_search.png) | ![Pilih Mode Pengalaman (TV / Seluler)](docs/screenshots/mode_selection.png) |
 
 | Pengaturan Mode Seluler | Launcher dalam Mode Seluler |
 | :---: | :---: |

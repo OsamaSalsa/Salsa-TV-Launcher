@@ -157,13 +157,9 @@ Salsa TV Launcher **không chứa SDK phân tích hay theo dõi** và bảo vệ
 | :---: | :---: |
 | ![Bảng Kinh Tế](docs/screenshots/economic_dashboard.png) | ![Thời Tiết Trực Tiếp](docs/screenshots/weather_screen.png) |
 
-| Tìm Kiếm Đa Năng & Giọng Nói |
-| :---: |
-| ![Tìm Kiếm Đa Năng & Giọng Nói](docs/screenshots/voice_search.png) |
-
-| Chọn chế độ trải nghiệm (TV / Di động) |
-| :---: |
-| ![Chọn chế độ trải nghiệm (TV / Di động)](docs/screenshots/mode_selection.png) |
+| Tìm Kiếm Đa Năng & Giọng Nói | Chọn chế độ trải nghiệm (TV / Di động) |
+| :---: | :---: |
+| ![Tìm Kiếm Đa Năng & Giọng Nói](docs/screenshots/voice_search.png) | ![Chọn chế độ trải nghiệm (TV / Di động)](docs/screenshots/mode_selection.png) |
 
 | Cài Đặt Chế Độ Di Động | Trình Khởi Chạy Ở Chế Độ Di Động |
 | :---: | :---: |

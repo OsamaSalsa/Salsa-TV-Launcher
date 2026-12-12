@@ -157,13 +157,9 @@ Salsa TV Launcher ne contient **aucun SDK d'analyse ou de suivi** et privilégie
 | :---: | :---: |
 | ![Tableau économique](docs/screenshots/economic_dashboard.png) | ![Météo en direct](docs/screenshots/weather_screen.png) |
 
-| Recherche universelle & vocale |
-| :---: |
-| ![Recherche universelle & vocale](docs/screenshots/voice_search.png) |
-
-| Choisissez votre mode d'expérience (TV / Mobile) |
-| :---: |
-| ![Choisissez votre mode d'expérience (TV / Mobile)](docs/screenshots/mode_selection.png) |
+| Recherche universelle & vocale | Choisissez votre mode d'expérience (TV / Mobile) |
+| :---: | :---: |
+| ![Recherche universelle & vocale](docs/screenshots/voice_search.png) | ![Choisissez votre mode d'expérience (TV / Mobile)](docs/screenshots/mode_selection.png) |
 
 | Paramètres Mode Mobile | Lanceur en Mode Mobile |
 | :---: | :---: |

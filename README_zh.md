@@ -157,13 +157,9 @@ Salsa TV Launcher **不包含任何分析或追踪 SDK**，严格遵循本地隐
 | :---: | :---: |
 | ![经济看板](docs/screenshots/economic_dashboard.png) | ![实时天气](docs/screenshots/weather_screen.png) |
 
-| 全局与语音搜索 |
-| :---: |
-| ![全局与语音搜索](docs/screenshots/voice_search.png) |
-
-| 选择您的体验模式（电视 / 移动设备） |
-| :---: |
-| ![选择您的体验模式（电视 / 移动设备）](docs/screenshots/mode_selection.png) |
+| 全局与语音搜索 | 选择您的体验模式（电视 / 移动设备） |
+| :---: | :---: |
+| ![全局与语音搜索](docs/screenshots/voice_search.png) | ![选择您的体验模式（电视 / 移动设备）](docs/screenshots/mode_selection.png) |
 
 | 移动模式设置 | 移动模式下的启动器 |
 | :---: | :---: |

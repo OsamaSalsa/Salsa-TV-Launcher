@@ -157,13 +157,9 @@ Salsa TV Launcher는 **분석 및 추적 SDK를 포함하지 않으며** 엄격�
 | :---: | :---: |
 | ![경제 대시보드](docs/screenshots/economic_dashboard.png) | ![실시간 날씨](docs/screenshots/weather_screen.png) |
 
-| 통합 및 음성 검색 |
-| :---: |
-| ![통합 및 음성 검색](docs/screenshots/voice_search.png) |
-
-| 사용 모드 선택 (TV / 모바일) |
-| :---: |
-| ![사용 모드 선택 (TV / 모바일)](docs/screenshots/mode_selection.png) |
+| 통합 및 음성 검색 | 사용 모드 선택 (TV / 모바일) |
+| :---: | :---: |
+| ![통합 및 음성 검색](docs/screenshots/voice_search.png) | ![사용 모드 선택 (TV / 모바일)](docs/screenshots/mode_selection.png) |
 
 | 모바일 모드 설정 | 모바일 모드 런처 |
 | :---: | :---: |

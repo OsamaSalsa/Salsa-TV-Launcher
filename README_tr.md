@@ -157,13 +157,9 @@ Salsa TV Launcher **hiçbir analiz veya takip SDK'sı içermez** ve cihaz içi g
 | :---: | :---: |
 | ![Ekonomi Panosu](docs/screenshots/economic_dashboard.png) | ![Canlı Hava Durumu](docs/screenshots/weather_screen.png) |
 
-| Evrensel ve Sesli Arama |
-| :---: |
-| ![Evrensel ve Sesli Arama](docs/screenshots/voice_search.png) |
-
-| Deneyim Modunuzu Seçin (TV / Mobil) |
-| :---: |
-| ![Deneyim Modunuzu Seçin (TV / Mobil)](docs/screenshots/mode_selection.png) |
+| Evrensel ve Sesli Arama | Deneyim Modunuzu Seçin (TV / Mobil) |
+| :---: | :---: |
+| ![Evrensel ve Sesli Arama](docs/screenshots/voice_search.png) | ![Deneyim Modunuzu Seçin (TV / Mobil)](docs/screenshots/mode_selection.png) |
 
 | Mobil Mod Ayarları | Mobil Modda Başlatıcı |
 | :---: | :---: |
