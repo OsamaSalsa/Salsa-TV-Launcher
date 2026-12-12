@@ -6,6 +6,8 @@
 
 ![الشاشة الرئيسية](docs/screenshots/home_ar.jpg)
 
+![اختر وضع التجربة - تلفاز أو موبايل](docs/screenshots/mode_selection.png)
+
 **لانشر ومركز وسائط حديث، سريع، خفيف، وقابل للتخصيص لأجهزة Android TV والموبايل مبني بواسطة Jetpack Compose.**  
 *الحل الشامل للتلفاز والموبايل الذي يجمع تطبيقاتك، وبث IPTV المباشر، وبوابات الترفيه، ولوحات المعلومات في واجهة واحدة.*
 
@@ -13,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.30-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -162,6 +164,10 @@
 | البحث الشامل والبحث الصوتي |
 | :---: |
 | ![البحث الشامل والبحث الصوتي](docs/screenshots/voice_search.png) |
+
+| اختر وضع التجربة (تلفاز / موبايل) |
+| :---: |
+| ![اختر وضع التجربة (تلفاز / موبايل)](docs/screenshots/mode_selection.png) |
 
 | إعدادات وضع الموبايل | اللانشر في وضع الموبايل |
 | :---: | :---: |

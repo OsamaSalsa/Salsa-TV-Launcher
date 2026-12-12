@@ -6,6 +6,8 @@
 
 ![Ana Ekran](docs/screenshots/home_tr.jpg)
 
+![Deneyim Modunuzu Seçin - TV veya Mobil](docs/screenshots/mode_selection.png)
+
 **Jetpack Compose ile geliştirilmiş modern, özelleştirilebilir, hızlı ve reklamsız bir Android TV ve Mobil başlatıcı ve medya merkezi.**  
 *Uygulamaları, canlı IPTV'yi, eğlence portallarını ve bilgi panolarını bir araya getiren hepsi bir arada TV ve Mobil çözümü.*
 
@@ -13,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.30-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -158,6 +160,10 @@ Salsa TV Launcher **hiçbir analiz veya takip SDK'sı içermez** ve cihaz içi g
 | Evrensel ve Sesli Arama |
 | :---: |
 | ![Evrensel ve Sesli Arama](docs/screenshots/voice_search.png) |
+
+| Deneyim Modunuzu Seçin (TV / Mobil) |
+| :---: |
+| ![Deneyim Modunuzu Seçin (TV / Mobil)](docs/screenshots/mode_selection.png) |
 
 | Mobil Mod Ayarları | Mobil Modda Başlatıcı |
 | :---: | :---: |

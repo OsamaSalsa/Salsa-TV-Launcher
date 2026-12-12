@@ -6,6 +6,8 @@
 
 ![ホーム画面](docs/screenshots/home_ja.jpg)
 
+![使用モードの選択 - テレビまたはモバイル](docs/screenshots/mode_selection.png)
+
 **Jetpack Compose で構築された、モダンでカスタマイズ可能な高速・広告なしの Android TV＆モバイル向けランチャー兼メディアセンター。**  
 *アプリ、ライブ IPTV、エンタメポータル、情報ダッシュボードをひとつにまとめたオールインワン TV＆モバイルハブ。*
 
@@ -13,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.30-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -158,6 +160,10 @@ Salsa TV Launcher は **分析・トラッキング SDK を一切含まず**、�
 | ユニバーサル＆音声検索 |
 | :---: |
 | ![ユニバーサル＆音声検索](docs/screenshots/voice_search.png) |
+
+| 使用モードの選択（テレビ / モバイル） |
+| :---: |
+| ![使用モードの選択（テレビ / モバイル）](docs/screenshots/mode_selection.png) |
 
 | モバイルモード設定 | モバイルモードのランチャー |
 | :---: | :---: |

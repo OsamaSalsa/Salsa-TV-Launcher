@@ -6,6 +6,8 @@
 
 ![Écran d'accueil](docs/screenshots/home_fr.jpg)
 
+![Choisissez votre mode d'expérience - TV ou Mobile](docs/screenshots/mode_selection.png)
+
 **Un lanceur et centre multimédia moderne, personnalisable, rapide et sans publicité pour Android TV & Mobile, conçu avec Jetpack Compose.**  
 *La solution tout-en-un TV & Mobile réunissant applications, IPTV en direct, portails web et tableaux d'information.*
 
@@ -13,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.30-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -158,6 +160,10 @@ Salsa TV Launcher ne contient **aucun SDK d'analyse ou de suivi** et privilégie
 | Recherche universelle & vocale |
 | :---: |
 | ![Recherche universelle & vocale](docs/screenshots/voice_search.png) |
+
+| Choisissez votre mode d'expérience (TV / Mobile) |
+| :---: |
+| ![Choisissez votre mode d'expérience (TV / Mobile)](docs/screenshots/mode_selection.png) |
 
 | Paramètres Mode Mobile | Lanceur en Mode Mobile |
 | :---: | :---: |

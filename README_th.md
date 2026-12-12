@@ -6,6 +6,8 @@
 
 ![หน้าจอหลัก](docs/screenshots/home_th.jpg)
 
+![เลือกโหมดการใช้งานของคุณ - ทีวี หรือ มือถือ](docs/screenshots/mode_selection.png)
+
 **ลอนเชอร์และศูนย์รวมสื่อสำหรับ Android TV และมือถือที่ทันสมัย ปรับแต่งได้ รวดเร็ว และไม่มีโฆษณา สร้างด้วย Jetpack Compose**  
 *โซลูชันครบวงจรสำหรับทีวีและมือถือ ที่รวมแอป IPTV สด พอร์ทัลความบันเทิง และแดชบอร์ดข้อมูลไว้ในที่เดียว*
 
@@ -13,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.30-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -158,6 +160,10 @@ Salsa TV Launcher **ไม่มี SDK วิเคราะห์หรือ�
 | ค้นหาสากล & ค้นหาด้วยเสียง |
 | :---: |
 | ![ค้นหาสากล & ค้นหาด้วยเสียง](docs/screenshots/voice_search.png) |
+
+| เลือกโหมดการใช้งานของคุณ (ทีวี / มือถือ) |
+| :---: |
+| ![เลือกโหมดการใช้งานของคุณ (ทีวี / มือถือ)](docs/screenshots/mode_selection.png) |
 
 | ตั้งค่าโหมดมือถือ | ลอนเชอร์ในโหมดมือถือ |
 | :---: | :---: |

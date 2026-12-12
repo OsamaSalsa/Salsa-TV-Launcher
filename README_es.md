@@ -6,6 +6,8 @@
 
 ![Pantalla de Inicio](docs/screenshots/home_es.jpg)
 
+![Elige tu modo de experiencia - TV o Móvil](docs/screenshots/mode_selection.png)
+
 **Un lanzador y centro multimedia moderno, personalizable, rápido y sin anuncios para Android TV y Móvil creado con Jetpack Compose.**  
 *La solución todo en uno para TV y Móvil que reúne apps, IPTV en vivo, portales web y paneles de información.*
 
@@ -13,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.30-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -158,6 +160,10 @@ Salsa TV Launcher **no incluye SDKs de analítica ni rastreo** y prioriza la pri
 | Búsqueda Universal y por Voz |
 | :---: |
 | ![Búsqueda Universal y por Voz](docs/screenshots/voice_search.png) |
+
+| Elige tu modo de experiencia (TV / Móvil) |
+| :---: |
+| ![Elige tu modo de experiencia (TV / Móvil)](docs/screenshots/mode_selection.png) |
 
 | Ajustes Modo Móvil | Lanzador en Modo Móvil |
 | :---: | :---: |

@@ -6,6 +6,8 @@
 
 ![Startscherm](docs/screenshots/home_nl.jpg)
 
+![Kies uw ervaringsmodus - TV of Mobiel](docs/screenshots/mode_selection.png)
+
 **Een moderne, aanpasbare, snelle en reclamevrije Android TV & Mobiele launcher en mediacentrum gebouwd met Jetpack Compose.**  
 *De alles-in-één TV & Mobiele hub die apps, live IPTV, entertainmentportalen en infodashboards samenbrengt.*
 
@@ -13,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.30-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -158,6 +160,10 @@ Salsa TV Launcher bevat **geen analyse- of tracking-SDK's** en beschermt uw priv
 | Universeel & Spraakzoeken |
 | :---: |
 | ![Universeel & Spraakzoeken](docs/screenshots/voice_search.png) |
+
+| Kies uw ervaringsmodus (TV / Mobiel) |
+| :---: |
+| ![Kies uw ervaringsmodus (TV / Mobiel)](docs/screenshots/mode_selection.png) |
 
 | Mobiele Modus Instellingen | Launcher in Mobiele Modus |
 | :---: | :---: |

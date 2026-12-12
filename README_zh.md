@@ -6,6 +6,8 @@
 
 ![主屏幕](docs/screenshots/home_zh.jpg)
 
+![选择您的体验模式 - 电视或移动设备](docs/screenshots/mode_selection.png)
+
 **基于 Jetpack Compose 构建的现代、可定制、快速且无广告的 Android TV 与移动设备启动器及媒体中心。**  
 *一体化的电视与移动中心，将应用、IPTV 直播、娱乐门户和信息看板融为一体。*
 
@@ -13,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.30-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.31-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -158,6 +160,10 @@ Salsa TV Launcher **不包含任何分析或追踪 SDK**，严格遵循本地隐
 | 全局与语音搜索 |
 | :---: |
 | ![全局与语音搜索](docs/screenshots/voice_search.png) |
+
+| 选择您的体验模式（电视 / 移动设备） |
+| :---: |
+| ![选择您的体验模式（电视 / 移动设备）](docs/screenshots/mode_selection.png) |
 
 | 移动模式设置 | 移动模式下的启动器 |
 | :---: | :---: |
