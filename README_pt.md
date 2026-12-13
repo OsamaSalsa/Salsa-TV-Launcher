@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.33-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,7 +40,7 @@ A maioria das interfaces de Smart TV está lotada de banners promocionais, pré-
 
 ---
 
-> 📜 Veja o histórico completo da **v3.1 à v5.32** em **[CHANGELOG.md](CHANGELOG.md)** e no **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 Veja o histórico completo da **v3.1 à v5.33** em **[CHANGELOG.md](CHANGELOG.md)** e no **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 
@@ -52,6 +52,7 @@ A maioria das interfaces de Smart TV está lotada de banners promocionais, pré-
 * **Relógio, Data e Saudações em 21 Idiomas**: Tipografia completa (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), formatos `12h/24h` com segundos e 3 tamanhos, 9 formatos de data e saudações personalizadas.
 * **Modo Mobile e Dock de Acesso Rápido**: Ideal também para celulares e tablets Android — dock lateral em paisagem (barra inferior fixa em retrato), apps de celular sem borda e arrasto tátil.
 
+* **Barra Inferior ao Vivo na Tela Inicial (Ajustes Live UI)**: Barra opcional de ponta a ponta (desativada por padrão, ausente no Modo Infantil) alternando suavemente **Últimas Notícias** (todas as seções exceto Principais), **Economia** (4 pares Forex + 4 cripto/metais), **Esportes** (últimos 3 jogos por seção) e **Clima** (boletim + previsão de 5 dias com mini ícones).
 ---
 
 ## ⚡ Desempenho e Engenharia Leve

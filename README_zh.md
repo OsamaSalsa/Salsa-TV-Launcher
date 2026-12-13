@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.33-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,7 +40,7 @@
 
 ---
 
-> 📜 查看从 **v3.1 到 v5.32** 的完整更新记录，请参阅 **[CHANGELOG.md](CHANGELOG.md)** 及 **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**。
+> 📜 查看从 **v3.1 到 v5.33** 的完整更新记录，请参阅 **[CHANGELOG.md](CHANGELOG.md)** 及 **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**。
 
 ---
 
@@ -52,6 +52,7 @@
 * **21 种语言时钟、日期与问候语**：完整字库（**Cairo**、**Playpen Sans Arabic** / **Comic Relief**）、`12/24` 小时制与秒数显示（3 种字号）、9 种日期格式及个性化问候语。
 * **移动模式与快速访问栏**：专为 Android 手机与平板协同打造——横屏边缘滑出快捷栏（竖屏常驻底栏）、无边框手机图标与触控排序。
 
+* **主屏幕底部实时信息滚动条（Live UI 设置）**：可选全宽贴边滚动条（默认关闭，儿童模式下隐藏），流畅轮播 **突发快讯**（除头条外全部分类）、**财经**（4 组外汇 + 4 组加密/金属）、**体育**（各分区最近 3 场赛果）和 **天气**（实况简报 + 未来 5 天预报及迷你图标），与新闻中心滚动条风格统一且不妨碍遥控器或触控浏览底部应用。
 ---
 
 ## ⚡ 性能与轻量化设计

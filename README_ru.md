@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.33-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,7 +40,7 @@
 
 ---
 
-> 📜 Полную историю версий от **v3.1 до v5.32** смотрите в **[CHANGELOG.md](CHANGELOG.md)** и на **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 Полную историю версий от **v3.1 до v5.33** смотрите в **[CHANGELOG.md](CHANGELOG.md)** и на **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 
@@ -52,6 +52,7 @@
 * **Часы, дата и приветствия на 21 языке**: Типографика (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), форматы `12ч/24ч` с секундами и 3 размерами, 9 форматов даты и персональные приветствия.
 * **Мобильный режим и панель быстрого доступа**: Для смартфонов и планшетов Android — выдвижной боковой док в ландшафте (фиксированный нижний бар в портрете), приложения без рамки и сенсорная сортировка.
 
+* **Живая нижняя лента на Главном экране (Настройки Live UI)**: Необязательная лента во всю ширину экрана (выкл. по умолчанию, скрыта в Детском режиме), плавно чередующая **Срочные новости** (все разделы кроме Главных), **Экономику** (4 пары Forex + 4 крипто/металлы), **Спорт** (последние 3 матча каждого раздела) и **Погоду** (сводка + прогноз на 5 дней с мини-иконками), не мешая навигации по приложениям.
 ---
 
 ## ⚡ Производительность и компактность

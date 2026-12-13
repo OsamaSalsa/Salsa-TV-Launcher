@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.33-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,7 +40,7 @@
 
 ---
 
-> 📜 **v3.1부터 v5.32까지**의 전체 릴리스 기록은 **[CHANGELOG.md](CHANGELOG.md)** 및 **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**에서 확인하세요.
+> 📜 **v3.1부터 v5.33까지**의 전체 릴리스 기록은 **[CHANGELOG.md](CHANGELOG.md)** 및 **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**에서 확인하세요.
 
 ---
 
@@ -52,6 +52,7 @@
 * **다국어 시계, 날짜 및 인사말 (21개 언어)**: 21개 언어 UI 및 전용 타이포그래피(**Cairo** 아랍어, **Playpen Sans Arabic** / **Comic Relief** 키즈 폰트), 초 표시 및 3가지 크기의 `12시간/24시간` 시계, 9가지 US/국제 날짜 형식, 시간대별 맞춤·감성 인사말을 제공합니다.
 * **모바일 모드 & 빠른 실행 독**: Android TV뿐만 아니라 스마트폰과 태블릿을 위해 설계되어 가로 화면 스와이프 엣지 독(세로 화면에서는 하단 고정 바), 프레임 없는 일반 휴대폰 앱 표시, 터치 드래그 재정렬을 지원합니다.
 
+* **홈 하단 라이브 티커 (Live UI 설정)**: 기본값 꺼짐 및 키즈 모드 미표시 옵션으로, 화면 끝까지 이어지는 부드러운 하단 바에 **속보**(주요 뉴스 제외 전체), **경제**(외환 4 + 암호화폐/금속 4), **스포츠**(종목별 최근 3경기), **날씨**(텍스트 예보 + 5일 예보 미니 아이콘)를 순차 표시합니다.
 ---
 
 ## ⚡ 성능 및 경량화 설계

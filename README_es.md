@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.33-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,7 +40,7 @@ La mayoría de los lanzadores de Smart TV están saturados de banners promociona
 
 ---
 
-> 📜 Consulta el historial completo desde la **v3.1 hasta la v5.32** en **[CHANGELOG.md](CHANGELOG.md)** y en **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 Consulta el historial completo desde la **v3.1 hasta la v5.33** en **[CHANGELOG.md](CHANGELOG.md)** y en **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 
@@ -52,6 +52,7 @@ La mayoría de los lanzadores de Smart TV están saturados de banners promociona
 * **Reloj, Fecha y Saludos en 21 Idiomas**: Tipografía completa (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), formatos `12h/24h` con segundos y 3 tamaños, 9 formatos de fecha y saludos personalizados.
 * **Modo Móvil y Dock de Acceso Rápido**: Pensado para teléfonos y tablets Android — dock lateral en horizontal (barra fija inferior en vertical), apps de teléfono sin marco y reordenación táctil.
 
+* **Barra Inferior en Vivo en Inicio (Ajustes Live UI)**: Barra opcional de borde a borde (desactivada por defecto y oculta en Modo Infantil) que alterna suavemente **Última Hora** (todas las secciones excepto Portada), **Economía** (4 divisas Forex + 4 cripto/metales), **Deportes** (últimos 3 partidos por sección) y **Clima** (boletín + 5 días con miniatura e icono).
 ---
 
 ## ⚡ Rendimiento e Ingeniería Ligera

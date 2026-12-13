@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.33-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,7 +40,7 @@ Günümüzdeki akıllı TV arayüzlerinin çoğu tanıtım afişleri, otomatik v
 
 ---
 
-> 📜 **v3.1'den v5.32'ye** kadar tüm sürüm geçmişi için **[CHANGELOG.md](CHANGELOG.md)** ve **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** sayfalarına göz atın.
+> 📜 **v3.1'den v5.33'ye** kadar tüm sürüm geçmişi için **[CHANGELOG.md](CHANGELOG.md)** ve **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** sayfalarına göz atın.
 
 ---
 
@@ -52,6 +52,7 @@ Günümüzdeki akıllı TV arayüzlerinin çoğu tanıtım afişleri, otomatik v
 * **21 Dilde Saat, Tarih ve Karşılama**: Eksiksiz tipografi (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), saniyeli `12sa/24sa` saat ve 3 boyut, 9 tarih formatı ve özel karşılamalar.
 * **Mobil Mod ve Hızlı Erişim**: Android telefonlar ve tabletler için yatayda kaydırılan yan çubuk (dikeyde sabit alt çubuk), çerçevesiz telefon simgeleri ve dokunmatik sıralama.
 
+* **Ana Ekran Canlı Alt Şerit (Live UI Ayarları)**: Varsayılan olarak kapalı ve Çocuk Modu'nda gizli olan tam genişlikte şerit; **Son Dakika** (Manşetler hariç tüm bölümler), **Ekonomi** (4 Forex + 4 Kripto/Metal), **Spor** (bölüm başına son 3 maç) ve **Hava Durumu** (bülten + mini ikonlu 5 günlük tahmin) akışlarını pürüzsüzce gösterir.
 ---
 
 ## ⚡ Performans ve Hafif Mimari

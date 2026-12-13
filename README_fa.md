@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.33-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,7 +42,7 @@
 
 ---
 
-> 📜 تاریخچه کامل انتشارها از **v3.1 تا v5.32** را در **[CHANGELOG.md](CHANGELOG.md)** و **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** ببینید.
+> 📜 تاریخچه کامل انتشارها از **v3.1 تا v5.33** را در **[CHANGELOG.md](CHANGELOG.md)** و **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** ببینید.
 
 ---
 
@@ -54,6 +54,7 @@
 * **ساعت، تاریخ و خوشامدگویی چندزبانه (21 زبان)**: رابط کاربری و فونت‌های کامل (**Cairo** عربی/فارسی، **Playpen Sans Arabic** / **Comic Relief** برای کودکان) در 21 زبان، ساعت `12h/24h` با ثانیه و 3 اندازه، 9 قالب تاریخ آمریکایی/بین‌المللی و پیام‌های ساعتی یا دلخواه.
 * **حالت موبایل و داک دسترسی سریع**: طراحی‌شده برای گوشی‌ها و تبلت‌های اندرویدی در کنار تلویزیون — شامل داک کشویی کناری در حالت افقی (نوار ثابت پایینی در حالت عمودی)، نمایش برنامه‌های گوشی بدون کادر و مرتب‌سازی لمسی.
 
+* **نوار زیرنویس زنده صفحه اصلی (تنظیمات Live UI)**: نوار اختیاری تمام‌عرض (پیش‌فرض خاموش، غایب در حالت کودک) که به‌صورت روان **اخبار فوری** (همه بخش‌ها به‌جز سرخط‌ها)، **اقتصاد** (۴ ارز فارکس + ۴ رمزارز و فلزات)، **ورزش** (۳ بازی اخیر هر بخش) و **آب‌وهوا** (گزارش + ۵ روز آینده با آیکون کوچک) را نمایش می‌دهد.
 ---
 
 ## ⚡ عملکرد و مهندسی سبک

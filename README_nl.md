@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.33-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,7 +40,7 @@ Veel smart-tv-interfaces staan vol reclamebanners, automatische videopreviews en
 
 ---
 
-> 📜 Bekijk het volledige versieoverzicht van **v3.1 t/m v5.32** in **[CHANGELOG.md](CHANGELOG.md)** en bij **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 Bekijk het volledige versieoverzicht van **v3.1 t/m v5.33** in **[CHANGELOG.md](CHANGELOG.md)** en bij **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 
@@ -52,6 +52,7 @@ Veel smart-tv-interfaces staan vol reclamebanners, automatische videopreviews en
 * **Klok, Datum & Begroeting in 21 Talen**: Volledige typografie (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), `12u/24u` met seconden en 3 groottes, 9 datumnotaties en persoonlijke begroetingen.
 * **Mobiele Modus & Sneltoegangsdock**: Ook gebouwd voor Android-telefoons en tablets — zijwaarts veegdock in liggend (vaste onderbalk in staand), telefoon-apps zonder kader en touch-sortering.
 
+* **Live Ticker Onderaan het Startscherm (Live UI-instellingen)**: Optionele randloze ticker (standaard uit, afwezig in Kindermodus) die vloeiend **Laatste Nieuws** (alle rubrieken behalve Hoofdnieuws), **Economie** (4 Forex + 4 Crypto/Metalen), **Sport** (laatste 3 wedstrijden per sectie) en **Weer** (bulletin + 5-daagse verwachting met mini-icoontjes) toont.
 ---
 
 ## ⚡ Prestaties & Lichte Architectuur

@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.33-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,7 +40,7 @@
 
 ---
 
-> 📜 **v3.1 से v5.32 तक** का पूरा संस्करण इतिहास **[CHANGELOG.md](CHANGELOG.md)** और **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** पर देखें।
+> 📜 **v3.1 से v5.33 तक** का पूरा संस्करण इतिहास **[CHANGELOG.md](CHANGELOG.md)** और **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** पर देखें।
 
 ---
 
@@ -52,6 +52,7 @@
 * **बहुभाषी घड़ी, दिनांक और अभिवादन (21 भाषाएं)**: 21 भाषाओं में संपूर्ण UI और फ़ॉन्ट्स (**Cairo** अरबी, **Playpen Sans Arabic** / **Comic Relief** किड्स फ़ॉन्ट), सेकंड और 3 आकारों के साथ `12h/24h` घड़ी, 9 अमेरिकी/अंतर्राष्ट्रीय दिनांक प्रारूप, तथा कस्टम या प्रति घंटा अभिवादन।
 * **मोबाइल मोड और क्विक एक्सेस डॉक**: टीवी के साथ-साथ Android फ़ोन और टैबलेट के लिए डिज़ाइन किया गया — लैंडस्केप में स्वाइप-इन साइड डॉक (पोर्ट्रेट में स्थायी बॉटम बार), फ्रेम रहित फ़ोन ऐप्स और टच ड्रैग रीऑर्डरिंग।
 
+* **होम स्क्रीन लाइव बॉटम टिकर (Live UI सेटिंग्स)**: वैकल्पिक फुल-विड्थ निचला टिकर (डिफ़ॉल्ट रूप से बंद, किड्स मोड में अनुपस्थित) जो **ब्रेकिंग न्यूज़**, **अर्थव्यवस्था** (4 फॉरेक्स + 4 क्रिप्टो/धातु), **खेल** (हर सेक्शन के अंतिम 3 मैच) और **मौसम** (बुलेटिन + 5-दिवसीय पूर्वानुमान मिनी आइकन के साथ) को सुचारू रूप से दिखाता है।
 ---
 
 ## ⚡ प्रदर्शन और हल्का डिज़ाइन

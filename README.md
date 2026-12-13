@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.33-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,7 +40,7 @@ Most smart TV interfaces are crowded with promotional banners, video auto-previe
 
 ---
 
-> 📜 See the full release history from **v3.1 to v5.32** in **[CHANGELOG.md](CHANGELOG.md)** and on **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 See the full release history from **v3.1 to v5.33** in **[CHANGELOG.md](CHANGELOG.md)** and on **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 
@@ -52,6 +52,7 @@ Most smart TV interfaces are crowded with promotional banners, video auto-previe
 * **Multilingual Clock, Date & Greeting (21 Languages)**: Complete UI & typography (**Cairo** Arabic, **Playpen Sans Arabic** / **Comic Relief** Kids fonts) in 21 languages, `12h/24h` clock formats with optional seconds & 3 sizes, 9 US/International date formats, and custom/poetic hourly greetings.
 * **Mobile Mode & Quick Access Dock**: Designed for Android phones and tablets alongside TVs—enables a swipe-in vertical Quick Access Dock in landscape (persistent bottom bar in portrait), optional sideloaded/phone apps with frameless icons, and direct touch drag-to-reorder.
 
+* **Live Home Bottom Ticker (Optional in Live UI Settings)**: Toggle a smooth, edge-to-edge bottom ticker on Home (off by default, absent in Kids Mode) cycling through color-coded **Breaking News** (all categories except Top Stories), **Economy** (4 Forex + 4 Crypto/Metals), **Sports** (latest 3 matches per section), and **Weather** (bulletin + 5-day forecast with mini icons), matching the News Center ticker and keeping D-pad/touch scrolling unobstructed.
 ---
 
 ## ⚡ Performance & Lightweight Engineering

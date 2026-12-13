@@ -4,6 +4,11 @@
 
 ---
 
+## Version 5.33
+- 📺 **Home Screen Live Bottom Ticker (`Live UI Settings`)**: Optional bottom ticker toggle inside **Live UI Settings** (off by default and completely hidden in Kids Mode) that smoothly cycles through 4 color-coded live categories with dark category-to-near-black gradients: **Breaking News** (Red, displaying all news sections except Top Stories), **Economy** (Dark Blue, 4 Forex pairs + 4 Crypto & Metals), **Sports** (Grass Green, last 3 matches per Football league & sport section), and **Weather** (Sky Blue, live text bulletin + 5-day forecast with high/low temperatures and vector weather thumbnails), non-focusable on D-pad so off-screen app rows below always scroll smoothly into view.
+- 📰 **Unified Full-Bleed News & Home Ticker**: Matched the **News Center** breaking ticker to the Home Screen ticker in height, `52 dp/s` flicker-free `ImageBitmap` scroll smoothness, text-only category badges (no icons), darker category-matched gradients, and full-bleed `0dp` edge-to-edge backgrounds with compact safe-area text insets, guaranteeing Arabic `عاجل` badges and sidebars sit cleanly on the right across all Arabic modes.
+- 🎛️ **Frosted Store-Style Control Center & Dedicated About Screen**: Styled the Quick Control Center background with the same translucent Store glass backdrop and replaced the static Settings footer with a localized **About** page featuring multilingual developer credits (**Osama Salsa** / **أسامة سلسع** / **Усама Сальса**) and project feedback/app suggestion links.
+
 ## Version 5.32
 - 🎨 **Localized Ambient Color Spill (App-Wide Except Kids Mode)**: Replaced full-screen dynamic background color shifts with a smooth, localized ambient color spill radiating softly behind focused cards across all screens and pages (excluding Kids Mode) over every wallpaper type.
 - 🌑 **10 Dark Velvet Wall Themes (Default Dark Theme)**: Added 10 curated dark velvet architectural wall presets integrated natively with the Default Dark Theme for an OLED-friendly cinematic backdrop.

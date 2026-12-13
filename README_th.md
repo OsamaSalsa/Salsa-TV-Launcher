@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.33-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,7 +40,7 @@
 
 ---
 
-> 📜 ดูประวัติเวอร์ชันทั้งหมดตั้งแต่ **v3.1 ถึง v5.32** ได้ใน **[CHANGELOG.md](CHANGELOG.md)** และ **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**
+> 📜 ดูประวัติเวอร์ชันทั้งหมดตั้งแต่ **v3.1 ถึง v5.33** ได้ใน **[CHANGELOG.md](CHANGELOG.md)** และ **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**
 
 ---
 
@@ -52,6 +52,7 @@
 * **นาฬิกา วันที่ และคำทักทาย 21 ภาษา**: ฟอนต์ครบชุด (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), รูปแบบ `12ชม./24ชม.` พร้อมวินาทีและ 3 ขนาด, 9 รูปแบบวันที่ และคำทักทายปรับแต่งได้
 * **โหมดมือถือ & แถบเข้าถึงด่วน**: ใช้งานได้ดีทั้งสมาร์ตโฟนและแท็บเล็ต Android — แถบ Dock ปัดข้างในแนวนอน (แถบล่างถาวรในแนวตั้ง) ไอคอนโทรศัพท์ไร้กรอบ และการลากจัดเรียงด้วยนิ้ว
 
+* **แถบข่าวและข้อมูลสดด้านล่างหน้าแรก (Live UI Settings)**: แถบวิ่งเต็มขอบจอ (ปิดเป็นค่าเริ่มต้น และไม่มีในโหมดเด็ก) สลับแสดง **ข่าวด่วน** (ทุกหมวดเว้นข่าวเด่น), **เศรษฐกิจ** (Forex 4 + คริปโต/โลหะ 4), **กีฬา** (3 นัดล่าสุดต่อหมวด) และ **สภาพอากาศ** (พยากรณ์ 5 วันพร้อมไอคอนย่อ)
 ---
 
 ## ⚡ ประสิทธิภาพและความกะทัดรัด

@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.33-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,7 +40,7 @@
 
 ---
 
-> 📜 **v3.1 から v5.32** までの全変更履歴は **[CHANGELOG.md](CHANGELOG.md)** および **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** をご覧ください。
+> 📜 **v3.1 から v5.33** までの全変更履歴は **[CHANGELOG.md](CHANGELOG.md)** および **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** をご覧ください。
 
 ---
 
@@ -52,6 +52,7 @@
 * **21言語対応の時計・日付・挨拶**: 専用フォント（**Cairo**、**Playpen Sans Arabic** / **Comic Relief**）、`12時間/24時間` 表示（秒表示・3サイズ）、9種類の日付形式、カスタム挨拶に対応。
 * **モバイルモード＆クイックアクセスドック**: Android スマホ・タブレットにも対応し、横向きスワイプドック（縦向き固定ボトムドック）、枠なしアイコン、タッチ並べ替えを利用可能。
 
+* **ホーム下部ライブティッカー（Live UI設定）**：ホーム画面下端に全幅表示できる任意機能（初期設定オフ、キッズモードでは非表示）。**速報ニュース**（トップ記事以外の全カテゴリ）、**経済**（Forex 4種＋暗号資産・金属 4種）、**スポーツ**（各部門直近3試合）、**天気**（概況＋5日間予報・ミニアイコン付き）を滑らかに巡回表示します。
 ---
 
 ## ⚡ パフォーマンス＆軽量設計

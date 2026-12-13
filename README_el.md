@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.33-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,7 +40,7 @@
 
 ---
 
-> 📜 Δείτε το πλήρες ιστορικό από την **v3.1 έως την v5.32** στο **[CHANGELOG.md](CHANGELOG.md)** και στο **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 Δείτε το πλήρες ιστορικό από την **v3.1 έως την v5.33** στο **[CHANGELOG.md](CHANGELOG.md)** και στο **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 
@@ -52,6 +52,7 @@
 * **Ρολόι, Ημερομηνία & Χαιρετισμός σε 21 Γλώσσες**: Πλήρης τυπογραφία (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), μορφές `12ω/24ω` με δευτερόλεπτα και 3 μεγέθη, 9 μορφές ημερομηνίας και εξατομικευμένοι χαιρετισμοί.
 * **Λειτουργία Κινητού & Γρήγορη Πρόσβαση**: Κατάλληλο και για Android τηλέφωνα/tablet — πλαϊνό συρόμενο Dock στα οριζόντια (σταθερή κάτω μπάρα στα κατακόρυφα), εικονίδια κινητού χωρίς πλαίσιο και αφή drag-to-reorder.
 
+* **Ζωντανή Κάτω Ροή Αρχικής Οθόνης (Live UI Settings)**: Προαιρετική γραμμή πλήρους πλάτους (ανενεργή από προεπιλογή, απούσα στη Λειτουργία Παιδιών) που εναλλάσσει ομαλά **Έκτακτα Νέα** (όλες τις ενότητες εκτός Κύριων), **Οικονομία** (4 Forex + 4 Crypto/Μέταλλα), **Αθλητικά** (3 τελευταία ματς ανά ενότητα) και **Καιρό** (δελτίο + 5 ημέρες με εικονίδια).
 ---
 
 ## ⚡ Απόδοση & Ελαφριά Αρχιτεκτονική

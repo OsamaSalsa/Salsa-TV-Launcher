@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.33-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,7 +42,7 @@
 
 ---
 
-> 📜 للاطلاع على سجل التحديثات الكامل من **الإصدار 3.1 حتى 5.32**، راجع **[CHANGELOG.md](CHANGELOG.md)** أو صفحة **[إصدارات GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 للاطلاع على سجل التحديثات الكامل من **الإصدار 3.1 حتى 5.33**، راجع **[CHANGELOG.md](CHANGELOG.md)** أو صفحة **[إصدارات GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 
@@ -54,6 +54,7 @@
 * **الساعة والتاريخ والتحية بـ 21 لغة**: تعريب متكامل بخطوط **Cairo** و **Playpen Sans Arabic** / **Comic Relief** في 21 لغة، ونظام 12/24 ساعة مع الثواني و3 أحجام، و9 صيغ للتاريخ، وتحيات مخصصة أو ساعية.
 * **وضع الموبايل والوصول السريع**: مصمم لهواتف وأجهزة Android اللوحية إلى جانب التلفاز — يوفر شريط وصول سريع جانبي بالعرض الأفقي (وشريط سفلي ثابت بالعرض الطولي)، وإظهار تطبيقات الهاتف بدون إطار، وإعادة الترتيب بالسحب.
 
+* **الشريط الإخباري والخدمي الحي في الرئيسية (اختياري في Live UI)**: فعّل من **إعدادات Live UI** شريطاً سفلياً انسيابياً ممتداً حتى حواف الشاشة (معطّل افتراضياً وغير موجود في وضع الأطفال) يعرض بالتتابع **الأخبار العاجلة** (جميع الأقسام عدا أهم الأخبار) ثم **الاقتصاد** (4 عملات فوركس + 4 عملات رقمية ومعادن) ثم **الرياضة** (آخر 3 مباريات من كل قسم) ثم **الطقس** (نشرة نصية + 5 أيام مع الحرارة وصور مصغرة) بتدرجات داكنة متطابقة مع شريط صفحة الأخبار ودون إعاقة التنقل بالريموت أو اللمس للتطبيقات.
 ---
 
 ## ⚡ الأداء والكفاءة الهندسية

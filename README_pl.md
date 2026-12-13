@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.33-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,7 +40,7 @@ Większość interfejsów Smart TV jest przeładowana banerami promocyjnymi, aut
 
 ---
 
-> 📜 Pełną historię zmian od **v3.1 do v5.32** znajdziesz w **[CHANGELOG.md](CHANGELOG.md)** oraz w **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 Pełną historię zmian od **v3.1 do v5.33** znajdziesz w **[CHANGELOG.md](CHANGELOG.md)** oraz w **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 
@@ -52,6 +52,7 @@ Większość interfejsów Smart TV jest przeładowana banerami promocyjnymi, aut
 * **Zegar, Data i Powitania w 21 Językach**: Pełna typografia (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), format `12h/24h` z sekundami i 3 rozmiarami, 9 formatów daty oraz spersonalizowane powitania.
 * **Tryb Mobilny i Dok Szybkiego Dostępu**: Również na telefony i tablety Android — boczny dok w poziomie (stały dolny pasek w pionie), ikony bez ramek i sortowanie dotykowe.
 
+* **Dolny Pasek Live na Ekranie Głównym (Ustawienia Live UI)**: Opcjonalny pasek od krawędzi do krawędzi (domyślnie wyłączony, brak w Trybie Dziecka) płynnie wyświetlający **Pilne Wiadomości**, **Ekonomię** (4 pary Forex + 4 krypto/metale), **Sport** (3 ostatnie mecze z każdej sekcji) oraz **Pogodę** (biuletyn + prognoza 5-dniowa z ikonkami).
 ---
 
 ## ⚡ Wydajność i Lekka Konstrukcja

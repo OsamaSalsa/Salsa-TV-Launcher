@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.32-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.33-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -40,7 +40,7 @@ La plupart des interfaces Smart TV sont encombrées de bannières promotionnelle
 
 ---
 
-> 📜 Consultez l'historique complet de la **v3.1 à la v5.32** dans **[CHANGELOG.md](CHANGELOG.md)** et sur **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+> 📜 Consultez l'historique complet de la **v3.1 à la v5.33** dans **[CHANGELOG.md](CHANGELOG.md)** et sur **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
 
 ---
 
@@ -52,6 +52,7 @@ La plupart des interfaces Smart TV sont encombrées de bannières promotionnelle
 * **Horloge, Date & Accueil en 21 langues**: Typographie complète (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), formats `12h/24h` avec secondes et 3 tailles, 9 formats de date et messages d'accueil personnalisables.
 * **Mode Mobile & Dock d'accès rapide**: Conçu aussi pour smartphones et tablettes Android — dock latéral en paysage (barre inférieure fixe en portrait), apps mobiles sans cadre et glisser-déposer tactile.
 
+* **Bandeau d'Infos Live en Bas de l'Accueil (Paramètres Live UI)** : Bandeau optionnel bord à bord (désactivé par défaut, absent en Mode Enfant) alternant **Urgent** (toutes rubriques sauf À la une), **Économie** (4 devises Forex + 4 crypto/métaux), **Sports** (3 derniers matchs par section) et **Météo** (bulletin + prévisions 5 jours avec icônes).
 ---
 
 ## ⚡ Performance & Légèreté
