@@ -1,9 +1,9 @@
 {
-  "versionCode": 55,
-  "versionName": "5.33",
+  "versionCode": 56,
+  "versionName": "5.34",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "38582b92fabe7f7da8a0f3d73bd5c4e7da70252f4fa2792ad5a9b895d63b191e",
-  "changelog": "Salsa TV Launcher v5.33 (Compact) - Live Home Bottom Ticker with Football-only news headlines + club logos + non-repeated league names, Economy stock indices + Forex + Crypto/Metals with green/red trend arrows + Economic Calendar results with country flags, Weather landscape sky-first swipe-up reveal, Levantine/Iraqi Arabic month date formats (كانون الثاني..كانون الأول), unified dark-gradient tickers across Home and News, frosted Control Center & About page, and persistent Android 8–16+ immersive fullscreen.",
+  "sha256": "b0617603781313404d296ee0d6d327bead1d820df7e51bbeff5fcdd1a40be3f8",
+  "changelog": "Salsa TV Launcher v5.34 (Compact) - Larger Home & News ticker typography (14sp) with doubled item spacing, natural multi-stop blurred sunbeams & motes in Weather, progressive portrait Weather stage reveals with sequential D-pad navigation, Broadcast Text & About Settings TV remote fixes, aligned ambient focus shadows, and comprehensive codebase stability/focus hardening.",
   "mandatory": false,
   "apkChunks": 3
 }
