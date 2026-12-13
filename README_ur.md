@@ -15,7 +15,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.34-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.35-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -42,7 +42,7 @@
 
 ---
 
-> 📜 **v3.1 سے v5.34 تک** کی مکمل ریلیز ہسٹری **[CHANGELOG.md](CHANGELOG.md)** اور **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** پر ملاحظہ کریں۔
+> 📜 **v3.1 سے v5.35 تک** کی مکمل ریلیز ہسٹری **[CHANGELOG.md](CHANGELOG.md)** اور **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** پر ملاحظہ کریں۔
 
 ---
 
