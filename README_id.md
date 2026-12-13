@@ -49,10 +49,10 @@ Sebagian besar antarmuka Smart TV penuh dengan banner promosi, pratinjau video o
 * **Layar Utama Bersih (Clean Home Screen)**: Tampilan kisi bawah yang rapi tanpa tombol Edit yang mengganggu (urutkan lewat **Tekan Lama `OK`** di TV atau **seret** di Mode Seluler), kursor tidak mencolok, dan jam yang mengecil otomatis saat digulir `240dp`.
 * **Desain Datar 100% Tanpa Bayangan**: Batas fokus datar yang tajam di setiap layar, kartu, dialog, dan tombol.
 * **Kontrol Tata Letak, Kaca & Warna**: Atur ikon bilah atas (**Pusat Kontrol**, **Pengaturan Langsung**, atau **Keduanya**), label bilah atas (tersembunyi secara default), **Posisi Awal Aplikasi** (6 tingkat, default `450`), **3–7 ikon per baris**, opasitas kaca (10%–100%), **Material You**, **8 warna aksen per profil**, dan **Live UI HUD**.
-* **Jam, Tanggal & Sapaan dalam 21 Bahasa**: Tipografi lengkap (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), format `12j/24j` dengan detik & 3 ukuran, 9 format tanggal, dan sapaan kustom.
+* **Jam, Tanggal & Sapaan dalam 21 Bahasa**: Tipografi lengkap (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), format `12j/24j` dengan detik & 3 ukuran, format tanggal AS/Internasional (termasuk format bulan Arab Syam/Irak: **كانون الثاني ... كانون الأول**), dan sapaan kustom.
 * **Mode Seluler & Dock Akses Cepat**: Dirancang juga untuk ponsel & tablet Android — dock geser samping di lanskap (bilah bawah tetap di potret), aplikasi ponsel tanpa bingkai, dan penyusunan sentuh.
 
-* **Ticker Bawah Langsung di Beranda (Pengaturan Live UI)**: Ticker opsional penuh ke tepi layar (nonaktif bawaan, tidak ada di Mode Anak) yang bergantian menampilkan **Berita Terkini** (semua kategori kecuali Utama), **Ekonomi** (4 Forex + 4 Kripto/Logam), **Olahraga** (3 laga terakhir per bagian), dan **Cuaca** (buletin + prakiraan 5 hari dengan ikon mini).
+* **Ticker Bawah Langsung di Beranda (Pengaturan Live UI)**: Ticker opsional penuh ke tepi layar (nonaktif bawaan, tidak ada di Mode Anak) yang bergantian menampilkan **Berita Terkini** (semua kategori kecuali Utama), **Ekonomi** (Indeks Saham, 4 Forex + 4 Kripto/Logam dengan panah tren hijau/merah, serta Kalender Ekonomi berbendera negara), **Olahraga** (tajuk berita sepak bola + 3 laga terakhir per liga dengan logo klub), dan **Cuaca** (buletin + prakiraan 5 hari dengan ikon mini), serasi dengan ticker Pusat Berita tanpa menghalangi navigasi D-pad/sentuh.
 ---
 
 ## ⚡ Performa & Arsitektur Ringan
@@ -89,7 +89,7 @@ Sebagian besar antarmuka Smart TV penuh dengan banner promosi, pratinjau video o
 ## 🌐 4 Dasbor Langsung Terintegrasi
 
 Akses langsung dari Bilah Atas atau Screensaver Dasbor:
-* **🌤️ Cuaca Langsung**: Tampilan 3 tahap (adegan cuaca animasi, prakiraan 7 hari, detail per jam), pencarian kota, dan GPS (`°C` / `°F`).
+* **🌤️ Cuaca Langsung**: Tampilan lanskap progresif 4 tahap yang dimulai dengan langit animasi bersih tanpa teks dan menggeser kartu prakiraan ke atas saat diusap naik (plus mode potret adaptif, prakiraan 7 hari, detail per jam), pencarian kota, dan GPS (`°C` / `°F`).
 * **📰 Pusat Berita**: Kartu berita layar penuh di 5 kategori dalam 21 bahasa dengan **Pembaca Suara (TTS)**.
 * **💹 Dasbor Ekonomi**: Indeks pasar, mata uang, dan indikator keuangan secara real-time.
 * **🏆 Hub Olahraga 9 Cabang (365Scores)**: Skor langsung, peluang menang, klasemen, pemain top, berita, dan latar arena dinamis untuk **9 olahraga utama**: **Sepak Bola**, **Bola Basket**, **Tenis**, **Bola Tangan**, **Bola Voli**, **Sepak Bola Amerika**, **Hoki Es**, **Bisbol**, dan **Rugbi**.
@@ -147,6 +147,10 @@ Salsa TV Launcher **tidak memiliki SDK analitik atau pelacakan** dan menjaga pri
 | Pencarian Universal & Suara | Pilih Mode Pengalaman (TV / Seluler) |
 | :---: | :---: |
 | ![Pencarian Universal & Suara](docs/screenshots/voice_search.png) | ![Pilih Mode Pengalaman (TV / Seluler)](docs/screenshots/mode_selection.png) |
+
+| Ticker Berita Langsung di Layar Utama |
+| :---: |
+| ![Ticker Berita Langsung di Layar Utama](docs/screenshots/home_news_ticker.png) |
 
 | Pengaturan Mode Seluler | Launcher dalam Mode Seluler |
 | :---: | :---: |

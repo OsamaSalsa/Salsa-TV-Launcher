@@ -49,10 +49,10 @@ Hầu hết giao diện Smart TV hiện nay chứa đầy biểu ngữ quảng c
 * **Màn Hình Chính Gọn Gàng (Clean Home Screen)**: Lưới ứng dụng phía dưới sạch sẽ không còn nút Chỉnh sửa vướng víu (sắp xếp qua **Nhấn giữ `OK`** trên TV hoặc **kéo thả** ở Chế độ Di động), con trỏ tinh tế và đồng hồ tự thu gọn khi cuộn `240dp`.
 * **Thiết Kế Phẳng 100% Không Đổ Bóng**: Viền phẳng sắc nét trên mọi màn hình, thẻ, hộp thoại và nút bấm.
 * **Tùy Chỉnh Bố Cục, Kính & Màu Sắc**: Tùy biến thanh trên (**Trung tâm Điều khiển**, **Cài đặt Trực tiếp** hoặc **Cả hai**), nhãn nút thanh trên (mặc định ẩn), **Vị trí bắt đầu ứng dụng** (6 mức, mặc định `450`), **3–7 biểu tượng mỗi hàng**, độ mờ kính (10%–100%), **Material You**, **8 màu nhấn theo hồ sơ** và **Live UI HUD**.
-* **Đồng Hồ, Ngày Tháng & Lời Chào 21 Ngôn Ngữ**: Phông chữ đầy đủ (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), định dạng `12h/24h` có giây & 3 cỡ, 9 định dạng ngày và lời chào tùy chỉnh.
+* **Đồng Hồ, Ngày Tháng & Lời Chào 21 Ngôn Ngữ**: Phông chữ đầy đủ (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), định dạng `12h/24h` có giây & 3 cỡ, định dạng ngày Mỹ/Quốc tế (cùng định dạng tháng Ả Rập Levant/Iraq: **كانون الثاني ... كانون الأول**) và lời chào tùy chỉnh.
 * **Chế Độ Di Động & Dock Truy Cập Nhanh**: Phù hợp cho cả điện thoại & máy tính bảng Android — Dock vuốt cạnh khi xoay ngang (thanh đáy cố định khi xoay dọc), biểu tượng điện thoại không khung và kéo thả cảm ứng.
 
-* **Thanh Tin Tức Trực Tiếp Ở Đáy Màn Hình Chính (Live UI)**: Tùy chọn thanh chạy tràn viền (mặc định tắt, ẩn ở Chế độ Trẻ em) luân phiên mượt mà **Tin Nóng** (mọi mục trừ Tin chính), **Kinh Tế** (4 Forex + 4 Crypto/Kim loại), **Thể Thao** (3 trận gần nhất mỗi mục) và **Thời Tiết** (bản tin + dự báo 5 ngày kèm biểu tượng nhỏ).
+* **Thanh Tin Tức Trực Tiếp Ở Đáy Màn Hình Chính (Live UI)**: Tùy chọn thanh chạy tràn viền (mặc định tắt, ẩn ở Chế độ Trẻ em) luân phiên mượt mà **Tin Nóng** (mọi mục trừ Tin chính), **Kinh Tế** (Chỉ số chứng khoán, 4 Forex + 4 Crypto/Kim loại kèm mũi tên tăng/giảm xanh/đỏ và Lịch Kinh Tế kèm quốc kỳ), **Thể Thao** (tin bóng đá mới nhất + 3 trận gần nhất mỗi giải kèm logo câu lạc bộ) và **Thời Tiết** (bản tin + dự báo 5 ngày kèm biểu tượng nhỏ), đồng bộ nền tối với Trung tâm Tin tức và không cản trở thao tác D-Pad/cảm ứng.
 ---
 
 ## ⚡ Hiệu Năng & Kiến Trúc Gọn Nhẹ
@@ -89,7 +89,7 @@ Hầu hết giao diện Smart TV hiện nay chứa đầy biểu ngữ quảng c
 ## 🌐 4 Bảng Thông Tin Trực Tiếp Tích Hợp
 
 Truy cập trực tiếp từ Thanh Trên hoặc Trình Bảo Vệ Màn Hình:
-* **🌤️ Thời Tiết Trực Tiếp**: Giao diện 3 tầng (cảnh thời tiết động, dự báo 7 ngày, chi tiết theo giờ), tìm kiếm thành phố và GPS (`°C` / `°F`).
+* **🌤️ Thời Tiết Trực Tiếp**: Giao diện ngang 4 bước tuần tự bắt đầu bằng bầu trời động sạch đẹp không chữ và trượt thẻ dự báo lên khi vuốt lên (cùng chế độ dọc thích ứng, dự báo 7 ngày và chi tiết theo giờ), tìm kiếm thành phố và GPS (`°C` / `°F`).
 * **📰 Trung Tâm Tin Tức**: Thẻ tin toàn màn hình qua 5 chuyên mục trong 21 ngôn ngữ kèm **Trình Đọc Tin Giọng Nói (TTS)**.
 * **💹 Bảng Kinh Tế**: Chỉ số thị trường, tỷ giá tiền tệ và xu hướng tài chính theo thời gian thực.
 * **🏆 Trung Tâm Thể Thao 9 Môn (365Scores)**: Tỷ số trực tiếp, xác suất thắng, bảng xếp hạng, cầu thủ nổi bật, tin tức và hình nền sân đấu động cho **9 môn chính**: **Bóng đá**, **Bóng rổ**, **Quần vợt**, **Bóng ném**, **Bóng chuyền**, **Bóng bầu dục Mỹ**, **Khúc côn cầu trên băng**, **Bóng chày** và **Bóng bầu dục Rugby**.
@@ -147,6 +147,10 @@ Salsa TV Launcher **không chứa SDK phân tích hay theo dõi** và bảo vệ
 | Tìm Kiếm Đa Năng & Giọng Nói | Chọn chế độ trải nghiệm (TV / Di động) |
 | :---: | :---: |
 | ![Tìm Kiếm Đa Năng & Giọng Nói](docs/screenshots/voice_search.png) | ![Chọn chế độ trải nghiệm (TV / Di động)](docs/screenshots/mode_selection.png) |
+
+| Thanh tin tức trực tiếp trên màn hình chính |
+| :---: |
+| ![Thanh tin tức trực tiếp trên màn hình chính](docs/screenshots/home_news_ticker.png) |
 
 | Cài Đặt Chế Độ Di Động | Trình Khởi Chạy Ở Chế Độ Di Động |
 | :---: | :---: |

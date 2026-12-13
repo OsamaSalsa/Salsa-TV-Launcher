@@ -49,7 +49,7 @@ Most smart TV interfaces are crowded with promotional banners, video auto-previe
 * **Clean Home Screen**: Launches with a clean bottom grid (no cluttering Edit button at the bottom; reorder via **Long Press `OK`** on TV or **long-press drag** in Mobile Mode), an unobtrusive parked cursor on TV, and a smart hero clock that shrinks into a compact top bar once rows scroll within `240dp`.
 * **100% Flat Shadowless Visual Design**: Crisp flat borders and focus highlights across every screen, card, dialog, and button without drop shadows or blur halos.
 * **Layout, Glass & Color Controls**: Customize top bar icons (**Control Center**, **Direct Settings**, or **Both**), top menu section labels (hidden by default), **Apps Start Position** (6 named levels, default `450`), **3–7 icons per row**, glassmorphic opacity (10%–100%), **Material You** dynamic colors, **8 per-profile accent shades**, and **Live UI Settings HUD** on Home.
-* **Multilingual Clock, Date & Greeting (21 Languages)**: Complete UI & typography (**Cairo** Arabic, **Playpen Sans Arabic** / **Comic Relief** Kids fonts) in 21 languages, `12h/24h` clock formats with optional seconds & 3 sizes, 9 US/International date formats, and custom/poetic hourly greetings.
+* **Multilingual Clock, Date & Greeting (21 Languages)**: Complete UI & typography (**Cairo** Arabic, **Playpen Sans Arabic** / **Comic Relief** Kids fonts) in 21 languages, `12h/24h` clock formats with optional seconds & 3 sizes, US/International date formats (plus dedicated Arabic Levant/Iraq month formats: **كانون الثاني ... كانون الأول**), and custom/poetic hourly greetings.
 * **Mobile Mode & Quick Access Dock**: Designed for Android phones and tablets alongside TVs—enables a swipe-in vertical Quick Access Dock in landscape (persistent bottom bar in portrait), optional sideloaded/phone apps with frameless icons, and direct touch drag-to-reorder.
 
 * **Live Home Bottom Ticker (Optional in Live UI Settings)**: Toggle a smooth, edge-to-edge bottom ticker on Home (off by default, absent in Kids Mode) cycling through color-coded **Breaking News** (all categories except Top Stories), **Economy** (Stock Indices, 4 Forex + 4 Crypto/Metals with green/red trend arrows, and Economic Calendar events with country flags), **Sports** (Football news headlines + latest 3 matches per league with club crests), and **Weather** (bulletin + 5-day forecast with mini icons), matching the News Center ticker and keeping D-pad/touch scrolling unobstructed.
@@ -147,6 +147,10 @@ Salsa TV Launcher contains **no analytics or tracking SDKs** and follows strict 
 | Universal & Voice Search | Choose Your Experience Mode (TV / Mobile) |
 | :---: | :---: |
 | ![Universal & Voice Search](docs/screenshots/voice_search.png) | ![Choose Your Experience Mode (TV / Mobile)](docs/screenshots/mode_selection.png) |
+
+| Live Home Bottom News Ticker |
+| :---: |
+| ![Live Home Bottom News Ticker](docs/screenshots/home_news_ticker.png) |
 
 | Mobile Mode Settings | Launcher in Mobile Mode |
 | :---: | :---: |

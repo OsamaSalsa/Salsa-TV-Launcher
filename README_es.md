@@ -49,10 +49,10 @@ La mayoría de los lanzadores de Smart TV están saturados de banners promociona
 * **Inicio Limpio (Clean Home Screen)**: Arranca con una cuadrícula inferior limpia sin botón Editar molesto (reordena con **Pulsación Larga `OK`** en TV o **arrastrando** en Modo Móvil), cursor discreto y reloj que se contrae al desplazarse `240dp`.
 * **Diseño 100% Plano sin Sombras**: Bordes y resaltados de enfoque nítidos en cada pantalla, tarjeta, diálogo y botón.
 * **Diseño, Cristal y Color**: Configura iconos superiores (**Centro de Control**, **Ajustes Directos**, o **Ambos**), etiquetas de barra (ocultas por defecto), **Posición inicial de apps** (6 niveles, defecto `450`), **3–7 iconos por fila**, opacidad (10%–100%), **Material You**, **8 colores por perfil** y **HUD Live UI**.
-* **Reloj, Fecha y Saludos en 21 Idiomas**: Tipografía completa (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), formatos `12h/24h` con segundos y 3 tamaños, 9 formatos de fecha y saludos personalizados.
+* **Reloj, Fecha y Saludos en 21 Idiomas**: Tipografía completa (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), formatos `12h/24h` con segundos y 3 tamaños, formatos de fecha EE. UU./Internacionales (incluidos meses árabes del Levante/Irak: **كانون الثاني ... كانون الأول**) y saludos personalizados.
 * **Modo Móvil y Dock de Acceso Rápido**: Pensado para teléfonos y tablets Android — dock lateral en horizontal (barra fija inferior en vertical), apps de teléfono sin marco y reordenación táctil.
 
-* **Barra Inferior en Vivo en Inicio (Ajustes Live UI)**: Barra opcional de borde a borde (desactivada por defecto y oculta en Modo Infantil) que alterna suavemente **Última Hora** (todas las secciones excepto Portada), **Economía** (4 divisas Forex + 4 cripto/metales), **Deportes** (últimos 3 partidos por sección) y **Clima** (boletín + 5 días con miniatura e icono).
+* **Barra Inferior en Vivo en Inicio (Ajustes Live UI)**: Barra opcional de borde a borde (desactivada por defecto y oculta en Modo Infantil) que alterna suavemente **Última Hora** (todas las secciones excepto Portada), **Economía** (Índices bursátiles, 4 divisas Forex + 4 cripto/metales con flechas verdes/rojas de tendencia y Calendario Económico con banderas), **Deportes** (titulares de fútbol + últimos 3 partidos por liga con escudos de clubes) y **Clima** (boletín + 5 días con miniatura e icono), a juego con el Centro de Noticias y sin obstaculizar el desplazamiento D-Pad/táctil.
 ---
 
 ## ⚡ Rendimiento e Ingeniería Ligera
@@ -89,7 +89,7 @@ La mayoría de los lanzadores de Smart TV están saturados de banners promociona
 ## 🌐 4 Paneles en Vivo Integrados
 
 Accesibles desde la Barra Superior o el Protector de Paneles:
-* **🌤️ Clima en Vivo**: Pantalla progresiva de 3 etapas (escenas animadas, pronóstico de 7 días, detalles por hora), búsqueda de ciudad y detección GPS (`°C` / `°F`).
+* **🌤️ Clima en Vivo**: Vista horizontal progresiva de 4 etapas que comienza con un cielo animado limpio y sin texto y desliza hacia arriba las tarjetas al subir con el dedo (además de modo vertical adaptable, pronóstico de 7 días y detalles por hora), búsqueda de ciudad y detección GPS (`°C` / `°F`).
 * **📰 Centro de Noticias**: Tarjetas editoriales a pantalla completa en 5 secciones y 21 idiomas con **Lectura de Voz (TTS)**.
 * **💹 Panel Económico**: Índices bursátiles, divisas e indicadores financieros en directo.
 * **🏆 Centro Deportivo 9 Deportes (365Scores)**: Marcadores en vivo, probabilidades, clasificaciones, líderes, noticias y fondos animados para **9 deportes principales**: **Fútbol**, **Baloncesto**, **Tenis**, **Balonmano**, **Voleibol**, **Fútbol Americano**, **Hockey sobre hielo**, **Béisbol** y **Rugby**.
@@ -147,6 +147,10 @@ Salsa TV Launcher **no incluye SDKs de analítica ni rastreo** y prioriza la pri
 | Búsqueda Universal y por Voz | Elige tu modo de experiencia (TV / Móvil) |
 | :---: | :---: |
 | ![Búsqueda Universal y por Voz](docs/screenshots/voice_search.png) | ![Elige tu modo de experiencia (TV / Móvil)](docs/screenshots/mode_selection.png) |
+
+| Barra inferior de noticias en vivo en la pantalla de inicio |
+| :---: |
+| ![Barra inferior de noticias en vivo en la pantalla de inicio](docs/screenshots/home_news_ticker.png) |
 
 | Ajustes Modo Móvil | Lanzador en Modo Móvil |
 | :---: | :---: |

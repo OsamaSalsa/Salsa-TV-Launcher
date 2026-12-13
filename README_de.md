@@ -49,10 +49,10 @@ Viele Smart-TV-Oberflächen sind mit Werbebannern, automatischen Videovorschauen
 * **Aufgeräumter Startbildschirm (Clean Home Screen)**: Startet mit sauberem unterem App-Raster (ohne störenden Bearbeiten-Button unten; Sortierung über **Langes Drücken von `OK`** am TV oder **Drag-and-Drop** im Mobile-Modus), unaufdringlichem Fokus und einer großen Uhr, die beim Scrollen ab `240dp` automatisch schrumpft.
 * **Flaches Design ohne Schatten**: Klare flache Rahmen und Fokus-Highlights auf allen Bildschirmen, Karten, Dialogen und Schaltflächen.
 * **Layout-, Glas- & Farbsteuerung**: Anpassbare obere Leiste (**Kontrollzentrum**, **Direkte Einstellungen** oder **Beides**), optionale Beschriftungen (standardmäßig ausgeblendet), **Startposition der Apps** (6 Stufen, Standard `450`), **3–7 Apps pro Reihe**, Glas-Transparenz (10%–100%), **Material You**, **8 Profil-Akzentfarben** und **Live-UI-HUD**.
-* **Uhr, Datum & Begrüßung in 21 Sprachen**: Vollständige Lokalisierung und Typografie (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), `12h/24h`-Format mit Sekunden & 3 Größen, 9 Datumsformate und persönliche/stündliche Begrüßungen.
+* **Uhr, Datum & Begrüßung in 21 Sprachen**: Vollständige Lokalisierung und Typografie (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), `12h/24h`-Format mit Sekunden & 3 Größen, US-/internationale Datumsformate (inkl. arabischer Levante-/Irak-Monatsnamen: **كانون الثاني ... كانون الأول**) und persönliche/stündliche Begrüßungen.
 * **Mobile-Modus & Schnellzugriffs-Dock**: Ideal für Smartphones & Tablets — seitliches Wisch-Dock im Querformat (festes unteres Dock im Hochformat), optionale Handy-Apps ohne rechteckigen TV-Rahmen und Touch-Neuanordnung.
 
-* **Live-Bottom-Ticker auf dem Startbildschirm (Live UI-Einstellungen)**: Optionaler, randloser Ticker am unteren Rand (standardmäßig aus, im Kindermodus ausgeblendet), der nahtlos durch **Eilmeldungen** (alle Ressorts außer Top-News), **Wirtschaft** (4 Devisen + 4 Krypto/Rohstoffe), **Sport** (letzte 3 Spiele je Bereich) und **Wetter** (Bericht + 5-Tage-Vorschau mit Mini-Symbolen) wechselt, passend zum News-Ticker und ohne Behinderung der App-Navigation.
+* **Live-Bottom-Ticker auf dem Startbildschirm (Live UI-Einstellungen)**: Optionaler, randloser Ticker am unteren Rand (standardmäßig aus, im Kindermodus ausgeblendet), der nahtlos durch **Eilmeldungen** (alle Ressorts außer Top-News), **Wirtschaft** (Aktienindizes, 4 Devisen + 4 Krypto/Rohstoffe mit grünen/roten Trendpfeilen sowie Wirtschaftskalender mit Länderflaggen), **Sport** (Fußball-Schlagzeilen + letzte 3 Spiele je Liga mit Vereinswappen) und **Wetter** (Bericht + 5-Tage-Vorschau mit Mini-Symbolen) wechselt — im dunklen Stil des News-Centers und ohne Behinderung der D-Pad-/Touch-Navigation.
 ---
 
 ## ⚡ Leistung & Kompakte Architektur
@@ -89,7 +89,7 @@ Viele Smart-TV-Oberflächen sind mit Werbebannern, automatischen Videovorschauen
 ## 🌐 4 Integrierte Live-Dashboards
 
 Direkt über die obere Leiste oder den Dashboard-Bildschirmschoner erreichbar:
-* **🌤️ Live-Wetterzentrale**: 3-stufige Ansicht (animierte Wetterszenen, 7-Tage-Prognose, Stundendetails), direkte Stadtsuche und GPS-Erkennung (`°C` / `°F`).
+* **🌤️ Live-Wetterzentrale**: Progressive 4-stufige Querformat-Ansicht, die mit einem klaren, textfreien animierten Himmel beginnt und Vorhersagekarten beim Hochwischen einblendet (sowie adaptiver Hochformat-Modus, 7-Tage-Prognose und Stundendetails), direkte Stadtsuche und GPS-Erkennung (`°C` / `°F`).
 * **📰 Live-Nachrichtenzentrale**: Großformatige Artikelkarten in 5 deduplizierten Kategorien und 21 Sprachen mit optionalem **Nachrichten-Vorleser (TTS)**.
 * **💹 Wirtschafts-Dashboard**: Aktuelle Finanzindizes, Währungen und Marktindikatoren.
 * **🏆 9-Sportarten-Live-Hub (365Scores)**: Live-Ergebnisse, Gewinnwahrscheinlichkeiten, Tabellen, Top-Spieler, Schlagzeilen und animierte Arenahintergründe für **9 Kernsportarten**: **Fußball**, **Basketball**, **Tennis**, **Handball**, **Volleyball**, **American Football**, **Eishockey**, **Baseball** und **Rugby**.
@@ -147,6 +147,10 @@ Salsa TV Launcher enthält **keine Analyse- oder Tracking-SDKs** und setzt konse
 | Universelle & Sprachsuche | Wählen Sie Ihren Modus (TV / Mobilgerät) |
 | :---: | :---: |
 | ![Universelle & Sprachsuche](docs/screenshots/voice_search.png) | ![Wählen Sie Ihren Modus (TV / Mobilgerät)](docs/screenshots/mode_selection.png) |
+
+| Live-Nachrichtenlaufband auf dem Startbildschirm |
+| :---: |
+| ![Live-Nachrichtenlaufband auf dem Startbildschirm](docs/screenshots/home_news_ticker.png) |
 
 | Mobile-Modus-Einstellungen | Launcher im Mobile-Modus |
 | :---: | :---: |

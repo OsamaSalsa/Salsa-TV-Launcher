@@ -49,10 +49,10 @@ Veel smart-tv-interfaces staan vol reclamebanners, automatische videopreviews en
 * **Schoon Startscherm (Clean Home Screen)**: Overzichtelijk onderste raster zonder overbodige Bewerk-knop (herschikken via **Lang indrukken `OK`** op TV of **slepen** in Mobiele Modus), rustige cursor en klok die krimpt bij `240dp` scrollen.
 * **100% Plat Ontwerp zonder Schaduwen**: Strakke platte focusranden op alle schermen, kaarten en knoppen.
 * **Lay-out, Glas & Kleuren**: Pas de bovenbalk aan (**Controlecentrum**, **Directe Instellingen** of **Beide**), knoplabels (standaard verborgen), **Startpositie apps** (6 niveaus, standaard `450`), **3–7 apps per rij**, glastransparantie (10%–100%), **Material You**, **8 profielkleuren** en **Live UI HUD**.
-* **Klok, Datum & Begroeting in 21 Talen**: Volledige typografie (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), `12u/24u` met seconden en 3 groottes, 9 datumnotaties en persoonlijke begroetingen.
+* **Klok, Datum & Begroeting in 21 Talen**: Volledige typografie (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), `12u/24u` met seconden en 3 groottes, Amerikaanse/internationale datumnotaties (plus speciale Arabische Levant/Irak-maandnotaties: **كانون الثاني ... كانون الأول**) en persoonlijke begroetingen.
 * **Mobiele Modus & Sneltoegangsdock**: Ook gebouwd voor Android-telefoons en tablets — zijwaarts veegdock in liggend (vaste onderbalk in staand), telefoon-apps zonder kader en touch-sortering.
 
-* **Live Ticker Onderaan het Startscherm (Live UI-instellingen)**: Optionele randloze ticker (standaard uit, afwezig in Kindermodus) die vloeiend **Laatste Nieuws** (alle rubrieken behalve Hoofdnieuws), **Economie** (4 Forex + 4 Crypto/Metalen), **Sport** (laatste 3 wedstrijden per sectie) en **Weer** (bulletin + 5-daagse verwachting met mini-icoontjes) toont.
+* **Live Ticker Onderaan het Startscherm (Live UI-instellingen)**: Optionele randloze ticker (standaard uit, afwezig in Kindermodus) die vloeiend **Laatste Nieuws** (alle rubrieken behalve Hoofdnieuws), **Economie** (Beursindices, 4 Forex + 4 Crypto/Metalen met groene/rode trendpijlen en Economische Kalender met vlaggen), **Sport** (voetbalnieuws + laatste 3 wedstrijden per competitie met clublogo's) en **Weer** (bulletin + 5-daagse verwachting met mini-icoontjes) toont in dezelfde donkere stijl als het Nieuwscentrum zonder D-pad/touch-navigatie te hinderen.
 ---
 
 ## ⚡ Prestaties & Lichte Architectuur
@@ -89,7 +89,7 @@ Veel smart-tv-interfaces staan vol reclamebanners, automatische videopreviews en
 ## 🌐 4 Geïntegreerde Live Dashboards
 
 Direct bereikbaar via de Bovenbalk of Dashboard Screensaver:
-* **🌤️ Live Weer**: 3-staps weergave (geanimeerde weerscènes, 7-daagse verwachting, uurlijkse details), stadzoeken en GPS (`°C` / `°F`).
+* **🌤️ Live Weer**: Progressieve 4-staps landschapsweergave die start met een schone, tekstvrije geanimeerde hemel en voorspellingskaarten omhoog schuift bij omhoog vegen (plus adaptieve portretmodus, 7-daagse verwachting en uurdetails), stadzoeken en GPS (`°C` / `°F`).
 * **📰 Live Nieuws**: Volledige artikelkaarten in 5 secties en 21 talen met **Spraaklezer (TTS)**.
 * **💹 Economisch Dashboard**: Financiële indexen, valuta's en marktindicatoren in realtime.
 * **🏆 9-Sporten Live Hub (365Scores)**: Live standen, winkansen, ranglijsten, topspelers, nieuws en geanimeerde arena-achtergronden voor **9 kernsporten**: **Voetbal**, **Basketbal**, **Tennis**, **Handbal**, **Volleybal**, **American Football**, **IJshockey**, **Honkbal** en **Rugby**.
@@ -147,6 +147,10 @@ Salsa TV Launcher bevat **geen analyse- of tracking-SDK's** en beschermt uw priv
 | Universeel & Spraakzoeken | Kies uw ervaringsmodus (TV / Mobiel) |
 | :---: | :---: |
 | ![Universeel & Spraakzoeken](docs/screenshots/voice_search.png) | ![Kies uw ervaringsmodus (TV / Mobiel)](docs/screenshots/mode_selection.png) |
+
+| Live nieuwsticker op het startscherm |
+| :---: |
+| ![Live nieuwsticker op het startscherm](docs/screenshots/home_news_ticker.png) |
 
 | Mobiele Modus Instellingen | Launcher in Mobiele Modus |
 | :---: | :---: |

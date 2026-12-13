@@ -49,10 +49,10 @@ La plupart des interfaces Smart TV sont encombrées de bannières promotionnelle
 * **Écran d'accueil épuré (Clean Home Screen)**: Grille inférieure dégagée sans bouton Modifier encombrant (réorganisez via **Appui long sur `OK`** sur TV ou **glisser-déposer** en Mode Mobile), curseur discret au démarrage et horloge intelligente qui rétrécit au défilement dès `240dp`.
 * **Design 100% plat sans ombres**: Bordures et sélections nettes sur chaque écran, carte, boîte de dialogue et bouton.
 * **Mise en page, Verre & Couleurs**: Personnalisez la barre supérieure (**Centre de contrôle**, **Paramètres directs**, ou **Les deux**), les étiquettes des boutons (masquées par défaut), la **position de départ des apps** (6 niveaux, défaut `450`), **3–7 icônes par ligne**, transparence (10%–100%), **Material You**, **8 couleurs d'accent par profil** et le HUD **Live UI**.
-* **Horloge, Date & Accueil en 21 langues**: Typographie complète (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), formats `12h/24h` avec secondes et 3 tailles, 9 formats de date et messages d'accueil personnalisables.
+* **Horloge, Date & Accueil en 21 langues**: Typographie complète (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), formats `12h/24h` avec secondes et 3 tailles, formats de date US/internationaux (plus formats arabes du Levant/Irak : **كانون الثاني ... كانون الأول**) et messages d'accueil personnalisables.
 * **Mode Mobile & Dock d'accès rapide**: Conçu aussi pour smartphones et tablettes Android — dock latéral en paysage (barre inférieure fixe en portrait), apps mobiles sans cadre et glisser-déposer tactile.
 
-* **Bandeau d'Infos Live en Bas de l'Accueil (Paramètres Live UI)** : Bandeau optionnel bord à bord (désactivé par défaut, absent en Mode Enfant) alternant **Urgent** (toutes rubriques sauf À la une), **Économie** (4 devises Forex + 4 crypto/métaux), **Sports** (3 derniers matchs par section) et **Météo** (bulletin + prévisions 5 jours avec icônes).
+* **Bandeau d'Infos Live en Bas de l'Accueil (Paramètres Live UI)** : Bandeau optionnel bord à bord (désactivé par défaut, absent en Mode Enfant) alternant **Urgent** (toutes rubriques sauf À la une), **Économie** (Indices boursiers, 4 devises Forex + 4 crypto/métaux avec flèches vertes/rouges de tendance et Calendrier économique avec drapeaux), **Sports** (actualités football + 3 derniers matchs par ligue avec écussons des clubs) et **Météo** (bulletin + prévisions 5 jours avec icônes), harmonisé avec le Centre d'actualités sans gêner la navigation D-Pad/tactile.
 ---
 
 ## ⚡ Performance & Légèreté
@@ -89,7 +89,7 @@ La plupart des interfaces Smart TV sont encombrées de bannières promotionnelle
 ## 🌐 4 Tableaux de Bord en Direct
 
 Accessibles depuis la barre supérieure ou l'économiseur d'écran :
-* **🌤️ Météo en direct**: Vue progressive en 3 étapes (scènes météo animées, prévisions 7 jours, détails horaires), recherche de ville et détection GPS (`°C` / `°F`).
+* **🌤️ Météo en direct**: Affichage progressif en 4 étapes en mode paysage débutant par un ciel animé épuré sans texte faisant glisser les cartes vers le haut au balayage (plus mode portrait adaptatif, prévisions 7 jours et détails horaires), recherche de ville et détection GPS (`°C` / `°F`).
 * **📰 Centre d'actualités**: Cartes éditoriales plein écran sur 5 rubriques dédupliquées en 21 langues avec **Lecture vocale (TTS)**.
 * **💹 Tableau économique**: Indices financiers, devises et tendances boursières en temps réel.
 * **🏆 Hub Sportif 9 Sports (365Scores)**: Scores en direct, probabilités, classements, meilleurs joueurs, actualités et fonds d'arène dynamiques pour **9 sports principaux** : **Football**, **Basket-ball**, **Tennis**, **Handball**, **Volley-ball**, **Football américain**, **Hockey sur glace**, **Baseball** et **Rugby**.
@@ -147,6 +147,10 @@ Salsa TV Launcher ne contient **aucun SDK d'analyse ou de suivi** et privilégie
 | Recherche universelle & vocale | Choisissez votre mode d'expérience (TV / Mobile) |
 | :---: | :---: |
 | ![Recherche universelle & vocale](docs/screenshots/voice_search.png) | ![Choisissez votre mode d'expérience (TV / Mobile)](docs/screenshots/mode_selection.png) |
+
+| Bandeau d'actualités en direct sur l'écran d'accueil |
+| :---: |
+| ![Bandeau d'actualités en direct sur l'écran d'accueil](docs/screenshots/home_news_ticker.png) |
 
 | Paramètres Mode Mobile | Lanceur en Mode Mobile |
 | :---: | :---: |

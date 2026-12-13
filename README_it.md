@@ -49,10 +49,10 @@ Molte interfacce Smart TV sono piene di banner promozionali, anteprime video aut
 * **Schermata Home Pulita (Clean Home Screen)**: Avvio con griglia inferiore ordinata senza pulsanti Modifica superflui (riordina con **Pressione Lunga `OK`** su TV o **trascinamento** in Modalità Mobile), cursore discreto e orologio che si riduce automaticamente oltre `240dp`.
 * **Design 100% Piatto senza Ombre**: Bordi e indicatori di focus puliti su ogni schermata, scheda, finestra e pulsante.
 * **Layout, Vetro & Colori**: Personalizza le icone in alto (**Centro di Controllo**, **Impostazioni Dirette**, o **Entrambe**), etichette superiori (nascoste di default), **Posizione iniziale app** (6 livelli, default `450`), **3–7 app per riga**, trasparenza (10%–100%), **Material You**, **8 colori per profilo** e **HUD Live UI**.
-* **Orologio, Data & Saluti in 21 Lingue**: Tipografia completa (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), formati `12h/24h` con secondi e 3 dimensioni, 9 formati data e saluti orari o personalizzati.
+* **Orologio, Data & Saluti in 21 Lingue**: Tipografia completa (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), formati `12h/24h` con secondi e 3 dimensioni, formati data USA/Internazionali (inclusi i mesi arabi del Levante/Iraq: **كانون الثاني ... كانون الأول**) e saluti orari o personalizzati.
 * **Modalità Mobile & Dock di Accesso Rapido**: Pensata anche per smartphone e tablet Android — dock laterale in orizzontale (barra inferiore fissa in verticale), app mobile senza cornice e riordino touch.
 
-* **Ticker Live in Basso nella Home (Impostazioni Live UI)**: Barra opzionale a schermo intero (disattiva di default, assente in Modalità Bambini) che alterna fluidamente **Ultim'ora** (tutte le sezioni tranne Primo Piano), **Economia** (4 Forex + 4 Cripto/Metalli), **Sport** (ultime 3 partite per sezione) e **Meteo** (bollettino + 5 giorni con mini icone).
+* **Ticker Live in Basso nella Home (Impostazioni Live UI)**: Barra opzionale a schermo intero (disattiva di default, assente in Modalità Bambini) che alterna fluidamente **Ultim'ora** (tutte le sezioni tranne Primo Piano), **Economia** (Indici di borsa, 4 Forex + 4 Cripto/Metalli con frecce verdi/rosse e Calendario Economico con bandiere), **Sport** (notizie sul calcio + ultime 3 partite per campionato con stemmi dei club) e **Meteo** (bollettino + 5 giorni con mini icone), coerente con il Centro Notizie e senza ostacolare lo scorrimento D-Pad/touch.
 ---
 
 ## ⚡ Prestazioni & Architettura Leggera
@@ -89,7 +89,7 @@ Molte interfacce Smart TV sono piene di banner promozionali, anteprime video aut
 ## 🌐 4 Dashboard Live Integrate
 
 Accessibili dalla Barra Superiore o dal Salvaschermo Dashboard:
-* **🌤️ Meteo Live**: Schermata progressiva in 3 fasi (scene animate, previsioni 7 giorni, dettagli orari), ricerca città e rilevamento GPS (`°C` / `°F`).
+* **🌤️ Meteo Live**: Vista orizzontale progressiva in 4 fasi che inizia con un cielo animato pulito senza testo e fa scorrere le schede verso l'alto con lo swipe (oltre a modalità verticale adattiva, previsioni 7 giorni e dettagli orari), ricerca città e rilevamento GPS (`°C` / `°F`).
 * **📰 Centro Notizie**: Schede editoriali a schermo intero su 5 sezioni in 21 lingue con **Lettore Vocale (TTS)**.
 * **💹 Dashboard Economica**: Indici finanziari, valute e indicatori di mercato dal vivo.
 * **🏆 Hub Sportivo 9 Sport (365Scores)**: Risultati live, probabilità, classifiche, top player, notizie e sfondi animati per **9 sport principali**: **Calcio**, **Basket**, **Tennis**, **Pallamano**, **Pallavolo**, **Football Americano**, **Hockey su ghiaccio**, **Baseball** e **Rugby**.
@@ -147,6 +147,10 @@ Salsa TV Launcher **non include SDK di analisi o tracciamento** e protegge la pr
 | Ricerca Universale & Vocale | Scegli la tua Modalità di Esperienza (TV / Mobile) |
 | :---: | :---: |
 | ![Ricerca Universale & Vocale](docs/screenshots/voice_search.png) | ![Scegli la tua Modalità di Esperienza (TV / Mobile)](docs/screenshots/mode_selection.png) |
+
+| Barra notizie in tempo reale nella schermata Home |
+| :---: |
+| ![Barra notizie in tempo reale nella schermata Home](docs/screenshots/home_news_ticker.png) |
 
 | Impostazioni Modalità Mobile | Launcher in Modalità Mobile |
 | :---: | :---: |

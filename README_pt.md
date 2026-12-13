@@ -49,10 +49,10 @@ A maioria das interfaces de Smart TV está lotada de banners promocionais, pré-
 * **Tela Inicial Limpa (Clean Home Screen)**: Inicia com grade inferior limpa sem botão Editar incômodo (reordene com **Toque Longo `OK`** na TV ou **arrastando** no Modo Mobile), cursor discreto e relógio inteligente que encolhe ao rolar `240dp`.
 * **Visual 100% Plano sem Sombras**: Bordas e destaques de foco nítidos em todas as telas, cartões, diálogos e botões.
 * **Layout, Vidro e Cores**: Personalize ícones superiores (**Central de Controle**, **Ajustes Diretos** ou **Ambos**), rótulos do topo (ocultos por padrão), **Posição inicial dos apps** (6 níveis, padrão `450`), **3–7 ícones por linha**, transparência (10%–100%), **Material You**, **8 cores de destaque por perfil** e **HUD Live UI**.
-* **Relógio, Data e Saudações em 21 Idiomas**: Tipografia completa (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), formatos `12h/24h` com segundos e 3 tamanhos, 9 formatos de data e saudações personalizadas.
+* **Relógio, Data e Saudações em 21 Idiomas**: Tipografia completa (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), formatos `12h/24h` com segundos e 3 tamanhos, formatos de data EUA/Internacionais (incluindo meses árabes do Levante/Iraque: **كانون الثاني ... كانون الأول**) e saudações personalizadas.
 * **Modo Mobile e Dock de Acesso Rápido**: Ideal também para celulares e tablets Android — dock lateral em paisagem (barra inferior fixa em retrato), apps de celular sem borda e arrasto tátil.
 
-* **Barra Inferior ao Vivo na Tela Inicial (Ajustes Live UI)**: Barra opcional de ponta a ponta (desativada por padrão, ausente no Modo Infantil) alternando suavemente **Últimas Notícias** (todas as seções exceto Principais), **Economia** (4 pares Forex + 4 cripto/metais), **Esportes** (últimos 3 jogos por seção) e **Clima** (boletim + previsão de 5 dias com mini ícones).
+* **Barra Inferior ao Vivo na Tela Inicial (Ajustes Live UI)**: Barra opcional de ponta a ponta (desativada por padrão, ausente no Modo Infantil) alternando suavemente **Últimas Notícias** (todas as seções exceto Principais), **Economia** (Índices da bolsa, 4 pares Forex + 4 cripto/metais com setas verdes/vermelhas e Calendário Econômico com bandeiras), **Esportes** (notícias de futebol + últimos 3 jogos por liga com escudos dos clubes) e **Clima** (boletim + previsão de 5 dias com mini ícones), combinando com a Central de Notícias e sem bloquear a navegação por D-pad ou toque.
 ---
 
 ## ⚡ Desempenho e Engenharia Leve
@@ -89,7 +89,7 @@ A maioria das interfaces de Smart TV está lotada de banners promocionais, pré-
 ## 🌐 4 Painéis ao Vivo Integrados
 
 Acessíveis pela Barra Superior ou pelo Protetor de Painéis:
-* **🌤️ Clima ao Vivo**: Tela progressiva em 3 etapas (cenas animadas, previsão de 7 dias, detalhes por hora), busca de cidades e detecção GPS (`°C` / `°F`).
+* **🌤️ Clima ao Vivo**: Visualização progressiva em 4 etapas no modo paisagem que começa com um céu animado limpo sem texto e desliza os cartões de previsão ao deslizar para cima (além de modo retrato adaptativo, previsão de 7 dias e detalhes por hora), busca de cidades e detecção GPS (`°C` / `°F`).
 * **📰 Central de Notícias**: Cartões editoriais em tela cheia em 5 seções e 21 idiomas com **Leitura por Voz (TTS)**.
 * **💹 Painel Econômico**: Índices financeiros, moedas e indicadores de mercado ao vivo.
 * **🏆 Hub Esportivo 9 Esportes (365Scores)**: Placares em tempo real, probabilidades, tabelas, líderes, notícias e fundos animados para **9 esportes principais**: **Futebol**, **Basquete**, **Tênis**, **Handebol**, **Vôlei**, **Futebol Americano**, **Hóquei no Gelo**, **Beisebol** e **Rugby**.
@@ -147,6 +147,10 @@ O Salsa TV Launcher **não possui SDKs de análise ou rastreamento** e adota rig
 | Busca Universal e por Voz | Escolha seu Modo de Experiência (TV / Celular) |
 | :---: | :---: |
 | ![Busca Universal e por Voz](docs/screenshots/voice_search.png) | ![Escolha seu Modo de Experiência (TV / Celular)](docs/screenshots/mode_selection.png) |
+
+| Barra inferior de notícias ao vivo na tela inicial |
+| :---: |
+| ![Barra inferior de notícias ao vivo na tela inicial](docs/screenshots/home_news_ticker.png) |
 
 | Configurações Modo Mobile | Launcher no Modo Mobile |
 | :---: | :---: |

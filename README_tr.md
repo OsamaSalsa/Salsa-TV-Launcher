@@ -49,10 +49,10 @@ Günümüzdeki akıllı TV arayüzlerinin çoğu tanıtım afişleri, otomatik v
 * **Temiz Ana Ekran (Clean Home Screen)**: Altta gereksiz Düzenle düğmesi olmayan sade alt ızgara (TV'de **`OK` Uzun Basma** veya Mobil Modda **sürükle-bırak** ile sıralayın), başlangıçta gizlenen imleç ve `240dp` kaydırıldığında küçülen akıllı saat.
 * **Gölgesiz %100 Düz Tasarım**: Tüm ekranlarda, kartlarda ve düğmelerde keskin ve temiz odak çerçeveleri.
 * **Düzen, Cam ve Renk Kontrolleri**: Üst çubuk simgeleri (**Kontrol Merkezi**, **Doğrudan Ayarlar** veya **Her İkisi**), üst menü etiketleri (varsayılan gizli), **Uygulama Başlangıç Konumu** (6 seviye, varsayılan `450`), **satırda 3–7 simge**, cam saydamlığı (%10–%100), **Material You**, **8 profil vurgu rengi** ve **Canlı Arayüz HUD'u**.
-* **21 Dilde Saat, Tarih ve Karşılama**: Eksiksiz tipografi (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), saniyeli `12sa/24sa` saat ve 3 boyut, 9 tarih formatı ve özel karşılamalar.
+* **21 Dilde Saat, Tarih ve Karşılama**: Eksiksiz tipografi (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), saniyeli `12sa/24sa` saat ve 3 boyut, ABD/Uluslararası tarih formatları (Levant/Irak Arapçası ay adları dahil: **كانون الثاني ... كانون الأول**) ve özel karşılamalar.
 * **Mobil Mod ve Hızlı Erişim**: Android telefonlar ve tabletler için yatayda kaydırılan yan çubuk (dikeyde sabit alt çubuk), çerçevesiz telefon simgeleri ve dokunmatik sıralama.
 
-* **Ana Ekran Canlı Alt Şerit (Live UI Ayarları)**: Varsayılan olarak kapalı ve Çocuk Modu'nda gizli olan tam genişlikte şerit; **Son Dakika** (Manşetler hariç tüm bölümler), **Ekonomi** (4 Forex + 4 Kripto/Metal), **Spor** (bölüm başına son 3 maç) ve **Hava Durumu** (bülten + mini ikonlu 5 günlük tahmin) akışlarını pürüzsüzce gösterir.
+* **Ana Ekran Canlı Alt Şerit (Live UI Ayarları)**: Varsayılan olarak kapalı ve Çocuk Modu'nda gizli olan tam genişlikte şerit; **Son Dakika** (Manşetler hariç tüm bölümler), **Ekonomi** (Borsa Endeksleri, yeşil/kırmızı trend oklu 4 Forex + 4 Kripto/Metal ve ülke bayraklı Ekonomi Takvimi), **Spor** (futbol haber başlıkları + kulüp logolu lig başına son 3 maç) ve **Hava Durumu** (bülten + mini ikonlu 5 günlük tahmin) akışlarını Haber Merkezi koyu temasıyla uyumlu şekilde ve D-Pad/dokunmatik gezinmeyi engellemeden gösterir.
 ---
 
 ## ⚡ Performans ve Hafif Mimari
@@ -89,7 +89,7 @@ Günümüzdeki akıllı TV arayüzlerinin çoğu tanıtım afişleri, otomatik v
 ## 🌐 4 Entegre Canlı Pano
 
 Üst Çubuktan veya Pano Ekran Koruyucusundan doğrudan erişin:
-* **🌤️ Canlı Hava Durumu**: 3 aşamalı görünüm (animasyonlu hava sahneleri, 7 günlük tahmin, saatlik detaylar), şehir arama ve GPS algılama (`°C` / `°F`).
+* **🌤️ Canlı Hava Durumu**: Yatay modda yazısız, sade ve hareketli bir gökyüzü sahnesiyle başlayıp yukarı kaydırınca tahmin kartlarını yukarı çıkaran 4 aşamalı kademeli görünüm (ayrıca uyumlu dikey mod, 7 günlük tahmin ve saatlik detaylar), şehir arama ve GPS algılama (`°C` / `°F`).
 * **📰 Canlı Haber Merkezi**: 21 dilde 5 tekrarsız bölümde tam kart haber düzeni ve **Haber Sesli Okuyucu (TTS)**.
 * **💹 Ekonomi Panosu**: Canlı piyasa göstergeleri, döviz kurları ve finansal endeksler.
 * **🏆 9 Sporlu Canlı Spor Merkezi (365Scores)**: **Futbol**, **Basketbol**, **Tenis**, **Hentbol**, **Voleybol**, **Amerikan Futbolu**, **Buz Hokeyi**, **Beyzbol** ve **Ragbi** olmak üzere **9 temel spor** için canlı skorlar, puan durumları, istatistikler ve dinamik arena arka planları.
@@ -147,6 +147,10 @@ Salsa TV Launcher **hiçbir analiz veya takip SDK'sı içermez** ve cihaz içi g
 | Evrensel ve Sesli Arama | Deneyim Modunuzu Seçin (TV / Mobil) |
 | :---: | :---: |
 | ![Evrensel ve Sesli Arama](docs/screenshots/voice_search.png) | ![Deneyim Modunuzu Seçin (TV / Mobil)](docs/screenshots/mode_selection.png) |
+
+| Ana Ekranda Canlı Haber Bandı |
+| :---: |
+| ![Ana Ekranda Canlı Haber Bandı](docs/screenshots/home_news_ticker.png) |
 
 | Mobil Mod Ayarları | Mobil Modda Başlatıcı |
 | :---: | :---: |

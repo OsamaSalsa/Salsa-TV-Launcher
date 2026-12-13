@@ -49,10 +49,10 @@ Większość interfejsów Smart TV jest przeładowana banerami promocyjnymi, aut
 * **Czysty Ekran Główny (Clean Home Screen)**: Przejrzysta dolna siatka bez zbędnego przycisku Edycji na dole (sortowanie przez **przytrzymanie `OK`** na TV lub **przeciąganie** w Trybie mobilnym), dyskretny kursor oraz zegar zmniejszający się po przewinięciu `240dp`.
 * **W pełni płaski design bez cieni**: Wyraźne płaskie ramki i podświetlenia fokusa na każdym ekranie, karcie i przycisku.
 * **Układ, Szkło i Kolory**: Dostosuj górny pasek (**Centrum sterowania**, **Bezpośrednie ustawienia** lub **Oba**), etykiety ikon (domyślnie ukryte), **pozycję startową aplikacji** (6 poziomów, domyślnie `450`), **3–7 ikon w rzędzie**, przezroczystość (10%–100%), **Material You**, **8 kolorów profilu** i panel **Live UI HUD**.
-* **Zegar, Data i Powitania w 21 Językach**: Pełna typografia (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), format `12h/24h` z sekundami i 3 rozmiarami, 9 formatów daty oraz spersonalizowane powitania.
+* **Zegar, Data i Powitania w 21 Językach**: Pełna typografia (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), format `12h/24h` z sekundami i 3 rozmiarami, formaty daty USA/Międzynarodowe (w tym arabskie nazwy miesięcy Lewantu/Iraku: **كانون الثاني ... كانون الأول**) oraz spersonalizowane powitania.
 * **Tryb Mobilny i Dok Szybkiego Dostępu**: Również na telefony i tablety Android — boczny dok w poziomie (stały dolny pasek w pionie), ikony bez ramek i sortowanie dotykowe.
 
-* **Dolny Pasek Live na Ekranie Głównym (Ustawienia Live UI)**: Opcjonalny pasek od krawędzi do krawędzi (domyślnie wyłączony, brak w Trybie Dziecka) płynnie wyświetlający **Pilne Wiadomości**, **Ekonomię** (4 pary Forex + 4 krypto/metale), **Sport** (3 ostatnie mecze z każdej sekcji) oraz **Pogodę** (biuletyn + prognoza 5-dniowa z ikonkami).
+* **Dolny Pasek Live na Ekranie Głównym (Ustawienia Live UI)**: Opcjonalny pasek od krawędzi do krawędzi (domyślnie wyłączony, brak w Trybie Dziecka) płynnie wyświetlający **Pilne Wiadomości** (wszystkie działy poza Głównymi), **Ekonomię** (Indeksy giełdowe, 4 pary Forex + 4 krypto/metale z zielonymi/czerwonymi strzałkami trendu oraz Kalendarz Ekonomiczny z flagami krajów), **Sport** (nagłówki piłkarskie + 3 ostatnie mecze na ligę z herbami klubów) oraz **Pogodę** (biuletyn + prognoza 5-dniowa z ikonkami), dopasowany stylem do Centrum Wiadomości i nieutrudniający nawigacji D-padem ani dotykiem.
 ---
 
 ## ⚡ Wydajność i Lekka Konstrukcja
@@ -89,7 +89,7 @@ Większość interfejsów Smart TV jest przeładowana banerami promocyjnymi, aut
 ## 🌐 4 Zintegrowane Panele na Żywo
 
 Dostępne z Górnego Paska lub Wygaszacza Ekranu:
-* **🌤️ Pogoda na żywo**: 3-etapowy widok (animowane sceny pogodowe, prognoza 7-dniowa, szczegóły godzinowe), wyszukiwanie miast i GPS (`°C` / `°F`).
+* **🌤️ Pogoda na żywo**: Stopniowy 4-etapowy widok poziomy zaczynający się od czystego animowanego nieba bez tekstu, w którym przesunięcie w górę wysuwa karty prognozy (oraz adaptacyjny tryb pionowy, prognoza 7-dniowa i dane godzinowe), wyszukiwanie miast i GPS (`°C` / `°F`).
 * **📰 Centrum Wiadomości**: Pełnoekranowe karty artykułów w 5 sekcjach i 21 językach z **Lektorem (TTS)**.
 * **💹 Panel Ekonomiczny**: Aktualne indeksy giełdowe, kursy walut i wskaźniki rynkowe.
 * **🏆 Hub Sportowy 9 Dyscyplin (365Scores)**: Wyniki na żywo, prawdopodobieństwa, tabele, liderzy, wiadomości i dynamiczne tła aren dla **9 głównych dyscyplin**: **Piłka nożna**, **Koszykówka**, **Tenis**, **Piłka ręczna**, **Siatkówka**, **Futbol amerykański**, **Hokej na lodzie**, **Baseball** i **Rugby**.
@@ -147,6 +147,10 @@ Salsa TV Launcher **nie zawiera żadnych pakietów SDK analityki ani śledzenia*
 | Wyszukiwanie uniwersalne i głosowe | Wybierz tryb działania (TV / Telefon) |
 | :---: | :---: |
 | ![Wyszukiwanie uniwersalne i głosowe](docs/screenshots/voice_search.png) | ![Wybierz tryb działania (TV / Telefon)](docs/screenshots/mode_selection.png) |
+
+| Pasek wiadomości na żywo na ekranie głównym |
+| :---: |
+| ![Pasek wiadomości na żywo na ekranie głównym](docs/screenshots/home_news_ticker.png) |
 
 | Ustawienia Trybu Mobilnego | Launcher w Trybie Mobilnym |
 | :---: | :---: |
