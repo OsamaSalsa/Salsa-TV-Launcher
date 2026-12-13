@@ -2,8 +2,8 @@
   "versionCode": 56,
   "versionName": "5.34",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "b0617603781313404d296ee0d6d327bead1d820df7e51bbeff5fcdd1a40be3f8",
-  "changelog": "Salsa TV Launcher v5.34 (Compact) - Larger Home & News ticker typography (14sp) with doubled item spacing, natural multi-stop blurred sunbeams & motes in Weather, progressive portrait Weather stage reveals with sequential D-pad navigation, Broadcast Text & About Settings TV remote fixes, aligned ambient focus shadows, and comprehensive codebase stability/focus hardening.",
+  "sha256": "ca0322760e3b27ffd3a301b03222b02a8f20ef48340be07eeb7fd6840f8263a7",
+  "changelog": "Salsa TV Launcher v5.34 (Compact) - Distraction-free top-docked multi-line Broadcast Text editor above the keyboard with high-contrast glowing cursor, active-line highlight & live line counter, larger Home & News ticker typography (14sp) with doubled spacing, natural blurred sunbeams & motes in Weather, progressive portrait Weather stage reveals, aligned ambient focus shadows, and comprehensive stability/focus hardening.",
   "mandatory": false,
   "apkChunks": 3
 }
