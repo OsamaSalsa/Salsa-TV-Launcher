@@ -52,7 +52,7 @@ Most smart TV interfaces are crowded with promotional banners, video auto-previe
 * **Multilingual Clock, Date & Greeting (21 Languages)**: Complete UI & typography (**Cairo** Arabic, **Playpen Sans Arabic** / **Comic Relief** Kids fonts) in 21 languages, `12h/24h` clock formats with optional seconds & 3 sizes, 9 US/International date formats, and custom/poetic hourly greetings.
 * **Mobile Mode & Quick Access Dock**: Designed for Android phones and tablets alongside TVs—enables a swipe-in vertical Quick Access Dock in landscape (persistent bottom bar in portrait), optional sideloaded/phone apps with frameless icons, and direct touch drag-to-reorder.
 
-* **Live Home Bottom Ticker (Optional in Live UI Settings)**: Toggle a smooth, edge-to-edge bottom ticker on Home (off by default, absent in Kids Mode) cycling through color-coded **Breaking News** (all categories except Top Stories), **Economy** (4 Forex + 4 Crypto/Metals), **Sports** (latest 3 matches per section), and **Weather** (bulletin + 5-day forecast with mini icons), matching the News Center ticker and keeping D-pad/touch scrolling unobstructed.
+* **Live Home Bottom Ticker (Optional in Live UI Settings)**: Toggle a smooth, edge-to-edge bottom ticker on Home (off by default, absent in Kids Mode) cycling through color-coded **Breaking News** (all categories except Top Stories), **Economy** (Stock Indices, 4 Forex + 4 Crypto/Metals with green/red trend arrows, and Economic Calendar events with country flags), **Sports** (Football news headlines + latest 3 matches per league with club crests), and **Weather** (bulletin + 5-day forecast with mini icons), matching the News Center ticker and keeping D-pad/touch scrolling unobstructed.
 ---
 
 ## ⚡ Performance & Lightweight Engineering
@@ -89,7 +89,7 @@ Most smart TV interfaces are crowded with promotional banners, video auto-previe
 ## 🌐 4 Integrated Live Dashboards
 
 Access directly from the Top Bar or Dashboard Screensaver:
-* **🌤️ Live Weather Hub**: Progressive 3-stage screen (animated sun/cloud/rain/snow scenes, 7-day forecast, hourly metrics), direct city search, and GPS city auto-detection (`°C` / `°F`).
+* **🌤️ Live Weather Hub**: Progressive 4-stage landscape reveal starting with a clean text-free animated sky showcase that glides forecast cards upward on swipe-up (plus adaptive portrait mode, 7-day forecast, and hourly metrics), direct city search, and GPS city auto-detection (`°C` / `°F`).
 * **📰 Live News Center**: Full-card editorial layout across 5 deduplicated categories in 21 languages with optional **News Voice Reader (TTS)**.
 * **💹 Economic Dashboard**: Live market indicators, currencies, and financial indices in a distraction-free TV layout.
 * **🏆 9-Sport Live Sports Hub (365Scores)**: Live scores, win probabilities, standings, top players, headlines, and dynamic arena backgrounds for **9 core sports**: **Football**, **Basketball**, **Tennis**, **Handball**, **Volleyball**, **American Football**, **Ice Hockey**, **Baseball**, and **Rugby**.
