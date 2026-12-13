@@ -2,8 +2,8 @@
   "versionCode": 55,
   "versionName": "5.33",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "88842ed320f59287db55e0d8103d2dccdd121866bb7042d0ac6905e24eedc9ad",
-  "changelog": "Salsa TV Launcher v5.33 (Compact) - Optional Home Screen Live Bottom Ticker in Live UI Settings (cycling color-coded Breaking News across all sections except Top Stories, Economy 4 Forex + 4 Crypto & Metals, Sports latest 3 matches per section, and Weather text bulletin + 5-day forecast with mini icons), unified full-bleed dark-gradient bottom ticker across Home and News Center, smooth flicker-free scrolling, Arabic RTL alignment refinements, frosted Store-style Control Center, and dedicated multilingual About screen.",
+  "sha256": "241adcd78c844d25d67004775f9a035a84198a78534052857d09979e5baf1257",
+  "changelog": "Salsa TV Launcher v5.33 (Compact) - Optional Home Screen Live Bottom Ticker in Live UI Settings (cycling color-coded Breaking News across all sections except Top Stories, Economy 4 Forex + 4 Crypto & Metals, Sports latest 3 matches per section, and Weather text bulletin + 5-day forecast with mini icons), unified full-bleed dark-gradient bottom ticker across Home and News Center, persistent cross-version full-screen immersive mode hiding system navigation bars across Android 8–16+, Arabic RTL alignment refinements, frosted Store-style Control Center, and dedicated multilingual About screen.",
   "mandatory": false,
   "apkChunks": 3
 }
