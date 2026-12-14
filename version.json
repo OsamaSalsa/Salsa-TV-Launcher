@@ -1,0 +1,9 @@
+{
+  "versionCode": 62,
+  "versionName": "5.40",
+  "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
+  "sha256": "70affdbe5b4fbf26998d93124dc35e6c06562fe42a0d812d70ea6c7fb581d3f4",
+  "changelog": "Salsa TV Launcher v5.40 - Restored the classic circular top bar, smooth top shadow on scroll, card focus glow, original Economic Dashboard with trend charts, and colorful Control Center icons; added Light Gray, Dark Slate, and Black channel logo background options with full transparency control and cleaner user-friendly settings labels.",
+  "mandatory": false,
+  "apkChunks": 3
+}

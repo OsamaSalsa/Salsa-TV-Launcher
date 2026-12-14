@@ -4,6 +4,12 @@
 
 ---
 
+## Version 5.40
+- 🎨 **Restored Classic Top Bar, Scroll Shadow & Card Focus Glow**: Restored circular top bar buttons, the smooth dark fade behind the minimized top bar while scrolling, card focus zoom and glow effects, rounded corners, colorful Control Center icons, and the smooth Home ticker gradient.
+- 📈 **Restored Classic Economic Dashboard**: Brought back the original 4 equal market index cards with mini trend charts, soft area shading under the curves, and circular header buttons.
+- 📺 **Channel Logo Background Options**: Added Very Light Gray, Dark Slate, and Black channel logo background choices in Live UI Settings with full transparency control and balanced inner spacing around channel logos.
+- ✨ **Cleaner User-Friendly Labels**: Removed technical color codes, font measurement units, and raw video IDs from visible settings labels so every option reads clearly.
+
 ## Version 5.37
 - 📺 **Channel Logo Cards Padding & Background Options**: Set channel logo inner padding to `10dp`, switched the default channel logo background to **Very Light Gray**, and added **Dark Slate (`#1C2230`)** as an optional color setting right alongside **Glass Opacity** in Live UI Settings—with both background tones obeying the selected glass opacity percentage across the launcher and IPTV views.
 
