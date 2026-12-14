@@ -1,9 +1,0 @@
-{
-  "versionCode": 59,
-  "versionName": "5.37",
-  "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "15a058f5c9da03b7509e00685794a2a5b10cecb369c93271e99ae92bd44cdfe7",
-  "changelog": "Salsa TV Launcher v5.37 (Compact) - Updated channel logo cards with 10dp inner padding, default Very Light Gray logo background, Dark Slate (#1C2230) optional background next to Glass Opacity in Live UI Settings, and full glass opacity control across both tones.",
-  "mandatory": false,
-  "apkChunks": 3
-}
