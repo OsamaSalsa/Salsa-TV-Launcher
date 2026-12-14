@@ -4,6 +4,14 @@
 
 ---
 
+## Version 5.37
+- 📺 **Channel Logo Cards Padding & Background Options**: Set channel logo inner padding to `10dp`, switched the default channel logo background to **Very Light Gray**, and added **Dark Slate (`#1C2230`)** as an optional color setting right alongside **Glass Opacity** in Live UI Settings—with both background tones obeying the selected glass opacity percentage across the launcher and IPTV views.
+
+## Version 5.36
+- 📈 **Economic Dashboard Index Hierarchy**: Elevated **S&P 500** as the large primary figure (`56sp`) with tabular numerals, paired with a clean single-row borderless strip for **Nasdaq**, **Dow Jones**, and **DXY** (`20sp`, no sparkline clutter).
+- 🎨 **Flat Solid UI Elements & Neutral Icons**: Removed colored icon containers across the **Launcher Control Center** and **Economic Dashboard** in favor of clean neutral gray icons (`#8B949E`), replaced gradients inside UI controls, badges, top bars, and charts with flat solid colors, and preserved all wallpapers and animated backgrounds untouched.
+- 📐 **Centralized Design Tokens & Flat 2dp Focus Borders**: Unified corner radii (`12dp` cards/panels, `6dp` buttons/chips/badges, `4dp` indicators), replaced card/button/chart shadows with `1dp` `#30363D` borders (retaining elevation only on floating popups and dialogs), and standardized focus states to a crisp `2dp` solid accent border with no scaling or shadow animations.
+
 ## Version 5.35
 - 🌤️ **Bottom-Anchored Gradually Rising Weather Sheet (Mobile Mode Portrait)**: In Mobile Mode portrait orientation, the initial Weather cards now sit cleanly anchored at the bottom of the screen beneath a wide open animated sky with a subtle lift handle, responding immediately to finger pull gestures and gliding smoothly upward stage-by-stage as Hourly Forecast, Summary, 5-Day Forecast, and Extended Atmospheric Details unfold one step per swipe.
 - ✍️ **Top-Docked Multi-Line Text Editor & High-Visibility Cursor**: Editing the multi-line Broadcast Text box now opens a distraction-free, full-width editor docked at the top of the screen above the keyboard (removing surrounding Settings panels and keeping Save/Cancel always accessible in the top header), complete with a glowing high-contrast blinking caret, luminous active-line highlight band, live line counter pill (`current / total`), automatic scroll-to-cursor tracking, plus top-docked single-line editing and upgraded cursor visibility across text fields.
