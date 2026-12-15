@@ -1,4 +1,4 @@
-[English](README.md) | [العربية](README_ar.md) | [Deutsch](README_de.md) | [Français](README_fr.md) | [Italiano](README_it.md) | [Русский](README_ru.md) | [Español](README_es.md) | [Português](README_pt.md) | [Türkçe](README_tr.md) | [Polski](README_pl.md) | [Nederlands](README_nl.md) | [Ελληνικά](README_el.md) | [Bahasa Indonesia](README_id.md) | **Tiếng Việt** | [ไทย](README_th.md) | [中文](README_zh.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [हिन्दी](README_hi.md) | [اردو](README_ur.md) | [فارسی](README_fa.md)
+[English](README.md) | [Español](README_es.md) | [Português](README_pt.md) | [Français](README_fr.md) | [العربية](README_ar.md) | [Deutsch](README_de.md) | [Deutsch (Österreich)](README_de_AT.md) | [Italiano](README_it.md) | [Türkçe](README_tr.md) | [Nederlands](README_nl.md) | [Nederlands (België)](README_nl_BE.md) | [Polski](README_pl.md) | [Русский](README_ru.md) | [Ελληνικά](README_el.md) | [Bahasa Indonesia](README_id.md) | [ไทย](README_th.md) | **Tiếng Việt** | [မြန်မာ](README_my.md) | [עברית](README_he.md) | [Dansk](README_da.md) | [Suomi](README_fi.md) | [Norsk](README_nb.md) | [Bahasa Melayu](README_ms.md) | [Svenska](README_sv.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [中文](README_zh.md) | [Filipino](README_fil.md) | [ລາວ](README_lo.md) | [हिन्दी](README_hi.md) | [اردو](README_ur.md) | [فارسی](README_fa.md)
 
 <div align="center">
 
@@ -31,12 +31,12 @@
 Hầu hết giao diện Smart TV hiện nay chứa đầy biểu ngữ quảng cáo, video xem trước tự động và các hàng được tài trợ. **Salsa TV Launcher** là trình khởi chạy không quảng cáo (bản thân trình khởi chạy không hiển thị quảng cáo và không chứa SDK phân tích hay theo dõi) hợp nhất các tiện ích TV và di động trong một trung tâm gọn nhẹ:
 
 1. **📺 IPTV Tích hợp & Hàng Yêu Thích**: Trình phát đa danh sách M3U / `XMLTV EPG` với mục yêu thích 1 chạm trên Màn hình chính, chuyển kênh bằng phím số `0–9`, tự động khôi phục lỗi (`Kênh tiếp theo` + thử lại 15 giây) và mở khóa bí mật **3× `OK`** trên thẻ IPTV trống.
-2. **🎥 YouTube TV Bản Địa Hóa**: Trải nghiệm Leanback đầy đủ (`YouTube TV`) ở cả Chế độ TV và Chế độ Di động với độ ổn định H.264 / `SurfaceView`, cụm nút nổi trong suốt thông minh **D-Pad + Quay lại** trên điện thoại (tự ẩn khi phát video/quảng cáo, giữ trống 15% dưới cùng cho Skip Ad) và tên gọi theo 21 ngôn ngữ.
-3. **📥 Downloader**: Trình tải APK và tệp tốc độ cao hỗ trợ 21 ngôn ngữ với cài đặt 1 chạm và lưu vào `Downloads`.
+2. **🎥 YouTube TV Bản Địa Hóa**: Trải nghiệm Leanback đầy đủ (`YouTube TV`) ở cả Chế độ TV và Chế độ Di động với độ ổn định H.264 / `SurfaceView`, cụm nút nổi trong suốt thông minh **D-Pad + Quay lại** trên điện thoại (tự ẩn khi phát video/quảng cáo, giữ trống 15% dưới cùng cho Skip Ad) và tên gọi theo 32 ngôn ngữ.
+3. **📥 Downloader**: Trình tải APK và tệp tốc độ cao hỗ trợ 32 ngôn ngữ với cài đặt 1 chạm và lưu vào `Downloads`.
 4. **🛒 Cửa Hàng Trực Tuyến (`Store`)**: Danh mục trực tuyến động (không lưu sẵn danh sách tĩnh trong APK) gồm **Trình duyệt web**, **Mạng xã hội**, trình phát và tiện ích qua 9 danh mục.
 5. **🕹️ 4 Cổng Trò Chơi Tức Thì**: Game web HTML5 hỗ trợ chuột ảo trên **CrazyGames**, **Poki**, **Playhop** và **EasyGames** (`easy-games.io`), cùng dấu trang web (**TechnoBaldy**, **YouTube Kids TV**, **Google**, trang tùy chỉnh) với biểu tượng HD và bàn phím IME tự động.
 6. **🛡️ Lá Chắn AdGuard DNS Toàn Hệ Thống**: Bộ lọc DNS VPN cục bộ cung cấp **Chặn Quảng Cáo & Trình Theo Dõi** hoặc **Chế Độ Gia Đình Khóa PIN** *(các trang web bên ngoài, YouTube hoặc cổng game vẫn có thể hiển thị quảng cáo riêng của bên thứ ba)*.
-7. **🎙️ Tìm Kiếm Giọng Nói Đa Năng (`🎤`)**: Tìm đồng thời trong ứng dụng, kênh IPTV, Store và web/YouTube trên cả 21 ngôn ngữ, hỗ trợ nhận diện lỗi chính tả.
+7. **🎙️ Tìm Kiếm Giọng Nói Đa Năng (`🎤`)**: Tìm đồng thời trong ứng dụng, kênh IPTV, Store và web/YouTube trên cả 32 ngôn ngữ, hỗ trợ nhận diện lỗi chính tả.
 
 ---
 
@@ -49,7 +49,7 @@ Hầu hết giao diện Smart TV hiện nay chứa đầy biểu ngữ quảng c
 * **Màn Hình Chính Gọn Gàng (Clean Home Screen)**: Lưới ứng dụng phía dưới sạch sẽ không còn nút Chỉnh sửa vướng víu (sắp xếp qua **Nhấn giữ `OK`** trên TV hoặc **kéo thả** ở Chế độ Di động), con trỏ tinh tế và đồng hồ tự thu gọn khi cuộn `240dp`.
 * **Thiết Kế Phẳng 100% Không Đổ Bóng**: Viền phẳng sắc nét trên mọi màn hình, thẻ, hộp thoại và nút bấm.
 * **Tùy Chỉnh Bố Cục, Kính & Màu Sắc**: Tùy biến thanh trên (**Trung tâm Điều khiển**, **Cài đặt Trực tiếp** hoặc **Cả hai**), nhãn nút thanh trên (mặc định ẩn), **Vị trí bắt đầu ứng dụng** (6 mức, mặc định `450`), **3–7 biểu tượng mỗi hàng**, độ mờ kính (10%–100%), **Material You**, **8 màu nhấn theo hồ sơ** và **Live UI HUD**.
-* **Đồng Hồ, Ngày Tháng & Lời Chào 21 Ngôn Ngữ**: Phông chữ đầy đủ (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), định dạng `12h/24h` có giây & 3 cỡ, định dạng ngày Mỹ/Quốc tế (cùng định dạng tháng Ả Rập Levant/Iraq: **كانون الثاني ... كانون الأول**) và lời chào tùy chỉnh.
+* **Đồng Hồ, Ngày Tháng & Lời Chào 32 Ngôn Ngữ**: Phông chữ đầy đủ (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), định dạng `12h/24h` có giây & 3 cỡ, định dạng ngày Mỹ/Quốc tế (cùng định dạng tháng Ả Rập Levant/Iraq: **كانون الثاني ... كانون الأول**) và lời chào tùy chỉnh.
 * **Chế Độ Di Động & Dock Truy Cập Nhanh**: Phù hợp cho cả điện thoại & máy tính bảng Android — Dock vuốt cạnh khi xoay ngang (thanh đáy cố định khi xoay dọc), biểu tượng điện thoại không khung và kéo thả cảm ứng.
 
 * **Thanh Tin Tức Trực Tiếp Ở Đáy Màn Hình Chính (Live UI)**: Tùy chọn thanh chạy tràn viền (mặc định tắt, ẩn ở Chế độ Trẻ em) luân phiên mượt mà **Tin Nóng** (mọi mục trừ Tin chính), **Kinh Tế** (Chỉ số chứng khoán, 4 Forex + 4 Crypto/Kim loại kèm mũi tên tăng/giảm xanh/đỏ và Lịch Kinh Tế kèm quốc kỳ), **Thể Thao** (tin bóng đá mới nhất + 3 trận gần nhất mỗi giải kèm logo câu lạc bộ) và **Thời Tiết** (bản tin + dự báo 5 ngày kèm biểu tượng nhỏ), đồng bộ nền tối với Trung tâm Tin tức và không cản trở thao tác D-Pad/cảm ứng.
@@ -90,7 +90,7 @@ Hầu hết giao diện Smart TV hiện nay chứa đầy biểu ngữ quảng c
 
 Truy cập trực tiếp từ Thanh Trên hoặc Trình Bảo Vệ Màn Hình:
 * **🌤️ Thời Tiết Trực Tiếp**: Giao diện ngang 4 bước tuần tự bắt đầu bằng bầu trời động sạch đẹp không chữ và trượt thẻ dự báo lên khi vuốt lên (cùng chế độ dọc thích ứng, dự báo 7 ngày và chi tiết theo giờ), tìm kiếm thành phố và GPS (`°C` / `°F`).
-* **📰 Trung Tâm Tin Tức**: Thẻ tin toàn màn hình qua 5 chuyên mục trong 21 ngôn ngữ kèm **Trình Đọc Tin Giọng Nói (TTS)**.
+* **📰 Trung Tâm Tin Tức**: Thẻ tin toàn màn hình qua 5 chuyên mục trong 32 ngôn ngữ kèm **Trình Đọc Tin Giọng Nói (TTS)**.
 * **💹 Bảng Kinh Tế**: Chỉ số thị trường, tỷ giá tiền tệ và xu hướng tài chính theo thời gian thực.
 * **🏆 Trung Tâm Thể Thao 9 Môn (365Scores)**: Tỷ số trực tiếp, xác suất thắng, bảng xếp hạng, cầu thủ nổi bật, tin tức và hình nền sân đấu động cho **9 môn chính**: **Bóng đá**, **Bóng rổ**, **Quần vợt**, **Bóng ném**, **Bóng chuyền**, **Bóng bầu dục Mỹ**, **Khúc côn cầu trên băng**, **Bóng chày** và **Bóng bầu dục Rugby**.
 

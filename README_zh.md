@@ -1,4 +1,4 @@
-[English](README.md) | [العربية](README_ar.md) | [Deutsch](README_de.md) | [Français](README_fr.md) | [Italiano](README_it.md) | [Русский](README_ru.md) | [Español](README_es.md) | [Português](README_pt.md) | [Türkçe](README_tr.md) | [Polski](README_pl.md) | [Nederlands](README_nl.md) | [Ελληνικά](README_el.md) | [Bahasa Indonesia](README_id.md) | [Tiếng Việt](README_vi.md) | [ไทย](README_th.md) | **中文** | [日本語](README_ja.md) | [한국어](README_ko.md) | [हिन्दी](README_hi.md) | [اردو](README_ur.md) | [فارسی](README_fa.md)
+[English](README.md) | [Español](README_es.md) | [Português](README_pt.md) | [Français](README_fr.md) | [العربية](README_ar.md) | [Deutsch](README_de.md) | [Deutsch (Österreich)](README_de_AT.md) | [Italiano](README_it.md) | [Türkçe](README_tr.md) | [Nederlands](README_nl.md) | [Nederlands (België)](README_nl_BE.md) | [Polski](README_pl.md) | [Русский](README_ru.md) | [Ελληνικά](README_el.md) | [Bahasa Indonesia](README_id.md) | [ไทย](README_th.md) | [Tiếng Việt](README_vi.md) | [မြန်မာ](README_my.md) | [עברית](README_he.md) | [Dansk](README_da.md) | [Suomi](README_fi.md) | [Norsk](README_nb.md) | [Bahasa Melayu](README_ms.md) | [Svenska](README_sv.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | **中文** | [Filipino](README_fil.md) | [ລາວ](README_lo.md) | [हिन्दी](README_hi.md) | [اردو](README_ur.md) | [فارسی](README_fa.md)
 
 <div align="center">
 
@@ -31,12 +31,12 @@
 如今大多数智能电视桌面充斥着推广横幅、自动播放的视频预览和赞助推荐。**Salsa TV Launcher** 是一款无广告启动器（启动器本身不展示任何广告，也不包含任何分析或追踪 SDK），在一个轻量中心内满足电视与移动日常需求：
 
 1. **📺 内置 IPTV 与收藏行**：支持多 M3U 播放列表 / `XMLTV EPG`，主页一键播放收藏频道、`0–9` 数字快捷换台、智能错误恢复（`下一频道` + 15 秒自动重试）以及空白 IPTV 卡片上连按 **3 次 `OK` 的彩蛋解锁**。
-2. **🎥 本地化 YouTube TV**：在电视模式与移动模式下均提供完整 Leanback（`YouTube TV`）体验，支持 H.264 / `SurfaceView` 稳定渲染、移动模式智能透明悬浮 **方向键 (D-Pad) + 返回** 控制（播放时自动隐藏，底部 15% 留空便于直接点击跳过广告）及全部 21 种语言动态命名。
-3. **📥 下载器 (`Downloader`)**：支持 21 种语言的高速 APK 与文件下载器，支持一键安装与直接保存至 `Downloads`。
+2. **🎥 本地化 YouTube TV**：在电视模式与移动模式下均提供完整 Leanback（`YouTube TV`）体验，支持 H.264 / `SurfaceView` 稳定渲染、移动模式智能透明悬浮 **方向键 (D-Pad) + 返回** 控制（播放时自动隐藏，底部 15% 留空便于直接点击跳过广告）及全部 32 种语言动态命名。
+3. **📥 下载器 (`Downloader`)**：支持 32 种语言的高速 APK 与文件下载器，支持一键安装与直接保存至 `Downloads`。
 4. **🛒 在线商店 (`Store`)**：动态在线应用目录（APK 内不捆绑静态应用列表），涵盖 **浏览器**、**社交媒体**、播放器和实用工具共 9 大分类。
 5. **🕹️ 4 大即时游戏门户**：支持虚拟鼠标的 HTML5 网页游戏（**CrazyGames**、**Poki**、**Playhop**、**EasyGames** `easy-games.io`），以及自动获取高清图标并支持输入框自动弹出输入法的网页书签（**TechnoBaldy**、**YouTube Kids TV**、**Google** 及自定义网站）。
 6. **🛡️ 系统级 AdGuard DNS 防护盾**：本地 VPN DNS 过滤器，提供 **广告与追踪器拦截** 或 **PIN 码保护的家庭模式** *（通过浏览器打开的外部网站、YouTube 或游戏门户仍可能展示其自身的第三方广告）*。
-7. **🎙️ 全局语音与智能搜索 (`🎤`)**：支持 21 种语言字符集与拼写容错，同时搜索已安装应用、IPTV 频道、商店及网页/YouTube。
+7. **🎙️ 全局语音与智能搜索 (`🎤`)**：支持 32 种语言字符集与拼写容错，同时搜索已安装应用、IPTV 频道、商店及网页/YouTube。
 
 ---
 
@@ -49,7 +49,7 @@
 * **清爽主屏幕 (Clean Home Screen)**：底部网格干净整洁，移除了多余的底部编辑按钮（电视端通过 **长按 `OK`** 排序，移动模式直接 **长按拖拽**），启动时光标静默停放，滚动超过 `240dp` 时顶部大时钟自动收缩。
 * **100% 扁平无阴影设计**：所有屏幕、卡片、弹窗和按钮均采用清晰干练的扁平边框与焦点高亮。
 * **布局、玻璃质感与色彩**：可配置顶部栏图标（**控制中心**、**直达设置** 或 **两者同显**）、顶部菜单标签（默认隐藏）、**应用起始位置**（6 档命名级别，默认 `450`）、**每行 3–7 图标**、毛玻璃透明度（10%–100%）、**Material You** 动态取色、**8 种用户专属强调色** 与主页 **Live UI 实时设置栏**。
-* **21 种语言时钟、日期与问候语**：完整字库（**Cairo**、**Playpen Sans Arabic** / **Comic Relief**）、`12/24` 小时制与秒数显示（3 种字号）、美式/国际日期格式（含阿拉伯语黎凡特/伊拉克月份格式：**كانون الثاني ... كانون الأول**）及个性化问候语。
+* **32 种语言时钟、日期与问候语**：完整字库（**Cairo**、**Playpen Sans Arabic** / **Comic Relief**）、`12/24` 小时制与秒数显示（3 种字号）、美式/国际日期格式（含阿拉伯语黎凡特/伊拉克月份格式：**كانون الثاني ... كانون الأول**）及个性化问候语。
 * **移动模式与快速访问栏**：专为 Android 手机与平板协同打造——横屏边缘滑出快捷栏（竖屏常驻底栏）、无边框手机图标与触控排序。
 
 * **主屏幕底部实时信息滚动条（Live UI 设置）**：可选全宽贴边滚动条（默认关闭，儿童模式下隐藏），流畅轮播 **突发快讯**（除头条外全部分类）、**财经**（股票指数、带红绿涨跌箭头的 4 组外汇 + 4 组加密/金属及附带国旗的财经日历）、**体育**（足球头条资讯 + 各联赛最近 3 场赛果并附带俱乐部队徽）和 **天气**（实况简报 + 未来 5 天预报及迷你图标），采用与新闻中心一致的深色渐变风格且不妨碍遥控器或触控浏览底部应用。
@@ -90,7 +90,7 @@
 
 可从顶部栏或看板屏保直接进入：
 * **🌤️ 实时天气**：横屏采用 4 阶段渐进式展示，先呈现纯净无文字的动态天空画面，上滑后天气预报卡片顺势上移展开（同时支持自适应竖屏、7 天预报与逐小时详情），支持城市直接搜索及 GPS 自动定位（`°C` / `°F`）。
-* **📰 实时新闻中心**：21 种语言、5 个去重栏目的全卡片新闻阅读，支持 **新闻语音朗读 (TTS)**。
+* **📰 实时新闻中心**：32 种语言、5 个去重栏目的全卡片新闻阅读，支持 **新闻语音朗读 (TTS)**。
 * **💹 经济与市场看板**：实时市场指数、汇率与金融指标展示。
 * **🏆 9 大运动实时体育中心 (365Scores)**：提供实时比分、胜率、积分榜、球员榜、体育资讯及动态赛场背景，涵盖 **9 项核心运动**：**足球**、**篮球**、**网球**、**手球**、**排球**、**美式橄榄球**、**冰球**、**棒球** 和 **橄榄球**。
 

@@ -1,4 +1,4 @@
-[English](README.md) | [العربية](README_ar.md) | [Deutsch](README_de.md) | [Français](README_fr.md) | [Italiano](README_it.md) | [Русский](README_ru.md) | [Español](README_es.md) | [Português](README_pt.md) | [Türkçe](README_tr.md) | [Polski](README_pl.md) | [Nederlands](README_nl.md) | [Ελληνικά](README_el.md) | **Bahasa Indonesia** | [Tiếng Việt](README_vi.md) | [ไทย](README_th.md) | [中文](README_zh.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [हिन्दी](README_hi.md) | [اردو](README_ur.md) | [فارسی](README_fa.md)
+[English](README.md) | [Español](README_es.md) | [Português](README_pt.md) | [Français](README_fr.md) | [العربية](README_ar.md) | [Deutsch](README_de.md) | [Deutsch (Österreich)](README_de_AT.md) | [Italiano](README_it.md) | [Türkçe](README_tr.md) | [Nederlands](README_nl.md) | [Nederlands (België)](README_nl_BE.md) | [Polski](README_pl.md) | [Русский](README_ru.md) | [Ελληνικά](README_el.md) | **Bahasa Indonesia** | [ไทย](README_th.md) | [Tiếng Việt](README_vi.md) | [မြန်မာ](README_my.md) | [עברית](README_he.md) | [Dansk](README_da.md) | [Suomi](README_fi.md) | [Norsk](README_nb.md) | [Bahasa Melayu](README_ms.md) | [Svenska](README_sv.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [中文](README_zh.md) | [Filipino](README_fil.md) | [ລາວ](README_lo.md) | [हिन्दी](README_hi.md) | [اردو](README_ur.md) | [فارسی](README_fa.md)
 
 <div align="center">
 
@@ -31,12 +31,12 @@
 Sebagian besar antarmuka Smart TV penuh dengan banner promosi, pratinjau video otomatis, dan baris bersponsor. **Salsa TV Launcher** adalah launcher bebas iklan (tanpa iklan dari launcher itu sendiri dan tanpa SDK analitik atau pelacakan) yang menggabungkan kebutuhan TV dan ponsel dalam satu pusat ringan:
 
 1. **📺 IPTV Terintegrasi & Baris Favorit**: Pemutar multi-daftar M3U / `XMLTV EPG` dengan favorit 1-klik di Beranda, perpindahan angka `0–9`, pemulihan error (`Saluran Berikutnya` + coba ulang 15d), dan kejutan **3× `OK`** pada kartu IPTV kosong.
-2. **🎥 YouTube TV Terlokalisasi**: Pengalaman Leanback penuh (`YouTube TV`) di Mode TV maupun Mode Seluler dengan stabilitas H.264 / `SurfaceView`, overlay mengambang transparan **D-Pad + Kembali** di ponsel (sembunyi otomatis saat video/iklan diputar, menyisakan 15% bawah bebas untuk Skip Ad), dan penamaan dinamis dalam 21 bahasa.
-3. **📥 Downloader**: Pengunduh file dan APK cepat dalam 21 bahasa dengan pemasangan 1-klik dan penyimpanan langsung ke `Downloads`.
+2. **🎥 YouTube TV Terlokalisasi**: Pengalaman Leanback penuh (`YouTube TV`) di Mode TV maupun Mode Seluler dengan stabilitas H.264 / `SurfaceView`, overlay mengambang transparan **D-Pad + Kembali** di ponsel (sembunyi otomatis saat video/iklan diputar, menyisakan 15% bawah bebas untuk Skip Ad), dan penamaan dinamis dalam 32 bahasa.
+3. **📥 Downloader**: Pengunduh file dan APK cepat dalam 32 bahasa dengan pemasangan 1-klik dan penyimpanan langsung ke `Downloads`.
 4. **🛒 Toko Langsung (`Store`)**: Katalog online dinamis (tanpa daftar aplikasi statis bawaan) berisi **Browser Web**, **Media Sosial**, pemutar, dan utilitas dalam 9 kategori.
 5. **🕹️ 4 Portal Game Instan**: Game HTML5 dengan dukungan mouse virtual di **CrazyGames**, **Poki**, **Playhop**, dan **EasyGames** (`easy-games.io`), ditambah bookmark web (**TechnoBaldy**, **YouTube Kids TV**, **Google**, situs kustom) dengan ikon HD dan keyboard IME otomatis.
 6. **🛡️ Perisai AdGuard DNS Sistem**: Filter DNS VPN lokal untuk **Blokir Iklan & Pelacak** atau **Mode Keluarga ber-PIN** *(situs eksternal, YouTube, atau portal game mungkin tetap menampilkan iklan pihak ketiganya sendiri)*.
-7. **🎙️ Pencarian Suara Universal (`🎤`)**: Mencari aplikasi terpasang, saluran IPTV, Store, dan kueri web/YouTube secara bersamaan di 21 bahasa dengan toleransi salah ketik.
+7. **🎙️ Pencarian Suara Universal (`🎤`)**: Mencari aplikasi terpasang, saluran IPTV, Store, dan kueri web/YouTube secara bersamaan di 32 bahasa dengan toleransi salah ketik.
 
 ---
 
@@ -49,7 +49,7 @@ Sebagian besar antarmuka Smart TV penuh dengan banner promosi, pratinjau video o
 * **Layar Utama Bersih (Clean Home Screen)**: Tampilan kisi bawah yang rapi tanpa tombol Edit yang mengganggu (urutkan lewat **Tekan Lama `OK`** di TV atau **seret** di Mode Seluler), kursor tidak mencolok, dan jam yang mengecil otomatis saat digulir `240dp`.
 * **Desain Datar 100% Tanpa Bayangan**: Batas fokus datar yang tajam di setiap layar, kartu, dialog, dan tombol.
 * **Kontrol Tata Letak, Kaca & Warna**: Atur ikon bilah atas (**Pusat Kontrol**, **Pengaturan Langsung**, atau **Keduanya**), label bilah atas (tersembunyi secara default), **Posisi Awal Aplikasi** (6 tingkat, default `450`), **3–7 ikon per baris**, opasitas kaca (10%–100%), **Material You**, **8 warna aksen per profil**, dan **Live UI HUD**.
-* **Jam, Tanggal & Sapaan dalam 21 Bahasa**: Tipografi lengkap (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), format `12j/24j` dengan detik & 3 ukuran, format tanggal AS/Internasional (termasuk format bulan Arab Syam/Irak: **كانون الثاني ... كانون الأول**), dan sapaan kustom.
+* **Jam, Tanggal & Sapaan dalam 32 Bahasa**: Tipografi lengkap (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), format `12j/24j` dengan detik & 3 ukuran, format tanggal AS/Internasional (termasuk format bulan Arab Syam/Irak: **كانون الثاني ... كانون الأول**), dan sapaan kustom.
 * **Mode Seluler & Dock Akses Cepat**: Dirancang juga untuk ponsel & tablet Android — dock geser samping di lanskap (bilah bawah tetap di potret), aplikasi ponsel tanpa bingkai, dan penyusunan sentuh.
 
 * **Ticker Bawah Langsung di Beranda (Pengaturan Live UI)**: Ticker opsional penuh ke tepi layar (nonaktif bawaan, tidak ada di Mode Anak) yang bergantian menampilkan **Berita Terkini** (semua kategori kecuali Utama), **Ekonomi** (Indeks Saham, 4 Forex + 4 Kripto/Logam dengan panah tren hijau/merah, serta Kalender Ekonomi berbendera negara), **Olahraga** (tajuk berita sepak bola + 3 laga terakhir per liga dengan logo klub), dan **Cuaca** (buletin + prakiraan 5 hari dengan ikon mini), serasi dengan ticker Pusat Berita tanpa menghalangi navigasi D-pad/sentuh.
@@ -90,7 +90,7 @@ Sebagian besar antarmuka Smart TV penuh dengan banner promosi, pratinjau video o
 
 Akses langsung dari Bilah Atas atau Screensaver Dasbor:
 * **🌤️ Cuaca Langsung**: Tampilan lanskap progresif 4 tahap yang dimulai dengan langit animasi bersih tanpa teks dan menggeser kartu prakiraan ke atas saat diusap naik (plus mode potret adaptif, prakiraan 7 hari, detail per jam), pencarian kota, dan GPS (`°C` / `°F`).
-* **📰 Pusat Berita**: Kartu berita layar penuh di 5 kategori dalam 21 bahasa dengan **Pembaca Suara (TTS)**.
+* **📰 Pusat Berita**: Kartu berita layar penuh di 5 kategori dalam 32 bahasa dengan **Pembaca Suara (TTS)**.
 * **💹 Dasbor Ekonomi**: Indeks pasar, mata uang, dan indikator keuangan secara real-time.
 * **🏆 Hub Olahraga 9 Cabang (365Scores)**: Skor langsung, peluang menang, klasemen, pemain top, berita, dan latar arena dinamis untuk **9 olahraga utama**: **Sepak Bola**, **Bola Basket**, **Tenis**, **Bola Tangan**, **Bola Voli**, **Sepak Bola Amerika**, **Hoki Es**, **Bisbol**, dan **Rugbi**.
 

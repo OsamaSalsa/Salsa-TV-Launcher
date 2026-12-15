@@ -1,4 +1,4 @@
-[English](README.md) | [العربية](README_ar.md) | [Deutsch](README_de.md) | [Français](README_fr.md) | [Italiano](README_it.md) | [Русский](README_ru.md) | **Español** | [Português](README_pt.md) | [Türkçe](README_tr.md) | [Polski](README_pl.md) | [Nederlands](README_nl.md) | [Ελληνικά](README_el.md) | [Bahasa Indonesia](README_id.md) | [Tiếng Việt](README_vi.md) | [ไทย](README_th.md) | [中文](README_zh.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [हिन्दी](README_hi.md) | [اردو](README_ur.md) | [فارسی](README_fa.md)
+[English](README.md) | **Español** | [Português](README_pt.md) | [Français](README_fr.md) | [العربية](README_ar.md) | [Deutsch](README_de.md) | [Deutsch (Österreich)](README_de_AT.md) | [Italiano](README_it.md) | [Türkçe](README_tr.md) | [Nederlands](README_nl.md) | [Nederlands (België)](README_nl_BE.md) | [Polski](README_pl.md) | [Русский](README_ru.md) | [Ελληνικά](README_el.md) | [Bahasa Indonesia](README_id.md) | [ไทย](README_th.md) | [Tiếng Việt](README_vi.md) | [မြန်မာ](README_my.md) | [עברית](README_he.md) | [Dansk](README_da.md) | [Suomi](README_fi.md) | [Norsk](README_nb.md) | [Bahasa Melayu](README_ms.md) | [Svenska](README_sv.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [中文](README_zh.md) | [Filipino](README_fil.md) | [ລາວ](README_lo.md) | [हिन्दी](README_hi.md) | [اردو](README_ur.md) | [فارسی](README_fa.md)
 
 <div align="center">
 
@@ -31,12 +31,12 @@
 La mayoría de los lanzadores de Smart TV están saturados de banners promocionales, vistas previas de vídeo y filas patrocinadas. **Salsa TV Launcher** es un lanzador sin anuncios (sin publicidad generada por el propio lanzador y sin SDKs de analítica o rastreo) que reúne todo en un centro ligero:
 
 1. **📺 IPTV integrado y Fila de Favoritos**: Reproductor multi-lista M3U / `XMLTV EPG` con favoritos en 1 clic en Inicio, zapping numérico `0–9`, recuperación de errores (`Siguiente Canal` + reintento 15s) y desbloqueo secreto **3× `OK`** en la tarjeta IPTV vacía.
-2. **🎥 YouTube TV localizado**: Experiencia Leanback completa (`YouTube TV`) en Modo TV y Modo Móvil con estabilidad H.264 / `SurfaceView`, superposición flotante transparente **D-Pad + Atrás** en móvil (se oculta al reproducir y deja libre el 15% inferior para Skip Ad) y nombres traducidos en los 21 idiomas.
-3. **📥 Downloader**: Descargador rápido de APK y archivos en 21 idiomas (p. ej. **Descargador**) con instalación en 1 clic y guardado en `Downloads`.
+2. **🎥 YouTube TV localizado**: Experiencia Leanback completa (`YouTube TV`) en Modo TV y Modo Móvil con estabilidad H.264 / `SurfaceView`, superposición flotante transparente **D-Pad + Atrás** en móvil (se oculta al reproducir y deja libre el 15% inferior para Skip Ad) y nombres traducidos en los 32 idiomas.
+3. **📥 Downloader**: Descargador rápido de APK y archivos en 32 idiomas (p. ej. **Descargador**) con instalación en 1 clic y guardado en `Downloads`.
 4. **🛒 Tienda en vivo (`Store`)**: Catálogo en línea dinámico (sin listas estáticas integradas) con **Navegadores Web**, **Redes Sociales**, reproductores y utilidades en 9 categorías.
 5. **🕹️ 4 Portales de Juegos Instantáneos**: Juegos HTML5 con ratón virtual en **CrazyGames**, **Poki**, **Playhop** y **EasyGames** (`easy-games.io`), además de marcadores web (**TechnoBaldy**, **YouTube Kids TV**, **Google**, sitios propios) con iconos HD automáticos y teclado IME automático en campos de entrada.
 6. **🛡️ Escudo AdGuard DNS del Sistema**: Filtro DNS VPN local para **Bloqueo de Anuncios y Rastreadores** o **Modo Familiar con PIN** *(los sitios externos, YouTube o portales de juegos pueden mostrar sus propios anuncios de terceros)*.
-7. **🎙️ Búsqueda por Voz Universal (`🎤`)**: Busca simultáneamente en apps, canales IPTV, Tienda y búsquedas web/YouTube en los 21 idiomas con tolerancia a errores ortográficos.
+7. **🎙️ Búsqueda por Voz Universal (`🎤`)**: Busca simultáneamente en apps, canales IPTV, Tienda y búsquedas web/YouTube en los 32 idiomas con tolerancia a errores ortográficos.
 
 ---
 
@@ -49,7 +49,7 @@ La mayoría de los lanzadores de Smart TV están saturados de banners promociona
 * **Inicio Limpio (Clean Home Screen)**: Arranca con una cuadrícula inferior limpia sin botón Editar molesto (reordena con **Pulsación Larga `OK`** en TV o **arrastrando** en Modo Móvil), cursor discreto y reloj que se contrae al desplazarse `240dp`.
 * **Diseño 100% Plano sin Sombras**: Bordes y resaltados de enfoque nítidos en cada pantalla, tarjeta, diálogo y botón.
 * **Diseño, Cristal y Color**: Configura iconos superiores (**Centro de Control**, **Ajustes Directos**, o **Ambos**), etiquetas de barra (ocultas por defecto), **Posición inicial de apps** (6 niveles, defecto `450`), **3–7 iconos por fila**, opacidad (10%–100%), **Material You**, **8 colores por perfil** y **HUD Live UI**.
-* **Reloj, Fecha y Saludos en 21 Idiomas**: Tipografía completa (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), formatos `12h/24h` con segundos y 3 tamaños, formatos de fecha EE. UU./Internacionales (incluidos meses árabes del Levante/Irak: **كانون الثاني ... كانون الأول**) y saludos personalizados.
+* **Reloj, Fecha y Saludos en 32 Idiomas**: Tipografía completa (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), formatos `12h/24h` con segundos y 3 tamaños, formatos de fecha EE. UU./Internacionales (incluidos meses árabes del Levante/Irak: **كانون الثاني ... كانون الأول**) y saludos personalizados.
 * **Modo Móvil y Dock de Acceso Rápido**: Pensado para teléfonos y tablets Android — dock lateral en horizontal (barra fija inferior en vertical), apps de teléfono sin marco y reordenación táctil.
 
 * **Barra Inferior en Vivo en Inicio (Ajustes Live UI)**: Barra opcional de borde a borde (desactivada por defecto y oculta en Modo Infantil) que alterna suavemente **Última Hora** (todas las secciones excepto Portada), **Economía** (Índices bursátiles, 4 divisas Forex + 4 cripto/metales con flechas verdes/rojas de tendencia y Calendario Económico con banderas), **Deportes** (titulares de fútbol + últimos 3 partidos por liga con escudos de clubes) y **Clima** (boletín + 5 días con miniatura e icono), a juego con el Centro de Noticias y sin obstaculizar el desplazamiento D-Pad/táctil.
@@ -90,7 +90,7 @@ La mayoría de los lanzadores de Smart TV están saturados de banners promociona
 
 Accesibles desde la Barra Superior o el Protector de Paneles:
 * **🌤️ Clima en Vivo**: Vista horizontal progresiva de 4 etapas que comienza con un cielo animado limpio y sin texto y desliza hacia arriba las tarjetas al subir con el dedo (además de modo vertical adaptable, pronóstico de 7 días y detalles por hora), búsqueda de ciudad y detección GPS (`°C` / `°F`).
-* **📰 Centro de Noticias**: Tarjetas editoriales a pantalla completa en 5 secciones y 21 idiomas con **Lectura de Voz (TTS)**.
+* **📰 Centro de Noticias**: Tarjetas editoriales a pantalla completa en 5 secciones y 32 idiomas con **Lectura de Voz (TTS)**.
 * **💹 Panel Económico**: Índices bursátiles, divisas e indicadores financieros en directo.
 * **🏆 Centro Deportivo 9 Deportes (365Scores)**: Marcadores en vivo, probabilidades, clasificaciones, líderes, noticias y fondos animados para **9 deportes principales**: **Fútbol**, **Baloncesto**, **Tenis**, **Balonmano**, **Voleibol**, **Fútbol Americano**, **Hockey sobre hielo**, **Béisbol** y **Rugby**.
 

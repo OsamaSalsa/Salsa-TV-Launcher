@@ -2,8 +2,8 @@
   "versionCode": 62,
   "versionName": "5.40",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "70affdbe5b4fbf26998d93124dc35e6c06562fe42a0d812d70ea6c7fb581d3f4",
-  "changelog": "Salsa TV Launcher v5.40 - Restored the classic circular top bar, smooth top shadow on scroll, card focus glow, original Economic Dashboard with trend charts, and colorful Control Center icons; added Light Gray, Dark Slate, and Black channel logo background options with full transparency control and cleaner user-friendly settings labels.",
+  "sha256": "f4ddb95f09fc78d1182ee045791dab27e8ec3e4067b52c956951529e36992d84",
+  "changelog": "Salsa TV Launcher v5.40 - Added 3 switchable dashboard themes across Economic, Sports (plus unlimited football league selection and automatic Sports IPTV activation), Weather (preserving live animated sky), and News; expanded localization to 32 languages with 365Scores-ordered language selection & remote flags, localized News & Sports sources, and language-matched IPTV playlists with linked Open-EPG guides.",
   "mandatory": false,
-  "apkChunks": 3
+  "apkChunks": 4
 }

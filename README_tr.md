@@ -1,4 +1,4 @@
-[English](README.md) | [العربية](README_ar.md) | [Deutsch](README_de.md) | [Français](README_fr.md) | [Italiano](README_it.md) | [Русский](README_ru.md) | [Español](README_es.md) | [Português](README_pt.md) | **Türkçe** | [Polski](README_pl.md) | [Nederlands](README_nl.md) | [Ελληνικά](README_el.md) | [Bahasa Indonesia](README_id.md) | [Tiếng Việt](README_vi.md) | [ไทย](README_th.md) | [中文](README_zh.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [हिन्दी](README_hi.md) | [اردو](README_ur.md) | [فارسی](README_fa.md)
+[English](README.md) | [Español](README_es.md) | [Português](README_pt.md) | [Français](README_fr.md) | [العربية](README_ar.md) | [Deutsch](README_de.md) | [Deutsch (Österreich)](README_de_AT.md) | [Italiano](README_it.md) | **Türkçe** | [Nederlands](README_nl.md) | [Nederlands (België)](README_nl_BE.md) | [Polski](README_pl.md) | [Русский](README_ru.md) | [Ελληνικά](README_el.md) | [Bahasa Indonesia](README_id.md) | [ไทย](README_th.md) | [Tiếng Việt](README_vi.md) | [မြန်မာ](README_my.md) | [עברית](README_he.md) | [Dansk](README_da.md) | [Suomi](README_fi.md) | [Norsk](README_nb.md) | [Bahasa Melayu](README_ms.md) | [Svenska](README_sv.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [中文](README_zh.md) | [Filipino](README_fil.md) | [ລາວ](README_lo.md) | [हिन्दी](README_hi.md) | [اردو](README_ur.md) | [فارسی](README_fa.md)
 
 <div align="center">
 
@@ -31,12 +31,12 @@
 Günümüzdeki akıllı TV arayüzlerinin çoğu tanıtım afişleri, otomatik video önizlemeleri ve sponsorlu satırlarla doludur. **Salsa TV Launcher**, kendi içinde reklam barındırmayan ve analiz ya da takip SDK'sı içermeyen hafif bir merkezdir:
 
 1. **📺 Entegre IPTV ve Favoriler Satırı**: Çoklu M3U / `XMLTV EPG` oynatıcı, ana ekranda tek tıkla favoriler, `0–9` sayısal kanal geçişi, akıllı hata kurtarma (`Sonraki Kanal` + 15sn otomatik deneme) ve boş IPTV kartında **3× `OK` Hediye Kilidi**.
-2. **🎥 Yerelleştirilmiş YouTube TV**: Hem TV Modunda hem de Mobil Modda H.264 / `SurfaceView` kararlılığı, mobilde akıllı şeffaf yüzen **D-Pad + Geri** kontrolü (video/reklam oynarken otomatik gizlenir ve Skip Ad için alt %15'i boş bırakır) ve 21 dilde dinamik adlandırma ile eksiksiz `YouTube TV` Leanback deneyimi.
-3. **📥 İndirici (`Downloader`)**: 21 dilde yerelleştirilmiş hızlı APK/dosya indirici, tek tıkla kurulum ve `Downloads` klasörüne doğrudan kaydetme.
+2. **🎥 Yerelleştirilmiş YouTube TV**: Hem TV Modunda hem de Mobil Modda H.264 / `SurfaceView` kararlılığı, mobilde akıllı şeffaf yüzen **D-Pad + Geri** kontrolü (video/reklam oynarken otomatik gizlenir ve Skip Ad için alt %15'i boş bırakır) ve 32 dilde dinamik adlandırma ile eksiksiz `YouTube TV` Leanback deneyimi.
+3. **📥 İndirici (`Downloader`)**: 32 dilde yerelleştirilmiş hızlı APK/dosya indirici, tek tıkla kurulum ve `Downloads` klasörüne doğrudan kaydetme.
 4. **🛒 Canlı Mağaza (`Store`)**: APK içine gömülü sabit listeler olmadan 9 kategoride **Web Tarayıcıları**, **Sosyal Medya**, oynatıcılar ve araçlar sunan dinamik çevrimiçi katalog.
 5. **🕹️ 4 Anında Oyun Portalı**: Sanal fare destekli **CrazyGames**, **Poki**, **Playhop** ve **EasyGames** (`easy-games.io`) HTML5 oyunları ile otomatik HD simgeli ve akıllı klavye tetiklemeli web yer imleri (**TechnoBaldy**, **YouTube Kids TV**, **Google**, özel siteler).
 6. **🛡️ Sistem Çapında AdGuard DNS Kalkanı**: **Reklam ve İzleyici Engelleme** veya **PIN Korumalı Aile Modu** sunan yerel VPN DNS filtresi *(harici web siteleri, YouTube veya oyun portalları kendi üçüncü taraf reklamlarını gösterebilir)*.
-7. **🎙️ Evrensel Sesli ve Esnek Arama (`🎤`)**: Yüklü uygulamalar, IPTV kanalları, Mağaza ve web/YouTube içinde yazım hatalarını tolere ederek 21 dilde eşzamanlı arama yapar.
+7. **🎙️ Evrensel Sesli ve Esnek Arama (`🎤`)**: Yüklü uygulamalar, IPTV kanalları, Mağaza ve web/YouTube içinde yazım hatalarını tolere ederek 32 dilde eşzamanlı arama yapar.
 
 ---
 
@@ -49,7 +49,7 @@ Günümüzdeki akıllı TV arayüzlerinin çoğu tanıtım afişleri, otomatik v
 * **Temiz Ana Ekran (Clean Home Screen)**: Altta gereksiz Düzenle düğmesi olmayan sade alt ızgara (TV'de **`OK` Uzun Basma** veya Mobil Modda **sürükle-bırak** ile sıralayın), başlangıçta gizlenen imleç ve `240dp` kaydırıldığında küçülen akıllı saat.
 * **Gölgesiz %100 Düz Tasarım**: Tüm ekranlarda, kartlarda ve düğmelerde keskin ve temiz odak çerçeveleri.
 * **Düzen, Cam ve Renk Kontrolleri**: Üst çubuk simgeleri (**Kontrol Merkezi**, **Doğrudan Ayarlar** veya **Her İkisi**), üst menü etiketleri (varsayılan gizli), **Uygulama Başlangıç Konumu** (6 seviye, varsayılan `450`), **satırda 3–7 simge**, cam saydamlığı (%10–%100), **Material You**, **8 profil vurgu rengi** ve **Canlı Arayüz HUD'u**.
-* **21 Dilde Saat, Tarih ve Karşılama**: Eksiksiz tipografi (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), saniyeli `12sa/24sa` saat ve 3 boyut, ABD/Uluslararası tarih formatları (Levant/Irak Arapçası ay adları dahil: **كانون الثاني ... كانون الأول**) ve özel karşılamalar.
+* **32 Dilde Saat, Tarih ve Karşılama**: Eksiksiz tipografi (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), saniyeli `12sa/24sa` saat ve 3 boyut, ABD/Uluslararası tarih formatları (Levant/Irak Arapçası ay adları dahil: **كانون الثاني ... كانون الأول**) ve özel karşılamalar.
 * **Mobil Mod ve Hızlı Erişim**: Android telefonlar ve tabletler için yatayda kaydırılan yan çubuk (dikeyde sabit alt çubuk), çerçevesiz telefon simgeleri ve dokunmatik sıralama.
 
 * **Ana Ekran Canlı Alt Şerit (Live UI Ayarları)**: Varsayılan olarak kapalı ve Çocuk Modu'nda gizli olan tam genişlikte şerit; **Son Dakika** (Manşetler hariç tüm bölümler), **Ekonomi** (Borsa Endeksleri, yeşil/kırmızı trend oklu 4 Forex + 4 Kripto/Metal ve ülke bayraklı Ekonomi Takvimi), **Spor** (futbol haber başlıkları + kulüp logolu lig başına son 3 maç) ve **Hava Durumu** (bülten + mini ikonlu 5 günlük tahmin) akışlarını Haber Merkezi koyu temasıyla uyumlu şekilde ve D-Pad/dokunmatik gezinmeyi engellemeden gösterir.
@@ -90,7 +90,7 @@ Günümüzdeki akıllı TV arayüzlerinin çoğu tanıtım afişleri, otomatik v
 
 Üst Çubuktan veya Pano Ekran Koruyucusundan doğrudan erişin:
 * **🌤️ Canlı Hava Durumu**: Yatay modda yazısız, sade ve hareketli bir gökyüzü sahnesiyle başlayıp yukarı kaydırınca tahmin kartlarını yukarı çıkaran 4 aşamalı kademeli görünüm (ayrıca uyumlu dikey mod, 7 günlük tahmin ve saatlik detaylar), şehir arama ve GPS algılama (`°C` / `°F`).
-* **📰 Canlı Haber Merkezi**: 21 dilde 5 tekrarsız bölümde tam kart haber düzeni ve **Haber Sesli Okuyucu (TTS)**.
+* **📰 Canlı Haber Merkezi**: 32 dilde 5 tekrarsız bölümde tam kart haber düzeni ve **Haber Sesli Okuyucu (TTS)**.
 * **💹 Ekonomi Panosu**: Canlı piyasa göstergeleri, döviz kurları ve finansal endeksler.
 * **🏆 9 Sporlu Canlı Spor Merkezi (365Scores)**: **Futbol**, **Basketbol**, **Tenis**, **Hentbol**, **Voleybol**, **Amerikan Futbolu**, **Buz Hokeyi**, **Beyzbol** ve **Ragbi** olmak üzere **9 temel spor** için canlı skorlar, puan durumları, istatistikler ve dinamik arena arka planları.
 

@@ -1,4 +1,4 @@
-[English](README.md) | [العربية](README_ar.md) | **Deutsch** | [Français](README_fr.md) | [Italiano](README_it.md) | [Русский](README_ru.md) | [Español](README_es.md) | [Português](README_pt.md) | [Türkçe](README_tr.md) | [Polski](README_pl.md) | [Nederlands](README_nl.md) | [Ελληνικά](README_el.md) | [Bahasa Indonesia](README_id.md) | [Tiếng Việt](README_vi.md) | [ไทย](README_th.md) | [中文](README_zh.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [हिन्दी](README_hi.md) | [اردو](README_ur.md) | [فارسی](README_fa.md)
+[English](README.md) | [Español](README_es.md) | [Português](README_pt.md) | [Français](README_fr.md) | [العربية](README_ar.md) | **Deutsch** | [Deutsch (Österreich)](README_de_AT.md) | [Italiano](README_it.md) | [Türkçe](README_tr.md) | [Nederlands](README_nl.md) | [Nederlands (België)](README_nl_BE.md) | [Polski](README_pl.md) | [Русский](README_ru.md) | [Ελληνικά](README_el.md) | [Bahasa Indonesia](README_id.md) | [ไทย](README_th.md) | [Tiếng Việt](README_vi.md) | [မြန်မာ](README_my.md) | [עברית](README_he.md) | [Dansk](README_da.md) | [Suomi](README_fi.md) | [Norsk](README_nb.md) | [Bahasa Melayu](README_ms.md) | [Svenska](README_sv.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [中文](README_zh.md) | [Filipino](README_fil.md) | [ລາວ](README_lo.md) | [हिन्दी](README_hi.md) | [اردو](README_ur.md) | [فارسی](README_fa.md)
 
 <div align="center">
 
@@ -31,12 +31,12 @@
 Viele Smart-TV-Oberflächen sind mit Werbebannern, automatischen Videovorschauen und gesponserten Empfehlungen überladen. **Salsa TV Launcher** ist ein werbefreier Launcher (keine Werbung durch den Launcher selbst und keine Analyse- oder Tracking-SDKs), der alltägliche TV- und Mobilfunktionen in einer schlanken Zentrale bündelt:
 
 1. **📺 Integriertes IPTV & Favoritenzeile**: Multi-Playlist-Player (M3U & `XMLTV EPG`) mit 1-Klick-Favoriten direkt auf dem Startbildschirm, Ziffernwahl (`0–9`), intelligenter Fehlerbehebung (`Nächster Sender` + 15s Auto-Wiederholung) und **3× `OK` Geschenk-Freischaltung** auf der leeren IPTV-Kachel.
-2. **🎥 Lokalisiertes YouTube TV**: Vollständiges Leanback-Erlebnis (`YouTube TV`) im TV- und Mobile-Modus mit H.264 / `SurfaceView`-Stabilität, intelligentem transparenten **D-Pad + Zurück**-Overlay im Mobile-Modus (blendet bei Videowiedergabe automatisch aus, hält die unteren 15% für Skip Ad frei) und dynamischer Benennung in allen 21 Sprachen.
-3. **📥 Downloader**: Schneller Datei- und APK-Downloader in allen 21 Sprachen mit 1-Klick-Paketinstallation und Speicherung in `Downloads`.
+2. **🎥 Lokalisiertes YouTube TV**: Vollständiges Leanback-Erlebnis (`YouTube TV`) im TV- und Mobile-Modus mit H.264 / `SurfaceView`-Stabilität, intelligentem transparenten **D-Pad + Zurück**-Overlay im Mobile-Modus (blendet bei Videowiedergabe automatisch aus, hält die unteren 15% für Skip Ad frei) und dynamischer Benennung in allen 32 Sprachen.
+3. **📥 Downloader**: Schneller Datei- und APK-Downloader in allen 32 Sprachen mit 1-Klick-Paketinstallation und Speicherung in `Downloads`.
 4. **🛒 Live Store**: Dynamischer Online-Katalog (ohne fest einprogrammierte App-Listen) mit **Webbrowsern**, **Social Media**, Playern und Tools in 9 Kategorien.
 5. **🕹️ 4 Sofort-Spieleportale**: HTML5-Webspiele mit virtueller Maus auf **CrazyGames**, **Poki**, **Playhop** und **EasyGames** (`easy-games.io`) sowie Web-Lesezeichen (**TechnoBaldy**, **YouTube Kids TV**, **Google**, eigene Seiten) mit automatischer hochauflösender Icon-Erkennung und automatischer IME-Tastatur bei Eingabefeldern.
 6. **🛡️ Systemweiter AdGuard DNS-Schutz**: Lokaler VPN-DNS-Filter für **Werbe- & Tracker-Blockierung** oder **PIN-geschützten Familienmodus** *(externe Webseiten, YouTube oder Spieleportale können eigene Drittanbieter-Werbung anzeigen)*.
-7. **🎙️ Universelle Sprach- & Fuzzy-Suche (`🎤`)**: Durchsucht installierte Apps, IPTV-Sender, Store-Einträge sowie Web/YouTube gleichzeitig in allen 21 Schriftsystemen inklusive Tippfehler-Toleranz.
+7. **🎙️ Universelle Sprach- & Fuzzy-Suche (`🎤`)**: Durchsucht installierte Apps, IPTV-Sender, Store-Einträge sowie Web/YouTube gleichzeitig in allen 32 Schriftsystemen inklusive Tippfehler-Toleranz.
 
 ---
 
@@ -49,7 +49,7 @@ Viele Smart-TV-Oberflächen sind mit Werbebannern, automatischen Videovorschauen
 * **Aufgeräumter Startbildschirm (Clean Home Screen)**: Startet mit sauberem unterem App-Raster (ohne störenden Bearbeiten-Button unten; Sortierung über **Langes Drücken von `OK`** am TV oder **Drag-and-Drop** im Mobile-Modus), unaufdringlichem Fokus und einer großen Uhr, die beim Scrollen ab `240dp` automatisch schrumpft.
 * **Flaches Design ohne Schatten**: Klare flache Rahmen und Fokus-Highlights auf allen Bildschirmen, Karten, Dialogen und Schaltflächen.
 * **Layout-, Glas- & Farbsteuerung**: Anpassbare obere Leiste (**Kontrollzentrum**, **Direkte Einstellungen** oder **Beides**), optionale Beschriftungen (standardmäßig ausgeblendet), **Startposition der Apps** (6 Stufen, Standard `450`), **3–7 Apps pro Reihe**, Glas-Transparenz (10%–100%), **Material You**, **8 Profil-Akzentfarben** und **Live-UI-HUD**.
-* **Uhr, Datum & Begrüßung in 21 Sprachen**: Vollständige Lokalisierung und Typografie (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), `12h/24h`-Format mit Sekunden & 3 Größen, US-/internationale Datumsformate (inkl. arabischer Levante-/Irak-Monatsnamen: **كانون الثاني ... كانون الأول**) und persönliche/stündliche Begrüßungen.
+* **Uhr, Datum & Begrüßung in 32 Sprachen**: Vollständige Lokalisierung und Typografie (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), `12h/24h`-Format mit Sekunden & 3 Größen, US-/internationale Datumsformate (inkl. arabischer Levante-/Irak-Monatsnamen: **كانون الثاني ... كانون الأول**) und persönliche/stündliche Begrüßungen.
 * **Mobile-Modus & Schnellzugriffs-Dock**: Ideal für Smartphones & Tablets — seitliches Wisch-Dock im Querformat (festes unteres Dock im Hochformat), optionale Handy-Apps ohne rechteckigen TV-Rahmen und Touch-Neuanordnung.
 
 * **Live-Bottom-Ticker auf dem Startbildschirm (Live UI-Einstellungen)**: Optionaler, randloser Ticker am unteren Rand (standardmäßig aus, im Kindermodus ausgeblendet), der nahtlos durch **Eilmeldungen** (alle Ressorts außer Top-News), **Wirtschaft** (Aktienindizes, 4 Devisen + 4 Krypto/Rohstoffe mit grünen/roten Trendpfeilen sowie Wirtschaftskalender mit Länderflaggen), **Sport** (Fußball-Schlagzeilen + letzte 3 Spiele je Liga mit Vereinswappen) und **Wetter** (Bericht + 5-Tage-Vorschau mit Mini-Symbolen) wechselt — im dunklen Stil des News-Centers und ohne Behinderung der D-Pad-/Touch-Navigation.
@@ -90,7 +90,7 @@ Viele Smart-TV-Oberflächen sind mit Werbebannern, automatischen Videovorschauen
 
 Direkt über die obere Leiste oder den Dashboard-Bildschirmschoner erreichbar:
 * **🌤️ Live-Wetterzentrale**: Progressive 4-stufige Querformat-Ansicht, die mit einem klaren, textfreien animierten Himmel beginnt und Vorhersagekarten beim Hochwischen einblendet (sowie adaptiver Hochformat-Modus, 7-Tage-Prognose und Stundendetails), direkte Stadtsuche und GPS-Erkennung (`°C` / `°F`).
-* **📰 Live-Nachrichtenzentrale**: Großformatige Artikelkarten in 5 deduplizierten Kategorien und 21 Sprachen mit optionalem **Nachrichten-Vorleser (TTS)**.
+* **📰 Live-Nachrichtenzentrale**: Großformatige Artikelkarten in 5 deduplizierten Kategorien und 32 Sprachen mit optionalem **Nachrichten-Vorleser (TTS)**.
 * **💹 Wirtschafts-Dashboard**: Aktuelle Finanzindizes, Währungen und Marktindikatoren.
 * **🏆 9-Sportarten-Live-Hub (365Scores)**: Live-Ergebnisse, Gewinnwahrscheinlichkeiten, Tabellen, Top-Spieler, Schlagzeilen und animierte Arenahintergründe für **9 Kernsportarten**: **Fußball**, **Basketball**, **Tennis**, **Handball**, **Volleyball**, **American Football**, **Eishockey**, **Baseball** und **Rugby**.
 

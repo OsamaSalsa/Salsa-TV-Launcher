@@ -5,10 +5,11 @@
 ---
 
 ## Version 5.40
-- 🎨 **Restored Classic Top Bar, Scroll Shadow & Card Focus Glow**: Restored circular top bar buttons, the smooth dark fade behind the minimized top bar while scrolling, card focus zoom and glow effects, rounded corners, colorful Control Center icons, and the smooth Home ticker gradient.
-- 📈 **Restored Classic Economic Dashboard**: Brought back the original 4 equal market index cards with mini trend charts, soft area shading under the curves, and circular header buttons.
+- 🎨 **Multi-Theme Dashboards (Economy, Sports, Weather & News)**: Added in-page Theme Pickers with 3 switchable layouts on every dashboard—including **Hero Spotlight** & **Terminal Grid** in Economy, **Dark Broadcast** & **Editorial Spotlight** in Sports (with unlimited football league selection), **Open Sky Horizon** & **Glass Bento Grid** over the live animated sky in Weather, and **Editorial Horizon** & **Split Headline Desk** in News—fully responsive in both Landscape and Portrait orientations.
+- 🌐 **32-Language Localization & Language-Linked IPTV/EPG**: Expanded full UI, News (5 sections), and Sports sources across 11 new languages (**Deutsch (Österreich)**, **Nederlands (België)**, **မြန်မာ**, **עברית**, **Dansk**, **Suomi**, **Norsk**, **Bahasa Melayu**, **Svenska**, **Filipino**, **ລາວ**), added a 365Scores-ordered language selector with live remote flags, automatic **Sports** playlist activation from Sports Watch/IPTV actions, and language-matched `iptv-org` playlists paired with linked `open-epg.com` XMLTV guides.
+- 🔝 **Restored Classic Top Bar, Scroll Shadow & Card Focus Glow**: Restored circular top bar buttons, the smooth dark fade behind the minimized top bar while scrolling, card focus zoom and glow effects, rounded corners, colorful Control Center icons, and the smooth Home ticker gradient.
 - 📺 **Channel Logo Background Options**: Added Very Light Gray, Dark Slate, and Black channel logo background choices in Live UI Settings with full transparency control and balanced inner spacing around channel logos.
-- ✨ **Cleaner User-Friendly Labels**: Removed technical color codes, font measurement units, and raw video IDs from visible settings labels so every option reads clearly.
+- ✨ **Cleaner User-Friendly Labels**: Removed technical color codes, measurement units, and raw identifiers from visible settings labels so every option reads clearly.
 
 ## Version 5.37
 - 📺 **Channel Logo Cards Padding & Background Options**: Set channel logo inner padding to `10dp`, switched the default channel logo background to **Very Light Gray**, and added **Dark Slate (`#1C2230`)** as an optional color setting right alongside **Glass Opacity** in Live UI Settings—with both background tones obeying the selected glass opacity percentage across the launcher and IPTV views.
