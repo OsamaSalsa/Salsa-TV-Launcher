@@ -1,17 +1,16 @@
-[English](README.md) | [Español](README_es.md) | [Português](README_pt.md) | **Français** | [العربية](README_ar.md) | [Deutsch](README_de.md) | [Deutsch (Österreich)](README_de_AT.md) | [Italiano](README_it.md) | [Türkçe](README_tr.md) | [Nederlands](README_nl.md) | [Nederlands (België)](README_nl_BE.md) | [Polski](README_pl.md) | [Русский](README_ru.md) | [Ελληνικά](README_el.md) | [Bahasa Indonesia](README_id.md) | [ไทย](README_th.md) | [Tiếng Việt](README_vi.md) | [မြန်မာ](README_my.md) | [עברית](README_he.md) | [Dansk](README_da.md) | [Suomi](README_fi.md) | [Norsk](README_nb.md) | [Bahasa Melayu](README_ms.md) | [Svenska](README_sv.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [中文](README_zh.md) | [Filipino](README_fil.md) | [ລາວ](README_lo.md) | [हिन्दी](README_hi.md) | [اردو](README_ur.md) | [فارسی](README_fa.md)
+[English](README.md) | [Español](README_es.md) | [Português](README_pt.md) | **Français** | [العربية](README_ar.md) | [Deutsch](README_de.md) | [Deutsch (Österreich)](README_de_AT.md) | [Italiano](README_it.md) | [Türkçe](README_tr.md) | [Nederlands](README_nl.md) | [Nederlands (België)](README_nl_BE.md) | [Polski](README_pl.md) | [Русский](README_ru.md) | [Українська](README_uk.md) | [Ελληνικά](README_el.md) | [Bahasa Indonesia](README_id.md) | [ไทย](README_th.md) | [Tiếng Việt](README_vi.md) | [မြန်မာ](README_my.md) | [עברית](README_he.md) | [Dansk](README_da.md) | [Suomi](README_fi.md) | [Norsk](README_nb.md) | [Bahasa Melayu](README_ms.md) | [Svenska](README_sv.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [中文](README_zh.md) | [Filipino](README_fil.md) | [ລາວ](README_lo.md) | [हिन्दी](README_hi.md) | [اردو](README_ur.md) | [فارسی](README_fa.md)
 
 <div align="center">
 
-# 📺 Salsa TV Launcher
+# Salsa – Lanceur pour TV
 
-![Écran d'accueil](docs/screenshots/home_fr.jpg)
+**Lanceur et écran d'accueil sans publicité pour Android TV avec lecteur IPTV intégré, centre multimédia et prise en charge de Google TV. Fonctionne également sur smartphones et tablettes Android.**
 
-![Choisissez votre mode d'expérience - TV ou Mobile](docs/screenshots/mode_selection.png)
+Conçu avec Kotlin et Jetpack Compose. Compatible avec Android 8.0+ (Android TV, Google TV, boîtiers TV et smartphones/tablettes).
 
-**Un lanceur et centre multimédia moderne, personnalisable, rapide et sans publicité pour Android TV & Mobile, conçu avec Jetpack Compose.**  
-*La solution tout-en-un TV & Mobile réunissant applications, IPTV en direct, portails web et tableaux d'information.*
+![Écran d'accueil de Salsa TV Launcher sur Android TV](docs/screenshots/home_fr.jpg)
 
-✅ **Compatible avec Android 8.0+ (Android TV, Google TV, TV Box et Smartphones/Tablettes)**
+![Choisissez le mode TV ou Mobile lors de la configuration de Salsa TV Launcher](docs/screenshots/mode_selection.png)
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
@@ -22,206 +21,213 @@
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4.svg?style=for-the-badge&logo=jetpackcompose)](https://developer.android.com/jetpack/compose)
 
----
-
 </div>
 
-## 🚀 Modules Intégrés
+---
 
-La plupart des interfaces Smart TV sont encombrées de bannières promotionnelles, d'aperçus vidéo forcés et de recommandations sponsorisées. **Salsa TV Launcher** est un lanceur sans publicité (aucune pub provenant du lanceur lui-même et aucun SDK d'analyse ou de suivi) regroupant vos essentiels TV et mobiles :
+## Fonctionnalités
 
-1. **📺 IPTV intégré & Ligne de favoris**: Lecteur multi-playlists M3U / `XMLTV EPG` avec favoris en 1 clic sur l'accueil, zapping numérique `0–9`, récupération d'erreur (`Chaîne suivante` + réessai 15s) et déverrouillage cadeau **3× `OK`** sur la carte IPTV vide.
-2. **🎥 YouTube TV localisé**: Expérience Leanback complète (`YouTube TV`) en Mode TV et Mode Mobile avec stabilité H.264 / `SurfaceView`, pavé flottant transparent **D-Pad + Retour** sur mobile (masquage automatique en lecture, 15% inférieurs libres pour Ignorer l'annonce) et noms traduits dans les 32 langues.
-3. **📥 Downloader**: Téléchargeur rapide d'APK et de fichiers localisé en 32 langues (ex. **Téléchargeur**) avec installation APK en 1 clic et enregistrement dans `Downloads`.
-4. **🛒 Store en direct**: Catalogue en ligne dynamique (aucune liste statique pré-enregistrée) avec **Navigateurs Web**, **Réseaux Sociaux**, lecteurs et utilitaires sur 9 catégories.
-5. **🕹️ 4 Portails de Jeux Instantanés**: Jeux HTML5 avec souris virtuelle sur **CrazyGames**, **Poki**, **Playhop** et **EasyGames** (`easy-games.io`), plus favoris web (**TechnoBaldy**, **YouTube Kids TV**, **Google**, sites personnalisés) avec icônes HD automatiques et clavier IME automatique sur les champs de recherche.
-6. **🛡️ Bouclier AdGuard DNS Système**: Filtre DNS VPN local offrant **Blocage des publicités et traceurs** ou **Mode Famille protégé par PIN** *(les sites externes, YouTube ou portails de jeux peuvent afficher leurs propres publicités tierces)*.
-7. **🎙️ Recherche Vocale Universelle (`🎤`)**: Recherche simultanément parmi vos apps, chaînes IPTV, Store et requêtes web/YouTube dans les 32 langues avec tolérance aux fautes de frappe.
+La plupart des écrans d'accueil de téléviseurs connectés sont saturés de bannières publicitaires, d'aperçus vidéo automatiques et de lignes sponsorisées. Salsa TV Launcher est un lanceur sans publicité : il n'affiche aucune publicité interne et n'inclut aucun SDK d'analyse ou de traçage. Il réunit vos outils quotidiens pour TV et mobile en un seul centre épuré et rapide.
+
+1. **Lecteur IPTV avec favoris**: Lecteur prenant en charge plusieurs listes M3U et guides XMLTV EPG avec favoris en 1 clic sur l'écran d'accueil, zapping numérique 0–9 et récupération intelligente des erreurs (Chaîne suivante plus nouvelle tentative automatique après 15 secondes). Appuyer trois fois sur OK sur la carte IPTV vide débloque un cadeau secret.
+2. **YouTube TV (TV et Mobile)**: Expérience complète de YouTube TV Leanback en mode TV et en mode Mobile, avec stabilité SurfaceView et H.264, calques transparents et libellés en 32 langues. En mode Mobile, une croix directionnelle et un bouton Retour transparents en bas à droite s'estompent pendant la lecture, laissant les 15% inférieurs libres pour Passer l'annonce et les commandes.
+3. **Téléchargeur (Downloader)**: Téléchargeur rapide de fichiers et d'APK localisé en 32 langues (par exemple Downloader et داونلودر), avec installation d'APK en 1 clic et enregistrement direct dans Téléchargements.
+4. **Magasin en direct (Live Store)**: Catalogue d'applications en ligne sans listes codées en dur. Comprend des navigateurs web, réseaux sociaux, lecteurs et utilitaires répartis en 9 catégories.
+5. **Quatre portails de jeux et favoris web**: Jouez à des jeux web HTML5 avec souris virtuelle sur CrazyGames, Poki, Playhop et EasyGames (easy-games.io). Les favoris web incluent TechnoBaldy, YouTube Kids TV, Google et des sites personnalisés, avec récupération automatique des icônes HD et déclenchement automatique du clavier dans les champs de saisie.
+6. **Bouclier AdGuard DNS**: Filtre DNS local via VPN avec deux modes : Blocage des publicités et des traqueurs et Mode Famille protégé par code PIN. (Les sites web externes, YouTube et les portails de jeux peuvent toujours afficher leurs propres publicités tierces).
+7. **Recherche vocale et recherche approximative**: Recherche simultanément parmi les applications installées, les chaînes IPTV, le catalogue du Store et le web ou YouTube dans 32 langues avec tolérance aux fautes de frappe.
+
+> Consultez l'historique complet des versions de la v3.1 à la v5.35 dans [CHANGELOG.md](CHANGELOG.md) et sur les [Versions GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
-> 📜 Consultez l'historique complet de la **v3.1 à la v5.35** dans **[CHANGELOG.md](CHANGELOG.md)** et sur **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+## Écran d'accueil et personnalisation
+
+* **Écran d'accueil épuré**: La grille inférieure n'a aucun bouton d'édition superflu. Réorganisez les applications par un appui long sur OK sur TV ou par glisser-déposer en mode Mobile. Le curseur TV se gare discrètement et l'horloge centrale se transforme en barre supérieure compacte dès que le défilement dépasse 240dp.
+* **Design visuel plat**: Bordures plates et surbrillances de mise au point nettes sur chaque écran, carte, dialogue et bouton, sans ombres portées ni halos flous.
+* **Contrôles de disposition, verre et couleurs**: Choisissez les icônes de la barre supérieure (Centre de contrôle, Paramètres directs ou les Deux) et affichez ou masquez les libellés du menu supérieur (masqués par défaut). Réglez la position de départ des apps (6 niveaux, 450 par défaut), de 3 à 7 icônes par rangée et l'opacité du verre de 10% à 100%. Également disponibles : couleurs dynamiques Material You, 8 nuances d'accent par profil et interface HUD de réglages en direct sur l'accueil.
+* **Horloge, date et salutations multilingues**: Interface et typographie intégrales en 32 langues, y compris Cairo pour l'arabe et Playpen Sans Arabic / Comic Relief pour les enfants. Horloge 12h ou 24h avec secondes facultatives et 3 tailles. Formats de date internationaux ou américains, et salutations personnalisées ou poétiques qui changent chaque heure.
+* **Mode Mobile et dock d'accès rapide**: Conçu pour les smartphones et tablettes Android en plus des téléviseurs. Faites glisser un dock vertical d'accès rapide en mode paysage ou utilisez une barre inférieure fixe en mode portrait. Les applications externes et mobiles apparaissent avec des icônes sans cadre, avec réorganisation tactile directe.
+* **Bandeau d'actualités inférieur en direct (optionnel)**: Désactivé par défaut et masqué en Mode Enfants. Activez-le dans les réglages Live UI pour afficher un bandeau fluide bord à bord sur l'accueil. Il fait défiler les Actualités urgentes avec code couleur, l'Économie (indices boursiers, 4 devises et 4 cryptos/métaux avec flèches de tendance vertes et rouges, et événements du calendrier économique avec drapeaux de pays), le Sport (titres du football et les 3 derniers matchs par ligue avec écussons des clubs) et la Météo (bulletin et prévisions sur 5 jours avec mini-icônes). La navigation par D-pad et par toucher reste totalement fluide.
 
 ---
 
-## 🏠 Écran d'Accueil, Personnalisation & Mode Mobile
+## Performances
 
-* **Écran d'accueil épuré (Clean Home Screen)**: Grille inférieure dégagée sans bouton Modifier encombrant (réorganisez via **Appui long sur `OK`** sur TV ou **glisser-déposer** en Mode Mobile), curseur discret au démarrage et horloge intelligente qui rétrécit au défilement dès `240dp`.
-* **Design 100% plat sans ombres**: Bordures et sélections nettes sur chaque écran, carte, boîte de dialogue et bouton.
-* **Mise en page, Verre & Couleurs**: Personnalisez la barre supérieure (**Centre de contrôle**, **Paramètres directs**, ou **Les deux**), les étiquettes des boutons (masquées par défaut), la **position de départ des apps** (6 niveaux, défaut `450`), **3–7 icônes par ligne**, transparence (10%–100%), **Material You**, **8 couleurs d'accent par profil** et le HUD **Live UI**.
-* **Horloge, Date & Accueil en 32 langues**: Typographie complète (**Cairo**, **Playpen Sans Arabic** / **Comic Relief**), formats `12h/24h` avec secondes et 3 tailles, formats de date US/internationaux (plus formats arabes du Levant/Irak : **كانون الثاني ... كانون الأول**) et messages d'accueil personnalisables.
-* **Mode Mobile & Dock d'accès rapide**: Conçu aussi pour smartphones et tablettes Android — dock latéral en paysage (barre inférieure fixe en portrait), apps mobiles sans cadre et glisser-déposer tactile.
-
-* **Bandeau d'Infos Live en Bas de l'Accueil (Paramètres Live UI)** : Bandeau optionnel bord à bord (désactivé par défaut, absent en Mode Enfant) alternant **Urgent** (toutes rubriques sauf À la une), **Économie** (Indices boursiers, 4 devises Forex + 4 crypto/métaux avec flèches vertes/rouges de tendance et Calendrier économique avec drapeaux), **Sports** (actualités football + 3 derniers matchs par ligue avec écussons des clubs) et **Météo** (bulletin + prévisions 5 jours avec icônes), harmonisé avec le Centre d'actualités sans gêner la navigation D-Pad/tactile.
----
-
-## ⚡ Performance & Légèreté
-
-* **Préchargement parallèle des icônes**: Décodage simultané des paquets, icônes et bannières sur plusieurs cœurs CPU au démarrage.
-* **Transitions GPU 60fps**: Animations `graphicsLayer` réactives (110ms) et dégradés radiaux légers pour une fluidité constante même sur TV Box d'entrée de gamme.
-* **Format compact (~5,2 Mo)**: Réduction R8, compression WebP et absence totale de bibliothèques publicitaires ou de télémétrie.
+* **Préchargement parallèle ultra-rapide**: Les paquets d'applications, les icônes et les bannières sont décodés simultanément sur les processeurs multi-cœurs au démarrage, assurant un lancement instantané sans blocage.
+* **Transitions fluides à 60 ips**: Les transitions matérielles de focus avec graphicsLayer ne prennent que 110 ms, et des dégradés radiaux légers préservent la fluidité du défilement même sur les boîtiers TV d'entrée de gamme.
+* **Application compacte (environ 5.2 Mo)**: La réduction de code via R8, l'optimisation des bannières en WebP et l'absence d'éléments inutiles maintiennent une taille d'installation minime. L'application n'exécute aucun service d'analyse ou de traçage en arrière-plan.
 
 ---
 
-## 🌙 Écran de Veille Intelligent & Mode Ambiant
+## Écran de veille et mode veille ambiante
 
-* **Relais système (`Désactivé`)**: Libère `FLAG_KEEP_SCREEN_ON` pour laisser l'économiseur système d'Android TV prendre le relais.
-* **Veille ambiante intégrée (`Activé`)**: Délai par défaut de **10 minutes** (`2`, `5`, `10`, `15`, `30` min) avec **Aperçu en direct** et 5 modes :
-  * **Horloge (8 thèmes)**: Classique minimaliste, **Aurore Émeraude avec reflet** (reflet vertical aligné en temps réel + météo), **Anneaux Tech** (RAM/Stockage/CPU), **Chronographe Or Royal** (aiguilles fluides, sous-cadrans et filigrane couronne) et **4 réveils Kawaii Enfants**.
-  * **Fond d'écran 4K & Infos**: Dégradé d'angle à 45° avec fonds 4K ou Aurores dynamiques (9 palettes), heure, date et salutations.
-  * **Vidéo cinématique & USB locale (`m.youtube.com` / `Media3`)**: 5 vidéos intégrées, URL/ID YouTube personnalisés avec titres officiels traduits, ou fichiers vidéo locaux/USB via SAF.
-  * **Diaporama photo (`Slideshow`)**: Dossiers USB/locaux, photos choisies ou packs 4K avec **Ken Burns / Zoom doux / Statique**, 6 transitions, 7 effets atmosphériques (Neige, Lucioles, Pluie, Feuilles d'automne, Sakura, Étoiles, Bokeh), musique/MP3 et atténuation nocturne.
-  * **Tableaux intelligents & Texte diffusé (12 thèmes)**: Rotation Météo / Actus / Économie / Sport, ou 12 thèmes texte animés avec **Synthèse vocale (TTS)** et musique calme.
-
----
-
-## 🔒 Profils, Mode Enfants, Confidentialité & Outils Système
-
-* **Profils multi-utilisateurs isolés**: Préférences indépendantes par utilisateur (couleur d'accent, fond d'écran, veille, langue, playlists & favoris IPTV, ville/unité météo, favoris sportifs, et accès **Ouvert / Verrouillé par PIN / Masqué** pour **Apps, Jeux, Web, IPTV, Paramètres et Live UI**).
-* **Mode Enfants avec PIN obligatoire (`4 thèmes`)**: Thèmes **Licorne Arc-en-ciel**, **Jardin Magique**, **Explorateur Spatial** et **Jungle Dino** (`1920×1080` via GitHub), protection **Double appui (`2×`)**, effets sonores et **DNS Protection Familiale** verrouillé.
-* **Codes PIN chiffrés & `Master PIN` Admin**: Aucun PIN par défaut (`1234` supprimé) ; double saisie obligatoire, verrouillage optionnel à l'entrée du profil, sauvegarde/restauration JSON chiffrée et récupération via le **`Master PIN` du profil `Main`**.
-* **Gestionnaire de stockage & 10 raccourcis système**: Tri des apps par taille (`Mo`) avec désinstallation directe, plus Wi-Fi, Ethernet, Affichage, Son, Date/Heure, Options développeur, Paramètres système, Infos appli, Stockage et **Launcher Manager (ADB local)**.
-
-> ⚠️ **Note importante sur le Mode Enfants / Protection Familiale**: La sortie du mode Protection Familiale dans le lanceur est protégée par votre code PIN à 4 chiffres. Cependant, **un lanceur seul ne peut pas empêcher un enfant de quitter via une autre application installée ou le bouton système `Accueil` (`Home`)**, sauf si **Salsa TV Launcher** est défini comme **Application d'accueil par défaut** et si vous verrouillez également les **Paramètres système** (ainsi que d'autres lanceurs/navigateurs) avec le code PIN.
+* **Passage au système externe (désactivé)**: Libère le verrou FLAG_KEEP_SCREEN_ON pour que l'écran de veille d'Android TV ou une application ambiante externe prenne le relais.
+* **Veille ambiante intégrée (activée)**: Le délai d'attente par défaut est de 10 minutes, avec des options de 2, 5, 10, 15 et 30 minutes ainsi qu'un aperçu instantané. Cinq modes sont proposés :
+  * **Mode horloge (8 thèmes)**: Minimaliste classique, Reflet d'aurore émeraude (horloge et météo en miroir), Anneaux d'activité technologique (RAM, stockage et télémétrie CPU), Chronographe royal en or (aiguilles mobiles, cadrans secondaires et filigrane de couronne) et 4 thèmes de réveil kawaii assortis aux arrière-plans du Mode Enfants.
+  * **Fonds d'écran 4K et informations**: Un dégradé d'angle à 45 degrés affiche des paysages 4K ou des aurores boréales (9 palettes) avec l'horloge, la date et la salutation.
+  * **Vidéo cinématique et lecture USB locale (m.youtube.com et Media3)**: 5 préréglages de vidéos ambiantes, URL ou identifiants YouTube personnalisés, titres YouTube officiels mis en cache dans la langue de l'application et fichiers vidéo locaux ou USB via le Storage Access Framework (SAF).
+  * **Diaporama de photos**: Lit des dossiers du stockage local ou USB, des photos sélectionnées ou des packs 4K. Options de mouvement : Ken Burns, zoom doux et fixe. 6 transitions, 7 calques de particules (neige, lucioles, pluie, feuilles d'automne, sakura, étoiles, bokeh), musique de fond ou MP3 et assombrissement nocturne.
+  * **Tableaux de bord intelligents et texte défilant (12 thèmes)**: Alterne automatiquement entre les tableaux de bord Météo, Actualités, Économie et Sport, ou affiche 12 fonds animés de texte avec synthèse vocale TTS et pistes musicales apaisantes.
 
 ---
 
-## 🌐 4 Tableaux de Bord en Direct
+## Profils, Mode Enfants et confidentialité
 
-Accessibles depuis la barre supérieure ou l'économiseur d'écran :
-* **🌤️ Météo en direct**: Affichage progressif en 4 étapes en mode paysage débutant par un ciel animé épuré sans texte faisant glisser les cartes vers le haut au balayage (plus mode portrait adaptatif, prévisions 7 jours et détails horaires), recherche de ville et détection GPS (`°C` / `°F`).
-* **📰 Centre d'actualités**: Cartes éditoriales plein écran sur 5 rubriques dédupliquées en 32 langues avec **Lecture vocale (TTS)**.
-* **💹 Tableau économique**: Indices financiers, devises et tendances boursières en temps réel.
-* **🏆 Hub Sportif 9 Sports (365Scores)**: Scores en direct, probabilités, classements, meilleurs joueurs, actualités et fonds d'arène dynamiques pour **9 sports principaux** : **Football**, **Basket-ball**, **Tennis**, **Handball**, **Volley-ball**, **Football américain**, **Hockey sur glace**, **Baseball** et **Rugby**.
+* **Profils multi-utilisateurs**: Chaque utilisateur dispose de préférences distinctes pour la couleur d'accent, le fond d'écran, l'économiseur d'écran, la langue, les listes et favoris IPTV, la ville météo et les équipes sportives. Chaque profil configure également un accès ouvert, verrouillé par code PIN ou masqué pour les applications, jeux, le web, l'IPTV, les paramètres et l'interface Live UI.
+* **Mode Enfants avec code PIN obligatoire**: Quatre thèmes disponibles : Licorne arc-en-ciel, Jardin magique, Explorateur de l'espace et Jungle des dinosaures (thèmes 1920×1080 depuis GitHub). La protection par double appui (2×) sécurise les boutons restreints, les effets sonores sont ludiques et le filtrage familial AdGuard DNS se verrouille automatiquement.
+* **Codes PIN et récupération administrateur**: Aucun code PIN par défaut (l'ancien 1234 a été supprimé). La création d'un code PIN nécessite de le saisir deux fois. Les options incluent le verrouillage de profil, la sauvegarde et restauration chiffrée en JSON (avec mot de passe ou exclusion de code PIN) et un code PIN administrateur maître pour le profil principal.
+* **Gestionnaire de stockage des apps et 10 raccourcis système**: Consultez les applications triées par taille d'APK (Mo), désinstallez les applications inutilisées et accédez à Wi-Fi, Ethernet, Affichage, Son, Date et heure, Options pour les développeurs, Paramètres système, Infos de l'application, Gestionnaire de stockage et Launcher Manager via ADB local.
+
+> **Avertissement important sur le Mode Enfants et la Protection Familiale**: Quitter le mode de protection familiale nécessite votre code PIN à 4 chiffres. Cependant, un lanceur ne peut pas empêcher à lui seul un enfant de sortir via une autre application installée ou le bouton Accueil de l'appareil. Pour éviter cela, définissez Salsa TV Launcher comme application d'accueil par défaut du système et verrouillez également les Paramètres Système avec le code PIN de verrouillage d'application.
 
 ---
 
-## 🛡️ Sécurité & Transparence des Permissions
+## Tableaux de bord d'informations en direct intégrés
 
-Salsa TV Launcher ne contient **aucun SDK d'analyse ou de suivi** et privilégie la confidentialité locale :
-* **HTTPS par défaut (`network_security_config.xml`)**: Le trafic HTTP en clair est désactivé globalement (`cleartextTrafficPermitted="false"`), hors exceptions strictement ciblées.
-* **WebView Safe Browsing**: Protection Google Safe Browsing active (`EnableSafeBrowsing=true`, `MetricsOptOut=true`).
-* **Mises à jour OTA vérifiées**: `AppUpdateManager` vérifie le **hash SHA-256** (`version.json`), le **nom du paquet** et le **certificat de signature APK** avant toute mise à jour.
-* **Aucune permission étendue de stockage/médias (`Pas de MANAGE_EXTERNAL_STORAGE`, `Pas de READ_MEDIA_*`)**: Utilise le **Photo Picker** et les sélecteurs **SAF** d'Android sans permission, ainsi que des téléchargements isolés par l'application (copiés dans `Downloads` via `MediaStore` sous Android 10+).
+Ouvrez-les depuis la barre supérieure ou depuis l'économiseur d'écran des tableaux de bord :
 
-| Permission | Raison d'utilisation |
+* **Météo en direct**: Révélation en 4 étapes en mode paysage débutant par un ciel animé ; glissez vers le haut pour découvrir les cartes de prévisions. Comprend un mode portrait, des prévisions sur 7 jours, des données heure par heure, la recherche directe de ville et la détection GPS, en °C ou °F.
+* **Centre d'actualités en direct**: Mise en page éditoriale en cartes complètes dans 5 catégories dédupliquées en 32 langues, avec lecteur vocal d'actualités optionnel (TTS).
+* **Tableau de bord économique**: Indicateurs de marché en direct, devises et indices financiers dans une interface claire et optimisée pour la TV.
+* **Hub sportif en direct pour 9 disciplines (365Scores)**: Scores en direct, probabilités de victoire, classements, meilleurs buteurs, gros titres et arrière-plans dynamiques de stades pour le football, basketball, tennis, handball, volleyball, football américain, hockey sur glace, baseball et rugby.
+
+---
+
+## Sécurité et autorisations
+
+Salsa TV Launcher ne contient aucun SDK d'analyse ou de traçage et respecte des règles strictes de confidentialité sur l'appareil :
+
+* **HTTPS par défaut** (`network_security_config.xml`): Le protocole HTTP non chiffré est désactivé au niveau global (cleartextTrafficPermitted="false"), avec des exceptions rigoureusement ciblées uniquement pour les flux anciens.
+* **Navigation sécurisée dans WebView**: Google Safe Browsing est actif dans les WebView intégrées (EnableSafeBrowsing=true) avec désactivation de la collecte de métriques (MetricsOptOut=true).
+* **Mises à jour OTA vérifiées**: AppUpdateManager vérifie version.json et les versions GitHub. Avant d'installer une mise à jour, il valide l'empreinte SHA-256, le nom du package et le certificat de signature de l'APK.
+* **Aucune autorisation d'accès étendu aux fichiers**: Ne demande ni MANAGE_EXTERNAL_STORAGE ni READ_MEDIA_*. Les fonds d'écran, diaporamas, vidéos et audios utilisent le sélecteur de photos natif d'Android sans autorisation et le Storage Access Framework (SAF). Les téléchargements sont enregistrés dans Téléchargements via MediaStore sur Android 10+.
+
+| Autorisation | Pourquoi elle est nécessaire |
 | :--- | :--- |
-| `INTERNET` & `ACCESS_NETWORK_STATE` | Streaming IPTV, tableaux Météo/Actus/Économie/Sport, catalogue Store et mises à jour GitHub OTA. |
-| `ACCESS_COARSE_LOCATION` | Localisation approximative optionnelle (niveau ville, sans GPS précis) pour la météo locale. |
-| `RECORD_AUDIO` | Optionnelle ; utilisée uniquement lors du déclenchement de la **Recherche Vocale (`🎤`)**. |
-| `REQUEST_INSTALL_PACKAGES` | Utilisée uniquement lorsque vous installez volontairement un APK via **Downloader**, **Store** ou **OTA Updater**. |
-| `REQUEST_DELETE_PACKAGES` | Utilisée uniquement lorsque vous choisissez **Désinstaller** dans le **Gestionnaire de stockage**. |
-| `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | Utilisée uniquement lorsque le **Bouclier AdGuard DNS / Protection Familiale** est activé pour filtrer le DNS localement. |
-| `RECEIVE_BOOT_COMPLETED` | Démarre proprement le lanceur et restaure le bouclier DNS optionnel au démarrage. |
+| `INTERNET` & `ACCESS_NETWORK_STATE` | Diffusion des chaînes IPTV, chargement de la météo, des actualités, de l'économie et des sports, catalogue du Store et mises à jour OTA GitHub. |
+| `ACCESS_COARSE_LOCATION` | Localisation approximative au niveau de la ville pour le widget et le tableau de bord météo local (optionnelle). Pas de suivi GPS continu. |
+| `RECORD_AUDIO` | Optionnelle. Utilisée uniquement lors de la recherche vocale pour rechercher des apps, chaînes IPTV ou requêtes web à la voix. |
+| `REQUEST_INSTALL_PACKAGES` | Utilisée uniquement lors de l'installation explicite d'un APK via le Téléchargeur, le Store ou le gestionnaire de mise à jour. |
+| `REQUEST_DELETE_PACKAGES` | Utilisée uniquement lorsque vous appuyez explicitement sur Désinstaller dans le Gestionnaire de stockage ou la Gestion des apps. |
+| `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | Utilisée uniquement lors de l'activation du bouclier local AdGuard DNS / Protection Familiale, qui redirige les requêtes DNS vers AdGuard DNS sans passer par des serveurs externes. |
+| `RECEIVE_BOOT_COMPLETED` | Démarre le lanceur et rétablit le bouclier DNS optionnel après le redémarrage de l'appareil. |
 
 ---
 
-## 📱 Captures d'écran
+## Captures d'écran
 
 <div align="center">
 
-| Écran d'accueil & Lueur ambiante | Fonds d'écran 4K & Photos |
+| Écran d'accueil et lueur ambiante | Fonds d'écran 4K et photos |
 | :---: | :---: |
-| ![Écran d'accueil](docs/screenshots/home_screen.png) | ![Fonds d'écran](docs/screenshots/wallpaper_grid.png) |
+| ![Écran d'accueil de Salsa TV Launcher avec lueur ambiante](docs/screenshots/home_screen.png) | ![Grille de fonds d'écran 4K dans Salsa TV Launcher](docs/screenshots/wallpaper_grid.png) |
 
-| Lecteur IPTV intégré | Store |
+| Lecteur IPTV intégré | Magasin d'applications |
 | :---: | :---: |
-| ![Lecteur IPTV](docs/screenshots/iptv_player.png) | ![Store](docs/screenshots/store_screen.png) |
+| ![Lecteur IPTV dans Salsa TV Launcher](docs/screenshots/iptv_player.png) | ![Écran du Store dans Salsa TV Launcher](docs/screenshots/store_screen.png) |
 
-| Portails de jeux | Downloader |
+| Portails de jeux | Téléchargeur (Downloader) |
 | :---: | :---: |
-| ![Portails de jeux](docs/screenshots/gaming_portals.png) | ![Downloader](docs/screenshots/mini_downloader.png) |
+| ![Portails de jeux web dans Salsa TV Launcher](docs/screenshots/gaming_portals.png) | ![Écran du Téléchargeur dans Salsa TV Launcher](docs/screenshots/mini_downloader.png) |
 
-| Paramètres & Raccourcis TV | Écrans de veille ambiants |
+| Paramètres et raccourcis TV | Écrans de veille ambiants |
 | :---: | :---: |
-| ![Paramètres & Raccourcis TV](docs/screenshots/settings_screen.png) | ![Écrans de veille ambiants](docs/screenshots/screensaver_modes.jpg) |
+| ![Écran des paramètres et raccourcis TV](docs/screenshots/settings_screen.png) | ![Modes d'écran de veille ambiant](docs/screenshots/screensaver_modes.jpg) |
 
-| Centre d'actualités | Hub Sportif |
+| Centre d'actualités | Hub de sports en direct |
 | :---: | :---: |
-| ![Centre d'actualités](docs/screenshots/news_center.png) | ![Hub Sportif](docs/screenshots/sports_hub.png) |
+| ![Centre d'actualités en direct dans Salsa TV Launcher](docs/screenshots/news_center.png) | ![Hub de sports en direct sur Android TV](docs/screenshots/sports_hub.png) |
 
-| Tableau économique | Météo en direct |
+| Tableau de bord économique | Météo en direct |
 | :---: | :---: |
-| ![Tableau économique](docs/screenshots/economic_dashboard.png) | ![Météo en direct](docs/screenshots/weather_screen.png) |
+| ![Tableau de bord économique sur Android TV](docs/screenshots/economic_dashboard.png) | ![Écran de météo en direct sur Android TV](docs/screenshots/weather_screen.png) |
 
-| Recherche universelle & vocale | Choisissez votre mode d'expérience (TV / Mobile) |
+| Recherche vocale et universelle | Choisissez le mode TV ou Mobile |
 | :---: | :---: |
-| ![Recherche universelle & vocale](docs/screenshots/voice_search.png) | ![Choisissez votre mode d'expérience (TV / Mobile)](docs/screenshots/mode_selection.png) |
+| ![Recherche universelle et vocale dans Salsa TV Launcher](docs/screenshots/voice_search.png) | ![Choisissez le mode TV ou Mobile](docs/screenshots/mode_selection.png) |
 
-| Bandeau d'actualités en direct sur l'écran d'accueil |
+| Bandeau d'actualités inférieur en direct |
 | :---: |
-| ![Bandeau d'actualités en direct sur l'écran d'accueil](docs/screenshots/home_news_ticker.png) |
+| ![Bandeau d'actualités en direct au bas de l'écran d'accueil](docs/screenshots/home_news_ticker.png) |
 
-| Paramètres Mode Mobile | Lanceur en Mode Mobile |
+| Paramètres du mode Mobile | Lanceur en mode Mobile |
 | :---: | :---: |
-| <img src="docs/screenshots/mobile_settings.png" width="280" alt="Paramètres Mode Mobile" /> | <img src="docs/screenshots/mobile_home.png" width="280" alt="Lanceur en Mode Mobile" /> |
+| <img src="docs/screenshots/mobile_settings.png" width="280" alt="Paramètres du mode Mobile dans Salsa TV Launcher" /> | <img src="docs/screenshots/mobile_home.png" width="280" alt="Salsa TV Launcher s'exécutant en mode Mobile sur smartphone" /> |
 
 </div>
 
 ---
 
-## 📥 Téléchargement & Installation APK
+## Installation
 
-> ℹ️ **Note sur la plateforme**: Salsa TV Launcher fonctionne nativement sur **Android TV, Google TV et TV Box** (navigation télécommande D-Pad) et prend en charge les **smartphones et tablettes Android** grâce au **Mode Mobile** intégré (réorganisation tactile par glisser-déposer, orientation Portrait/Paysage/Auto, icônes mobiles sans cadre et Dock inférieur persistant en portrait ou latéral en paysage). Les outils TV comme `Launcher Manager` via ADB local et les raccourcis télécommande sont destinés aux téléviseurs, tandis que les téléphones utilisent les paramètres d'accueil Android standard.
+> **Remarque sur la plateforme**: Salsa TV Launcher fonctionne nativement sur Android TV, Google TV et boîtiers TV avec télécommande D-pad. Il est également compatible avec les smartphones et tablettes Android grâce au mode Mobile, proposant réorganisation tactile par glisser-déposer, orientation portrait, paysage et automatique, icônes sans cadre et dock inférieur (portrait) ou barre d'accès rapide coulissante (paysage). Les outils dédiés à la TV, comme Launcher Manager par ADB local et les raccourcis télécommande, sont réservés aux téléviseurs. Sur téléphones et tablettes, définissez le lanceur par défaut dans les paramètres Accueil d'Android.
 
 ### Option 1 : Téléchargement direct de l'APK
-Téléchargez la dernière version APK directement sur votre Android TV ou appareil mobile :
 
-👉 **[Télécharger la dernière APK Salsa TV Launcher](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**  
-👉 **Lien court externe Downloader (Code AFTVnews `8829018`)** : **[https://aftv.news/8829018](https://aftv.news/8829018)** *(raccourci URL tiers externe)*
+Téléchargez le dernier APK sur votre Android TV ou appareil mobile:
+
+👉 **[Télécharger le dernier APK de Salsa TV Launcher](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**
+
+👉 **Lien court Downloader (code AFTVnews 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(raccourcisseur d'URL tiers de Downloader)*
 
 ### Option 2 : Installation via ADB
-```bash
-# Connexion à l'adresse IP de votre Android TV
-adb connect <ADRESSE_IP_TV>:5555
 
-# Installer l'APK
+```bash
+# Connectez-vous à l'adresse IP de votre Android TV
+adb connect <YOUR_TV_IP_ADDRESS>:5555
+
+# Installez l'APK
 adb install -r salsa-tv-launcher.apk
 ```
 
-### Option 3 : Définir comme lanceur par défaut (`Launcher Manager` via ADB local)
-1. Ouvrez **Paramètres > Système & Raccourcis TV** et sélectionnez **Launcher Manager** (ou utilisez les paramètres d'accueil Android sur mobile).
-2. Suivez l'assistant TV en 3 étapes : activez les **Options développeur & Débogage réseau**, appuyez sur **Connecter** puis **Définir comme ACCUEIL**, avec avertissement de sécurité et restauration en 1 clic.
+### Option 3 : Définir comme lanceur d'accueil par défaut
+
+Utilisez l'outil intégré Launcher Manager via ADB local, sans avoir besoin d'un PC:
+
+1. Ouvrez Paramètres > Système et raccourcis TV dans Salsa TV Launcher et sélectionnez Launcher Manager. Sur mobile, utilisez Définir/Changer de lanceur par défaut dans les paramètres Android.
+2. Suivez l'assistant TV en 3 étapes : activez les Options pour les développeurs et le débogage USB/réseau, appuyez sur Connecter (cochez « Toujours autoriser » sur votre TV), puis appuyez sur « Set as HOME ».
+
+L'application affiche un avertissement de sécurité avant de désactiver le lanceur d'origine. Vous pouvez restaurer le lanceur d'origine à tout moment en un seul clic.
 
 ---
 
-## 🎮 Raccourcis Télécommande
+## Raccourcis de la télécommande
 
-| Touche | Action |
+| Touche télécommande | Action |
 | :--- | :--- |
-| **Flèches (D-Pad)** | Navigation rapide entre applications, chaînes et paramètres. |
-| **OK / Centre** | Lancer l'application ou lire la chaîne IPTV sélectionnée. |
-| **Appui long OK** | Ouvre le menu de gestion (Réorganiser, Verrou PIN, Masquer, Jeux, Infos/Désinstaller). |
-| **Touches numériques (`0–9`)** | **Zapping rapide**: tapez un numéro de chaîne depuis l'Accueil, le Navigateur IPTV ou le Lecteur (`OK` confirmer, `Retour` modifier). |
-| **Menu (`☰` Trois lignes)** | Contextuel : ouvre **Paramètres** sur l'Accueil, **Paramètres IPTV** dans IPTV (`INFO`/`GUIDE` pour l'OSD) et **Souris Virtuelle** dans le Web/Jeux. |
-| **Bouton Vocal / Assistant (`🎤`)** | Lance la recherche vocale universelle. |
-| **Touche Paramètres** | Ouvre le Centre de contrôle ou les Paramètres selon votre réglage. |
-| **Bouton Retour** | Revient à l'écran précédent ou reste sur l'Accueil sans quitter vers le système. |
-| **Double-appui (`Double-tap • 2×`)** | **Protection Mode Enfants**: le 1er appui sur Paramètres, Menu (`☰`), Profils, IPTV ou appui long `OK` affiche un rappel de 2s ; le 2e appui ouvre la fenêtre PIN. |
+| **Flèches directionnelles (D-pad)** | Navigation rapide et fluide entre applications, chaînes et paramètres. |
+| **OK / Centre du D-pad** | Ouvre l'application sélectionnée ou lance la chaîne IPTV. |
+| **Appui long sur OK** | Ouvre le menu de gestion de l'application ou de la chaîne : réorganiser, verrouiller par code PIN, masquer, déplacer dans Jeux, infos de l'app et désinstaller. |
+| **Touches numériques (0–9)** | Zapping numérique direct : accédez directement au numéro de chaîne IPTV depuis l'accueil, la liste des chaînes ou le lecteur. Appuyez sur OK pour valider ou Retour pour corriger. |
+| **Menu (☰)** | Contextuel : ouvre les Paramètres sur l'accueil, les Réglages IPTV dans le lecteur (où INFO ou GUIDE bascule l'interface du lecteur) et le Mode Souris Virtuelle dans les portails web et jeux. |
+| **Voix / Google Assistant (🎤)** | Ouvre la recherche vocale universelle parmi les applications, chaînes IPTV et requêtes web. |
+| **Touche paramètres (KEYCODE_SETTINGS)** | Ouvre le Centre de contrôle rapide ou mène directement aux Paramètres, selon votre réglage de la barre supérieure. |
+| **Retour (Back)** | Revient à l'écran précédent, ou reste sur l'accueil sans quitter vers le système. |
+| **Double appui (2×)** | Protection du Mode Enfants : le premier appui sur Paramètres, Menu, Profils, IPTV ou appui long sur OK affiche un rappel de 2 secondes. Un second appui dans les 2 secondes ouvre la boîte de dialogue du code PIN. |
 
 ---
 
-## 🛠️ Technologies Utilisées
+## Technologies utilisées
 
 * **Langage**: [Kotlin](https://kotlinlang.org/)
-* **Interface**: [Jetpack Compose (Material 3)](https://developer.android.com/jetpack/compose)
-* **Architecture**: MVVM + Coroutines & StateFlow
-* **Images**: [Coil](https://coil-kt.github.io/coil/)
-* **Lecture média**: [Media3 / ExoPlayer](https://developer.android.com/media/media3)
+* **Framework d'interface**: [Jetpack Compose (Material 3)](https://developer.android.com/jetpack/compose)
+* **Architecture**: MVVM avec Coroutines et StateFlow
+* **Chargement des images**: [Coil](https://coil-kt.github.io/coil/)
+* **Lecture multimédia**: [Media3 / ExoPlayer](https://developer.android.com/media/media3)
 
 ---
 
-## 📬 Support & Contact
+## Support et contact
 
-Salsa TV Launcher est un outil gratuit et utile. Pour toute assistance, question ou suggestion, contactez-nous à l'adresse 📧 [osamasalsaps@gmail.com](mailto:osamasalsaps@gmail.com).
+Salsa TV Launcher est gratuit. Pour toute question, assistance ou suggestion, écrivez à : [osamasalsaps@gmail.com](mailto:osamasalsaps@gmail.com).
 
 ---
 
-## 📄 Licence & Droits d'Auteur
+## Licence et droits d'auteur
 
-Conçu et développé par **© Osama Salsa**.  
-Ce dépôt héberge l'APK officiel compilé, la documentation multilingue, le journal des modifications, les captures d'écran et les manifestes OTA vérifiés (`version.json`).
+Conçu et développé par © Osama Salsa. Ce dépôt héberge l'APK officiel, la documentation multilingue, le journal des modifications, les captures d'écran et les manifestes de mise à jour OTA vérifiés (version.json).
 
 <div align="center">
-  <sub>Conçu avec ❤️ pour une expérience de lanceur propre, rapide et sans publicité dans le monde entier.</sub>
+  <sub>Créé pour offrir une expérience de lanceur TV épurée, rapide et sans publicité à travers le monde.</sub>
 </div>

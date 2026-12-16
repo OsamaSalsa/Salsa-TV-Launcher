@@ -1,17 +1,16 @@
-[English](README.md) | [Español](README_es.md) | [Português](README_pt.md) | [Français](README_fr.md) | [العربية](README_ar.md) | [Deutsch](README_de.md) | [Deutsch (Österreich)](README_de_AT.md) | [Italiano](README_it.md) | [Türkçe](README_tr.md) | [Nederlands](README_nl.md) | [Nederlands (België)](README_nl_BE.md) | [Polski](README_pl.md) | [Русский](README_ru.md) | [Ελληνικά](README_el.md) | [Bahasa Indonesia](README_id.md) | [ไทย](README_th.md) | [Tiếng Việt](README_vi.md) | [မြန်မာ](README_my.md) | [עברית](README_he.md) | [Dansk](README_da.md) | [Suomi](README_fi.md) | [Norsk](README_nb.md) | **Bahasa Melayu** | [Svenska](README_sv.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [中文](README_zh.md) | [Filipino](README_fil.md) | [ລາວ](README_lo.md) | [हिन्दी](README_hi.md) | [اردو](README_ur.md) | [فارسی](README_fa.md)
+[English](README.md) | [Español](README_es.md) | [Português](README_pt.md) | [Français](README_fr.md) | [العربية](README_ar.md) | [Deutsch](README_de.md) | [Deutsch (Österreich)](README_de_AT.md) | [Italiano](README_it.md) | [Türkçe](README_tr.md) | [Nederlands](README_nl.md) | [Nederlands (België)](README_nl_BE.md) | [Polski](README_pl.md) | [Русский](README_ru.md) | [Українська](README_uk.md) | [Ελληνικά](README_el.md) | [Bahasa Indonesia](README_id.md) | [ไทย](README_th.md) | [Tiếng Việt](README_vi.md) | [မြန်မာ](README_my.md) | [עברית](README_he.md) | [Dansk](README_da.md) | [Suomi](README_fi.md) | [Norsk](README_nb.md) | **Bahasa Melayu** | [Svenska](README_sv.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [中文](README_zh.md) | [Filipino](README_fil.md) | [ລາວ](README_lo.md) | [हिन्दी](README_hi.md) | [اردو](README_ur.md) | [فارسی](README_fa.md)
 
 <div align="center">
 
-# 📺 Salsa TV Launcher
+# Salsa – Pelancar TV
 
-![Skrin Utama](docs/screenshots/home_ms.jpg)
+**Pelancar dan skrin utama Android TV bebas iklan dengan pemain IPTV terbina dalam, pusat media dan sokongan Google TV. Boleh digunakan juga pada telefon pintar dan tablet Android.**
 
-![Pilih Mod Pengalaman Anda - TV atau Mudah Alih](docs/screenshots/mode_selection.png)
+Dibina dengan Kotlin dan Jetpack Compose. Serasi dengan Android 8.0+ (Android TV, Google TV, kotak TV serta telefon/tablet).
 
-**Pelancar dan pusat media Android TV & Mudah Alih yang moden, boleh disesuaikan, pantas dan bebas iklan, dibina dengan Jetpack Compose.**  
-*Hab TV & Mudah Alih semua-dalam-satu yang menghimpunkan aplikasi, IPTV langsung, portal hiburan dan papan pemuka maklumat.*
+![Skrin utama Salsa TV Launcher pada Android TV](docs/screenshots/home_ms.jpg)
 
-✅ **Serasi dengan Android 8.0+ (Android TV, Google TV, TV Box serta Telefon & Tablet)**
+![Pilih mod TV atau Mudah Alih semasa menyediakan Salsa TV Launcher](docs/screenshots/mode_selection.png)
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
@@ -22,102 +21,213 @@
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4.svg?style=for-the-badge&logo=jetpackcompose)](https://developer.android.com/jetpack/compose)
 
----
-
 </div>
 
-## 🚀 Modul Teras Bersepadu
+---
 
-1. **📺 IPTV Bersepadu & Baris Kegemaran**: Pemain berbilang senarai M3U / `XMLTV EPG` dengan padanan bahasa automatik & EPG terpaut, kegemaran 1-klik di skrin utama, dan pemilihan saluran `0–9`.
-2. **🎥 YouTube TV Setempat (TV & Mudah Alih)**: Pengalaman Leanback penuh dengan kestabilan H.264 / `SurfaceView` dan terjemahan nama dalam semua 32 bahasa.
-3. **📥 Downloader**: Pemuat turun APK dan fail pantas dalam 32 bahasa dengan pemasangan 1-klik ke `Downloads`.
-4. **🛒 Live Store**: Katalog dalam talian dinamik merangkumi **pelayar web**, **media sosial**, pemain dan utiliti dalam 9 kategori.
-5. **🕹️ 4 Portal Permainan Segera**: Permainan web HTML5 dengan tetikus maya di **CrazyGames**, **Poki**, **Playhop** dan **EasyGames**.
-6. **🛡️ Perisai AdGuard DNS Seluruh Sistem**: Penapis DNS VPN tempatan untuk **Sekatan Iklan & Penjejak** atau **Mod Keluarga dilindungi PIN**.
-7. **🎙️ Carian Suara & Pintar Universal (`🎤`)**: Mencari serentak dalam aplikasi, saluran IPTV, Store dan web merentasi 32 bahasa.
+## Ciri-ciri
+
+Kebanyakan skrin utama smart TV dipenuhi sepanduk promosi, pratonton video automatik dan baris tajaan. Salsa TV Launcher ialah pelancar bebas iklan: ia tidak memaparkan iklan sendiri dan tidak mengandungi SDK analitik atau penjejakan. Menggabungkan alat TV dan mudah alih harian anda dalam satu hab ringan.
+
+1. **Pemain IPTV dengan Kegemaran**: Pemain menyokong berbilang senarai main M3U dan panduan XMLTV EPG dengan kegemaran 1 klik di Laman Utama, zapping saluran angka 0–9 dan pemulihan ralat pintar (Saluran Seterusnya serta percubaan semula automatik 15 saat). Menekan OK tiga kali pada kad IPTV kosong membuka hadiah tersembunyi.
+2. **YouTube TV (TV dan Mudah Alih)**: Pengalaman penuh YouTube TV Leanback dalam Mod TV dan Mod Mudah Alih, dengan kestabilan SurfaceView dan H.264, lapisan lutsinar dan nama dalam 32 bahasa. Dalam Mod Mudah Alih, overlay D-Pad dan Kembali lutsinar di sudut kanan bawah tersembunyi semasa main balik untuk membebaskan ruang 15% bawah bagi Langkau Iklan dan kawalan.
+3. **Pemuat Turun (Downloader)**: Pemuat turun fail dan APK pantas yang diterjemahkan dalam 32 bahasa (contohnya Downloader dan داونلودر), dengan pemasangan APK 1 klik dan simpanan terus ke folder Muat Turun.
+4. **Gedung Langsung (Live Store)**: Katalog aplikasi dalam talian dinamik tanpa senarai terbina statik. Merangkumi pelayar web, media sosial, pemain media dan utiliti dalam 9 kategori.
+5. **Empat Portal Permainan dan Penanda Web**: Main permainan web HTML5 dengan sokongan tetikus maya di CrazyGames, Poki, Playhop dan EasyGames (easy-games.io). Penanda web merangkumi TechnoBaldy, YouTube Kids TV, Google dan tapak tersuai, dengan pemuatan ikon HD automatik dan papan kekunci automatik pada medan input.
+6. **Perisai AdGuard DNS**: Penapis DNS tempatan berasaskan VPN dengan dua mod: Penyekatan Iklan & Penjejak dan Mod Keluarga Dilindungi PIN. (Laman web luar, YouTube dan portal permainan masih boleh memaparkan iklan pihak ketiga mereka sendiri).
+7. **Carian Suara dan Carian Samar Pintar**: Mencari aplikasi terpasang, saluran IPTV, entri Gedung dan carian web atau YouTube serentak dalam 32 bahasa dengan toleransi kesilapan ejaan.
+
+> Lihat sejarah keluaran penuh dari v3.1 hingga v5.35 dalam [CHANGELOG.md](CHANGELOG.md) dan di [Keluaran GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
-> 📜 Lihat sejarah keluaran penuh dari **v3.1 hingga v5.35** dalam **[CHANGELOG.md](CHANGELOG.md)** dan di **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)**.
+## Skrin Utama dan Penyesuaian
+
+* **Skrin Utama Bersih**: Grid bawah tidak mempunyai butang edit yang menyelerakkan. Susun semula aplikasi dengan menekan lama OK pada TV atau dengan menyeret dalam Mod Mudah Alih. Kursor TV diletakkan secara kemas dan jam utama mengecil menjadi bar atas padat apabila ditatal lebih 240dp.
+* **Reka Bentuk Visual Rata (Flat)**: Sempadan rata dan sorotan fokus yang jelas pada setiap skrin, kad, dialog dan butang, tanpa bayang atau lingkaran kabur.
+* **Kawalan Susun Atur, Kaca dan Warna**: Pilih ikon bar atas (Pusat Kawalan, Tetapan Terus atau Kedua-duanya) dan tunjuk atau sembunyikan label menu atas (tersembunyi secara lalai). Tetapkan kedudukan mula aplikasi (6 tahap, lalai 450), 3 hingga 7 ikon setiap baris dan kelegapan kaca dari 10% hingga 100%. Turut tersedia: warna dinamik Material You, 8 rona aksen setiap profil dan HUD Tetapan Langsung pada skrin utama.
+* **Jam, Tarikh dan Ucapan Pelbagai Bahasa**: Antara muka dan tipografi penuh dalam 32 bahasa, termasuk Cairo untuk bahasa Arab dan Playpen Sans Arabic / Comic Relief untuk kanak-kanak. Pilihan jam 12j atau 24j dengan saat pilihan dan 3 saiz. Format tarikh antarabangsa atau AS, serta ucapan puitis yang bertukar mengikut jam.
+* **Mod Mudah Alih dan Dok Akses Pantas**: Direka untuk telefon dan tablet Android selain TV. Luncurkan dok akses pantas menegak dalam mod landskap atau gunakan dok bawah tetap dalam potret. Aplikasi paparan tanpa bingkai menyokong susunan semula sentuhan langsung.
+* **Penjejak Berita Bawah Langsung (Pilihan)**: Dinyahaktifkan secara lalai dan disembunyikan dalam Mod Kanak-kanak. Aktifkan dalam tetapan Live UI untuk memaparkan jalur lancar dari tepi ke tepi di Laman Utama. Memaparkan Berita Terkini berwarna, Ekonomi (indeks saham, 4 forex dan 4 kripto/logam berpanah arah hijau/merah, serta acara kalendar ekonomi berbendera negara), Sukan (tajuk bola sepak dan 3 perlawanan terakhir setiap liga berlogo kelab) dan Cuaca (buletin dan ramalan 5 hari berikon mini). Navigasi D-pad dan sentuhan kekal lancar.
 
 ---
 
-## 🏠 Skrin Utama, Penyesuaian & Mod Mudah Alih
+## Prestasi
 
-* **Skrin Utama Kemas & Reka Bentuk Rata 100%**: Tiada bayang-bayang, susun semula dengan **Tekan Lama `OK`** atau **seret-dan-lepas**, **3–7 ikon setiap baris**, ketelusan kaca (10%–100%), **Material You** dan **Live UI HUD**.
-* **Jam, Tarikh & Ucapan dalam 32 Bahasa** serta **Bar Berita Langsung di Bawah Skrin Utama** untuk berita, ekonomi, sukan dan cuaca.
-
----
-
-## 🌙 Penyelamat Skrin Pintar
-
-* **5 mod boleh suai**: **Mod Jam (8 tema)**, **Kertas Dinding 4K & Info**, **Video Sinematik & USB**, **Tayangan Slaid Foto** dan **Papan Pemuka Maklumat & Teks Siaran (12 tema)** dengan **Pembaca Suara (TTS)**.
+* **Pramuat Selari Pantas**: Pakej aplikasi, ikon dan sepanduk dinyahkod serentak pada pemproses berbilang teras semasa permulaan, memastikan kelancaran tindak balas.
+* **Peralihan Lancar 60fps**: Peralihan fokus perkakasan graphicsLayer hanya mengambil masa 110 ms, dan kecerunan ambient ringan mengekalkan penatalan yang lancar walaupun pada kotak TV asas.
+* **Binaan Kompak (kira-kira 5.2 MB)**: Pengurangan kod R8, pengoptimuman sepanduk WebP dan ketiadaan fail tidak terpakai mengekalkan saiz pemasangan yang amat kecil. Aplikasi tidak menjalankan sebarang perkhidmatan analitik atau penjejakan di latar belakang.
 
 ---
 
-## 🔒 Profil, Mod Kanak-kanak & Alat Sistem
+## Penyelamat Skrin dan Mod Tidur Ambien
 
-* **Profil Berbilang Pengguna Terasing** dengan kawalan **Terbuka / Dikunci PIN / Tersembunyi**, **Mod Kanak-kanak (4 tema)**, sandaran JSON disulitkan, pengurus storan dan **Launcher Manager (ADB Tempatan)**.
-
----
-
-## 🌐 4 Papan Pemuka Langsung Bersepadu
-
-* **🌤️ Pusat Cuaca Langsung**: Ramalan 7 hari & setiap jam, carian bandar dan GPS (`°C` / `°F`).
-* **📰 Pusat Berita Langsung**: 5 kategori dalam 32 bahasa (termasuk sumber berita Bahasa Melayu) dengan **Pembaca Suara (TTS)**.
-* **💹 Papan Pemuka Ekonomi**: Indeks pasaran, mata wang, komoditi, kripto dan kalendar ekonomi.
-* **🏆 Hab Sukan 9 Sukan Langsung (365Scores)**: Skor langsung, kedudukan, penjaring dan siaran IPTV sukan terus untuk **9 sukan**.
+* **Penyerahan Luaran (Dinyahaktifkan)**: Melepaskan kunci FLAG_KEEP_SCREEN_ON agar penyelamat skrin sistem Android TV atau aplikasi persekitaran luaran mengambil alih.
+* **Tidur Ambien Terbina Dalam (Diaktifkan)**: Had masa lalai adalah 10 minit, dengan pilihan 2, 5, 10, 15 dan 30 minit serta Pratonton Langsung segera. Lima mod disediakan:
+  * **Mod Jam (8 tema)**: Minimalis Klasik, Pantulan Aurora Zamrud (jam dan cuaca cermin), Gelang Aktiviti Teknologi (telemetri RAM, storan dan CPU), Kronograf Emas Diraja (jarum bergerak, sub-dail dan cap air mahkota) serta 4 tema jam penggera kawaii yang sepadan dengan Mod Kanak-kanak.
+  * **Kertas Dinding 4K dan Maklumat**: Kecerunan sudut 45 darjah memaparkan pemandangan alam semula jadi 4K atau aurora (9 palet) bersama jam, tarikh dan ucapan.
+  * **Video Sinematik dan Main Balik USB Tempatan (m.youtube.com dan Media3)**: 5 pratetap video ambien, URL atau ID YouTube tersuai, tajuk rasmi YouTube dicache dalam bahasa aplikasi dan fail video tempatan atau USB melalui Storage Access Framework (SAF).
+  * **Tayangan Slaid Foto**: Memainkan folder storan tempatan atau USB, imej terpilih atau pek 4K. Pilihan pergerakan: Ken Burns, zum lembut dan statik. 6 peralihan, 7 lapisan zarah (salji, kelip-kelip, hujan, daun luruh, sakura, bintang, bokeh), muzik latar atau MP3 dan pemalapan malam.
+  * **Papan Pemuka Pintar dan Teks Berjalan (12 tema)**: Beralih secara automatik antara papan pemuka Cuaca, Berita, Ekonomi dan Sukan, atau memaparkan 12 latar belakang teks animasi dengan pembaca suara TTS dan alunan muzik menenangkan.
 
 ---
 
-## 📱 Tangkapan Skrin
+## Profil, Mod Kanak-kanak dan Kawalan Privasi
+
+* **Profil Berbilang Pengguna**: Setiap pengguna mempunyai pilihan berasingan untuk warna aksen, kertas dinding, penyelamat skrin, bahasa, senarai main dan kegemaran IPTV, bandar cuaca serta pasukan sukan kegemaran. Setiap profil turut menetapkan akses Terbuka, Dikunci PIN atau Tersembunyi untuk aplikasi, permainan, web, IPTV, tetapan dan Live UI.
+* **Mod Kanak-kanak dengan PIN Wajib**: Empat tema disediakan: Unicorn Pelangi, Taman Ajaib, Penjelajah Angkasa dan Rimba Dinosaur (tema 1920×1080 dari GitHub). Perlindungan ketik dua kali (2×) mengamankan butang terhad, kesan bunyi menyeronokkan dan DNS AdGuard perlindungan keluarga dikunci secara automatik.
+* **Kod PIN dan Pemulihan Pentadbir**: Tiada PIN lalai (kod lama 1234 telah dipadamkan). Penciptaan PIN memerlukan kemasukan dua kali. Pilihan termasuk kunci masuk profil, sandaran dan pemulihan disulitkan JSON (dengan kata laluan atau pengecualian PIN) serta PIN Utama Pentadbir untuk pemulihan.
+* **Pengurus Storan Aplikasi dan 10 Pintasan Sistem**: Lihat aplikasi disusun mengikut saiz APK (MB), nyahpasang aplikasi tidak digunakan dan buka Wi-Fi, Ethernet, Paparan, Bunyi, Tarikh dan Masa, Pilihan Pembangun, Tetapan Sistem, Maklumat Aplikasi, Pengurus Storan dan Launcher Manager melalui ADB tempatan.
+
+> **Nota Penting Mengenai Mod Kanak-kanak dan Perlindungan Keluarga**: Keluar daripada mod perlindungan keluarga di dalam pelancar memerlukan PIN 4 digit anda. Walau bagaimanapun, pelancar sahaja tidak dapat menghalang kanak-kanak daripada keluar melalui aplikasi lain atau butang Laman Utama alat kawalan jauh. Untuk mengelakkannya, tetapkan Salsa TV Launcher sebagai aplikasi Laman Utama lalai peranti dan kunci juga Tetapan Sistem dengan PIN kunci aplikasi.
+
+---
+
+## Papan Pemuka Langsung Bersepadu
+
+Buka papan pemuka ini dari Bar Atas atau dari penyelamat skrin papan pemuka:
+
+* **Cuaca Langsung**: Paparan 4 peringkat landskap bermula dengan langit beranimasi; leret ke atas untuk kad ramalan. Mengandungi mod potret, ramalan 7 hari, data setiap jam, carian bandar terus dan pengesanan GPS, dalam °C atau °F.
+* **Pusat Berita Langsung**: Susun atur editorial kad penuh dalam 5 kategori tanpa pendua dalam 32 bahasa, dengan pembaca suara berita pilihan (TTS).
+* **Papan Pemuka Ekonomi**: Penunjuk pasaran masa nyata, kadar pertukaran mata wang dan indeks kewangan dalam susun atur TV yang kemas.
+* **Hab Sukan Langsung 9 Acara (365Scores)**: Skor langsung, kebarangkalian kemenangan, kedudukan liga, penjaring gol terbanyak, tajuk utama dan latar belakang arena dinamik untuk bola sepak, bola keranjang, tenis, bola baling, bola tampar, bola sepak Amerika, hoki ais, besbol dan ragbi.
+
+---
+
+## Keselamatan dan Keizinan
+
+Salsa TV Launcher tidak mengandungi sebarang SDK penjejakan atau analitik dan mematuhi amalan privasi ketat pada peranti:
+
+* **HTTPS Secara Lalai** (`network_security_config.xml`): Trafik teks biasa HTTP dinyahaktifkan secara menyeluruh (cleartextTrafficPermitted="false"), dengan pengecualian terhad hanya jika benar-benar perlu untuk strim lama.
+* **Pelayaran Selamat WebView**: Google Safe Browsing aktif dalam WebView terbina (EnableSafeBrowsing=true) dengan penolakan penghantaran metrik (MetricsOptOut=true).
+* **Kemas Kini OTA Disahkan**: AppUpdateManager menyemak version.json dan keluaran GitHub. Sebelum memasang kemas kini, ia mengesahkan cincangan SHA-256, nama pakej dan sijil tandatangan APK yang sepadan.
+* **Tiada Keizinan Storan Menyeluruh**: Tidak meminta MANAGE_EXTERNAL_STORAGE atau READ_MEDIA_*. Kertas dinding, tayangan slaid, video dan audio menggunakan Pemilih Foto natif Android tanpa keizinan dan Storage Access Framework (SAF). Muat turun disimpan dalam Muat Turun melalui MediaStore di Android 10+.
+
+| Keizinan | Mengapa Diperlukan |
+| :--- | :--- |
+| `INTERNET` & `ACCESS_NETWORK_STATE` | Menstrim saluran IPTV, memuatkan Cuaca, Berita, Ekonomi dan Sukan, katalog Gedung dan kemas kini OTA GitHub. |
+| `ACCESS_COARSE_LOCATION` | Anggaran lokasi peringkat bandar untuk widget dan papan pemuka cuaca tempatan (pilihan). Tiada penjejakan GPS berterusan. |
+| `RECORD_AUDIO` | Pilihan. Digunakan hanya apabila memulakan Carian Suara untuk mencari aplikasi, saluran IPTV atau carian web melalui suara. |
+| `REQUEST_INSTALL_PACKAGES` | Digunakan hanya apabila anda memasang APK secara eksplisit melalui Pemuat Turun, Gedung atau pengemas kini. |
+| `REQUEST_DELETE_PACKAGES` | Digunakan hanya apabila anda mengetik Nyahpasang secara eksplisit dalam Pengurus Storan Aplikasi. |
+| `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | Digunakan hanya semasa mengaktifkan perisai tempatan AdGuard DNS / Perlindungan Keluarga, yang menghalakan pertanyaan DNS ke AdGuard DNS tanpa pelayan luar. |
+| `RECEIVE_BOOT_COMPLETED` | Memulakan pelancar dan memulihkan perisai DNS pilihan selepas peranti dimulakan semula. |
+
+---
+
+## Tangkapan Skrin
 
 <div align="center">
 
-| Skrin Utama & Cahaya Ambien | Kertas Dinding 4K & Foto |
+| Skrin Utama dan Cahaya Ambien | Kertas Dinding 4K dan Foto Tersuai |
 | :---: | :---: |
-| ![Skrin Utama](docs/screenshots/home_screen.png) | ![Kertas Dinding](docs/screenshots/wallpaper_grid.png) |
+| ![Skrin utama Salsa TV Launcher dengan cahaya ambien](docs/screenshots/home_screen.png) | ![Grid kertas dinding 4K dalam Salsa TV Launcher](docs/screenshots/wallpaper_grid.png) |
 
-| Pemain IPTV Bersepadu | Store |
+| Pemain IPTV Bersepadu | Gedung Aplikasi |
 | :---: | :---: |
-| ![Pemain IPTV](docs/screenshots/iptv_player.png) | ![Store](docs/screenshots/store_screen.png) |
+| ![Pemain IPTV dalam Salsa TV Launcher](docs/screenshots/iptv_player.png) | ![Skrin Gedung dalam Salsa TV Launcher](docs/screenshots/store_screen.png) |
 
-| Portal Permainan | Downloader |
+| Portal Permainan | Pemuat Turun (Downloader) |
 | :---: | :---: |
-| ![Portal Permainan](docs/screenshots/gaming_portals.png) | ![Downloader](docs/screenshots/mini_downloader.png) |
+| ![Portal permainan web dalam Salsa TV Launcher](docs/screenshots/gaming_portals.png) | ![Skrin Pemuat Turun dalam Salsa TV Launcher](docs/screenshots/mini_downloader.png) |
 
-| Tetapan & Pintasan TV | Penyelamat Skrin |
+| Tetapan dan Pintasan TV | Penyelamat Skrin Ambien |
 | :---: | :---: |
-| ![Tetapan](docs/screenshots/settings_screen.png) | ![Penyelamat Skrin](docs/screenshots/screensaver_modes.jpg) |
+| ![Skrin tetapan dan pintasan TV](docs/screenshots/settings_screen.png) | ![Mod penyelamat skrin ambien](docs/screenshots/screensaver_modes.jpg) |
 
 | Pusat Berita | Hab Sukan Langsung |
 | :---: | :---: |
-| ![Pusat Berita](docs/screenshots/news_center.png) | ![Hab Sukan](docs/screenshots/sports_hub.png) |
+| ![Pusat berita langsung dalam Salsa TV Launcher](docs/screenshots/news_center.png) | ![Hab sukan langsung pada Android TV](docs/screenshots/sports_hub.png) |
 
 | Papan Pemuka Ekonomi | Cuaca Langsung |
 | :---: | :---: |
-| ![Ekonomi](docs/screenshots/economic_dashboard.png) | ![Cuaca](docs/screenshots/weather_screen.png) |
+| ![Papan pemuka ekonomi pada Android TV](docs/screenshots/economic_dashboard.png) | ![Skrin cuaca langsung pada Android TV](docs/screenshots/weather_screen.png) |
+
+| Carian Suara dan Universal | Pilih Mod TV atau Mudah Alih |
+| :---: | :---: |
+| ![Carian universal dan suara dalam Salsa TV Launcher](docs/screenshots/voice_search.png) | ![Pilih mod TV atau Mudah Alih](docs/screenshots/mode_selection.png) |
+
+| Penjejak Berita Bawah Langsung |
+| :---: |
+| ![Penjejak berita langsung di bahagian bawah skrin utama](docs/screenshots/home_news_ticker.png) |
+
+| Tetapan Mod Mudah Alih | Pelancar dalam Mod Mudah Alih |
+| :---: | :---: |
+| <img src="docs/screenshots/mobile_settings.png" width="280" alt="Tetapan Mod Mudah Alih dalam Salsa TV Launcher" /> | <img src="docs/screenshots/mobile_home.png" width="280" alt="Salsa TV Launcher berjalan dalam Mod Mudah Alih pada telefon pintar" /> |
 
 </div>
 
 ---
 
-## 📥 Muat Turun & Pemasangan APK
+## Pemasangan
 
-👉 **[Muat Turun APK Salsa TV Launcher Terkini](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**  
-👉 **Kod Ringkas Downloader (AFTVnews `8829018`)**: **[https://aftv.news/8829018](https://aftv.news/8829018)**
+> **Nota Platform**: Salsa TV Launcher berjalan secara natif pada Android TV, Google TV dan kotak TV dengan navigasi alat kawalan jauh D-pad. Ia turut menyokong telefon dan tablet Android melalui Mod Mudah Alih, menawarkan susunan semula sentuhan leret, orientasi potret, landskap dan automatik, ikon aplikasi tanpa bingkai, dan dok bawah (potret) atau dok akses pantas leret (landskap). Ciri eksklusif TV seperti Launcher Manager melalui ADB tempatan dan pintasan kawalan jauh adalah khusus untuk televisyen. Pada telefon dan tablet, tetapkan pelancar lalai dalam tetapan Laman Utama Android.
+
+### Pilihan 1: Muat Turun APK Terus
+
+Muat turun APK terkini ke Android TV atau peranti mudah alih anda:
+
+👉 **[Muat turun APK Salsa TV Launcher terkini](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**
+
+👉 **Pautan pendek Downloader (kod AFTVnews 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(pemendek URL pihak ketiga Downloader)*
+
+### Pilihan 2: Pasang melalui ADB
 
 ```bash
+# Sambungkan ke alamat IP Android TV anda
 adb connect <YOUR_TV_IP_ADDRESS>:5555
+
+# Pasang fail APK
 adb install -r salsa-tv-launcher.apk
 ```
 
+### Pilihan 3: Tetapkan Sebagai Pelancar Utama Lalai
+
+Gunakan alat terbina Launcher Manager melalui ADB tempatan, tanpa memerlukan komputer:
+
+1. Buka Tetapan > Pintasan Sistem & TV dalam Salsa TV Launcher dan pilih Launcher Manager. Pada telefon, gunakan Tetapkan Pelancar Lalai dalam tetapan Android.
+2. Ikuti panduan 3 langkah di TV: aktifkan Pilihan Pembangun dan Penyahpepijatan USB/Rangkaian, ketik Sambung (sahkan «Sentiasa benarkan» di TV), kemudian ketik «Set as HOME».
+
+Aplikasi memaparkan amaran keselamatan sebelum menyahaktifkan pelancar asal kilang. Anda boleh memulihkan pelancar asal pada bila-bila masa dengan satu ketikan.
+
 ---
 
-## 📬 Sokongan & Hubungi
+## Pintasan Alat Kawalan Jauh
 
-Hubungi: 📧 [osamasalsaps@gmail.com](mailto:osamasalsaps@gmail.com) — **© Osama Salsa**.
+| Kunci Kawalan Jauh | Tindakan |
+| :--- | :--- |
+| **Anak panah D-pad** | Navigasi pantas dan lancar antara aplikasi, saluran dan tetapan. |
+| **OK / Pusat D-pad** | Membuka aplikasi yang dipilih atau memainkan saluran IPTV. |
+| **Tekan lama OK** | Membuka menu pengurusan aplikasi dan saluran: susun semula, kunci PIN, sembunyikan, alih ke Permainan, maklumat aplikasi dan nyahpasang. |
+| **Kunci angka (0–9)** | Zapping saluran pantas: terus melompat ke nombor saluran IPTV dari Laman Utama, senarai saluran atau pemain. Tekan OK untuk sahkan atau Kembali untuk betulkan. |
+| **Kunci Menu (☰)** | Mengikut konteks: membuka Tetapan di Laman Utama, Tetapan IPTV dalam pemain (di mana INFO atau GUIDE membuka overlay) dan Mod Tetikus Maya dalam portal web dan permainan. |
+| **Suara / Google Assistant (🎤)** | Membuka carian suara sejagat merentas aplikasi, saluran IPTV dan carian web. |
+| **Kunci Tetapan (KEYCODE_SETTINGS)** | Membuka Pusat Kawalan Pantas atau terus ke Tetapan, bergantung pada pilihan bar atas anda. |
+| **Kembali (Back)** | Kembali ke skrin sebelumnya, atau kekal di Laman Utama tanpa keluar ke sistem pengendalian. |
+| **Ketik dua kali (2×)** | Perlindungan Mod Kanak-kanak: ketikan pertama pada Tetapan, Menu, Profil, IPTV atau tekan lama OK memaparkan petunjuk 2 saat. Ketikan kedua dalam 2 saat membuka dialog PIN. |
+
+---
+
+## Timbunan Teknologi
+
+* **Bahasa Pengaturcaraan**: [Kotlin](https://kotlinlang.org/)
+* **Rangka Kerja UI**: [Jetpack Compose (Material 3)](https://developer.android.com/jetpack/compose)
+* **Seni Bina**: MVVM dengan Coroutines dan StateFlow
+* **Pemuatan Imej**: [Coil](https://coil-kt.github.io/coil/)
+* **Main Balik Media**: [Media3 / ExoPlayer](https://developer.android.com/media/media3)
+
+---
+
+## Sokongan dan Hubungan
+
+Salsa TV Launcher adalah percuma sepenuhnya. Untuk bantuan, pertanyaan atau cadangan, sila e-mel ke: [osamasalsaps@gmail.com](mailto:osamasalsaps@gmail.com).
+
+---
+
+## Lesen dan Hak Cipta
+
+Direka dan dibangunkan oleh © Osama Salsa. Repositori ini mengandungi APK keluaran rasmi, dokumentasi berbilang bahasa, log perubahan, tangkapan skrin dan manifes kemas kini OTA disahkan (version.json).
 
 <div align="center">
-  <sub>Dibina dengan ❤️ untuk pengalaman pelancar yang pantas, bersih dan bebas iklan di seluruh dunia.</sub>
+  <sub>Dicipta untuk memberikan pengalaman pelancar TV yang bersih, pantas dan bebas iklan di seluruh dunia.</sub>
 </div>

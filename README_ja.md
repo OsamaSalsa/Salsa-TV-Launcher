@@ -1,17 +1,16 @@
-[English](README.md) | [Español](README_es.md) | [Português](README_pt.md) | [Français](README_fr.md) | [العربية](README_ar.md) | [Deutsch](README_de.md) | [Deutsch (Österreich)](README_de_AT.md) | [Italiano](README_it.md) | [Türkçe](README_tr.md) | [Nederlands](README_nl.md) | [Nederlands (België)](README_nl_BE.md) | [Polski](README_pl.md) | [Русский](README_ru.md) | [Ελληνικά](README_el.md) | [Bahasa Indonesia](README_id.md) | [ไทย](README_th.md) | [Tiếng Việt](README_vi.md) | [မြန်မာ](README_my.md) | [עברית](README_he.md) | [Dansk](README_da.md) | [Suomi](README_fi.md) | [Norsk](README_nb.md) | [Bahasa Melayu](README_ms.md) | [Svenska](README_sv.md) | **日本語** | [한국어](README_ko.md) | [中文](README_zh.md) | [Filipino](README_fil.md) | [ລາວ](README_lo.md) | [हिन्दी](README_hi.md) | [اردو](README_ur.md) | [فارسی](README_fa.md)
+[English](README.md) | [Español](README_es.md) | [Português](README_pt.md) | [Français](README_fr.md) | [العربية](README_ar.md) | [Deutsch](README_de.md) | [Deutsch (Österreich)](README_de_AT.md) | [Italiano](README_it.md) | [Türkçe](README_tr.md) | [Nederlands](README_nl.md) | [Nederlands (België)](README_nl_BE.md) | [Polski](README_pl.md) | [Русский](README_ru.md) | [Українська](README_uk.md) | [Ελληνικά](README_el.md) | [Bahasa Indonesia](README_id.md) | [ไทย](README_th.md) | [Tiếng Việt](README_vi.md) | [မြန်မာ](README_my.md) | [עברית](README_he.md) | [Dansk](README_da.md) | [Suomi](README_fi.md) | [Norsk](README_nb.md) | [Bahasa Melayu](README_ms.md) | [Svenska](README_sv.md) | **日本語** | [한국어](README_ko.md) | [中文](README_zh.md) | [Filipino](README_fil.md) | [ລາວ](README_lo.md) | [हिन्दी](README_hi.md) | [اردو](README_ur.md) | [فارسی](README_fa.md)
 
 <div align="center">
 
-# 📺 Salsa TV Launcher
+# Salsa – TVランチャー
 
-![ホーム画面](docs/screenshots/home_ja.jpg)
+**IPTVプレーヤー、メディアセンター、Google TV対応を統合した、Android TV向けの広告なしホーム画面＆ランチャー。Androidスマートフォンおよびタブレットでも動作します。**
 
-![使用モードの選択 - テレビまたはモバイル](docs/screenshots/mode_selection.png)
+KotlinとJetpack Composeで構築。Android 8.0以上（Android TV、Google TV、TVボックス、スマートフォン、タブレット）に対応。
 
-**Jetpack Compose で構築された、モダンでカスタマイズ可能な高速・広告なしの Android TV＆モバイル向けランチャー兼メディアセンター。**  
-*アプリ、ライブ IPTV、エンタメポータル、情報ダッシュボードをひとつにまとめたオールインワン TV＆モバイルハブ。*
+![Android TV上のSalsa TVランチャーのホーム画面](docs/screenshots/home_ja.jpg)
 
-✅ **Android 8.0+ 対応（Android TV、Google TV、TV Box、スマートフォン・タブレット）**
+![Salsa TVランチャーの設定時にTVモードまたはモバイルモードを選択](docs/screenshots/mode_selection.png)
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
@@ -22,206 +21,213 @@
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4.svg?style=for-the-badge&logo=jetpackcompose)](https://developer.android.com/jetpack/compose)
 
----
-
 </div>
 
-## 🚀 主な統合モジュール
+---
 
-現在のスマート TV ランチャーの多くはプロモーションバナーや自動動画プレビュー、広告枠で混雑しています。**Salsa TV Launcher** はランチャー自体に広告がなく、分析・トラッキング SDK も一切含まない軽量なハブです：
+## 主な機能
 
-1. **📺 統合 IPTV＆お気に入り行**: 複数の M3U / `XMLTV EPG` に対応し、ホームからワンクリック再生、数字キー `0–9` 選局、エラー自動復旧（`次のチャンネル` + 15秒自動リトライ）、空の IPTV カードでの **3回 `OK` ギフト解除** を備えています。
-2. **🎥 ローカライズ済み YouTube TV**: TV モード・モバイルモード両対応の Leanback 体験（`YouTube TV`）。H.264 / `SurfaceView` の安定再生、モバイル用スマート半透明フローティング **D-Pad＋戻る**（再生中は自動非表示、下部15%は広告スキップ用に解放）、32言語での動的表示名に対応。
-3. **📥 ダウンローダー (`Downloader`)**: 32言語対応の高速 APK・ファイルダウンローダー。ワンクリックインストールと `Downloads` 保存に対応。
-4. **🛒 ライブストア (`Store`)**: APK 内に固定リストを持たない動的オンラインカタログ。**Web ブラウザ**、**SNS**、プレーヤー、ツールなど 9 カテゴリーを搭載。
-5. **🕹️ 4つのインスタントゲームポータル**: 仮想マウス対応の HTML5 ゲーム（**CrazyGames**、**Poki**、**Playhop**、**EasyGames** `easy-games.io`）と、高解像度アイコン自動取得＆入力欄での自動 IME キーボード表示を備えた Web ブックマーク（**TechnoBaldy**、**YouTube Kids TV**、**Google**、カスタムサイト）。
-6. **🛡️ システム全体の AdGuard DNS シールド**: ローカル VPN DNS フィルターにより **広告・トラッカーブロック** または **PIN 保護のファミリーモード** を提供 *（外部サイトや YouTube、ゲームポータル内の第三者広告は表示される場合があります）*。
-7. **🎙️ ユニバーサル音声＆あいまい検索 (`🎤`)**: 32言語・タイポ許容でインストール済みアプリ、IPTV チャンネル、ストア、Web/YouTube を同時に検索。
+多くのスマートTVのホーム画面は、広告バナー、動画の自動再生、スポンサー枠で煩雑になっています。Salsa TV Launcherは完全に広告なしのランチャーです。自社広告を一切表示せず、追跡や分析のSDKも含みません。TVとモバイルの日常的なツールを、軽量で高速な1つのハブにまとめます。
+
+1. **お気に入り付きIPTVプレーヤー**: マルチM3UプレイリストとXMLTV EPG番組表に対応。ホーム画面からワンクリックでお気に入り登録、0〜9の数字キーによるチャンネル切り替え、スマートなエラー復旧（次のチャンネル＋15秒間の自動再試行）を搭載。空のIPTVカードでOKを3回押すと隠しプレゼントが開きます。
+2. **YouTube for TV（TV＆モバイル）**: TVモードとモバイルモードの両方で本格的なYouTube TV Leanback体験を提供。SurfaceViewとH.264による安定動作、半透明オーバーレイ、32言語のタイトル表示に対応。モバイルモードでは再生中に右下の半透明D-Padと戻るオーバーレイが自動で非表示になり、画面下部15%を広告スキップボタンや操作バー用に空けます。
+3. **ダウンローダー（Downloader）**: APKや一般的なファイルを高速ダウンロード。32言語に完全ローカライズされ、ワンクリックでのAPKインストールとダウンロードフォルダへの保存に対応しています。
+4. **ライブストア（Live Store）**: 固定リストのないオンラインアプリカタログ。9つのカテゴリにわたり、Webブラウザ、ソーシャルメディア、メディアプレーヤー、各種ユーティリティを取り揃えています。
+5. **4つのゲームポータルとWebブックマーク**: CrazyGames、Poki、Playhop、EasyGames（easy-games.io）で仮想マウス対応のHTML5ゲームをプレイ。ブックマークにはTechnoBaldy、YouTube Kids TV、Google、カスタムサイトが含まれ、高解像度アイコンの自動取得や入力欄でのキーボード自動起動に対応しています。
+6. **AdGuard DNSシールド**: ローカルVPNベースのDNSフィルタリング。「広告＆トラッカーブロック」と「PIN保護されたファミリーモード」の2つのモードを搭載。（外部Webサイト、YouTube、ゲームポータルは独自のサードパーティ広告を表示する場合があります）。
+7. **音声検索＆インテリジェントあいまい検索**: インストール済みアプリ、IPTVチャンネル、ストアアイテム、WebやYouTubeの検索クエリを、誤字・脱字に強い検索アルゴリズムで32言語同時に検索します。
+
+> v3.1からv5.35までの全変更履歴は [CHANGELOG.md](CHANGELOG.md) および [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) をご覧ください。
 
 ---
 
-> 📜 **v3.1 から v5.35** までの全変更履歴は **[CHANGELOG.md](CHANGELOG.md)** および **[GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)** をご覧ください。
+## ホーム画面とカスタマイズ
+
+* **クリーンなホーム画面**: 下部グリッドには邪魔な編集ボタンがありません。TVではOKボタンの長押し、モバイルモードではドラッグ＆ドロップでアプリを並べ替えます。TVカーソルは目立たない位置に格納され、中央の時計は240dp以上スクロールするとコンパクトなトップバーに自動縮小します。
+* **フラットなビジュアルデザイン**: すべての画面、カード、ダイアログ、ボタンで完全なフラットボーダーとフォーカスフレームを採用。ドロップシャドウや不鮮明なグロー効果は一切排除されています。
+* **レイアウト・すりガラス・カラーの調整**: トップバーのアイコン（コントロールセンター、ダイレクト設定、または両方）の選択や、トップメニューのラベル表示/非表示（デフォルトは非表示）を設定可能。アプリの開始位置（6段階、標準450）、1行あたり3〜7個のアイコン数、すりガラスの不透明度（10%〜100%）を自由に調整できます。さらに、Material Youの動的カラー、プロファイルごとの8つのアクセントパレット、ホーム画面上のLive UI設定バーも利用可能です。
+* **多言語対応の時計・日付・挨拶**: UIとフォントは32言語に完全対応。12時間または24時間の時計表示、秒の表示切替、3段階のサイズ選択が可能。米国式または国際式の日付形式、月名の地域バリエーションに対応。挨拶メッセージはカスタム設定または時間ごとに変わる詩的な表現を選択できます。
+* **モバイルモードとクイックアクセスバー**: TVに加えてAndroidスマートフォンやタブレット向けにも設計。横画面ではスワイプで垂直クイックアクセスバーを引き出し、縦画面では固定のボトムドックを使用します。サイドロードされたアプリやスマートフォンアプリはフレームレスアイコンで表示され、タッチによる並べ替えをサポートします。
+* **ティッカーニュース＆ライブバー（オプション）**: デフォルトは無効、キッズモードでは非表示。Live UI設定で有効にすると、ホーム画面下部に流れるような帯状のティッカーが表示されます。色分けされた速報、経済（市場指数、4つの為替レート、緑と赤の矢印付き暗号資産/コモディティ、国旗付き経済指標カレンダー）、スポーツ（サッカーヘッドラインとクラブロゴ付き各リーグ直近3試合）、天気（天気概況とミニアイコン付き5日間予報）を順に切り替えます。リモコンやタッチ操作の邪魔になりません。
 
 ---
 
-## 🏠 ホーム画面・カスタマイズ・モバイルモード
+## パフォーマンスと効率
 
-* **クリーンなホーム画面 (Clean Home Screen)**: 下部の編集ボタンを廃したすっきりしたグリッド（TV では **`OK` 長押し**、モバイルモードでは **ドラッグ** で並べ替え）、控えめなカーソル、`240dp` スクロールで自動縮小するスマート時計を採用。
-* **完全フラット＆シャドウレスデザイン**: すべての画面・カード・ボタンにドロップシャドウのない鮮明なフォーカス枠を採用。
-* **レイアウト・ガラス質感・カラー設定**: 上部バー（**コントロールセンター**、**設定直行**、**両方表示**）、上部ラベル表示（初期非表示）、**アプリ開始位置**（6段階、初期値 `450`）、**3〜7個/行**、透明度（10%–100%）、**Material You**、**8種のプロフィール別カラー**、**Live UI HUD** を搭載。
-* **32言語対応の時計・日付・挨拶**: 専用フォント（**Cairo**、**Playpen Sans Arabic** / **Comic Relief**）、`12時間/24時間` 表示（秒表示・3サイズ）、米国/国際日付形式（アラビア語レバント/イラク月名形式 **كانون الثاني ... كانون الأول** も搭載）、カスタム挨拶に対応。
-* **モバイルモード＆クイックアクセスドック**: Android スマホ・タブレットにも対応し、横向きスワイプドック（縦向き固定ボトムドック）、枠なしアイコン、タッチ並べ替えを利用可能。
-
-* **ホーム下部ライブティッカー（Live UI設定）**：ホーム画面下端に全幅表示できる任意機能（初期設定オフ、キッズモードでは非表示）。**速報ニュース**（トップ記事以外の全カテゴリ）、**経済**（株価指数、Forex 4種＋暗号資産・金属 4種の緑/赤トレンド矢印、国旗付き経済指標カレンダー）、**スポーツ**（サッカー最新ニュース＋リーグ別直近3試合・クラブエンブレム付き）、**天気**（概況＋5日間予報・ミニアイコン付き）をニュースセンターと同調した暗色グラデーションで表示し、D-Pad・タッチ操作を妨げません。
----
-
-## ⚡ パフォーマンス＆軽量設計
-
-* **並列アイコン事前読み込み**: 起動時にマルチコア CPU でアプリアイコンやバナーを並列デコードし、待ち時間なく表示します。
-* **GPU アクセラレーション 60fps 遷移**: `graphicsLayer`（110ms）と軽量な放射状グラデーションにより、エントリークラスの TV Box でも滑らかに動作。
-* **コンパクトな APK（約 5.2 MB）**: R8 コード縮小と WebP 最適化により、広告やトラッキング SDK なしで軽量化を実現。
+* **高速な並列プリロード**: 起動時にマルチコアプロセッサを活用してアプリパッケージ、アイコン、バナーを並列にデコードし、常に機敏な起動速度を維持します。
+* **60fpsの滑らかなアニメーション**: graphicsLayerによるハードウェアアクセラレーションを活用したフォーカス遷移はわずか110ms。軽量な放射状グラデーションにより、エントリークラスのTVボックスでも滑らかなスクロールを実現します。
+* **コンパクトなアプリサイズ（約5.2MB）**: R8コード圧縮、WebPバナー最適化、不要リソースの徹底排除により、極めて軽量なインストールサイズを実現。バックグラウンドでの追跡や分析タスクは一切実行されません。
 
 ---
 
-## 🌙 インテリジェント・スクリーンセーバー
+## スクリーンセーバーとアンビエントスリープ
 
-* **システムへの引き継ぎ（`無効`）**: `FLAG_KEEP_SCREEN_ON` を解除し、Android TV 標準のスクリーンセーバーが正常に起動するようにします。
-* **内蔵アンビエントスリープ（`有効`）**: デフォルト **10分**（`2 / 5 / 10 / 15 / 30` 分）で **ライブプレビュー** と 5つのモードを搭載：
-  * **時計モード（8テーマ）**: クラシックミニマル、**エメラルドオーロラ反射**、**テックアクティビティリング**（RAM/ストレージ/CPU）、**ロイヤルゴールドクロノグラフ**、および **4種のキッズ Kawaii アラーム**。
-  * **4K 壁紙＆情報**: 45° グラデーション付きの 4K 背景または動的オーロラ（9パレット）に時刻・日付・挨拶を表示。
-  * **シネマティック動画＆ローカル USB（`m.youtube.com` / `Media3`）**: 5つのプリセット動画、多言語タイトル付きカスタム YouTube URL、または SAF 経由の端末/USB 動画。
-  * **フォトスライドショー (`Slideshow`)**: 端末/USB フォルダ、選択写真、4K コレクションを **Ken Burns / 緩やかなズーム / 静止**、6種トランジション、7種パーティクル（雪・ホタル・雨・紅葉・桜・星・ボケ）、BGM/MP3、夜間減光付きで再生。
-  * **情報ダッシュボード＆ブロードキャストテキスト（12テーマ）**: 天気・ニュース・経済・スポーツの自動ローテーション、または **音声読み上げ（TTS）**＆BGM 付きの12種類のアニメーションテキスト表示。
-
----
-
-## 🔒 プロフィール・キッズモード・プライバシー
-
-* **ユーザー別の完全分離**: アクセントカラー、壁紙、スクリーンセーバー、言語、IPTV リスト＆お気に入り、天気都市/単位、スポーツお気に入り、**アプリ・ゲーム・Web・IPTV・設定・Live UI** の **許可 / PIN ロック / 非表示** を個別に管理。
-* **PIN 必須のキッズモード（`4テーマ`）**: **レインボーユニコーン**、**マジックガーデン**、**スペースエクスプローラー**、**ディノジャングル**（GitHub 配信 `1920×1080`）、**ダブルタップ（`2×`）誤操作防止**、効果音、**ファミリー保護 DNS** 固定を搭載。
-* **暗号化 PIN＆管理者 `Master PIN`**: 初期 PIN（`1234`）を廃止し2回入力確認制を採用。プロフィール入室ロック、パスワード付き JSON バックアップ/復元、**`Main` プロフィールによる `Master PIN` 復旧** に対応。
-* **アプリ容量マネージャー＆10種のシステムショートカット**: 容量順（`MB`）一覧と直接アンインストールに加え、Wi-Fi、イーサネット、ディスプレイ、サウンド、日付時刻、開発者オプション、システム設定、アプリ情報、**Launcher Manager（ローカル ADB）** へ素早くアクセス。
-
-> ⚠️ **キッズ / ファミリー保護モードに関する重要なご注意**: ランチャー内でのファミリー保護解除は4桁の PIN で保護されています。ただし、**Salsa TV Launcher** を **デフォルトのホームアプリ** に設定し、**システム設定**（および他のランチャーやブラウザ）も PIN ロックしない限り、**ランチャー単体ではお子様が他のアプリやシステムの `ホーム` ボタンから抜けることを防げません**。
+* **外部引き渡し（無効化）**: FLAG_KEEP_SCREEN_ONを解除し、Android TVシステムの標準スクリーンセーバーまたは外部のアンビエントアプリに画面制御を委ねます。
+* **内蔵アンビエントスリープ（有効）**: デフォルトのタイムアウトは10分（2、5、10、15、30分から選択可能）、即時プレビュー機能付き。以下の5つのモードを搭載しています：
+  * **時計モード（8テーマ）**: クラシックミニマル、エメラルドオーロラリフレクション（ミラー時計＆天気ダイヤル）、テックアクティビティリング（RAM・ストレージ・CPUテレメトリ）、ロイヤルゴールドクロノグラフ（動く針・サブダイヤル・王冠透かし）、キッズモード背景に合わせた4つのカワイイ子供向け目覚まし時計テーマ。
+  * **4K壁紙＆インフォ**: 45度アングルグラデーションで、時計、日付、挨拶とともに4K自然壁紙やオーロラ（9種類のパレット）を表示。
+  * **シネマティックビデオ＆ローカルUSB再生（m.youtube.com＆Media3）**: 5つのアンビエントプリセットビデオ、カスタムYouTube URLやID、アプリ言語でキャッシュされた公式YouTubeタイトル、Storage Access Framework（SAF）を介したローカルやUSBストレージの動画ファイル再生。
+  * **フォトスライドショー**: ローカルストレージやUSBのカスタムフォルダ、選択写真、4Kコレクションを表示。Ken Burns効果、ジェントルズーム、静止画のモーションに対応。6種のトランジション、7種のパーティクルオーバーレイ（雪、ホタル、雨、紅葉、桜、星、ボケ）、BGMやMP3再生、ナイトディミングを搭載。
+  * **スマートダッシュボード＆テキストティッカー（12テーマ）**: 天気、ニュース、経済、スポーツのダッシュボードを自動循環表示。またはTTS音声読み上げと心地よいBGMを備えた12種のアニメーションテキスト背景（オーロラシルク、80sシンセウェーブ、コズミックオービット、ロイヤルアラベスク、イコライザー、クリスタルプリズム、クラシック6種）を表示。
 
 ---
 
-## 🌐 4つの統合ライブダッシュボード
+## プロファイル、キッズモード、プライバシー管理
 
-上部バーまたはスクリーンセーバーからすぐに利用可能：
-* **🌤️ ライブ天気**: 横画面では文字なしのクリーンな空のアニメーション表示から始まり、上スワイプで予報カードがせり上がる段階的4ステップ表示（縦画面対応・7日間予報・時間別詳細付き）、都市検索、GPS 自動検出（`°C` / `°F`）。
-* **📰 ライブニュースセンター**: 32言語・5カテゴリーのフルカード記事表示と **音声ニュースリーダー（TTS）**。
-* **💹 経済ダッシュボード**: 主要市場指数、為替レート、経済指標をリアルタイム表示。
-* **🏆 9種目ライブスポーツハブ (365Scores)**: **サッカー**、**バスケットボール**、**テニス**、**ハンドボール**、**バレーボール**、**アメリカンフットボール**、**アイスホッケー**、**野球**、**ラグビー** の **主要9競技** についてライブスコア、勝率予測、順位表、トップ選手、ニュース、動的背景を提供。
+* **マルチユーザープロファイル**: ユーザーごとにアクセントカラー、壁紙、スクリーンセーバー、言語、IPTVプレイリストと個別のお気に入り、天気の地域と単位、お気に入りスポーツチームを個別に保存。さらにアプリ、ゲーム、Web、IPTV、設定、Live UIへのアクセス権限（オープン、PIN保護、非表示）をプロファイルごとに設定可能。
+* **必須PIN付きキッズモード**: ユニコーン＆レインボー、魔法の庭、宇宙探検家、恐竜の森の4つのテーマ（GitHub提供の1920×1080テーマ）。制限されたボタンを保護する2タップシステム（2×）、楽しい効果音、AdGuard DNSファミリーモードへの自動ロックを装備。
+* **PINコードと管理者復旧**: デフォルトPINはありません（旧デフォルト1234は廃止）。PIN作成時は2回入力による確認が必要。プロファイル起動時ロック、暗号化JSONバックアップ＆復元（パスワード保護またはPIN除外）、復旧用マスター管理者PINの設定が可能です。
+* **アプリストレージマネージャーと10のシステムショートカット**: ユーザーアプリをAPKサイズ順（MB）に一覧表示し、不要なアプリを直接アンインストール。Wi-Fi、Ethernet、画面、音声、日時、開発者向けオプション、システム設定、アプリ情報、ストレージ管理、ローカルADBによるLauncher Managerへのショートカットを搭載。
+
+> **キッズモードとファミリー保護に関する重要事項**: ランチャー内のファミリー保護モードを解除するには4桁のPINが必要です。ただし、ランチャー単独ではリモコンのホームボタンや他のインストール済みアプリを介した離脱を完全に防ぐことはできません。確実に保護するには、Salsa TV Launcherを端末のデフォルトランチャーに設定し、システム設定（および他のブラウザやランチャー）をアプリロックPINで制限してください。
 
 ---
 
-## 🛡️ セキュリティと権限の透明性
+## 統合ライブダッシュボード
 
-Salsa TV Launcher は **分析・トラッキング SDK を一切含まず**、端末内のプライバシーを重視しています：
-* **HTTPS デフォルト（`network_security_config.xml`）**: 非暗号化 HTTP 通信を原則無効化（`cleartextTrafficPermitted="false"`）し、レガシーサービス向けの最小限の例外のみ許可。
-* **WebView セーフブラウジング**: すべての WebView で Google Safe Browsing を有効化（`EnableSafeBrowsing=true`、`MetricsOptOut=true`）。
-* **検証済み OTA 自動更新**: `AppUpdateManager` が `version.json` の **SHA-256 ハッシュ**、**パッケージ名**、**APK 署名証明書** を検証してから更新を起動。
-* **広範なストレージ／メディア権限不要（`MANAGE_EXTERNAL_STORAGE`・`READ_MEDIA_*` なし）**: Android 標準の権限不要 **Photo Picker** と **SAF** ピッカー、およびアプリ専用ダウンロード領域（Android 10+ では `MediaStore` 経由で `Downloads` へ保存）を使用。
+トップバーまたはスクリーンセーバーから以下のダッシュボードにアクセスできます：
+
+* **ライブ天気**: アニメーションする空から始まり、上スワイプで予報カードが表示される4ステージの水平ビュー。縦画面対応、7日間予報、時間別データ、都市の直接検索、GPSによる都市取得、摂氏・華氏の切り替えに対応。
+* **ライブニュースセンター**: 32言語に対応した5つの厳選カテゴリによるフルカードエディトリアルレイアウト。オプションの音声読み上げ（TTS）付き。
+* **経済＆市場ダッシュボード**: リアルタイムの市場指数、為替レート、金融指標を見やすく整理されたTVレイアウトで表示。
+* **9種目のライブスポーツセンター（365Scores）**: サッカー、バスケットボール、テニス、ハンドボール、バレーボール、アメリカンフットボール、アイスホッケー、野球、ラグビーのリアルタイムスコア、勝率、順位表、得点王、ヘッドライン、動的スタジアム背景。
+
+---
+
+## セキュリティと権限
+
+Salsa TVランチャーは分析や追跡のライブラリを一切含まず、デバイス上で厳格なセキュリティ標準に準拠しています：
+
+* **デフォルトでHTTPS通信** (`network_security_config.xml`): 平文HTTPはグローバルで無効化（cleartextTrafficPermitted="false"）。一部の古い配信URLに限り、厳格で限定的な例外のみを許可しています。
+* **WebViewにおける安全なブラウジング**: 内蔵ブラウザでGoogle Safe Browsingが有効化（EnableSafeBrowsing=true）され、テレメトリ収集はオプトアウト（MetricsOptOut=true）されています。
+* **署名検証済みOTAアップデート**: AppUpdateManagerがversion.jsonとGitHub Releasesを確認。アップデートのインストール前にSHA-256ハッシュ、パッケージ名、APK署名証明書の一致を検証します。
+* **広範なストレージやメディア権限の不使用**: MANAGE_EXTERNAL_STORAGEやREAD_MEDIA_*は一切要求しません。壁紙、スライドショー、動画、音楽は権限不要のAndroidフォトピッカーおよびStorage Access Framework（SAF）を使用。ダウンロードはAndroid 10以上ではMediaStore経由でダウンロードフォルダに保存されます。
 
 | 権限 | 必要な理由 |
 | :--- | :--- |
-| `INTERNET` & `ACCESS_NETWORK_STATE` | IPTV ストリーミング、天気/ニュース/経済/スポーツの取得、ストア、GitHub OTA 更新に使用。 |
-| `ACCESS_COARSE_LOCATION` | ローカル天気用の任意の概算位置情報（都市レベル、精密な GPS 追跡なし）。 |
-| `RECORD_AUDIO` | 任意；**音声検索（`🎤`）** を起動した時のみ使用。 |
-| `REQUEST_INSTALL_PACKAGES` | **Downloader**、**Store**、**OTA アップデータ** から APK をインストールする時のみ使用。 |
-| `REQUEST_DELETE_PACKAGES` | **アプリ容量マネージャー** から **アンインストール** を選択した時のみ使用。 |
-| `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | ローカル **AdGuard DNS / ファミリー保護シールド** を有効にした時のみ DNS をローカルルーティングするために使用。 |
-| `RECEIVE_BOOT_COMPLETED` | 端末起動時にランチャーおよび任意の DNS シールドを自動復元。 |
+| `INTERNET` & `ACCESS_NETWORK_STATE` | IPTVチャンネルのストリーミング、天気・ニュース・経済・スポーツダッシュボードの読み込み、ストアカタログ、GitHubからのOTAアップデート。 |
+| `ACCESS_COARSE_LOCATION` | ローカル天気ウィジェットおよびダッシュボード用の都市の位置推定（任意）。精密な常時GPS追跡は行いません。 |
+| `RECORD_AUDIO` | 任意。音声検索を起動してアプリ、IPTVチャンネル、Webクエリを音声で検索する場合にのみ使用されます。 |
+| `REQUEST_INSTALL_PACKAGES` | Downloader、ストア、または自動アプデーターを通じてAPKのインストールを明示的に実行した場合にのみ使用されます。 |
+| `REQUEST_DELETE_PACKAGES` | ストレージマネージャーやアプリ管理で明示的にアンインストールをクリックした場合にのみ使用されます。 |
+| `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | DNS要求を端末内でAdGuard DNSに安全にルーティングする、ローカルAdGuard DNS / ファミリー保護シールドを有効にした場合にのみ使用されます。 |
+| `RECEIVE_BOOT_COMPLETED` | 端末の再起動後にランチャーを起動し、オプションのDNSシールドを自動復元するために使用されます。 |
 
 ---
 
-## 📱 スクリーンショット
+## スクリーンショット
 
 <div align="center">
 
-| ホーム画面＆アンビエント発光 | 4K 壁紙＆カスタム写真 |
+| ホーム画面とアンビエントグロー | 4K壁紙とカスタム写真 |
 | :---: | :---: |
-| ![ホーム画面](docs/screenshots/home_screen.png) | ![壁紙](docs/screenshots/wallpaper_grid.png) |
+| ![アンビエントグローを施したSalsa TVランチャーのホーム画面](docs/screenshots/home_screen.png) | ![Salsa TVランチャーの4K壁紙グリッド](docs/screenshots/wallpaper_grid.png) |
 
-| 統合 IPTV プレーヤー | ストア (`Store`) |
+| 統合IPTVプレーヤー | アプリストア |
 | :---: | :---: |
-| ![IPTV プレーヤー](docs/screenshots/iptv_player.png) | ![ストア](docs/screenshots/store_screen.png) |
+| ![Salsa TVランチャー内のIPTVプレーヤー](docs/screenshots/iptv_player.png) | ![Salsa TVランチャーのアプリストア画面](docs/screenshots/store_screen.png) |
 
-| ゲームポータル | ダウンローダー (`Downloader`) |
+| ゲームポータル | ダウンローダー（Downloader） |
 | :---: | :---: |
-| ![ゲームポータル](docs/screenshots/gaming_portals.png) | ![Downloader](docs/screenshots/mini_downloader.png) |
+| ![Salsa TVランチャーのWebゲームポータル](docs/screenshots/gaming_portals.png) | ![Salsa TVランチャーのダウンローダー画面](docs/screenshots/mini_downloader.png) |
 
-| 設定＆TV ショートカット | スクリーンセーバーモード |
+| 設定とTVショートカット | アンビエントスクリーンセーバー |
 | :---: | :---: |
-| ![設定＆TV ショートカット](docs/screenshots/settings_screen.png) | ![スクリーンセーバー](docs/screenshots/screensaver_modes.jpg) |
+| ![設定画面とTVショートカット](docs/screenshots/settings_screen.png) | ![アンビエントスクリーンセーバーの各モード](docs/screenshots/screensaver_modes.jpg) |
 
-| ニュースセンター | ライブスポーツハブ |
+| ライブニュースセンター | ライブスポーツセンター |
 | :---: | :---: |
-| ![ニュースセンター](docs/screenshots/news_center.png) | ![ライブスポーツハブ](docs/screenshots/sports_hub.png) |
+| ![Salsa TVランチャーのライブニュースセンター](docs/screenshots/news_center.png) | ![Android TV上のライブスポーツセンター](docs/screenshots/sports_hub.png) |
 
-| 経済ダッシュボード | ライブ天気 |
+| 経済＆市場ダッシュボード | ライブ天気 |
 | :---: | :---: |
-| ![経済ダッシュボード](docs/screenshots/economic_dashboard.png) | ![ライブ天気](docs/screenshots/weather_screen.png) |
+| ![Android TV上の経済ダッシュボード](docs/screenshots/economic_dashboard.png) | ![Android TV上のライブ天気画面](docs/screenshots/weather_screen.png) |
 
-| ユニバーサル＆音声検索 | 使用モードの選択（テレビ / モバイル） |
+| 音声検索＆ユニバーサル検索 | TVモード / モバイルモードの選択 |
 | :---: | :---: |
-| ![ユニバーサル＆音声検索](docs/screenshots/voice_search.png) | ![使用モードの選択（テレビ / モバイル）](docs/screenshots/mode_selection.png) |
+| ![Salsa TVランチャーのユニバーサル検索＆音声検索](docs/screenshots/voice_search.png) | ![TVモードまたはモバイルモードの選択](docs/screenshots/mode_selection.png) |
 
-| ホーム画面のライブニュースティッカー |
+| 下部ライブティッカー |
 | :---: |
-| ![ホーム画面のライブニュースティッカー](docs/screenshots/home_news_ticker.png) |
+| ![ホーム画面下部のライブニュースティッカー](docs/screenshots/home_news_ticker.png) |
 
 | モバイルモード設定 | モバイルモードのランチャー |
 | :---: | :---: |
-| <img src="docs/screenshots/mobile_settings.png" width="280" alt="モバイルモード設定" /> | <img src="docs/screenshots/mobile_home.png" width="280" alt="モバイルモードのランチャー" /> |
+| <img src="docs/screenshots/mobile_settings.png" width="280" alt="Salsa TVランチャーのモバイルモード設定" /> | <img src="docs/screenshots/mobile_home.png" width="280" alt="スマートフォン上のモバイルモードで動作するSalsa TVランチャー" /> |
 
 </div>
 
 ---
 
-## 📥 APK のダウンロードとインストール
+## インストール
 
-> ℹ️ **プラットフォームに関する注記**: Salsa TV Launcher は **Android TV、Google TV、TV Box**（D-Pad リモコン操作）でネイティブ動作し、内蔵の **モバイルモード**（タッチドラッグ並べ替え、縦/横/自動回転、枠なしアプリアイコン、縦画面下部固定ドック／横画面サイドドック）により **Android スマートフォンおよびタブレット** にも対応しています。ローカル ADB `Launcher Manager` やリモコンショートカットは TV 向け機能であり、スマートフォンでは標準の Android ホーム設定からデフォルトランチャーを設定します。
+> **対応プラットフォームについて**: Salsa TVランチャーはAndroid TV、Google TV、TVボックスでネイティブに動作し、D-padリモコンを完全にサポートします。また、モバイルモードによりAndroidスマートフォンやタブレットにも対応しており、タッチドラッグによる並べ替え、縦向き・横向き・自動回転、フレームレスのスマホアプリ用アイコン、固定ドックやスワイプ式クイックアクセスバーを提供します。ローカルADBによるLauncher Managerやリモコンショートカットなど一部のTV専用ツールはTV向けに設計されています。スマートフォンやタブレットでは、Androidのデフォルトアプリ設定から標準ホームアプリとして指定してください。
 
-### 方法 1：APK を直接ダウンロード
-最新のリリース版 APK を Android TV またはモバイル端末に直接ダウンロードできます：
+### 方法1：直接APKダウンロード
 
-👉 **[最新の Salsa TV Launcher APK をダウンロード](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**  
-👉 **外部 Downloader 短縮リンク（AFTVnews コード `8829018`）**: **[https://aftv.news/8829018](https://aftv.news/8829018)** *（外部の第三者 URL 短縮サービス）*
+最新のAPKファイルをAndroid TVまたはモバイル端末にダウンロードします:
 
-### 方法 2：ADB 経由でインストール
+👉 **[Salsa TVランチャーの最新APKをダウンロード](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**
+
+👉 **Downloaderアプリ用短縮コード（AFTVnewsコード 8829018）**: [https://aftv.news/8829018](https://aftv.news/8829018) *(Downloader用外部リンク)*
+
+### 方法2：ADB経由でインストール
+
 ```bash
-# Android TV の IP アドレスに接続
-adb connect <お使いのTVのIPアドレス>:5555
+# Android TVのIPアドレスに接続
+adb connect <YOUR_TV_IP_ADDRESS>:5555
 
-# APK をインストール
+# APKファイルをインストール
 adb install -r salsa-tv-launcher.apk
 ```
 
-### 方法 3：デフォルトランチャーに設定（ローカル ADB 版 `Launcher Manager`）
-1. **設定 > システム＆TV ショートカット** から **Launcher Manager** を開きます（スマートフォンでは Android のホームアプリ設定を使用）。
-2. TV 画面の 3 ステップウィザードに従い、**開発者向けオプションとネットワークデバッグ** を有効にして **接続** → **HOME に設定** を選択してください（安全警告およびワンクリック復元機能付き）。
+### 方法3：デフォルトホームアプリに設定
+
+PC不要で内蔵のローカルADBツール「Launcher Manager」を使用します:
+
+1. Salsa TVランチャー内の「設定 > システム＆TVショートカット」を開き、「Launcher Manager」を選択します。スマートフォンの場合は、Androidの「デフォルトアプリ」設定から設定してください。
+2. 3ステップのTVウィザードに従います：開発者向けオプションとUSB/ネットワークデバッグを有効化し、「接続」を押して（TV上で「常に許可」を一度承認）、「ホームに設定（Set as HOME）」を押します。
+
+純正ランチャーを無効化する前にセキュリティ警告が表示されます。ワンクリックでいつでも元の純正ランチャーに戻すことができます。
 
 ---
 
-## 🎮 リモコンショートカット
+## リモコンショートカット一覧
 
-| リモコンキー | 動作 |
+| リモコンキー | 操作内容 |
 | :--- | :--- |
-| **十字キー (D-Pad)** | アプリ、チャンネル、設定を高速移動。 |
-| **OK / 中央キー** | 選択したアプリを起動または IPTV チャンネルを再生。 |
-| **OK 長押し** | アプリ・チャンネル管理メニュー（並べ替え、PIN ロック、非表示、ゲーム分類、情報/アンインストール）。 |
-| **数字キー (`0–9`)** | **クイック選局**: ホーム、チャンネル一覧、プレーヤー上でチャンネル番号を直接入力（`OK` で確定、`戻る` で訂正）。 |
-| **メニュー (`☰` 三本線)** | 画面連動：ホームでは **設定**、IPTV では **IPTV 設定**（`INFO`/`GUIDE` で OSD 表示）、Web/ゲームでは **仮想マウス** を切り替え。 |
-| **音声 / アシスタント (`🎤`)** | ユニバーサル音声検索を開きます。 |
-| **設定キー** | 上部バー設定に応じてクイックコントロールセンターまたは設定を開きます。 |
-| **戻るボタン** | 前の画面に戻るか、システムへ抜けずにホーム画面へ安全に留まります。 |
-| **ダブルタップ (`Double-tap • 2×`)** | **キッズモード保護**: 設定、メニュー (`☰`)、プロフィール、IPTV、または `OK` 長押しの1回目は2秒間ヒントを表示し、2回目で PIN 画面を開きます。 |
+| **D-pad 方向キー** | アプリ、チャンネル、設定間の素早く滑らかな移動。 |
+| **OK / D-pad 中央** | 選択したアプリの起動、またはIPTVチャンネルの再生。 |
+| **OKボタン長押し** | アプリまたはチャンネルの管理メニューを開く：並べ替え、PIN保護、非表示、ゲームへの移動、アプリ情報、アンインストール。 |
+| **数字キー（0〜9）** | クイック数字選局：ホーム画面、チャンネル一覧、またはプレーヤーから直接IPTVチャンネル番号にジャンプ。OKで確定、Backで修正。 |
+| **メニューボタン（☰）** | コンテキスト対応：ホーム画面からは設定を開き、IPTVプレーヤー内ではIPTV設定を開き（INFOやGUIDEはオーバーレイを開く）、Webやゲームポータルでは仮想マウスモードを切り替え。 |
+| **音声 / Google アシスタント（🎤）** | アプリ、IPTVチャンネル、Webクエリを網羅するユニバーサル音声検索を起動。 |
+| **設定キー（KEYCODE_SETTINGS）** | トップバーのアイコン設定に応じて、コントロールセンターを開くか直接設定画面に遷移。 |
+| **戻るボタン（Back）** | 前の画面に戻る。またはOSに終了することなくホーム画面に留まる。 |
+| **ダブルタップ（2×）** | キッズモード保護：設定、メニュー、プロファイル、IPTV、またはOK長押しの初回の押しで2秒間のヒントを表示。2秒以内の2回目の押しでPINダイアログを表示。 |
 
 ---
 
-## 🛠️ 技術スタック
+## 技術仕様
 
-* **言語**: [Kotlin](https://kotlinlang.org/)
-* **UI フレームワーク**: [Jetpack Compose (Material 3)](https://developer.android.com/jetpack/compose)
-* **アーキテクチャ**: MVVM + Coroutines & StateFlow
+* **開発言語**: [Kotlin](https://kotlinlang.org/)
+* **UIフレームワーク**: [Jetpack Compose (Material 3)](https://developer.android.com/jetpack/compose)
+* **アーキテクチャ**: MVVM（Coroutines ＆ StateFlow）
 * **画像読み込み**: [Coil](https://coil-kt.github.io/coil/)
 * **メディア再生**: [Media3 / ExoPlayer](https://developer.android.com/media/media3)
 
 ---
 
-## 📬 サポートとお問い合わせ
+## サポート＆お問い合わせ
 
-Salsa TV Launcher は無料で便利なツールです。サポート、ご質問、ご提案については 📧 [osamasalsaps@gmail.com](mailto:osamasalsaps@gmail.com) までご連絡ください。
+Salsa TVランチャーは完全無料です。サポート、ご質問、ご提案は以下のメールアドレスまでお気軽にお寄せください： [osamasalsaps@gmail.com](mailto:osamasalsaps@gmail.com).
 
 ---
 
-## 📄 ライセンスと著作権
+## ライセンスと著作権
 
-設計・開発：**© Osama Salsa**  
-このリポジトリでは、公式ビルド済み APK、多言語ドキュメント、更新履歴、スクリーンショット、および検証済み OTA 更新マニフェスト（`version.json`）を提供しています。
+設計・開発：© Osama Salsa。本リポジトリでは公式ビルド済みAPK、多言語ドキュメント、変更履歴、スクリーンショット、署名済み自動アップデートメタデータ（version.json）をホストしています。
 
 <div align="center">
-  <sub>世界中のユーザーにクリーンで高速、広告のないランチャー体験をお届けするために ❤️ を込めて制作。</sub>
+  <sub>世界中のユーザーに向けて、清潔で高速、広告のないホーム画面体験を提供するために作られました。</sub>
 </div>
