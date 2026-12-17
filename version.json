@@ -1,6 +1,6 @@
 {
   "versionCode": 63,
-  "versionName": "5.41",
+  "versionName": "5.40",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
   "sha256": "139deefd27eeec049f80ddf2a0b55772febe3ab5a2af8739372e17c731b70dac",
   "changelog": "Salsa TV Launcher v5.41 - Integrated Open-EPG sports country feeds with automated EPG match broadcast search across dual IPTV sources (IPTV-Org and Free-Codecs); enhanced bilingual team and match name matching via EPG schedules.",
