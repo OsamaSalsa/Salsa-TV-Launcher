@@ -1,9 +1,19 @@
 {
-  "versionCode": 63,
-  "versionName": "5.40",
-  "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "139deefd27eeec049f80ddf2a0b55772febe3ab5a2af8739372e17c731b70dac",
-  "changelog": "Salsa TV Launcher v5.41 - Integrated Open-EPG sports country feeds with automated EPG match broadcast search across dual IPTV sources (IPTV-Org and Free-Codecs); enhanced bilingual team and match name matching via EPG schedules.",
-  "mandatory": false,
-  "apkChunks": 4
+  "versionCode": 66,
+  "versionName": "5.44",
+  "apkUrl": "salsa-tv-launcher.apk",
+  "sha256": "a4609c0a6c7ca87d7f12ff3b2b6d0683a1c6d4150f9d3b1459108f5c74e1100e",
+  "size": 6722656,
+  "chunks": [
+    "chunk_01.txt",
+    "chunk_02.txt",
+    "chunk_03.txt"
+  ],
+  "changelog": [
+    "إضافة الأدوات المصغرة (Widgets) بالمنطقة العلوية فوق التطبيقات في وضع الموبايل وإخفاؤها عند التمرير مع إزالة بطاقات معلومات الجهاز من وضع الموبايل",
+    "إضافة قائمة الضغط الطويل على الشاشة الرئيسية بخياري إضافة مجلد وإضافة ودجت في وضع الموبايل، وعرض التطبيقات مباشرة بدون مجلدات في وضع التلفاز",
+    "دعم الضغط الطويل على الودجت لخياري الحذف أو تغيير الإعدادات عند توفرها",
+    "تفعيل التنقل بالريموت داخل قسمي الترتيب والهدافين بشاشة الرياضة وتوسيع قائمة الهدافين لأكثر من 5 لاعبين",
+    "تحسينات الشارت الاقتصادي وإضافة الأطر الزمنية 5m و15m وروابط EPG في IPTV"
+  ]
 }
