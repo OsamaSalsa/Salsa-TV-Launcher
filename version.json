@@ -1,8 +1,8 @@
 {
   "versionCode": 66,
   "versionName": "5.44",
-  "apkUrl": "salsa-tv-launcher.apk",
-  "sha256": "a4609c0a6c7ca87d7f12ff3b2b6d0683a1c6d4150f9d3b1459108f5c74e1100e",
+  "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
+  "sha256": "5b6fa339a604d62ed843689fa2509897c84c75b61d7fa590fdd83bf374bb5f5f",
   "size": 6722656,
   "chunks": [
     "chunk_01.txt",
