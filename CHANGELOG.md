@@ -4,6 +4,12 @@
 
 ---
 
+## Version 5.50
+- 📱 **Mobile Mode Multi-Page Home (LTR & RTL)**: Added full ordered Home pages in Mobile Mode—starting on the **Home** page (the only page displaying the bottom category dock), with a swipeable **Leading Section** page before Home (Weather, News, Economy, or Sports in full view), a **Favorite Channels** page right after Home, and expandable **Widget Pages** with long-press **Manage Pages** reordering.
+- 🧒 **Mobile Kids Mode Themes**: Brought Kids Mode's themed wallpapers and playful palettes (`Unicorn`, `Garden`, `Space`, `Dino`) to Mobile Mode with circular app/portal icons.
+- 🌐 **Dual Web Bookmark Icons & Dedicated Mobile Icons**: Automatically saves both a TV banner icon and a square Mobile app icon whenever adding websites, showing crisp Mobile icons in Mobile Mode while keeping TV icons intact on TV Mode, alongside custom circular icons for web portals, YouTube, Store, and Downloader.
+- 🧩 **Smart Space-Aware Widgets & Enlarged Mobile Clock**: Restricted widgets strictly outside the Apps area, added real-time available space checks with smart compact width/height sizing so multiple widgets share the same screen cleanly, enlarged the Mobile Mode clock with a full unclipped top bar menu, and added a compact side options menu on widget long-press.
+
 ## Version 5.40
 - 🎨 **Multi-Theme Dashboards (Economy, Sports, Weather & News)**: Added in-page Theme Pickers with 3 switchable layouts on every dashboard—including **Hero Spotlight** & **Terminal Grid** in Economy, **Dark Broadcast** & **Editorial Spotlight** in Sports (with unlimited football league selection), **Open Sky Horizon** & **Glass Bento Grid** over the live animated sky in Weather, and **Editorial Horizon** & **Split Headline Desk** in News—fully responsive in both Landscape and Portrait orientations.
 - 🌐 **32-Language Localization & Language-Linked IPTV/EPG**: Expanded full UI, News (5 sections), and Sports sources across 11 new languages (**Deutsch (Österreich)**, **Nederlands (België)**, **မြန်မာ**, **עברית**, **Dansk**, **Suomi**, **Norsk**, **Bahasa Melayu**, **Svenska**, **Filipino**, **ລາວ**), added a 365Scores-ordered language selector with live remote flags, automatic **Sports** playlist activation from Sports Watch/IPTV actions, and language-matched `iptv-org` playlists paired with linked `open-epg.com` XMLTV guides.

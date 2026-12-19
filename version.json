@@ -1,19 +1,19 @@
 {
-  "versionCode": 66,
-  "versionName": "5.44",
+  "versionCode": 67,
+  "versionName": "5.50",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "5b6fa339a604d62ed843689fa2509897c84c75b61d7fa590fdd83bf374bb5f5f",
-  "size": 6722656,
+  "sha256": "4238a75f99a3b37db1ff166ff9c320e89fe0d6455fbf82c3d4652aad9ddf1831",
+  "size": 7009288,
   "chunks": [
     "chunk_01.txt",
     "chunk_02.txt",
-    "chunk_03.txt"
+    "chunk_03.txt",
+    "chunk_04.txt"
   ],
   "changelog": [
-    "إضافة الأدوات المصغرة (Widgets) بالمنطقة العلوية فوق التطبيقات في وضع الموبايل وإخفاؤها عند التمرير مع إزالة بطاقات معلومات الجهاز من وضع الموبايل",
-    "إضافة قائمة الضغط الطويل على الشاشة الرئيسية بخياري إضافة مجلد وإضافة ودجت في وضع الموبايل، وعرض التطبيقات مباشرة بدون مجلدات في وضع التلفاز",
-    "دعم الضغط الطويل على الودجت لخياري الحذف أو تغيير الإعدادات عند توفرها",
-    "تفعيل التنقل بالريموت داخل قسمي الترتيب والهدافين بشاشة الرياضة وتوسيع قائمة الهدافين لأكثر من 5 لاعبين",
-    "تحسينات الشارت الاقتصادي وإضافة الأطر الزمنية 5m و15m وروابط EPG في IPTV"
+    "Added ordered multi-page Home in Mobile Mode with automatic LTR/RTL mirroring: an optional Leading Section page (Weather, News, Economy, or Sports), the main Home start page (with the bottom category dock exclusively on Home), a Favorite Channels page, and expandable Widget pages with drag/reorder management",
+    "Added dual web bookmark icon saving (both TV banner icon and dedicated square Mobile icon) when adding websites, displaying crisp Mobile icons in Mobile Mode while keeping TV icons on TV Mode",
+    "Improved Mobile Mode Widgets placement and sizing: kept widgets strictly out of the Apps area, added space-aware page budget checks, and enabled smart compact width/height sizing so multiple widgets fit cleanly together on the same screen",
+    "Added dedicated Mobile Kids Mode themes matching each Kids Mode theme palette, enlarged the Mobile Mode clock with a full unclipped top bar menu, and generated dedicated icons for web portals, YouTube, Store, and Downloader"
   ]
 }
