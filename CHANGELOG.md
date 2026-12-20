@@ -4,6 +4,13 @@
 
 ---
 
+## Version 5.56
+> **Note**: if the update fails, enter this Downloader code: 8829018.
+
+- 🎮 **Full TV Remote Navigation**: Fixed D-Pad focus routing in both standard TV Mode and Kids TV Mode so pressing Up returns reliably to the Top Bar even when scrolled, Down/Up reaches the Portrait Quick Access Dock and bottom Live Ticker Bar, and Left/Right/OK navigates cleanly in and out of the Quick Access Edge Dock.
+- 🧒 **Mobile Kids Mode Enhancements**: Added a swipeable Favorite Channels page beside Kids Home, a playful Kids Bottom Dock, orientation-aware apps per row (`+2` in landscape), and completely removed Widgets across Kids Mode.
+- 🔄 **Seamless Upgrade Compatibility**: Signed compact release with the standard release key matching prior GitHub Releases so existing installations update cleanly without uninstalling, while retaining all Play Protect manifest and ProGuard fixes.
+
 ## Version 5.55
 > **Note**: if the update fails, enter this Downloader code: 8829018.
 
