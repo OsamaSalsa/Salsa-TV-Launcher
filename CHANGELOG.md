@@ -4,7 +4,7 @@
 
 ---
 
-## Version 5.23
+## Version 5.55
 > **Note**: if the update fails, enter this Downloader code: 8829018.
 
 - 🛡️ **Play Protect Compatibility Fixes**: Removed the unused privileged `BIND_APPWIDGET` manifest permission (app widgets already use the standard interactive `ACTION_APPWIDGET_BIND` flow), replaced aggressive packer-style ProGuard rules (`-repackageclasses ''`, `-overloadaggressively`, blank `-renamesourcefileattribute ""`) with standard Play-compatible R8 shrinking/optimization, and restored standard APK `dependenciesInfo` metadata.

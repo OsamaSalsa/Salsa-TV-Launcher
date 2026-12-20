@@ -14,7 +14,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.55-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,7 +37,7 @@
 6. **ໄສ້ກຳບັງ AdGuard DNS**: ການກັ່ນຕອງ DNS ພາຍໃນອຸປະກອນຜ່ານ VPN ດ້ວຍ 2 ໂໝດ: ບລັອກໂຄສະນາ ແລະ ຕົວຕິດຕາມ, ແລະ ໂໝດຄອບຄົວທີ່ປົກປ້ອງດ້ວຍລະຫັດ PIN. (ເວັບໄຊພາຍນອກ, YouTube ແລະ ປະຕູເກມອາດຈະຍັງສະແດງໂຄສະນາພາກສ່ວນທີສາມຂອງຕົນເອງ).
 7. **ຄົ້ນຫາດ້ວຍສຽງ ແລະ ຄົ້ນຫາແບບຄຸມເຄືອອັດສະລິຍະ**: ຄົ້ນຫາແອັບທີ່ຕິດຕັ້ງ, ຊ່ອງ IPTV, ລາຍການໃນຮ້ານຄ້າ ແລະ ຄຳຖາມເວັບ/YouTube ພ້ອມກັນໃນ 32 ພາສາ ໂດຍຮອງຮັບການພິມຜິດ.
 
-> ເບິ່ງປະຫວັດການອັບເດດທັງໝົດແຕ່ v3.1 ເຖິງ v5.23 ໃນ [CHANGELOG.md](CHANGELOG.md) ແລະ ໃນ [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> ເບິ່ງປະຫວັດການອັບເດດທັງໝົດແຕ່ v3.1 ເຖິງ v5.55 ໃນ [CHANGELOG.md](CHANGELOG.md) ແລະ ໃນ [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 

@@ -14,7 +14,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.55-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,7 +37,7 @@
 6. **AdGuard DNS 安全防护盾**: 基于本地 VPN 的 DNS 过滤，提供两种模式：广告与追踪拦截，以及受 PIN 码保护的家庭模式。（外部网站、YouTube 及游戏门户可能仍会展示其自身的第三方广告）。
 7. **语音搜索与智能模糊搜索**: 同时跨 32 种语言搜索已安装应用、IPTV 频道、商店条目以及网页和 YouTube 查询，具备强大的拼写容错能力。
 
-> 查看从 v3.1 到 v5.23 的完整版本历史，请参阅 [CHANGELOG.md](CHANGELOG.md) 和 [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)。
+> 查看从 v3.1 到 v5.55 的完整版本历史，请参阅 [CHANGELOG.md](CHANGELOG.md) 和 [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)。
 
 ---
 
