@@ -14,7 +14,7 @@ Kotlin 및 Jetpack Compose로 제작. Android 8.0 이상(Android TV, Google TV, 
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.52-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,7 +37,7 @@ Kotlin 및 Jetpack Compose로 제작. Android 8.0 이상(Android TV, Google TV, 
 6. **AdGuard DNS 쉴드**: 로컬 VPN 기반 DNS 필터링. '광고 및 트래커 차단'과 'PIN 보호 패밀리 모드'의 두 가지 모드를 지원합니다. (외부 웹사이트, YouTube 및 게임 포털은 자체 타사 광고를 계속 표시할 수 있습니다).
 7. **음성 검색 및 지능형 퍼지 검색**: 설치된 앱, IPTV 채널, 스토어 항목, 웹 및 YouTube 검색 쿼리를 오타 교정 기능과 함께 32개 언어 전반에서 동시에 검색합니다.
 
-> v3.1부터 v5.52까지의 전체 버전 내역은 [CHANGELOG.md](CHANGELOG.md) 및 [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)에서 확인하세요.
+> v3.1부터 v5.23까지의 전체 버전 내역은 [CHANGELOG.md](CHANGELOG.md) 및 [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)에서 확인하세요.
 
 ---
 

@@ -14,7 +14,7 @@ Binuo gamit ang Kotlin at Jetpack Compose. Tugma sa Android 8.0+ (Android TV, Go
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.52-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,7 +37,7 @@ Karamihan sa mga home screen ng smart TV ay puno ng mga promotional banner, auto
 6. **Kalasag ng AdGuard DNS**: Lokal na VPN-based DNS filter na may dalawang mode: Pagharang sa Mga Ad at Tracker at Protektado ng PIN na Family Mode. (Ang mga panlabas na website, YouTube, at mga portal ng laro ay maaaring magpakita pa rin ng kanilang sariling mga third-party na ad).
 7. **Paghahanap gamit ang Boses at Matalinong Fuzzy Search**: Sabay-sabay na naghahanap sa mga naka-install na app, channel ng IPTV, mga entry sa Store, at mga query sa web o YouTube sa 32 wika na may pagpaparaya sa maling baybay.
 
-> Tingnan ang buong kasaysayan ng bersyon mula v3.1 hanggang v5.52 sa [CHANGELOG.md](CHANGELOG.md) at sa [Mga Paglabas sa GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Tingnan ang buong kasaysayan ng bersyon mula v3.1 hanggang v5.23 sa [CHANGELOG.md](CHANGELOG.md) at sa [Mga Paglabas sa GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 

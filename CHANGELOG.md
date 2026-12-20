@@ -4,6 +4,14 @@
 
 ---
 
+## Version 5.23
+> **Note**: if the update fails, enter this Downloader code: 8829018.
+
+- 🛡️ **Play Protect Compatibility Fixes**: Removed the unused privileged `BIND_APPWIDGET` manifest permission (app widgets already use the standard interactive `ACTION_APPWIDGET_BIND` flow), replaced aggressive packer-style ProGuard rules (`-repackageclasses ''`, `-overloadaggressively`, blank `-renamesourcefileattribute ""`) with standard Play-compatible R8 shrinking/optimization, and restored standard APK `dependenciesInfo` metadata.
+- 📺 **Curated `iptv-epg.org` Country Guides**: Added 62 verified country XMLTV EPG guides from `iptv-epg.org` filtered strictly to countries whose primary/official language is supported by the app—disabled by default so nothing downloads until you enable it, with per-profile Enable/Disable and Delete controls and countries matching the current app language listed first.
+- 📦 **Smaller APK & Unused Resource Cleanup**: Removed 1,956 orphaned string entries across 33 locales and deduplicated 1,476 identical entries from `de-rAT` and `nl-rBE` regional overlays (zero translations lost via Android fallback) while keeping all wallpapers, backgrounds, animations, and Weather effects at full quality.
+- ⚡ **Speed & Allocation Optimizations**: Hoisted repeated `Regex` compilations out of hot polling/helper paths (`SystemTechInfoStrip`, `WebViewUtils`, `KidsModeTheme`, `AmbientScreensaverOverlay`) and verified clean TV Mode vs Mobile Mode settings separation.
+
 ## Version 5.52
 > **Note**: If the update fails, enter this Downloader code: **8829018**.
 

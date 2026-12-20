@@ -14,7 +14,7 @@ Creado con Kotlin y Jetpack Compose. Compatible con Android 8.0+ (Android TV, Go
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.52-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.23-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,7 +37,7 @@ La mayoría de las pantallas de inicio de smart TV están saturadas de banners p
 6. **Escudo AdGuard DNS**: Filtro DNS local basado en VPN con dos modos: Bloqueo de anuncios y rastreadores y Modo Familiar protegido por PIN. (Los sitios web externos, YouTube y portales de juegos pueden mostrar su propia publicidad de terceros).
 7. **Búsqueda por voz y búsqueda difusa**: Busca simultáneamente en aplicaciones instaladas, canales IPTV, entradas de la Tienda y consultas en la web o YouTube en 32 idiomas con tolerancia a erratas.
 
-> Consulta el historial completo de versiones de v3.1 a v5.52 en [CHANGELOG.md](CHANGELOG.md) y en [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Consulta el historial completo de versiones de v3.1 a v5.23 en [CHANGELOG.md](CHANGELOG.md) y en [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 

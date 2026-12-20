@@ -1,9 +1,9 @@
 {
-  "versionCode": 69,
-  "versionName": "5.52",
+  "versionCode": 70,
+  "versionName": "5.23",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "98109325d1f0fbe394f25d99cac5399e9a363ad2c393f9664946b58fcaa7f18a",
-  "size": 7064288,
+  "sha256": "a66667cade78550707f9b031cbc5f4d25be143449ff8716088ca545afb0f3c59",
+  "size": 7055492,
   "chunks": [
     "chunk_01.txt",
     "chunk_02.txt",
@@ -11,6 +11,6 @@
     "chunk_04.txt"
   ],
   "changelog": [
-    "If the update fails, enter this Downloader code: 8829018"
+    "if the update fails, enter this Downloader code: 8829018."
   ]
 }
