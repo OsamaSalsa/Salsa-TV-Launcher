@@ -4,7 +4,9 @@
 
 ---
 
-## Version 5.51
+## Version 5.52
+> **Note**: If the update fails, enter this Downloader code: **8829018**.
+
 - 📱 **Mobile Touch Drag-to-Reorder & Cross-Page Move**: Smooth touch drag-and-drop for apps in Mobile Mode category drawer and inline section—pick up apps by finger long-press with live animated slot swapping (`Modifier.animateItem()`), lifted floating preview, continuous gesture loop with edge-hold auto-flip (~450ms dwell to adjacent category in LTR and RTL), bottom category tab hover drop, and instant optimistic state commit.
 - 🧩 **Mobile Widget Finger Drag & Persistent Placement**: Full touch drag-to-reorder for widgets with smooth lifted ghost tile following the finger, generous drop zone matching, persistent visibility (fixing the bug where widgets disappeared after reordering), and touch long-press options menu.
 - 🔒 **PIN Code App Lock & Hide from Mobile App Icons**: Mobile Mode long-press on any app icon in the category drawer opens options to lock with PIN code, unlock, hide from the launcher, move category, open, or view app info.

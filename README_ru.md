@@ -14,7 +14,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.51-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.52-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,7 +37,7 @@
 6. **Щит AdGuard DNS**: Локальный DNS-фильтр на базе VPN с двумя режимами: «Блокировка рекламы и трекеров» и «Семейный режим с защитой PIN-кодом». Внешние сайты, YouTube и игровые порталы могут по-прежнему отображать собственную стороннюю рекламу.
 7. **Голосовой и нечеткий поиск**: Одновременный поиск среди установленных приложений, каналов IPTV, записей Магазина и запросов в сети или YouTube на 32 языках с устойчивостью к опечаткам.
 
-> Полную историю версий от v3.1 до v5.51 смотрите в [CHANGELOG.md](CHANGELOG.md) и в [релизах GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Полную историю версий от v3.1 до v5.52 смотрите в [CHANGELOG.md](CHANGELOG.md) и в [релизах GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
