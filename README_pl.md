@@ -14,7 +14,7 @@ Zbudowany w języku Kotlin i Jetpack Compose. Zgodny z Androidem 8.0+ (Android T
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.35-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.51-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,7 +37,7 @@ Większość ekranów głównych Smart TV jest przepełniona banerami promocyjny
 6. **Tarcza AdGuard DNS**: Lokalny filtr DNS oparty na VPN z dwoma trybami: Blokowanie reklam i trackerów oraz Tryb rodzinny chroniony kodem PIN. (Zewnętrzne witryny, YouTube i portale z grami mogą nadal wyświetlać własne reklamy stron trzecich).
 7. **Wyszukiwanie głosowe i inteligentne wyszukiwanie rozmyte**: Przeszukuje jednocześnie zainstalowane aplikacje, kanały IPTV, wpisy w Sklepie oraz zapytania w sieci lub YouTube w 32 językach z tolerancją na literówki.
 
-> Zobacz pełną historię wersji od v3.1 do v5.35 w pliku [CHANGELOG.md](CHANGELOG.md) oraz na stronie [Wydań GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Zobacz pełną historię wersji od v3.1 do v5.51 w pliku [CHANGELOG.md](CHANGELOG.md) oraz na stronie [Wydań GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
@@ -56,7 +56,7 @@ Większość ekranów głównych Smart TV jest przepełniona banerami promocyjny
 
 * **Szybkie równoległe wstępne ładowanie**: Pakiety aplikacji, ikony i banery są dekodowane jednocześnie na procesorach wielordzeniowych podczas uruchamiania, zapewniając błyskawiczną reakcję.
 * **Płynne przejścia w 60 kl./s**: Sprzętowe przejścia zaznaczenia graphicsLayer trwają zaledwie 110 ms, a lekkie gradienty radialne zapewniają płynne przewijanie nawet na podstawowych przystawkach TV.
-* **Niewielki rozmiar (około 5.2 MB)**: Optymalizacja kodu R8, kompresja banerów WebP i brak zbędnych plików zapewniają niezwykle lekki rozmiar instalacji. Aplikacja nie uruchamia w tle żadnych usług analitycznych ani śledzących.
+* **Niewielki rozmiar (około ~6.7 MB)**: Optymalizacja kodu R8, kompresja banerów WebP i brak zbędnych plików zapewniają niezwykle lekki rozmiar instalacji. Aplikacja nie uruchamia w tle żadnych usług analitycznych ani śledzących.
 
 ---
 

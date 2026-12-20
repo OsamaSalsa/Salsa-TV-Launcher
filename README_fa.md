@@ -14,7 +14,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.35-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.51-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -39,7 +39,7 @@
 6. **سپر AdGuard DNS**: فیلترینگ محلی DNS مبتنی بر VPN با دو حالت: مسدودسازی تبلیغات و ردیاب‌ها، و حالت خانواده محافظت‌شده با پین کد. (سایت‌های خارجی، یوتیوب و پورتال‌های بازی ممکن است همچنان تبلیغات شخص ثالث خود را نمایش دهند).
 7. **جستجوی صوتی و جستجوی فازی هوشمند**: جستجوی همزمان میان برنامه‌های نصب‌شده، کانال‌های IPTV، موارد فروشگاه و درخواست‌های وب و یوتیوب در 32 زبان با تحمل خطاهای املایی.
 
-> تاریخچه کامل نسخه‌ها از v3.1 تا v5.35 را در [CHANGELOG.md](CHANGELOG.md) و در [انتشارهای GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) مشاهده کنید.
+> تاریخچه کامل نسخه‌ها از v3.1 تا v5.51 را در [CHANGELOG.md](CHANGELOG.md) و در [انتشارهای GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) مشاهده کنید.
 
 ---
 
@@ -58,7 +58,7 @@
 
 * **پیش‌بارگذاری موازی و سریع**: بسته‌های برنامه‌ها، آیکون‌ها و بنرها هنگام بوت روی پردازنده‌های چند هسته‌ای به‌طور همزمان رمزگشایی می‌شوند و سرعت پاسخگویی را حفظ می‌کنند.
 * **انتقال‌های نرم با نرخ 60 فریم در ثانیه**: انتقال‌های فوکوس شتاب‌یافته سخت‌افزاری از طریق graphicsLayer تنها 110 میلی‌ثانیه طول می‌کشد و گرادیان‌های سبک شعاعی حتی روی تی‌وی باکس‌های اقتصادی پیمایش را فوق‌العاده نرم نگه می‌دارند.
-* **حجم بسیار کم برنامه (حدود 5.2 مگابایت)**: بهینه‌سازی کد R8، فشرده‌سازی بنرها با فرمت WebP و حذف تمام فایل‌های بلااستفاده باعث شده حجم برنامه بسیار اندک باشد. هیچ پردازش ردیابی در پس‌زمینه اجرا نمی‌شود.
+* **حجم بسیار کم برنامه (حدود ~6.7 مگابایت)**: بهینه‌سازی کد R8، فشرده‌سازی بنرها با فرمت WebP و حذف تمام فایل‌های بلااستفاده باعث شده حجم برنامه بسیار اندک باشد. هیچ پردازش ردیابی در پس‌زمینه اجرا نمی‌شود.
 
 ---
 

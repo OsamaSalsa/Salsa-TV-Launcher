@@ -14,7 +14,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.35-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.51-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -39,7 +39,7 @@
 6. **درع AdGuard DNS**: مرشح DNS محلي عبر VPN بنمطين: حجب الإعلانات والتتبع و وضع العائلة المحمي برمز PIN. (قد تستمر المواقع الخارجية ويوتيوب وبوابات الألعاب في عرض إعلانات الطرف الثالث الخاصة بها).
 7. **البحث الصوتي والبحث التقريبي الذكي**: يبحث في التطبيقات المثبتة، وقنوات IPTV، وعناصر المتجر، واستعلامات الويب ويوتيوب في نفس الوقت، عبر نصوص 32 لغة، مع تحمّل الأخطاء الإملائية.
 
-> شاهد سجل الإصدارات الكامل من v3.1 إلى v5.35 في [CHANGELOG.md](CHANGELOG.md) وعلى [إصدارات GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> شاهد سجل الإصدارات الكامل من v3.1 إلى v5.51 في [CHANGELOG.md](CHANGELOG.md) وعلى [إصدارات GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
@@ -58,7 +58,7 @@
 
 * **تحميل مسبق متوازي وسريع**: تتم معالجة وفك تشفير حزم التطبيقات والأيقونات واللافتات بشكل متزامن عبر معالجات متعددة الأنوية عند الإقلاع، مما يبقي التشغيل سريع الاستجابة.
 * **انتقالات سلسة بمعدل 60 إطاراً في الثانية**: تستغرق انتقالات التركيز العتادية عبر graphicsLayer مدة 110 مللي ثانية فقط، وتبقي التدرجات المحيطية الخفيفة التمرير فائق السلاسة حتى على صناديق التلفاز الاقتصادية.
-* **حجم تطبيق مدمج وخفيف (حوالي 5.2 ميغابايت)**: تقليص الكود عبر R8، وضغط اللافتات بصيغة WebP، وعدم وجود أي ملفات غير مستخدمة تجعل التثبيت خفيفاً للغاية. لا يعمل أي نشاط تتبع أو تحليل في الخلفية.
+* **حجم تطبيق مدمج وخفيف (حوالي 6.7 ميغابايت)**: تقليص الكود عبر R8، وضغط اللافتات بصيغة WebP، وعدم وجود أي ملفات غير مستخدمة تجعل التثبيت خفيفاً للغاية. لا يعمل أي نشاط تتبع أو تحليل في الخلفية.
 
 ---
 

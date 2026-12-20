@@ -14,7 +14,7 @@ Xây dựng bằng Kotlin và Jetpack Compose. Tương thích với Android 8.0+
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.35-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.51-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,7 +37,7 @@ Hầu hết các màn hình chính Smart TV đều tràn ngập biểu ngữ qu�
 6. **Lá chắn AdGuard DNS**: Bộ lọc DNS cục bộ dựa trên VPN với hai chế độ: Chặn quảng cáo & theo dõi và Chế độ gia đình được bảo vệ bằng mã PIN. (Các trang web bên ngoài, YouTube và cổng trò chơi vẫn có thể hiển thị quảng cáo của bên thứ ba).
 7. **Tìm kiếm bằng giọng nói và tìm kiếm gần đúng thông minh**: Tìm kiếm đồng thời trong các ứng dụng đã cài đặt, kênh IPTV, mục trong Cửa hàng và truy vấn web hoặc YouTube bằng 32 ngôn ngữ với khả năng chịu lỗi chính tả cao.
 
-> Xem toàn bộ lịch sử phát hành từ v3.1 đến v5.35 trong [CHANGELOG.md](CHANGELOG.md) và trên [Bản phát hành GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Xem toàn bộ lịch sử phát hành từ v3.1 đến v5.51 trong [CHANGELOG.md](CHANGELOG.md) và trên [Bản phát hành GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
@@ -56,7 +56,7 @@ Hầu hết các màn hình chính Smart TV đều tràn ngập biểu ngữ qu�
 
 * **Tải trước song song siêu tốc**: Các gói ứng dụng, biểu tượng và biểu ngữ được giải mã đồng thời trên bộ xử lý đa lõi khi khởi động, giúp giao diện luôn phản hồi tức thì.
 * **Chuyển cảnh mượt mà 60fps**: Hiệu ứng chuyển tiêu điểm bằng phần cứng qua graphicsLayer chỉ mất 110 ms, và các dải màu nhẹ nhàng giúp thao tác cuộn luôn mượt mà ngay cả trên TV box cấu hình cơ bản.
-* **Kích thước nhỏ gọn (khoảng 5.2 MB)**: Tối ưu hóa mã nguồn bằng R8, nén biểu ngữ WebP và loại bỏ tài nguyên không dùng giúp dung lượng cài đặt cực nhẹ. Ứng dụng không chạy bất kỳ dịch vụ theo dõi hay phân tích nền nào.
+* **Kích thước nhỏ gọn (khoảng ~6.7 MB)**: Tối ưu hóa mã nguồn bằng R8, nén biểu ngữ WebP và loại bỏ tài nguyên không dùng giúp dung lượng cài đặt cực nhẹ. Ứng dụng không chạy bất kỳ dịch vụ theo dõi hay phân tích nền nào.
 
 ---
 

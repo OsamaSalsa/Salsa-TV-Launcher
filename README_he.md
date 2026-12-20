@@ -14,7 +14,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.35-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.51-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -39,7 +39,7 @@
 6. **מגן AdGuard DNS**: מסנן DNS מקומי מבוסס VPN עם שני מצבים: חסימת פרסומות ומעקב ומצב משפחתי מוגן ב-PIN. (אתרים חיצוניים, יוטיוב ופורטלי משחקים עשויים עדיין להציג פרסומות צד שלישי משלהם).
 7. **חיפוש קולי וחיפוש חכם עמום**: מחפש בו-זמנית באפליקציות מותקנות, ערוצי IPTV, רשומות בחנות ושאילתות באינטרנט או ביוטיוב ב-32 שפות עם סובלנות לשגיאות כתיב.
 
-> ראו את היסטוריית הגרסאות המלאה מ-v3.1 עד v5.35 ב-[CHANGELOG.md](CHANGELOG.md) וב[מהדורות GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> ראו את היסטוריית הגרסאות המלאה מ-v3.1 עד v5.51 ב-[CHANGELOG.md](CHANGELOG.md) וב[מהדורות GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
@@ -58,7 +58,7 @@
 
 * **טעינה מוקדמת מהירה ומקבילית**: חבילות אפליקציות, סמלים ובאנרים מעובדים בו-זמנית על פני מעבדים מרובי ליבות בעת ההפעלה, כך שהתגובה נשארת מיידית.
 * **מעברים חלקים ב-60 פריימים לשנייה**: מעברי פוקוס מואצי חומרה באמצעות graphicsLayer אורכים 110 אלפיות השנייה בלבד, ומעברי צבע עדינים שומרים על גלילה חלקה אפילו בסטרימרים בסיסיים.
-* **קובץ התקנה קומפקטי (כ-5.2 מגה-בייט)**: כיווץ קוד באמצעות R8, אופטימיזציית באנרים ב-WebP והסרת קבצים שאינם בשימוש שומרים על משקל התקנה מזערי. האפליקציה אינה מפעילה שירותי מעקב או ניתוח ברקע.
+* **קובץ התקנה קומפקטי (כ-~6.7 מגה-בייט)**: כיווץ קוד באמצעות R8, אופטימיזציית באנרים ב-WebP והסרת קבצים שאינם בשימוש שומרים על משקל התקנה מזערי. האפליקציה אינה מפעילה שירותי מעקב או ניתוח ברקע.
 
 ---
 

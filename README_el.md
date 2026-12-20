@@ -14,7 +14,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.35-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.51-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,7 +37,7 @@
 6. **Ασπίδα AdGuard DNS**: Τοπικό φίλτρο DNS μέσω VPN με δύο λειτουργίες: Αποκλεισμός διαφημίσεων και ιχνηλατών και Οικογενειακή λειτουργία με προστασία PIN. (Εξωτερικοί ιστότοποι, το YouTube και οι πύλες παιχνιδιών ενδέχεται να συνεχίσουν να εμφανίζουν διαφημίσεις τρίτων).
 7. **Φωνητική και έξυπνη ασαφής αναζήτηση**: Αναζητά ταυτόχρονα σε εγκατεστημένες εφαρμογές, κανάλια IPTV, καταχωρήσεις Καταστήματος και ερωτήματα ιστού ή YouTube σε 32 γλώσσες με ανοχή σε τυπογραφικά λάθη.
 
-> Δείτε το πλήρες ιστορικό εκδόσεων από v3.1 έως v5.35 στο [CHANGELOG.md](CHANGELOG.md) και στις [Κυκλοφορίες GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Δείτε το πλήρες ιστορικό εκδόσεων από v3.1 έως v5.51 στο [CHANGELOG.md](CHANGELOG.md) και στις [Κυκλοφορίες GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
@@ -56,7 +56,7 @@
 
 * **Γρήγορη παράλληλη προφόρτωση**: Τα πακέτα εφαρμογών, τα εικονίδια και τα banner αποκωδικοποιούνται ταυτόχρονα σε επεξεργαστές πολλαπλών πυρήνων κατά την εκκίνηση, διατηρώντας άμεση την απόκριση.
 * **Ομαλές μεταβάσεις στα 60 fps**: Οι μεταβάσεις εστίασης υλικού με graphicsLayer διαρκούν μόλις 110 ms, και οι ελαφριές ακτινικές διαβαθμίσεις διατηρούν την κύλιση ομαλή ακόμη και σε οικονομικά TV box.
-* **Συμπαγές μέγεθος (περίπου 5.2 MB)**: Η μείωση κώδικα R8, η βελτιστοποίηση banner σε WebP και η απουσία περιττών στοιχείων διατηρούν την εγκατάσταση εξαιρετικά ελαφριά. Η εφαρμογή δεν εκτελεί υπηρεσίες ανάλυσης ή παρακολούθησης στο παρασκήνιο.
+* **Συμπαγές μέγεθος (περίπου ~6.7 MB)**: Η μείωση κώδικα R8, η βελτιστοποίηση banner σε WebP και η απουσία περιττών στοιχείων διατηρούν την εγκατάσταση εξαιρετικά ελαφριά. Η εφαρμογή δεν εκτελεί υπηρεσίες ανάλυσης ή παρακολούθησης στο παρασκήνιο.
 
 ---
 

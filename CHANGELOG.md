@@ -4,6 +4,17 @@
 
 ---
 
+## Version 5.51
+- 📱 **Mobile Touch Drag-to-Reorder & Cross-Page Move**: Smooth touch drag-and-drop for apps in Mobile Mode category drawer and inline section—pick up apps by finger long-press with live animated slot swapping (`Modifier.animateItem()`), lifted floating preview, continuous gesture loop with edge-hold auto-flip (~450ms dwell to adjacent category in LTR and RTL), bottom category tab hover drop, and instant optimistic state commit.
+- 🧩 **Mobile Widget Finger Drag & Persistent Placement**: Full touch drag-to-reorder for widgets with smooth lifted ghost tile following the finger, generous drop zone matching, persistent visibility (fixing the bug where widgets disappeared after reordering), and touch long-press options menu.
+- 🔒 **PIN Code App Lock & Hide from Mobile App Icons**: Mobile Mode long-press on any app icon in the category drawer opens options to lock with PIN code, unlock, hide from the launcher, move category, open, or view app info.
+- 📺 **Minimalist Logo-Only Favorite Channels (Mobile Mode)**: Refined the Favorite Channels page into a clean 1:1 square channel logo grid using the primary app typography, removing outer text cards and shadows, and featuring tabular channel number badges.
+- 🎨 **Unified Primary App Typography & Centered Leading Switcher**: Unified fonts on Mobile Home pages (Favorite Channels and Leading Section selector) to use the primary app typography (`CairoFontFamily` in Arabic and default font system), and centered the section-switcher button at the top of the leading page.
+- 🗂️ **Hidden "All Apps" Category by Default & "Other" Fallback**: Hidden the "All Apps" category tab by default (and hidden the toggle in Live UI Settings Layout tab), while ensuring uncategorized apps automatically fall into the localized **Other** ("أخرى") section.
+- 📐 **Mobile Orientation-Aware Apps Per Row (+/- 2)**: Automatically adjusts apps per row by +/-2 when rotating between portrait and landscape (clamped between 3 and 7 apps per row) for optimal density.
+- 🌤️ **Weather Progressive Reveal Fix**: Guaranteed the first forecast cards appear immediately on initial page load in Mobile Mode portrait.
+- 📦 **Compact ~6.7 MB APK & Downloader Code 8829018**: Optimized APK size to ~6.7 MB with Downloader code `8829018` for direct TV/box installations.
+
 ## Version 5.50
 - 📱 **Mobile Mode Multi-Page Home (LTR & RTL)**: Added full ordered Home pages in Mobile Mode—starting on the **Home** page (the only page displaying the bottom category dock), with a swipeable **Leading Section** page before Home (Weather, News, Economy, or Sports in full view), a **Favorite Channels** page right after Home, and expandable **Widget Pages** with long-press **Manage Pages** reordering.
 - 🧒 **Mobile Kids Mode Themes**: Brought Kids Mode's themed wallpapers and playful palettes (`Unicorn`, `Garden`, `Space`, `Dino`) to Mobile Mode with circular app/portal icons.

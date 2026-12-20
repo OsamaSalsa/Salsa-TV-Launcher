@@ -14,7 +14,7 @@ Kotlin اور Jetpack Compose کے ساتھ تیار کردہ۔ Android 8.0+ (An
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.35-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.51-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -39,7 +39,7 @@ Kotlin اور Jetpack Compose کے ساتھ تیار کردہ۔ Android 8.0+ (An
 6. **AdGuard DNS شیلڈ**: مقامی VPN پر مبنی DNS فلٹرنگ دو طریقوں کے ساتھ: اشتہارات و ٹریکرز بلاکنگ اور پن کوڈ سے محفوظ فیملی موڈ۔ (بیرونی ویب سائٹس، یوٹیوب اور گیمنگ پورٹلز اپنے فریق ثالث کے اشتہارات دکھا سکتے ہیں)۔
 7. **وائس سرچ اور اسمارٹ فزی سرچ**: انسٹال شدہ ایپس، IPTV چینلز، اسٹور آئٹمز، اور ویب/یوٹیوب سوالات کو املا کی غلطیوں کی گنجائش کے ساتھ 32 زبانوں میں بیک وقت تلاش کرتا ہے۔
 
-> v3.1 سے v5.35 تک کی مکمل ریلیز ہسٹری [CHANGELOG.md](CHANGELOG.md) اور [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) پر دیکھیں۔
+> v3.1 سے v5.51 تک کی مکمل ریلیز ہسٹری [CHANGELOG.md](CHANGELOG.md) اور [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) پر دیکھیں۔
 
 ---
 
@@ -58,7 +58,7 @@ Kotlin اور Jetpack Compose کے ساتھ تیار کردہ۔ Android 8.0+ (An
 
 * **تیز ترین متوازی پری لوڈنگ**: بوٹ کے وقت ملٹی کور پروسیسرز پر ایپ پیکجز، آئیکنز اور بینرز متوازی طور پر ڈی کوڈ ہوتے ہیں، جس سے لانچر فوراً رسپانس دیتا ہے۔
 * **60 فریم فی سیکنڈ ہموار اینیمیشنز**: graphicsLayer کے ذریعے ہارڈ ویئر ایکسلریٹڈ فوکس ٹرانزیشن صرف 110ms لیتا ہے، اور ہلکے ریڈیل گریڈینٹس سستے ٹی وی باکسز پر بھی اسکرولنگ کو انتہائی ہموار رکھتے ہیں۔
-* **چھوٹا ایپ سائز (تقریباً 5.2 MB)**: R8 کوڈ کی اصلاح، WebP بینر کمپریشن اور غیر ضروری فائلوں کے خاتمے سے انسٹال سائز بہت کم رہتا ہے۔ بیک گراؤنڈ میں کوئی ٹریکنگ یا اینالیٹکس سروس نہیں چلتی۔
+* **چھوٹا ایپ سائز (تقریباً ~6.7 MB)**: R8 کوڈ کی اصلاح، WebP بینر کمپریشن اور غیر ضروری فائلوں کے خاتمے سے انسٹال سائز بہت کم رہتا ہے۔ بیک گراؤنڈ میں کوئی ٹریکنگ یا اینالیٹکس سروس نہیں چلتی۔
 
 ---
 

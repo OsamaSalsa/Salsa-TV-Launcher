@@ -14,7 +14,7 @@ Binuo gamit ang Kotlin at Jetpack Compose. Tugma sa Android 8.0+ (Android TV, Go
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.35-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.51-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,7 +37,7 @@ Karamihan sa mga home screen ng smart TV ay puno ng mga promotional banner, auto
 6. **Kalasag ng AdGuard DNS**: Lokal na VPN-based DNS filter na may dalawang mode: Pagharang sa Mga Ad at Tracker at Protektado ng PIN na Family Mode. (Ang mga panlabas na website, YouTube, at mga portal ng laro ay maaaring magpakita pa rin ng kanilang sariling mga third-party na ad).
 7. **Paghahanap gamit ang Boses at Matalinong Fuzzy Search**: Sabay-sabay na naghahanap sa mga naka-install na app, channel ng IPTV, mga entry sa Store, at mga query sa web o YouTube sa 32 wika na may pagpaparaya sa maling baybay.
 
-> Tingnan ang buong kasaysayan ng bersyon mula v3.1 hanggang v5.35 sa [CHANGELOG.md](CHANGELOG.md) at sa [Mga Paglabas sa GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Tingnan ang buong kasaysayan ng bersyon mula v3.1 hanggang v5.51 sa [CHANGELOG.md](CHANGELOG.md) at sa [Mga Paglabas sa GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
@@ -56,7 +56,7 @@ Karamihan sa mga home screen ng smart TV ay puno ng mga promotional banner, auto
 
 * **Mabilis na Parallel Preloading**: Ang mga package ng app, icon, at banner ay sabay-sabay na nade-decode sa mga multi-core CPU sa pagsisimula, kaya nananatiling mabilis ang pagtugon.
 * **Makinis na 60fps Transitions**: Ang hardware graphicsLayer focus transition ay tumatagal lamang ng 110 ms, at ang magaang radial gradient ay nagpapanatili ng maayos na pag-scroll kahit sa mga basic na TV box.
-* **Magaan na Build (humigit-kumulang 5.2 MB)**: Ang pagpapaliit ng code gamit ang R8, pag-optimize ng WebP banner, at pag-aalis ng mga hindi ginagamit na asset ay nagpapanatiling napakaliit ng pag-install. Walang background analytics o tracking services.
+* **Magaan na Build (humigit-kumulang ~6.7 MB)**: Ang pagpapaliit ng code gamit ang R8, pag-optimize ng WebP banner, at pag-aalis ng mga hindi ginagamit na asset ay nagpapanatiling napakaliit ng pag-install. Walang background analytics o tracking services.
 
 ---
 

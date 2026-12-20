@@ -14,7 +14,7 @@ Byggd med Kotlin och Jetpack Compose. Kompatibel med Android 8.0+ (Android TV, G
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.35-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.51-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,7 +37,7 @@ De flesta hemskärmar på smart-TV är överbelamrade med reklambanners, automat
 6. **AdGuard DNS-sköld**: Lokal VPN-baserad DNS-filtrering med två lägen: Annons- och spårningsblockering samt PIN-skyddat familjeläge. (Externa webbplatser, YouTube och spelportaler kan fortfarande visa sina egna tredjepartsannonser).
 7. **Röstsökning och smart oskarp sökning**: Söker samtidigt i installerade appar, IPTV-kanaler, butiksobjekt och sökfrågor för webb och YouTube över 32 språk med tolerans för stavfel.
 
-> Se hela versionshistoriken från v3.1 till v5.35 i [CHANGELOG.md](CHANGELOG.md) och på [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Se hela versionshistoriken från v3.1 till v5.51 i [CHANGELOG.md](CHANGELOG.md) och på [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 

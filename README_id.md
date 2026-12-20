@@ -14,7 +14,7 @@ Dibuat dengan Kotlin dan Jetpack Compose. Kompatibel dengan Android 8.0+ (Androi
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.35-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.51-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,7 +37,7 @@ Sebagian besar layar beranda smart TV dipenuhi banner promosi, pratinjau video o
 6. **Perisai AdGuard DNS**: Filter DNS lokal berbasis VPN dengan dua mode: Pemblokiran Iklan & Pelacak serta Mode Keluarga Dilindungi PIN. (Situs web eksternal, YouTube, dan portal game mungkin masih menampilkan iklan pihak ketiga mereka sendiri).
 7. **Pencarian Suara dan Pencarian Samar Cerdas**: Mencari aplikasi terpasang, saluran IPTV, entri Toko, serta kueri web atau YouTube secara bersamaan dalam 32 bahasa dengan toleransi kesalahan ketik.
 
-> Lihat riwayat rilis lengkap dari v3.1 hingga v5.35 di [CHANGELOG.md](CHANGELOG.md) dan di [Rilis GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Lihat riwayat rilis lengkap dari v3.1 hingga v5.51 di [CHANGELOG.md](CHANGELOG.md) dan di [Rilis GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
@@ -56,7 +56,7 @@ Sebagian besar layar beranda smart TV dipenuhi banner promosi, pratinjau video o
 
 * **Pramuat Paralel Cepat**: Paket aplikasi, ikon, dan banner didekodekan secara bersamaan di prosesor multi-core saat booting, menjaga peluncuran tetap responsif.
 * **Transisi Mulus 60fps**: Transisi fokus perangkat keras graphicsLayer hanya membutuhkan 110 ms, dan gradien ambient ringan menjaga pengguliran tetap mulus bahkan di kotak TV murah.
-* **Ukuran Ringkas (sekitar 5.2 MB)**: Penyusutan kode R8, optimasi banner WebP, dan ketiadaan aset tak terpakai menjaga ukuran unduhan tetap kecil. Aplikasi tidak menjalankan layanan analitik atau pelacakan di latar belakang.
+* **Ukuran Ringkas (sekitar ~6.7 MB)**: Penyusutan kode R8, optimasi banner WebP, dan ketiadaan aset tak terpakai menjaga ukuran unduhan tetap kecil. Aplikasi tidak menjalankan layanan analitik atau pelacakan di latar belakang.
 
 ---
 

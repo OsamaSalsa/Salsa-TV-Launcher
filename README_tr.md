@@ -14,7 +14,7 @@ Kotlin ve Jetpack Compose ile geliştirildi. Android 8.0+ (Android TV, Google TV
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.35-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.51-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,7 +37,7 @@ Kotlin ve Jetpack Compose ile geliştirildi. Android 8.0+ (Android TV, Google TV
 6. **AdGuard DNS Kalkanı**: İki moda sahip yerel VPN tabanlı DNS filtresi: Reklam ve Takipçi Engelleme ile PIN Korumalı Aile Modu. (Harici web siteleri, YouTube ve oyun portalları kendi üçüncü taraf reklamlarını göstermeye devam edebilir).
 7. **Sesli Arama ve Akıllı Yaklaşık Arama**: Yüklü uygulamalar, IPTV kanalları, Mağaza kayıtları ve web/YouTube sorgularını 32 dilde yazım hatalarına toleranslı olarak aynı anda arar.
 
-> v3.1'den v5.35'e kadar olan tüm sürüm geçmişini [CHANGELOG.md](CHANGELOG.md) dosyasında ve [GitHub Sürümleri](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) sayfasında bulabilirsiniz.
+> v3.1'den v5.51'e kadar olan tüm sürüm geçmişini [CHANGELOG.md](CHANGELOG.md) dosyasında ve [GitHub Sürümleri](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) sayfasında bulabilirsiniz.
 
 ---
 
@@ -56,7 +56,7 @@ Kotlin ve Jetpack Compose ile geliştirildi. Android 8.0+ (Android TV, Google TV
 
 * **Hızlı Paralel Ön Yükleme**: Uygulama paketleri, simgeler ve afişler açılışta çok çekirdekli işlemcilerde eşzamanlı olarak çözülür, böylece başlatma gecikmesiz kalır.
 * **60 fps Akıcı Geçişler**: Donanım tabanlı graphicsLayer odak geçişleri yalnızca 110 ms sürer ve hafif radyal gradyanlar temel seviye TV kutularında bile kaydırmayı pürüzsüz tutar.
-* **Kompakt Boyut (yaklaşık 5.2 MB)**: R8 kod küçültme, WebP afiş optimizasyonu ve kullanılmayan varlıkların kaldırılması kurulum boyutunu son derece küçük tutar. Uygulama arka planda hiçbir analiz veya takip hizmeti çalıştırmaz.
+* **Kompakt Boyut (yaklaşık ~6.7 MB)**: R8 kod küçültme, WebP afiş optimizasyonu ve kullanılmayan varlıkların kaldırılması kurulum boyutunu son derece küçük tutar. Uygulama arka planda hiçbir analiz veya takip hizmeti çalıştırmaz.
 
 ---
 
