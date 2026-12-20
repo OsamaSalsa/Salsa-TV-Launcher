@@ -4,6 +4,14 @@
 
 ---
 
+## Version 5.57
+> **Note**: if the update fails, enter this Downloader code: 8829018.
+
+- 📱 **Mobile Mode UI Polish**: Made the EPG Manager dialog responsive with full-width narrow actions and crisp single-line country code badges, fixed the User Profile Editor top bar so Save never collapses, wrapped quick presets/avatars/colors/section chips cleanly, and refined portrait Settings bottom bar labels.
+- 📺 **Reactive EPG Display & Extended Indexing**: Live EPG updates now sync immediately across IPTV, Home Favorite Channels, Mobile Favorite Channels, and Mobile Kids Favorite Channels, with expanded 24-program upcoming indexing across titles, subtitles, descriptions, and categories plus improved `tvg-id` and quality-tag channel matching.
+- 🔍 **EPG-Powered Global Search**: Universal Search now finds channels matching keywords from current and upcoming EPG programs (such as a league name for an upcoming match), highlighting live/upcoming status, time range, and matched program details.
+- 🛡️ **Clean Update & Play Protect Compatibility**: Built as signed compact release `v5.57` (`versionCode 73`) using the consistent release-compatible key with SHA-256 checksum verification, split `update_apk` chunks, and Play-compatible R8/manifest configuration for seamless block-free upgrades.
+
 ## Version 5.56
 > **Note**: if the update fails, enter this Downloader code: 8829018.
 

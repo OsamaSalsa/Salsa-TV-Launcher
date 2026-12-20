@@ -14,7 +14,7 @@ Gebouwd met Kotlin en Jetpack Compose. Compatibel met Android 8.0+ (Android TV, 
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.56-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.57-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,7 +37,7 @@ De meeste smart-tv-startschermen staan vol met reclamebanners, automatische vide
 6. **AdGuard DNS-schild**: Lokaal VPN-gebaseerd DNS-filter met twee modi: Blokkeren van advertenties en trackers en met PIN beveiligde gezinsmodus. (Externe websites, YouTube en gameportalen kunnen nog steeds eigen advertenties van derden tonen).
 7. **Spraakgestuurd en fuzzy zoeken**: Zoekt tegelijkertijd in geïnstalleerde apps, IPTV-kanalen, Store-items en web- of YouTube-zoekopdrachten in 32 talen met typfouttolerantie.
 
-> Bekijk de volledige releasegeschiedenis van v3.1 tot v5.56 in [CHANGELOG.md](CHANGELOG.md) en op [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Bekijk de volledige releasegeschiedenis van v3.1 tot v5.57 in [CHANGELOG.md](CHANGELOG.md) en op [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 

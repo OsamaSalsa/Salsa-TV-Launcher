@@ -14,7 +14,7 @@ Kotlin और Jetpack Compose से निर्मित। Android 8.0+ (Andr
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.56-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.57-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,7 +37,7 @@ Kotlin और Jetpack Compose से निर्मित। Android 8.0+ (Andr
 6. **AdGuard DNS शील्ड**: दो मोड के साथ स्थानीय VPN-आधारित DNS फ़िल्टरिंग: विज्ञापन और ट्रैकर ब्लॉकिंग, और पिन-संरक्षित फ़ैमिली मोड। (बाहरी वेबसाइट, YouTube और गेम पोर्टल अपने स्वयं के तीसरे पक्ष के विज्ञापन दिखाना जारी रख सकते हैं)।
 7. **वॉयस सर्च और स्मार्ट फ़ज़ी सर्च**: टाइपो सहनशीलता के साथ 32 भाषाओं में इंस्टॉल किए गए ऐप्स, IPTV चैनल, स्टोर आइटम और वेब/YouTube प्रश्नों को एक साथ खोजता है।
 
-> v3.1 से v5.56 तक का पूरा संस्करण इतिहास [CHANGELOG.md](CHANGELOG.md) और [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) पर देखें।
+> v3.1 से v5.57 तक का पूरा संस्करण इतिहास [CHANGELOG.md](CHANGELOG.md) और [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) पर देखें।
 
 ---
 
