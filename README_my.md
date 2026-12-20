@@ -14,7 +14,7 @@ Kotlin နှင့် Jetpack Compose ဖြင့် တည်ဆောက်�
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.55-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.56-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,7 +37,7 @@ Smart TV ပင်မမျက်နှာပြင် အများစုသ�
 6. **AdGuard DNS အကာအကွယ်**: စက်တွင်း VPN အခြေခံ DNS စစ်ထုတ်မှုစနစ်တွင် မုဒ် ၂ မျိုးပါဝင်သည်- ကြော်ငြာနှင့် ခြေရာခံမှုများ ပိတ်ပင်ခြင်း၊ နှင့် PIN ဖြင့် ကာကွယ်ထားသော မိသားစုမုဒ်။ (ပြင်ပဝဘ်ဆိုက်များ၊ YouTube နှင့် ဂိမ်းပေါ်တယ်များသည် ၎င်းတို့၏ ကိုယ်ပိုင် ပြင်ပကြော်ငြာများကို ဆက်လက်ပြသနိုင်ပါသည်)။
 7. **အသံဖြင့်ရှာဖွေမှုနှင့် စမတ် အနီးစပ်ဆုံးရှာဖွေမှု**: စက်ထဲသွင်းထားသော အက်ပ်များ၊ IPTV လိုင်းများ၊ စတိုးပစ္စည်းများနှင့် ဝဘ်/YouTube မေးခွန်းများကို စာလုံးပေါင်းအမှားခံနိုင်ရည်ဖြင့် ဘာသာစကား ၃၂ မျိုးလုံးတွင် တစ်ပြိုင်နက် ရှာဖွေပေးပါသည်။
 
-> v3.1 မှ v5.55 အထိ ဗားရှင်းမှတ်တမ်း အပြည့်အစုံကို [CHANGELOG.md](CHANGELOG.md) နှင့် [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) တွင် ကြည့်ရှုပါ။
+> v3.1 မှ v5.56 အထိ ဗားရှင်းမှတ်တမ်း အပြည့်အစုံကို [CHANGELOG.md](CHANGELOG.md) နှင့် [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) တွင် ကြည့်ရှုပါ။
 
 ---
 
