@@ -1,9 +1,9 @@
 {
-  "versionCode": 67,
-  "versionName": "5.50",
+  "versionCode": 68,
+  "versionName": "5.51",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "4238a75f99a3b37db1ff166ff9c320e89fe0d6455fbf82c3d4652aad9ddf1831",
-  "size": 7009288,
+  "sha256": "60bc5100a291e0f741ba81de0c10fab9b222b5418e7bc0198c596f8ad6f2a547",
+  "size": 7048060,
   "chunks": [
     "chunk_01.txt",
     "chunk_02.txt",
@@ -11,9 +11,6 @@
     "chunk_04.txt"
   ],
   "changelog": [
-    "Added ordered multi-page Home in Mobile Mode with automatic LTR/RTL mirroring: an optional Leading Section page (Weather, News, Economy, or Sports), the main Home start page (with the bottom category dock exclusively on Home), a Favorite Channels page, and expandable Widget pages with drag/reorder management",
-    "Added dual web bookmark icon saving (both TV banner icon and dedicated square Mobile icon) when adding websites, displaying crisp Mobile icons in Mobile Mode while keeping TV icons on TV Mode",
-    "Improved Mobile Mode Widgets placement and sizing: kept widgets strictly out of the Apps area, added space-aware page budget checks, and enabled smart compact width/height sizing so multiple widgets fit cleanly together on the same screen",
-    "Added dedicated Mobile Kids Mode themes matching each Kids Mode theme palette, enlarged the Mobile Mode clock with a full unclipped top bar menu, and generated dedicated icons for web portals, YouTube, Store, and Downloader"
+    "If the update fails, enter this Downloader code: 8829018"
   ]
 }
