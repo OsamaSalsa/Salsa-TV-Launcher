@@ -4,6 +4,15 @@
 
 ---
 
+## Version 5.58
+> **Note**: if the update fails, enter this Downloader code: 8829018.
+
+- ⚽ **Mobile Portrait Football Filter Side Menu**: Added a left-anchored side menu (`All`, leagues, and teams) in Mobile Mode portrait Football layout (staying on the physical left edge even in RTL) to filter displayed matches, standings, and headlines directly without opening Settings/Customize.
+- 📱 **Mobile Mode UI Consistency**: Hid the **TV Apps Only** option in Mobile Mode inside both Live UI Settings (`More` tab) and Quick Control Center while keeping TV Mode unchanged, and removed unused `showOnlyTvApps` members from `SettingsViewModel`.
+- 🇺🇸 **English EPG Ordering**: Prioritized United States (`us`) guides at the top of the Open-EPG list when the app language is English (`en`, `en-US`, `en-GB`).
+- 🛡️ **WebView Stability & Crash-Loop Protection**: Added conservative GPU repaint handling, dynamic `documentStart` registration deduplication/capping, rolling renderer crash circuit breaker, async consent cookie flushing, and safe WebView teardown across portals, Mini Downloader, and Ambient overlay.
+- 🧪 **Test Stability**: Eliminated an async DataStore emission race in the Glass Bento portrait Weather progressive reveal test (255/255 unit tests passing).
+
 ## Version 5.57
 > **Note**: if the update fails, enter this Downloader code: 8829018.
 
