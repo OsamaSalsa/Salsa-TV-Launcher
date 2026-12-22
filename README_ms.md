@@ -201,7 +201,6 @@ Aplikasi memaparkan amaran keselamatan sebelum menyahaktifkan pelancar asal kila
 | **Tekan lama OK** | Membuka menu pengurusan aplikasi dan saluran: susun semula, kunci PIN, sembunyikan, alih ke Permainan, maklumat aplikasi dan nyahpasang. |
 | **Kunci angka (0–9)** | Zapping saluran pantas: terus melompat ke nombor saluran IPTV dari Laman Utama, senarai saluran atau pemain. Tekan OK untuk sahkan atau Kembali untuk betulkan. |
 | **Kunci Menu (☰)** | Mengikut konteks: membuka Tetapan di Laman Utama, Tetapan IPTV dalam pemain (di mana INFO atau GUIDE membuka overlay) dan Mod Tetikus Maya dalam portal web dan permainan. |
-| **Suara / Google Assistant (🎤)** | Membuka carian suara sejagat merentas aplikasi, saluran IPTV dan carian web. |
 | **Kunci Tetapan (KEYCODE_SETTINGS)** | Membuka Pusat Kawalan Pantas atau terus ke Tetapan, bergantung pada pilihan bar atas anda. |
 | **Kembali (Back)** | Kembali ke skrin sebelumnya, atau kekal di Laman Utama tanpa keluar ke sistem pengendalian. |
 | **Ketik dua kali (2×)** | Perlindungan Mod Kanak-kanak: ketikan pertama pada Tetapan, Menu, Profil, IPTV atau tekan lama OK memaparkan petunjuk 2 saat. Ketikan kedua dalam 2 saat membuka dialog PIN. |

@@ -201,7 +201,6 @@ Aplikacja wyświetla ostrzeżenie bezpieczeństwa przed wyłączeniem domyślneg
 | **Długie naciśnięcie OK** | Otwiera menu zarządzania aplikacją i kanałem: zmiana kolejności, blokada PIN, ukrycie, przeniesienie do Gier, informacje o aplikacji i odinstalowanie. |
 | **Klawisze numeryczne (0–9)** | Szybkie przełączanie: natychmiastowe przejście do numeru kanału IPTV z ekranu głównego, listy kanałów lub odtwarzacza. Naciśnij OK, aby potwierdzić, lub Wstecz, aby poprawić. |
 | **Przycisk Menu (☰)** | Kontekstowy: otwiera Ustawienia na ekranie głównym, Ustawienia IPTV w odtwarzaczu (gdzie INFO lub GUIDE przełącza nakładkę odtwarzacza) oraz Tryb Wirtualnej Myszy na portalach www i w grach. |
-| **Głos / Asystent Google (🎤)** | Otwiera uniwersalne wyszukiwanie głosowe w aplikacjach, kanałach IPTV i zapytaniach internetowych. |
 | **Przycisk ustawień (KEYCODE_SETTINGS)** | Otwiera szybkie Centrum sterowania lub przechodzi bezpośrednio do Ustawień, zależnie od wybranej opcji górnego paska. |
 | **Wstecz (Back)** | Wraca do poprzedniego ekranu lub zatrzymuje się na ekranie głównym bez wychodzenia do systemu. |
 | **Podwójne dotknięcie (2×)** | Ochrona Trybu Dziecięcego: pierwsze naciśnięcie Ustawień, Menu, Profili, IPTV lub długie OK wyświetla 2-sekundową podpowiedź. Drugie naciśnięcie w ciągu 2 sekund otwiera okno wprowadzania kodu PIN. |

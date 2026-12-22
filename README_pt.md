@@ -201,7 +201,6 @@ O aplicativo exibe um aviso de segurança antes de desativar o inicializador pad
 | **Pressão longa em OK** | Abre o menu de gerenciamento de app e canal: reorganizar, bloquear por PIN, ocultar, mover para Jogos, dados do app e desinstalar. |
 | **Teclas numéricas (0–9)** | Troca rápida de canais: vá direto para o número do canal IPTV na tela Inicial, na lista de canais ou no player. Pressione OK para confirmar ou Voltar para corrigir. |
 | **Menu (☰)** | Contextual: abre Configurações na tela Inicial, Configurações de IPTV no reprodutor (onde INFO ou GUIDE ativam a interface do player) e Modo Mouse Virtual em portais web e jogos. |
-| **Voz / Google Assistente (🎤)** | Abre a busca universal por voz em apps, canais IPTV e consultas da web. |
 | **Tecla de configurações (KEYCODE_SETTINGS)** | Abre a Central de Controle rápido ou vai direto para as Configurações, conforme sua preferência na barra superior. |
 | **Voltar (Back)** | Retorna à tela anterior ou permanece na tela Inicial sem fechar para o sistema. |
 | **Toque duplo (2×)** | Proteção do Modo Infantil: o primeiro clique em Configurações, Menu, Perfis, IPTV ou pressão longa em OK mostra um aviso de 2 segundos. O segundo clique em até 2 segundos abre a caixa de diálogo do PIN. |

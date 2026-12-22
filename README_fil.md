@@ -201,7 +201,6 @@ Nagpapakita ang app ng babala sa kaligtasan bago i-disable ang stock launcher ng
 | **Matagal na pindot sa OK** | Binubuksan ang menu ng pamamahala ng app at channel: muling ayusin, i-lock sa PIN, itago, ilipat sa Mga Laro, impormasyon ng app, at i-uninstall. |
 | **Mga pindutan ng numero (0–9)** | Mabilis na pagpapalit ng channel: direktang tumalon sa numero ng channel ng IPTV mula sa Home, listahan ng channel, o player. Pindutin ang OK upang kumpirmahin o Bumalik upang iwasto. |
 | **Pindutan ng Menu (☰)** | Kontekstuwal: binubuksan ang Mga Setting sa Home, Mga Setting ng IPTV sa player (kung saan binubuksan ng INFO o GUIDE ang overlay), at Virtual Mouse Mode sa mga web portal at laro. |
-| **Boses / Google Assistant (🎤)** | Binubuksan ang pangkalahatang paghahanap gamit ang boses sa mga app, channel ng IPTV, at mga query sa web. |
 | **Pindutan ng mga setting (KEYCODE_SETTINGS)** | Binubuksan ang Quick Control Center o direktang pumupunta sa Mga Setting, depende sa iyong kagustuhan para sa itaas na bar. |
 | **Bumalik (Back)** | Bumabalik sa nakaraang screen o nananatili sa Home nang hindi lumalabas sa operating system. |
 | **Double-tap (2×)** | Proteksyon sa Kids Mode: ang unang pindot sa Mga Setting, Menu, Profile, IPTV, o matagal na OK ay nagpapakita ng 2-segundong paalala. Ang pangalawang pindot sa loob ng 2 segundo ay nagbubukas ng dialog ng PIN. |

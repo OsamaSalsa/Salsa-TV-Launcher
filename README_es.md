@@ -201,7 +201,6 @@ La aplicación muestra un aviso de seguridad antes de deshabilitar el lanzador d
 | **Pulsación larga de OK** | Abre el menú de gestión de aplicaciones y canales: reordenar, bloqueo por PIN, ocultar, mover a Juegos, información de la app y desinstalar. |
 | **Teclas numéricas (0–9)** | Cambio rápido de canal: salta directamente al número de canal IPTV desde Inicio, la lista de canales o el reproductor. Pulsa OK para confirmar o Atrás para corregir. |
 | **Menú (☰)** | Contextual: abre Ajustes en Inicio, Ajustes IPTV en IPTV (donde INFO o GUIDE alternan la interfaz del reproductor) y Modo Ratón Virtual en portales web y juegos. |
-| **Voz / Asistente de Google (🎤)** | Abre la búsqueda universal por voz en apps, canales IPTV y consultas web. |
 | **Tecla de ajustes (KEYCODE_SETTINGS)** | Abre el Centro de control rápido o va directamente a Ajustes, según tu preferencia para la barra superior. |
 | **Atrás (Back)** | Vuelve a la pantalla anterior o permanece en Inicio sin salir al sistema operativo. |
 | **Doble pulsación (2×)** | Protección del Modo Niños: la primera pulsación en Ajustes, Menú, Perfiles, IPTV o pulsación larga de OK muestra un aviso de 2 segundos. Una segunda pulsación dentro de esos 2 segundos abre el diálogo de PIN. |

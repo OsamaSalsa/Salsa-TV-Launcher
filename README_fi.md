@@ -201,7 +201,6 @@ Sovellus näyttää turvallisuusvaroituksen ennen laitteen alkuperäisen käynni
 | **Pitkä OK-painallus** | Avaa sovelluksen tai kanavan hallintavalikko: järjestä, PIN-lukitus, piilota, siirrä peleihin, sovellustiedot ja poista asennus. |
 | **Numeropainikkeet (0–9)** | Nopea numeronvaihto: siirry suoraan mihin tahansa IPTV-kanavanumeroon aloitusnäytöstä, kanavaluettelosta tai soittimesta. Vahvista painamalla OK ja korjaa painamalla Takaisin. |
 | **Valikkopainike (☰)** | Kontekstuaalinen: avaa asetukset aloitusnäytöstä, IPTV-asetukset soittimessa (jossa INFO tai GUIDE avaa soittimen peittokuvan) sekä virtuaalihiiren verkko- ja peliportaaleissa. |
-| **Äänipainike / Google Assistant (🎤)** | Avaa universaali äänihaku sovelluksista, IPTV-kanavista ja verkkokyselyistä. |
 | **Asetuspainike (KEYCODE_SETTINGS)** | Avaa pikavalintakeskuksen tai siirtyy suoraan asetuksiin yläpalkin kuvakevalinnasta riippuen. |
 | **Takaisin-painike (Back)** | Palaa edelliseen näyttöön tai pysy aloitusnäytössä poistumatta järjestelmään. |
 | **Kaksoisnapautus (2×)** | Suojaus lapsitilassa: ensimmäinen painallus Asetukset-, Valikko-, Profiilit- tai IPTV-painikkeeseen tai pitkä OK näyttää 2 sekunnin vihjeen. Toinen painallus 2 sekunnin sisällä avaa PIN-valintaikkunan. |

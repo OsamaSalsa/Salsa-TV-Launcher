@@ -201,7 +201,6 @@ L'applicazione visualizza un avviso di sicurezza prima di disattivare il launche
 | **Pressione prolungata di OK** | Apre il menu di gestione di app e canali: riordina, blocco con PIN, nascondi, sposta in Giochi, informazioni app e disinstalla. |
 | **Tasti numerici (0–9)** | Zapping rapido: salta direttamente al numero del canale IPTV dalla Home, dalla lista canali o dal player. Premi OK per confermare o Indietro per correggere. |
 | **Menu (☰)** | Contestuale: apre Impostazioni nella Home, Impostazioni IPTV nel player (dove INFO o GUIDE apre l'overlay del lettore) e Modalità Mouse Virtuale nei portali web e giochi. |
-| **Voce / Google Assistant (🎤)** | Apre la ricerca vocale universale tra app, canali IPTV e query sul web. |
 | **Tasto impostazioni (KEYCODE_SETTINGS)** | Apre il Centro di controllo rapido o va direttamente a Impostazioni, in base alla tua preferenza per la barra superiore. |
 | **Indietro (Back)** | Ritorna alla schermata precedente o rimane nella Home senza uscire al sistema operativo. |
 | **Doppio tocco (2×)** | Protezione Modalità Bambini: la prima pressione su Impostazioni, Menu, Profili, IPTV o pressione prolungata di OK mostra un promemoria per 2 secondi. Una seconda pressione entro 2 secondi apre il dialogo del PIN. |

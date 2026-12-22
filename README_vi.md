@@ -201,7 +201,6 @@ Sử dụng công cụ Launcher Manager tích hợp qua ADB cục bộ mà khôn
 | **Nhấn giữ OK** | Mở menu quản lý ứng dụng và kênh: sắp xếp lại, khóa PIN, ẩn, chuyển sang Trò chơi, thông tin ứng dụng và gỡ cài đặt. |
 | **Các phím số (0–9)** | Chuyển kênh nhanh: nhảy trực tiếp tới số kênh IPTV từ Trang chủ, danh sách kênh hoặc trình phát. Nhấn OK để xác nhận hoặc Quay lại để sửa đổi. |
 | **Phím Menu (☰)** | Theo ngữ cảnh: mở Cài đặt tại Trang chủ, Cài đặt IPTV trong trình phát (nơi INFO hoặc GUIDE bật lớp phủ) và Chế độ Chuột ảo trong cổng web và trò chơi. |
-| **Giọng nói / Google Assistant (🎤)** | Mở tính năng tìm kiếm bằng giọng nói tổng hợp trên ứng dụng, kênh IPTV và truy vấn web. |
 | **Phím cài đặt (KEYCODE_SETTINGS)** | Mở nhanh Trung tâm điều khiển hoặc chuyển thẳng tới Cài đặt, tùy theo tùy chọn thanh trên cùng của bạn. |
 | **Quay lại (Back)** | Trở về màn hình trước đó, hoặc giữ nguyên ở Trang chủ mà không thoát ra hệ điều hành. |
 | **Chạm hai lần (2×)** | Bảo vệ Chế độ Trẻ em: lần nhấn đầu tiên vào Cài đặt, Menu, Hồ sơ, IPTV hoặc nhấn giữ OK sẽ hiển thị gợi ý trong 2 giây. Lần nhấn thứ hai trong vòng 2 giây sẽ mở hộp thoại nhập mã PIN. |

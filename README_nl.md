@@ -201,7 +201,6 @@ De app toont een veiligheidswaarschuwing voordat de standaard fabriekslauncher w
 | **Lang indrukken van OK** | Opent het menu voor app- en kanaalbeheer: herschikken, PIN-vergrendeling, verbergen, verplaatsen naar Games, app-info en verwijderen. |
 | **Cijfertoetsen (0–9)** | Snel zappen: spring direct naar een IPTV-kanaalnummer vanaf Start, de zenderlijst of de speler. Druk op OK om te bevestigen of Terug om aan te passen. |
 | **Menutoets (☰)** | Contextgevoelig: opent Instellingen op de startpagina, IPTV-instellingen in de speler (waar INFO of GUIDE de speleroverlay schakelt) en Virtuele muismodus in webportalen en games. |
-| **Spraak / Google Assistent (🎤)** | Opent universeel spraakgestuurd zoeken naar apps, IPTV-kanalen en webvragen. |
 | **Instellingentoets (KEYCODE_SETTINGS)** | Opent het snelle bedieningspaneel of gaat direct naar Instellingen, afhankelijk van uw voorkeur voor de bovenbalk. |
 | **Terug (Back)** | Keert terug naar het vorige scherm of blijft op de startpagina zonder het systeem te verlaten. |
 | **Dubbeltikken (2×)** | Kindermodusbescherming: de eerste druk op Instellingen, Menu, Profielen, IPTV of lang OK toont een hint van 2 seconden. Een tweede druk binnen 2 seconden opent het PIN-dialoogvenster. |

@@ -201,7 +201,6 @@ Uygulama, fabrika başlatıcısını devre dışı bırakmadan önce bir güvenl
 | **OK tuşuna uzun basma** | Uygulama ve kanal yönetim menüsünü açar: yeniden sıralama, PIN kilidi, gizleme, Oyunlara taşıma, uygulama bilgisi ve kaldırma. |
 | **Sayı tuşları (0–9)** | Hızlı kanal geçişi: Ana ekrandan, kanal listesinden veya oynatıcıdan doğrudan kanal numarasına atlayın. Onaylamak için OK'e, düzeltmek için Geri'ye basın. |
 | **Menü tuşu (☰)** | Bağlama duyarlı: Ana ekranda Ayarları, oynatıcıda IPTV Ayarlarını (INFO veya GUIDE oynatıcı katmanını açar) ve web portalları ile oyunlarda Sanal Fare Modunu açar. |
-| **Ses / Google Asistan (🎤)** | Uygulamalar, IPTV kanalları ve web aramaları arasında evrensel sesli aramayı açar. |
 | **Ayar tuşu (KEYCODE_SETTINGS)** | Üst çubuk tercihinize bağlı olarak Hızlı Kontrol Merkezini açar veya doğrudan Ayarlara gider. |
 | **Geri (Back)** | Önceki ekrana döner veya işletim sistemine çıkmadan Ana Ekranda kalır. |
 | **Çift dokunma (2×)** | Çocuk Modu koruması: Ayarlar, Menü, Profiller, IPTV veya uzun OK tuşuna ilk basışta 2 saniyelik bir ipucu gösterilir. 2 saniye içinde ikinci basış PIN iletişim kutusunu açar. |

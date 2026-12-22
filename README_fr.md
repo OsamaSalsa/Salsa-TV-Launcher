@@ -201,7 +201,6 @@ L'application affiche un avertissement de sécurité avant de désactiver le lan
 | **Appui long sur OK** | Ouvre le menu de gestion de l'application ou de la chaîne : réorganiser, verrouiller par code PIN, masquer, déplacer dans Jeux, infos de l'app et désinstaller. |
 | **Touches numériques (0–9)** | Zapping numérique direct : accédez directement au numéro de chaîne IPTV depuis l'accueil, la liste des chaînes ou le lecteur. Appuyez sur OK pour valider ou Retour pour corriger. |
 | **Menu (☰)** | Contextuel : ouvre les Paramètres sur l'accueil, les Réglages IPTV dans le lecteur (où INFO ou GUIDE bascule l'interface du lecteur) et le Mode Souris Virtuelle dans les portails web et jeux. |
-| **Voix / Google Assistant (🎤)** | Ouvre la recherche vocale universelle parmi les applications, chaînes IPTV et requêtes web. |
 | **Touche paramètres (KEYCODE_SETTINGS)** | Ouvre le Centre de contrôle rapide ou mène directement aux Paramètres, selon votre réglage de la barre supérieure. |
 | **Retour (Back)** | Revient à l'écran précédent, ou reste sur l'accueil sans quitter vers le système. |
 | **Double appui (2×)** | Protection du Mode Enfants : le premier appui sur Paramètres, Menu, Profils, IPTV ou appui long sur OK affiche un rappel de 2 secondes. Un second appui dans les 2 secondes ouvre la boîte de dialogue du code PIN. |

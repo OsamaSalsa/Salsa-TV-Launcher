@@ -201,7 +201,6 @@ Aplikasi menampilkan peringatan keamanan sebelum menonaktifkan peluncur bawaan p
 | **Tekan lama OK** | Membuka menu manajemen aplikasi dan saluran: susun ulang, kunci PIN, sembunyikan, pindahkan ke Game, info aplikasi, dan hapus instalasi. |
 | **Tombol angka (0–9)** | Zapping saluran cepat: langsung lompat ke nomor saluran IPTV dari Beranda, daftar saluran, atau pemutar. Tekan OK untuk konfirmasi atau Kembali untuk mengoreksi. |
 | **Tombol Menu (☰)** | Kontekstual: membuka Pengaturan di Beranda, Pengaturan IPTV di pemutar (di mana INFO atau GUIDE membuka overlay) dan Mode Mouse Virtual di portal web dan game. |
-| **Suara / Google Assistant (🎤)** | Membuka pencarian suara universal di seluruh aplikasi, saluran IPTV, dan pencarian web. |
 | **Tombol Pengaturan (KEYCODE_SETTINGS)** | Membuka Pusat Kontrol Cepat atau langsung ke Pengaturan, sesuai preferensi bilah atas Anda. |
 | **Kembali (Back)** | Kembali ke layar sebelumnya, atau tetap di Beranda tanpa keluar ke sistem operasi. |
 | **Ketuk dua kali (2×)** | Perlindungan Mode Anak: ketukan pertama pada Pengaturan, Menu, Profil, IPTV, atau tekan lama OK menampilkan petunjuk 2 detik. Ketukan kedua dalam 2 detik membuka dialog PIN. |

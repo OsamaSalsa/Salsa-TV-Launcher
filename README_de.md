@@ -201,7 +201,6 @@ Die App zeigt eine Sicherheitswarnung an, bevor sie den Werkslauncher deaktivier
 | **Langes Drücken von OK** | Öffnet das App- und Kanalverwaltungsmenü: Neu anordnen, PIN-Sperre, Ausblenden, Zu Spielen verschieben, App-Info und Deinstallieren. |
 | **Zifferntasten (0–9)** | Schnelle Kanalwahl: Springen Sie von Start, Kanalliste oder Player direkt zu einer Kanalnummer. Drücken Sie OK zum Bestätigen oder Zurück zum Korrigieren. |
 | **Menütaste (☰)** | Kontextabhängig: Öffnet Einstellungen auf der Startseite, IPTV-Einstellungen im Player (wo INFO oder GUIDE das Player-Overlay umschaltet) und virtuellen Mausmodus in Webportalen und Spielen. |
-| **Sprache / Google Assistant (🎤)** | Öffnet die universelle Sprachsuche nach Apps, IPTV-Kanälen und Webinhalten. |
 | **Einstellungstaste (KEYCODE_SETTINGS)** | Öffnet das Schnellkontrollzentrum oder führt direkt zu den Einstellungen, je nach oberer Leisteneinstellung. |
 | **Zurück (Back)** | Kehrt zum vorherigen Bildschirm zurück oder bleibt auf dem Startbildschirm ohne das System zu verlassen. |
 | **Doppel-Tippen (2×)** | Kindermodus-Schutz: Der erste Druck auf Einstellungen, Menü, Profile, IPTV oder langes OK zeigt einen 2-Sekunden-Hinweis. Ein zweiter Druck innerhalb von 2 Sekunden öffnet den PIN-Dialog. |

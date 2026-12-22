@@ -201,7 +201,6 @@ The app shows a safety warning before it disables the stock launcher. You can re
 | **Long Press OK** | Opens the App and Channel Management menu: reorder, PIN lock, hide, move to Games, App Info, and uninstall. |
 | **Number keys (`0–9`)** | **Quick channel zap**: jump to any IPTV channel number from Home, the Channel Browser, or the Player. Press `OK` to confirm and `Back` to edit. |
 | **Menu (`☰`)** | Context-aware: opens **Settings** on Home, **IPTV Settings** in IPTV (where `INFO` or `GUIDE` toggles the player overlay), and **Virtual Mouse Mode** in Web Portals and Games. |
-| **Voice / Google Assistant (`🎤`)** | Opens Universal Voice Search across apps, IPTV channels, and web queries. |
 | **Settings key (`KEYCODE_SETTINGS`)** | Opens the Quick Control Center or goes directly to Settings, depending on your Top Bar icon preference. |
 | **Back** | Returns to the previous screen, or stays on Home without exiting to the OS. |
 | **Double-tap (`2×`)** | **Kids Mode protection**: the first press on Settings, Menu, Profiles, IPTV, or Long-Press `OK` shows a 2-second hint. A second press within 2 seconds opens the PIN dialog. |

@@ -201,7 +201,6 @@ Appen visar en säkerhetsvarning innan den inaktiverar enhetens ursprungliga sta
 | **Långt tryck på OK** | Öppna hanteringsmenyn för app eller kanal: sortera, PIN-lås, dölj, flytta till spel, appinfo och avinstallera. |
 | **Sifferknappar (0–9)** | Snabbt sifferbyte: hoppa till valfritt IPTV-kanalnummer direkt från hemskärmen, kanallistan eller spelaren. Tryck på OK för att bekräfta och Back för att rätta. |
 | **Menyknapp (☰)** | Kontextuell: öppnar inställningar från hemskärmen, IPTV-inställningar i IPTV-spelaren (där INFO eller GUIDE öppnar spelaröverlägget) samt virtuellt musstöd i webb- och spelportaler. |
-| **Röstknapp / Google Assistent (🎤)** | Öppna universell röstsökning över appar, IPTV-kanaler och webbfrågor. |
 | **Inställningsknapp (KEYCODE_SETTINGS)** | Öppnar snabbkontrollcentret eller går direkt till inställningar, beroende på ditt ikonval i toppfältet. |
 | **Tillbaka-knapp (Back)** | Återgå till föregående skärm eller stanna kvar på hemskärmen utan att avsluta till systemet. |
 | **Dubbeltryck (2×)** | Skydd i barnläge: det första trycket på Inställningar, Meny, Profiler, IPTV eller långt tryck på OK visar en 2-sekunders ledtråd. Det andra trycket inom 2 sekunder öppnar PIN-dialogen. |
