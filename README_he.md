@@ -10,11 +10,9 @@
 
 ![מסך הבית של Salsa TV Launcher ב-Android TV](docs/screenshots/home_he.jpg)
 
-![בחר במצב טלוויזיה או נייד בעת הגדרת Salsa TV Launcher](docs/screenshots/mode_selection.png)
-
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.57-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -38,8 +36,9 @@
 5. **ארבעה פורטלי משחקים וסימניות אינטרנט**: שחקו במשחקי אינטרנט HTML5 עם תמיכה בעכבר וירטואלי ב-CrazyGames, Poki, Playhop ו-EasyGames (easy-games.io). סימניות האינטרנט כוללות את TechnoBaldy, YouTube Kids TV, Google ואתרים מותאמים אישית, עם הורדה אוטומטית של סמלים ברזולוציה גבוהה והפעלת מקלדת אוטומטית בשדות טקסט.
 6. **מגן AdGuard DNS**: מסנן DNS מקומי מבוסס VPN עם שני מצבים: חסימת פרסומות ומעקב ומצב משפחתי מוגן ב-PIN. (אתרים חיצוניים, יוטיוב ופורטלי משחקים עשויים עדיין להציג פרסומות צד שלישי משלהם).
 7. **חיפוש קולי וחיפוש חכם עמום**: מחפש בו-זמנית באפליקציות מותקנות, ערוצי IPTV, רשומות בחנות ושאילתות באינטרנט או ביוטיוב ב-32 שפות עם סובלנות לשגיאות כתיב.
+8. **מרכז התראות, תזכורות ויומן Google Calendar**: פתחו מסמל הפעמון בסרגל העליון לתצוגת **חודש מלא**, **יום מלא (24 שעות)** ו**תזכורות קרובות**. צרו או ערכו אירועים עם **שעון מעורר מקושר** או כ**אירוע בלבד**, סנכרנו חשבון Google Calendar נפרד לכל פרופיל (יומן המכשיר או קישור `.ics`), הוסיפו אוטומטית חגים דתיים ולאומיים מ-Google לפי מדינה והסתירו פריטים בלי למחוק.
 
-> ראו את היסטוריית הגרסאות המלאה מ-v3.1 עד v5.57 ב-[CHANGELOG.md](CHANGELOG.md) וב[מהדורות GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> ראו את היסטוריית הגרסאות המלאה מ-v3.1 עד v5.58 ב-[CHANGELOG.md](CHANGELOG.md) וב[מהדורות GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
@@ -93,6 +92,7 @@
 * **מרכז חדשות חי**: פריסת כרטיסים מלאה ב-5 קטגוריות ללא כפילויות ב-32 שפות, עם מקריא חדשות קולי אופציונלי (TTS).
 * **לוח כלכלי**: מדדי שוק בזמן אמת, שערי חליפין ומדדים פיננסיים בממשק נקי ומותאם לטלוויזיה.
 * **מרכז ספורט חי ל-9 ענפים (365Scores)**: תוצאות חיות, הסתברויות ניצחון, טבלאות ליגה, מלכי שערים, כותרות ורקעי אצטדיון דינמיים לכדורגל, כדורסל, טניס, כדוריד, כדורעף, פוטבול אמריקאי, הוקי קרח, בייסבול ורוגבי.
+* **התראות ו-Google Calendar**: מתכנן חודשי, יומי (24 שעות) ותזכורות מהסרגל העליון, עם התראות מעורר מקושרות, סנכרון לכל פרופיל, חגים אוטומטיים מ-Google והסתרה ללא מחיקה.
 
 ---
 
@@ -114,6 +114,8 @@ Salsa TV Launcher אינו מכיל שום ספריות מעקב או אנליט
 | `REQUEST_DELETE_PACKAGES` | משמש רק כאשר לוחצים במפורש על הסר התקנה במנהל האחסון או בניהול האפליקציות. |
 | `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | משמש רק בעת הפעלת מגן AdGuard DNS / הגנת המשפחה המקומי, המנתב שאילתות DNS מקומית ללא שרתים חיצוניים. |
 | `RECEIVE_BOOT_COMPLETED` | מפעיל את הלאנצ'ר ומשחזר את מגן ה-DNS האופציונלי לאחר הפעלה מחדש של המכשיר. |
+| `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, `VIBRATE` | אופציונלי. משמש רק בעת הצמדת שעון מעורר לתזכורת של אירוע ביומן. |
+| `READ_CALENDAR` & `WRITE_CALENDAR` | אופציונלי. משמש רק כאשר פרופיל מחבר את חשבון ה-Google Calendar שלו במכשיר. |
 
 ---
 
@@ -145,9 +147,9 @@ Salsa TV Launcher אינו מכיל שום ספריות מעקב או אנליט
 | :---: | :---: |
 | ![לוח כלכלי ב-Android TV](docs/screenshots/economic_dashboard.png) | ![מסך מזג אוויר חי ב-Android TV](docs/screenshots/weather_screen.png) |
 
-| חיפוש קולי ואוניברסלי | בחר במצב טלוויזיה או נייד |
-| :---: | :---: |
-| ![חיפוש אוניברסלי וקולי ב-Salsa TV Launcher](docs/screenshots/voice_search.png) | ![בחר במצב טלוויזיה או נייד](docs/screenshots/mode_selection.png) |
+| חיפוש קולי ואוניברסלי |
+| :---: |
+| ![חיפוש אוניברסלי וקולי ב-Salsa TV Launcher](docs/screenshots/voice_search.png) |
 
 | מבזק חדשות חי תחתון |
 | :---: |

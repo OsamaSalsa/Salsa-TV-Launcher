@@ -10,11 +10,9 @@ Dibina dengan Kotlin dan Jetpack Compose. Serasi dengan Android 8.0+ (Android TV
 
 ![Skrin utama Salsa TV Launcher pada Android TV](docs/screenshots/home_ms.jpg)
 
-![Pilih mod TV atau Mudah Alih semasa menyediakan Salsa TV Launcher](docs/screenshots/mode_selection.png)
-
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.57-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,8 +34,9 @@ Kebanyakan skrin utama smart TV dipenuhi sepanduk promosi, pratonton video autom
 5. **Empat Portal Permainan dan Penanda Web**: Main permainan web HTML5 dengan sokongan tetikus maya di CrazyGames, Poki, Playhop dan EasyGames (easy-games.io). Penanda web merangkumi TechnoBaldy, YouTube Kids TV, Google dan tapak tersuai, dengan pemuatan ikon HD automatik dan papan kekunci automatik pada medan input.
 6. **Perisai AdGuard DNS**: Penapis DNS tempatan berasaskan VPN dengan dua mod: Penyekatan Iklan & Penjejak dan Mod Keluarga Dilindungi PIN. (Laman web luar, YouTube dan portal permainan masih boleh memaparkan iklan pihak ketiga mereka sendiri).
 7. **Carian Suara dan Carian Samar Pintar**: Mencari aplikasi terpasang, saluran IPTV, entri Gedung dan carian web atau YouTube serentak dalam 32 bahasa dengan toleransi kesilapan ejaan.
+8. **Pusat Pemberitahuan, Peringatan & Google Calendar**: Buka daripada ikon loceng di bar atas untuk paparan **Bulan Penuh**, **Hari Penuh (24 jam)** dan **Peringatan Akan Datang**. Cipta atau sunting acara dengan **Penggera Dipautkan** atau **Acara Sahaja**, segerakkan akaun Google Calendar berasingan bagi setiap profil (kalendar peranti atau pautan `.ics`), tambah cuti keagamaan dan kebangsaan Google secara automatik serta sembunyikan tanpa memadam.
 
-> Lihat sejarah keluaran penuh dari v3.1 hingga v5.57 dalam [CHANGELOG.md](CHANGELOG.md) dan di [Keluaran GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Lihat sejarah keluaran penuh dari v3.1 hingga v5.58 dalam [CHANGELOG.md](CHANGELOG.md) dan di [Keluaran GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
@@ -91,6 +90,7 @@ Buka papan pemuka ini dari Bar Atas atau dari penyelamat skrin papan pemuka:
 * **Pusat Berita Langsung**: Susun atur editorial kad penuh dalam 5 kategori tanpa pendua dalam 32 bahasa, dengan pembaca suara berita pilihan (TTS).
 * **Papan Pemuka Ekonomi**: Penunjuk pasaran masa nyata, kadar pertukaran mata wang dan indeks kewangan dalam susun atur TV yang kemas.
 * **Hab Sukan Langsung 9 Acara (365Scores)**: Skor langsung, kebarangkalian kemenangan, kedudukan liga, penjaring gol terbanyak, tajuk utama dan latar belakang arena dinamik untuk bola sepak, bola keranjang, tenis, bola baling, bola tampar, bola sepak Amerika, hoki ais, besbol dan ragbi.
+* **Pemberitahuan & Google Calendar**: Perancang bulan, hari 24 jam dan peringatan di bar atas dengan penggera dipautkan, penyegerakan mengikut profil, cuti umum Google dan sembunyi tanpa padam.
 
 ---
 
@@ -112,6 +112,8 @@ Salsa TV Launcher tidak mengandungi sebarang SDK penjejakan atau analitik dan me
 | `REQUEST_DELETE_PACKAGES` | Digunakan hanya apabila anda mengetik Nyahpasang secara eksplisit dalam Pengurus Storan Aplikasi. |
 | `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | Digunakan hanya semasa mengaktifkan perisai tempatan AdGuard DNS / Perlindungan Keluarga, yang menghalakan pertanyaan DNS ke AdGuard DNS tanpa pelayan luar. |
 | `RECEIVE_BOOT_COMPLETED` | Memulakan pelancar dan memulihkan perisai DNS pilihan selepas peranti dimulakan semula. |
+| `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, `VIBRATE` | Pilihan. Digunakan hanya apabila anda memautkan penggera peringatan pada acara kalendar. |
+| `READ_CALENDAR` & `WRITE_CALENDAR` | Pilihan. Digunakan hanya apabila profil memautkan akaun Google Calendar Android miliknya sendiri. |
 
 ---
 
@@ -143,9 +145,9 @@ Salsa TV Launcher tidak mengandungi sebarang SDK penjejakan atau analitik dan me
 | :---: | :---: |
 | ![Papan pemuka ekonomi pada Android TV](docs/screenshots/economic_dashboard.png) | ![Skrin cuaca langsung pada Android TV](docs/screenshots/weather_screen.png) |
 
-| Carian Suara dan Universal | Pilih Mod TV atau Mudah Alih |
-| :---: | :---: |
-| ![Carian universal dan suara dalam Salsa TV Launcher](docs/screenshots/voice_search.png) | ![Pilih mod TV atau Mudah Alih](docs/screenshots/mode_selection.png) |
+| Carian Suara dan Universal |
+| :---: |
+| ![Carian universal dan suara dalam Salsa TV Launcher](docs/screenshots/voice_search.png) |
 
 | Penjejak Berita Bawah Langsung |
 | :---: |

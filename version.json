@@ -1,9 +1,9 @@
 {
-  "versionCode": 74,
-  "versionName": "5.58",
+  "versionCode": 75,
+  "versionName": "6.0",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "ba57553050efa7021b3a63e3140b72f81174cb011b2a23cd68c8edf8577be995",
-  "size": 7137996,
+  "sha256": "4a050ddd2af13860f936c4c9de22cb5c2f5c6c2ed8da839aea90de1db0f15a8a",
+  "size": 7811336,
   "chunks": [
     "chunk_01.txt",
     "chunk_02.txt",
@@ -11,6 +11,12 @@
     "chunk_04.txt"
   ],
   "changelog": [
+    "Fixed lock-screen alarm auto-wakeup, continuous looping alarm ringtone playback, and added active ringing pulse/wiggle motion to the swipe button.",
+    "Applied cohesive translucent glass styling to cards, panels, and popups across pages with dynamic backgrounds.",
+    "Updated portrait tablet Calendar to display full-width with selected-day and upcoming appointments stacked cleanly below.",
+    "Removed Control Center and moved Bluetooth, paired devices, TV inputs, and RAM boost into Settings -> System.",
+    "Added distinct calendar religious markers (green crescent, red cross, blue Star of David) shown only when enabled.",
+    "Completed Backup & Restore (Schema v3) and clipped Weather sky clouds cleanly on the portrait leading page.",
     "if the update fails, enter this Downloader code: 8829018."
   ]
 }

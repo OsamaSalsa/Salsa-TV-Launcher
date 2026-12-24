@@ -10,11 +10,9 @@
 
 ![ໜ້າຈໍຫຼັກ Salsa TV launcher ເທິງ Android TV](docs/screenshots/home_lo.jpg)
 
-![ເລືອກໂໝດ TV ຫຼື ໂໝດມືຖື ເມື່ອຕັ້ງຄ່າ Salsa TV launcher](docs/screenshots/mode_selection.png)
-
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.57-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,8 +34,9 @@
 5. **4 ປະຕູເກມ ແລະ ບຸກມາກເວັບ**: ຫຼິ້ນເກມເວັບ HTML5 ດ້ວຍການຮອງຮັບເມົາສ໌ສະເໝືອນເທິງ CrazyGames, Poki, Playhop ແລະ EasyGames (easy-games.io). ບຸກມາກເວັບລວມມີ TechnoBaldy, YouTube Kids TV, Google ແລະ ເວັບໄຊກຳນົດເອງ ພ້ອມດຶງໄອຄອນຄວາມລະອຽດສູງອັດຕະໂນມັດ ແລະ ເປີດຄີບອດອັດຕະໂນມັດໃນຊ່ອງປ້ອນຂໍ້ມູນ.
 6. **ໄສ້ກຳບັງ AdGuard DNS**: ການກັ່ນຕອງ DNS ພາຍໃນອຸປະກອນຜ່ານ VPN ດ້ວຍ 2 ໂໝດ: ບລັອກໂຄສະນາ ແລະ ຕົວຕິດຕາມ, ແລະ ໂໝດຄອບຄົວທີ່ປົກປ້ອງດ້ວຍລະຫັດ PIN. (ເວັບໄຊພາຍນອກ, YouTube ແລະ ປະຕູເກມອາດຈະຍັງສະແດງໂຄສະນາພາກສ່ວນທີສາມຂອງຕົນເອງ).
 7. **ຄົ້ນຫາດ້ວຍສຽງ ແລະ ຄົ້ນຫາແບບຄຸມເຄືອອັດສະລິຍະ**: ຄົ້ນຫາແອັບທີ່ຕິດຕັ້ງ, ຊ່ອງ IPTV, ລາຍການໃນຮ້ານຄ້າ ແລະ ຄຳຖາມເວັບ/YouTube ພ້ອມກັນໃນ 32 ພາສາ ໂດຍຮອງຮັບການພິມຜິດ.
+8. **ສູນການແຈ້ງເຕືອນ, ການເຕືອນຄວາມຈຳ ແລະ Google Calendar**: ເປີດຈາກໄອຄອນກະດິ່ງໃນແຖບດ້ານເທິງເພື່ອເບິ່ງ **ເດືອນເຕັມ**, **ມື້ເຕັມ (24 ຊົ່ວໂມງ)** ແລະ **ລາຍການເຕືອນທີ່ຈະມາເຖິງ**. ສ້າງ ຫຼື ແກ້ໄຂເຫດການພ້ອມ **ໂມງປຸກເຊື່ອມໂຍງ** ຫຼື **ສະເພາະເຫດການ**, ຊິງຄ໌ບັນຊີ Google Calendar ແຍກຕາມໂປຣໄຟລ໌, ເພີ່ມວັນພັກສາສະໜາ ແລະ ວັນຊາດຈາກ Google ອັດຕະໂນມັດ ແລະ ເຊື່ອງໂດຍບໍ່ລຶບ.
 
-> ເບິ່ງປະຫວັດການອັບເດດທັງໝົດແຕ່ v3.1 ເຖິງ v5.57 ໃນ [CHANGELOG.md](CHANGELOG.md) ແລະ ໃນ [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> ເບິ່ງປະຫວັດການອັບເດດທັງໝົດແຕ່ v3.1 ເຖິງ v5.58 ໃນ [CHANGELOG.md](CHANGELOG.md) ແລະ ໃນ [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
@@ -91,6 +90,7 @@
 * **ສູນຂ່າວສົດ**: ການຈັດວາງບົດຄວາມແບບເຕັມກາດໃນ 5 ໝວດໝູ່ທີ່ຄັດສັນມາໃນ 32 ພາສາ, ພ້ອມສຽງອ່ານຂໍ້ຄວາມ (TTS).
 * **ແດຊບອດເສດຖະກິດ ແລະ ຕະຫຼາດ**: ດັດຊະນີຕະຫຼາດແບບສົດໆ, ອັດຕາແລກປ່ຽນ ແລະ ຕົວຊີ້ວັດການເງິນໃນການຈັດວາງທີ່ອ່ານງ່າຍເທິງ TV.
 * **ສູນກິລາສົດ 9 ປະເພດ (365Scores)**: ຄະແນນສົດ, ໂອກາດຊະນະ, ຕາຕະລາງຄະແນນ, ດາວຍິງສູງສຸດ, ຂ່າວເດັ່ນ ແລະ ພາບພື້ນຫຼັງສະໜາມກິລາສຳລັບ ບານເຕະ, ບານບ້ວງ, ເທັນນິດ, ແຮນບອນ, ບານສົ່ງ, ອາເມຣິກັນຟຸດບອນ, ຮອກກີ້ນ້ຳກ້ອນ, ເບສບອນ ແລະ ຣັກບີ້.
+* **ການແຈ້ງເຕືອນ ແລະ Google Calendar**: ຕົວວາງແຜນລາຍເດືອນ, ລາຍວັນ 24 ຊົ່ວໂມງ ແລະ ລາຍການເຕືອນຈາກແຖບດ້ານເທິງ ພ້ອມໂມງປຸກ, ຊິງຄ໌ແຍກຕາມໂປຣໄຟລ໌, ວັນພັກ Google ແລະ ການເຊື່ອງໂດຍບໍ່ລຶບ.
 
 ---
 
@@ -112,6 +112,8 @@ Salsa TV launcher ບໍ່ມີໄລບຣາຣີວິເຄາະ ຫຼ�
 | `REQUEST_DELETE_PACKAGES` | ໃຊ້ສະເພາະເມື່ອທ່ານຄລິກຖອນການຕິດຕັ້ງໃນຕົວຈັດການພື້ນທີ່ ຫຼື ການຈັດການແອັບ. |
 | `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | ໃຊ້ສະເພາະເມື່ອເປີດໃຊ້ໄສ້ກຳບັງ AdGuard DNS / ປົກປ້ອງຄອບຄົວພາຍໃນເຄື່ອງ ເຊິ່ງສົ່ງຄຳຮ້ອງ DNS ໄປຫາ AdGuard DNS ພາຍໃນອຸປະກອນ. |
 | `RECEIVE_BOOT_COMPLETED` | ເລີ່ມຕົ້ນ launcher ແລະ ກູ້ຄືນໄສ້ກຳບັງ DNS ທີ່ເລືອກໄວ້ຫຼັງຈາກຣີສະຕາດອຸປະກອນ. |
+| `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, `VIBRATE` | ທາງເລືອກ. ໃຊ້ສະເພາະເມື່ອທ່ານເຊື່ອມໂມງປຸກເຕືອນກັບເຫດການໃນປະຕິທິນ. |
+| `READ_CALENDAR` & `WRITE_CALENDAR` | ທາງເລືອກ. ໃຊ້ສະເພາະເມື່ອໂປຣໄຟລ໌ເຊື່ອມຕໍ່ບັນຊີ Google Calendar ໃນອຸປະກອນຂອງຕົນ. |
 
 ---
 
@@ -143,9 +145,9 @@ Salsa TV launcher ບໍ່ມີໄລບຣາຣີວິເຄາະ ຫຼ�
 | :---: | :---: |
 | ![ແດຊບອດເສດຖະກິດເທິງ Android TV](docs/screenshots/economic_dashboard.png) | ![ໜ້າຈໍສະພາບອາກາດເທິງ Android TV](docs/screenshots/weather_screen.png) |
 
-| ຄົ້ນຫາດ້ວຍສຽງ ແລະ ຄົ້ນຫາທົ່ວໄປ | ເລືອກໂໝດ TV ຫຼື ໂໝດມືຖື |
-| :---: | :---: |
-| ![ການຄົ້ນຫາທົ່ວໄປ ແລະ ຄົ້ນຫາດ້ວຍສຽງໃນ Salsa TV launcher](docs/screenshots/voice_search.png) | ![ເລືອກໂໝດ TV ຫຼື ໂໝດມືຖື](docs/screenshots/mode_selection.png) |
+| ຄົ້ນຫາດ້ວຍສຽງ ແລະ ຄົ້ນຫາທົ່ວໄປ |
+| :---: |
+| ![ການຄົ້ນຫາທົ່ວໄປ ແລະ ຄົ້ນຫາດ້ວຍສຽງໃນ Salsa TV launcher](docs/screenshots/voice_search.png) |
 
 | ແຖບແລ່ນຂ່າວສົດ |
 | :---: |

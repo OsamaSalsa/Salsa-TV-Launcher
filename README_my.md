@@ -10,11 +10,9 @@ Kotlin နှင့် Jetpack Compose ဖြင့် တည်ဆောက်�
 
 ![Android TV ပေါ်ရှိ Salsa TV လောင်ချာ ပင်မမျက်နှာပြင်](docs/screenshots/home_my.jpg)
 
-![Salsa TV လောင်ချာကို စတင်ချိန်တွင် TV မုဒ် သို့မဟုတ် မိုဘိုင်းမုဒ်ကို ရွေးချယ်ပါ](docs/screenshots/mode_selection.png)
-
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.57-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,8 +34,9 @@ Smart TV ပင်မမျက်နှာပြင် အများစုသ�
 5. **ဂိမ်းပေါ်တယ် ၄ ခုနှင့် ဝဘ်မှတ်သားမှုများ**: CrazyGames၊ Poki၊ Playhop နှင့် EasyGames (easy-games.io) တို့တွင် virtual mouse ထောက်ပံ့မှုဖြင့် HTML5 ဝဘ်ဂိမ်းများကို ကစားပါ။ ဝဘ်မှတ်သားမှုများတွင် TechnoBaldy၊ YouTube Kids TV၊ Google နှင့် စိတ်ကြိုက်ဝဘ်ဆိုက်များ ပါဝင်ပြီး ရုပ်ထွက်ကြည်လင်သော အိုင်ကွန်များကို အလိုအလျောက်ဆွဲယူပေးကာ စာရိုက်သည့်အကွက်များတွင် ကီးဘုတ်ကို အလိုအလျောက် ဖွင့်ပေးပါသည်။
 6. **AdGuard DNS အကာအကွယ်**: စက်တွင်း VPN အခြေခံ DNS စစ်ထုတ်မှုစနစ်တွင် မုဒ် ၂ မျိုးပါဝင်သည်- ကြော်ငြာနှင့် ခြေရာခံမှုများ ပိတ်ပင်ခြင်း၊ နှင့် PIN ဖြင့် ကာကွယ်ထားသော မိသားစုမုဒ်။ (ပြင်ပဝဘ်ဆိုက်များ၊ YouTube နှင့် ဂိမ်းပေါ်တယ်များသည် ၎င်းတို့၏ ကိုယ်ပိုင် ပြင်ပကြော်ငြာများကို ဆက်လက်ပြသနိုင်ပါသည်)။
 7. **အသံဖြင့်ရှာဖွေမှုနှင့် စမတ် အနီးစပ်ဆုံးရှာဖွေမှု**: စက်ထဲသွင်းထားသော အက်ပ်များ၊ IPTV လိုင်းများ၊ စတိုးပစ္စည်းများနှင့် ဝဘ်/YouTube မေးခွန်းများကို စာလုံးပေါင်းအမှားခံနိုင်ရည်ဖြင့် ဘာသာစကား ၃၂ မျိုးလုံးတွင် တစ်ပြိုင်နက် ရှာဖွေပေးပါသည်။
+8. **အသိပေးချက်များ၊ သတိပေးချက်များနှင့် Google Calendar စင်တာ**: အပေါ်ဘားရှိ ခေါင်းလောင်းအိုင်ကွန်မှ ဖွင့်၍ **တစ်လလုံး**, **တစ်နေ့လုံး (၂၄ နာရီ)** နှင့် **လာမည့် သတိပေးချက်များ** ကို ကြည့်နိုင်သည်။ **နှိုးစက်တွဲချိတ်ခြင်း** သို့မဟုတ် **ပွဲသက်သက်** ဖြင့် ဖန်တီး/ပြင်ဆင်နိုင်ပြီး ပရိုဖိုင်တစ်ခုချင်းစီအတွက် Google Calendar သီးခြားချိတ်ဆက်ခြင်း၊ ဘာသာရေးနှင့် နိုင်ငံတော်အားလပ်ရက်များ အလိုအလျောက်ထည့်သွင်းခြင်းနှင့် မဖျက်ဘဲ ဝှက်ထားခြင်းတို့ ပြုလုပ်နိုင်သည်။
 
-> v3.1 မှ v5.57 အထိ ဗားရှင်းမှတ်တမ်း အပြည့်အစုံကို [CHANGELOG.md](CHANGELOG.md) နှင့် [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) တွင် ကြည့်ရှုပါ။
+> v3.1 မှ v5.58 အထိ ဗားရှင်းမှတ်တမ်း အပြည့်အစုံကို [CHANGELOG.md](CHANGELOG.md) နှင့် [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) တွင် ကြည့်ရှုပါ။
 
 ---
 
@@ -91,6 +90,7 @@ Smart TV ပင်မမျက်နှာပြင် အများစုသ�
 * **တိုက်ရိုက် သတင်းစင်တာ**: ဘာသာစကား ၃၂ မျိုးဖြင့် ကဏ္ဍ ၅ ခုပါဝင်သော ကတ်အပြည့် မဂ္ဂဇင်းပုံစံ အပြင်အဆင်ဖြစ်ပြီး အသံဖြင့်ဖတ်ကြားမှု (TTS) လည်း ရွေးချယ်နိုင်ပါသည်။
 * **စီးပွားရေးနှင့် ဈေးကွက် ဒက်ရှ်ဘုတ်**: ရှင်းလင်းပြတ်သားသော TV အပြင်အဆင်ဖြင့် အချိန်နှင့်တစ်ပြေးညီ ဈေးကွက်အညွှန်းကိန်းများ၊ ငွေကြေးလဲလှယ်နှုန်းများနှင့် ဘဏ္ဍာရေးအညွှန်းများ။
 * **အားကစား ၉ မျိုးအတွက် တိုက်ရိုက် အားကစားစင်တာ (365Scores)**: ဘောလုံး၊ ဘတ်စကတ်ဘော၊ တင်းနစ်၊ လက်ပစ်ဘော၊ ဘော်လီဘော၊ အမေရိကန်ဘောလုံး၊ ရေခဲပြင်ဟော်ကီ၊ ဘေ့စ်ဘောနှင့် ရက်ဂ်ဘီတို့အတွက် တိုက်ရိုက်ရမှတ်များ၊ အနိုင်ရနိုင်ခြေများ၊ အမှတ်ပေးဇယားများ၊ ဂိုးသွင်းအများဆုံးသူများ၊ သတင်းခေါင်းစဉ်များနှင့် ကွင်းနောက်ခံပုံများ။
+* **အသိပေးချက်များနှင့် Google Calendar**: အပေါ်ဘားမှ လစဉ်၊ ၂၄ နာရီနေ့စဉ်နှင့် သတိပေးချက်အစီအစဉ်စင်တာ (နှိုးစက်တွဲချိတ်မှု၊ ပရိုဖိုင်အလိုက် Google Calendar စင့်ခ်နှင့် မဖျက်ဘဲ ဝှက်ထားနိုင်မှု ပါဝင်သည်)။
 
 ---
 
@@ -112,6 +112,8 @@ Salsa TV လောင်ချာတွင် မည်သည့် ခြေရ
 | `REQUEST_DELETE_PACKAGES` | သိုလှောင်မှုမန်နေဂျာ သို့မဟုတ် အက်ပ်စီမံခန့်ခွဲမှုတွင် အက်ပ်ဖျက်ရန် သင်ကိုယ်တိုင် နှိပ်လိုက်ချိန်တွင်သာ အသုံးပြုပါသည်။ |
 | `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | စက်တွင်း၌ DNS မေးမြန်းမှုများကို AdGuard DNS သို့ လမ်းကြောင်းလွှဲပေးသော စက်တွင်း AdGuard DNS / မိသားစုကာကွယ်မှုကို သင်ကိုယ်တိုင် ဖွင့်လိုက်ချိန်တွင်သာ အသုံးပြုပါသည်။ |
 | `RECEIVE_BOOT_COMPLETED` | စက်ပြန်တက်လာချိန်တွင် လောင်ချာကို စတင်ရန်နှင့် သင်ရွေးချယ်ထားသော DNS အကာအကွယ်ကို အလိုအလျောက် ပြန်လည်ဖွင့်ပေးရန်။ |
+| `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, `VIBRATE` | ရွေးချယ်နိုင်သည်။ ပြက္ခဒိန်ပွဲများတွင် သတိပေးနှိုးစက် တွဲချိတ်သည့်အခါမှသာ အသုံးပြုသည်။ |
+| `READ_CALENDAR` & `WRITE_CALENDAR` | ရွေးချယ်နိုင်သည်။ ပရိုဖိုင်တစ်ခုက ၎င်း၏ Android Google Calendar အကောင့်ကို ချိတ်ဆက်သည့်အခါမှသာ အသုံးပြုသည်။ |
 
 ---
 
@@ -143,9 +145,9 @@ Salsa TV လောင်ချာတွင် မည်သည့် ခြေရ
 | :---: | :---: |
 | ![Android TV ပေါ်ရှိ စီးပွားရေး ဒက်ရှ်ဘုတ်](docs/screenshots/economic_dashboard.png) | ![Android TV ပေါ်ရှိ မိုးလေဝသ မျက်နှာပြင်](docs/screenshots/weather_screen.png) |
 
-| အသံဖြင့်ရှာဖွေမှုနှင့် အလုံးစုံရှာဖွေမှု | TV သို့မဟုတ် မိုဘိုင်းမုဒ် ရွေးချယ်မှု |
-| :---: | :---: |
-| ![Salsa TV လောင်ချာရှိ အလုံးစုံရှာဖွေမှုနှင့် အသံဖြင့်ရှာဖွေမှု](docs/screenshots/voice_search.png) | ![TV မုဒ် သို့မဟုတ် မိုဘိုင်းမုဒ်ကို ရွေးချယ်ပါ](docs/screenshots/mode_selection.png) |
+| အသံဖြင့်ရှာဖွေမှုနှင့် အလုံးစုံရှာဖွေမှု |
+| :---: |
+| ![Salsa TV လောင်ချာရှိ အလုံးစုံရှာဖွေမှုနှင့် အသံဖြင့်ရှာဖွေမှု](docs/screenshots/voice_search.png) |
 
 | တိုက်ရိုက် သတင်းပြေးဘား |
 | :---: |

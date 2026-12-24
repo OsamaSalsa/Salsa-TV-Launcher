@@ -10,11 +10,9 @@ Kotlin 및 Jetpack Compose로 제작. Android 8.0 이상(Android TV, Google TV, 
 
 ![Android TV의 Salsa TV 런처 홈 화면](docs/screenshots/home_ko.jpg)
 
-![Salsa TV 런처 설정 시 TV 모드 또는 모바일 모드 선택](docs/screenshots/mode_selection.png)
-
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.57-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,8 +34,9 @@ Kotlin 및 Jetpack Compose로 제작. Android 8.0 이상(Android TV, Google TV, 
 5. **4개 게임 포털 및 웹 북마크**: CrazyGames, Poki, Playhop, EasyGames(easy-games.io)에서 가상 마우스 지원으로 HTML5 웹 게임을 즐길 수 있습니다. 웹 북마크에는 TechnoBaldy, YouTube Kids TV, Google 및 사용자 정의 사이트가 포함되며 고해상도 아이콘 자동 가져오기 및 텍스트 필드 자동 키보드 표시를 지원합니다.
 6. **AdGuard DNS 쉴드**: 로컬 VPN 기반 DNS 필터링. '광고 및 트래커 차단'과 'PIN 보호 패밀리 모드'의 두 가지 모드를 지원합니다. (외부 웹사이트, YouTube 및 게임 포털은 자체 타사 광고를 계속 표시할 수 있습니다).
 7. **음성 검색 및 지능형 퍼지 검색**: 설치된 앱, IPTV 채널, 스토어 항목, 웹 및 YouTube 검색 쿼리를 오타 교정 기능과 함께 32개 언어 전반에서 동시에 검색합니다.
+8. **알림, 리마인더 및 Google 캘린더 센터**: 상단 바의 종 아이콘에서 열어 **월간 보기**, **하루 종일(24시간)**, **예정된 알림**을 확인할 수 있습니다. **알람 연결** 또는 **일정만** 옵션으로 일정을 추가/수정하고, 프로필별 Google 캘린더(기기 캘린더 또는 `.ics` 링크)를 개별 동기화하며, Google 종교 및 국가 공휴일을 자동 추가하고 삭제 없이 숨길 수 있습니다.
 
-> v3.1부터 v5.57까지의 전체 버전 내역은 [CHANGELOG.md](CHANGELOG.md) 및 [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)에서 확인하세요.
+> v3.1부터 v5.58까지의 전체 버전 내역은 [CHANGELOG.md](CHANGELOG.md) 및 [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)에서 확인하세요.
 
 ---
 
@@ -91,6 +90,7 @@ Kotlin 및 Jetpack Compose로 제작. Android 8.0 이상(Android TV, Google TV, 
 * **실시간 뉴스 센터**: 32개 언어로 큐레이션된 5개 섹션의 풀 카드 에디토리얼 레이아웃. 선택적 텍스트 음성 변환(TTS) 지원.
 * **경제 및 시장 대시보드**: 실시간 시장 지수, 환율 및 주요 금융 지표를 깔끔한 TV 레이아웃으로 표시합니다.
 * **9개 종목 실시간 스포츠 센터 (365Scores)**: 축구, 농구, 테니스, 핸드볼, 배구, 미식축구, 아이스하키, 야구, 럭비의 실시간 점수, 승리 확률, 순위표, 득점 순위, 헤드라인 및 동적 경기장 배경을 제공합니다.
+* **알림 및 Google 캘린더**: 상단 바에서 여는 월간·24시간 일간·리마인더 플래너로, 알람 연결, 프로필별 Google 캘린더 동기화, Google 공휴일 자동 추가, 삭제 없는 숨김을 지원합니다.
 
 ---
 
@@ -112,6 +112,8 @@ Salsa TV 런처는 분석이나 추적 라이브러리를 포함하지 않으며
 | `REQUEST_DELETE_PACKAGES` | 저장소 관리자나 앱 관리에서 명시적으로 앱 삭제를 클릭할 때만 사용됩니다. |
 | `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | DNS 요청을 기기 내에서 AdGuard DNS로 안전하게 라우팅하는 로컬 AdGuard DNS / 가족 보호 쉴드를 활성화할 때만 사용됩니다. |
 | `RECEIVE_BOOT_COMPLETED` | 기기 재부팅 후 런처를 실행하고 선택적 DNS 쉴드를 자동으로 복원하기 위해 사용됩니다. |
+| `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, `VIBRATE` | 선택 사항. 캘린더 일정에 알림 알람을 연결할 때만 사용됩니다. |
+| `READ_CALENDAR` & `WRITE_CALENDAR` | 선택 사항. 프로필이 기기의 Google 캘린더 계정을 연결해 동기화하거나 일정을 추가할 때만 사용됩니다. |
 
 ---
 
@@ -143,9 +145,9 @@ Salsa TV 런처는 분석이나 추적 라이브러리를 포함하지 않으며
 | :---: | :---: |
 | ![Android TV 경제 대시보드](docs/screenshots/economic_dashboard.png) | ![Android TV 실시간 날씨 화면](docs/screenshots/weather_screen.png) |
 
-| 음성 검색 및 통합 검색 | TV 모드 또는 모바일 모드 선택 |
-| :---: | :---: |
-| ![Salsa TV 런처 통합 검색 및 음성 검색](docs/screenshots/voice_search.png) | ![TV 모드 또는 모바일 모드 선택](docs/screenshots/mode_selection.png) |
+| 음성 검색 및 통합 검색 |
+| :---: |
+| ![Salsa TV 런처 통합 검색 및 음성 검색](docs/screenshots/voice_search.png) |
 
 | 실시간 하단 뉴스 티커 |
 | :---: |

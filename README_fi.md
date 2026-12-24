@@ -10,11 +10,9 @@ Rakennettu Kotlinilla ja Jetpack Composella. Yhteensopiva Android 8.0+:n kanssa 
 
 ![Salsa TV -käynnistimen aloitusnäyttö Android TV:ssä](docs/screenshots/home_fi.jpg)
 
-![Valitse TV-tila tai mobiilitila Salsa TV -käynnistimen asetuksissa](docs/screenshots/mode_selection.png)
-
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.57-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,8 +34,9 @@ Useimmat äly-TV:n aloitusnäytöt ovat täynnä mainosbannereita, automaattises
 5. **Neljä peliportaalia ja verkkokirjanmerkit**: Pelaa HTML5-verkkopelejä virtuaalihiiren tuella CrazyGames-, Poki-, Playhop- ja EasyGames-alustoilla (easy-games.io). Verkkokirjanmerkkeihin kuuluvat TechnoBaldy, YouTube Kids TV, Google ja omat verkkosivustot korkearesoluutioisten kuvakkeiden automaattisella haulla ja automaattisella näppäimistöllä tekstikentissä.
 6. **AdGuard DNS -kilpi**: Paikallinen VPN-pohjainen DNS-suodatus kahdella tilalla: Mainosten ja seurannan esto sekä PIN-suojattu perhetila. (Ulkoiset verkkosivustot, YouTube ja peliportaalit voivat edelleen näyttää omia kolmansien osapuolien mainoksiaan).
 7. **Äänihaku ja älykäs sumea haku**: Hakee samanaikaisesti asennetuista sovelluksista, IPTV-kanavista, sovelluskaupan kohteista sekä verkko- ja YouTube-hauista 32 kielellä sietäen kirjoitusvirheitä.
+8. **Ilmoitus-, muistutus- & Google-kalenterikeskus**: Avaa yläpalkin kellokuvakkeesta nähdäksesi **Koko kuukausi**-, **Koko päivä (24h)**- ja **Tulevat muistutukset** -näkymät. Luo tai muokkaa tapahtumia **Linkitetty hälytys**- tai **Vain tapahtuma** -tilassa, synkronoi kunkin profiilin oma Google-kalenteri (laitteen kalenteri tai `.ics`-syöte), lisää Googlen uskonnolliset ja kansalliset pyhäpäivät automaattisesti ja piilota poistamatta.
 
-> Katso koko versiohistoria v3.1:stä v5.57:een tiedostossa [CHANGELOG.md](CHANGELOG.md) ja [GitHub-julkaisuissa](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Katso koko versiohistoria v3.1:stä v5.58:een tiedostossa [CHANGELOG.md](CHANGELOG.md) ja [GitHub-julkaisuissa](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
@@ -91,6 +90,7 @@ Avaa nämä tietotaulut yläpalkista tai näytönsäästäjästä:
 * **Reaaliaikainen uutiskeskus**: Toimituksellinen kokokorttiasettelu 5 kuratoidulla osiolla 32 kielellä, valinnaisella tekstistä puheeksi -lukijalla (TTS).
 * **Talous- ja markkinatietotaulu**: Reaaliaikaiset markkinaindeksit, valuutat ja taloudelliset indikaattorit selkeässä TV-asettelussa.
 * **Reaaliaikainen urheilukeskus 9 lajille (365Scores)**: Reaaliaikaiset tulokset, voittotodennäköisyydet, sarjataulukot, parhaat maalintekijät, otsikot ja dynaamiset stadiontaustat jalkapallolle, koripallolle, tennikselle, käsipallolle, lentopallolle, amerikkalaiselle jalkapallolle, jääkiekolle, baseballille ja rugbylle.
+* **Ilmoitukset & Google-kalenteri**: Kuukausi-, 24h-päivä- ja muistutussuunnittelija yläpalkissa hälytyksillä, profiilikohtaisella synkronoinnilla, Google-pyhäpäivillä ja piilotuksella ilman poistoa.
 
 ---
 
@@ -112,6 +112,8 @@ Salsa TV -käynnistin ei sisällä analytiikka- tai seurankirjastoja ja noudatta
 | `REQUEST_DELETE_PACKAGES` | Käytetään vain silloin, kun napsautat erikseen Poista tallennustilanhallinnassa tai sovellusten hallinnassa. |
 | `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | Käytetään vain, kun aktivoit paikallisen AdGuard DNS / perhesuojan, joka reitittää DNS-pyynnöt laitteessa paikallisesti AdGuard DNS:ään. |
 | `RECEIVE_BOOT_COMPLETED` | Sovelluksen käynnistäminen ja valinnaisen DNS-suojan palauttaminen laitteen uudelleenkäynnistyksen jälkeen. |
+| `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, `VIBRATE` | Valinnainen. Käytetään vain, kun liität kalenteritapahtumaan muistutushälytyksen. |
+| `READ_CALENDAR` & `WRITE_CALENDAR` | Valinnainen. Käytetään vain, kun profiili yhdistää oman Androidin Google-kalenteritilinsä. |
 
 ---
 
@@ -143,9 +145,9 @@ Salsa TV -käynnistin ei sisällä analytiikka- tai seurankirjastoja ja noudatta
 | :---: | :---: |
 | ![Taloustietotaulu Android TV:ssä](docs/screenshots/economic_dashboard.png) | ![Säänäyttö Android TV:ssä](docs/screenshots/weather_screen.png) |
 
-| Äänihaku ja universaali haku | TV- tai mobiilitilan valinta |
-| :---: | :---: |
-| ![Universaali haku ja äänihaku Salsa TV -käynnistimessä](docs/screenshots/voice_search.png) | ![TV- tai mobiilitilan valinta](docs/screenshots/mode_selection.png) |
+| Äänihaku ja universaali haku |
+| :---: |
+| ![Universaali haku ja äänihaku Salsa TV -käynnistimessä](docs/screenshots/voice_search.png) |
 
 | Vierivä uutispalkki |
 | :---: |

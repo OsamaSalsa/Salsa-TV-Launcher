@@ -10,11 +10,9 @@ Built with Kotlin and Jetpack Compose. Compatible with Android 8.0+ (Android TV,
 
 ![Salsa TV Launcher home screen on Android TV](docs/screenshots/home.jpg)
 
-![Choose TV or Mobile mode when setting up Salsa TV Launcher](docs/screenshots/mode_selection.png)
-
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.57-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,8 +34,9 @@ Most smart TV home screens are crowded with promotional banners, video auto-prev
 5. **Four Gaming Portals and Web Bookmarks**: Play HTML5 web games with virtual mouse support on CrazyGames, Poki, Playhop, and EasyGames (`easy-games.io`). Web bookmarks include TechnoBaldy, YouTube Kids TV, Google, and custom sites, with auto-fetched high-resolution icons and automatic keyboard triggers on input fields.
 6. **AdGuard DNS Shield**: Local VPN-based DNS filter with two modes: **Ads & Trackers Blocking** and **PIN-Protected Family Mode**. External websites, YouTube, and gaming portals may still show their own third-party ads.
 7. **Voice Search and Fuzzy Search**: Searches installed apps, IPTV channels, Store entries, and web or YouTube queries at the same time, across 32-language scripts, with typo-tolerant matching.
+8. **Notifications, Reminders & Google Calendar Center**: Open directly from the Top Bar bell icon to browse Month, 24-hour Full Day, and Upcoming Reminders views. Create or edit events with an optional **Linked Alarm** (exact alarm notification and on-screen ringing banner) or save as **Event Only**, sync each user profile's own Google Calendar (via device Android Calendar or a private HTTPS `.ics` feed), auto-add missing Google Religious and National Holidays by country, and hide or restore holidays and categories without deleting them.
 
-> See the full release history from v3.1 to v5.57 in [CHANGELOG.md](CHANGELOG.md) and on [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> See the full release history from v3.1 to v5.58 in [CHANGELOG.md](CHANGELOG.md) and on [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
@@ -74,7 +73,7 @@ Most smart TV home screens are crowded with promotional banners, video auto-prev
 
 ## Profiles, Kids Mode, and Privacy Controls
 
-* **Multi-User Profiles**: Each user has separate preferences for accent color, wallpaper, screensaver, language, IPTV playlists and favorites, weather city and units, and sports favorites. Each profile also sets Open, PIN-Locked, or Hidden access for Apps, Games, Web, IPTV, Settings, and Live UI.
+* **Multi-User Profiles**: Each user has separate preferences for accent color, wallpaper, screensaver, language, IPTV playlists and favorites, weather city and units, and sports favorites. Each profile also sets Open, PIN-Locked, or Hidden access for Apps, Games, Web, IPTV, Notifications, Settings, and Live UI.
 * **Kids Mode with Mandatory PIN**: Four themes are available: Rainbow Unicorn, Magic Garden, Space Explorer, and Dino Jungle (1920×1080 GitHub themes). A **Kids Double-Tap (`2×`)** guard protects restricted buttons, sound effects are playful, and Family Protection DNS locks automatically.
 * **PINs and Admin Recovery**: There is no default PIN (the old `1234` was removed). Creating a PIN requires entering it twice. Optional settings include a Profile Entry Lock, encrypted JSON backup and restore (with password protection or PIN exclusion), and a `Main` Admin **Master PIN** for recovery.
 * **App Storage Manager and 10 System Shortcuts**: View user apps sorted by APK size (MB), uninstall unused apps, and open Wi-Fi, Ethernet, Display, Sound, Date and Time, Developer Options, System Settings, App Info, Storage Manager, and **Launcher Manager (Local ADB)**.
@@ -91,6 +90,7 @@ Open these from the Top Bar or the Dashboard screensaver:
 * **Live News Center**: Full-card editorial layout across 5 deduplicated categories in 32 languages, with an optional News Voice Reader (TTS).
 * **Economic Dashboard**: Live market indicators, currencies, and financial indices in a clean TV layout.
 * **9-Sport Live Sports Hub (365Scores)**: Live scores, win probabilities, standings, top players, headlines, and dynamic arena backgrounds for Football, Basketball, Tennis, Handball, Volleyball, American Football, Ice Hockey, Baseball, and Rugby.
+* **Notifications & Google Calendar**: Full Month, 24-hour Day, and Upcoming Reminders planner accessible from the Top Bar, supporting event-linked alarms, per-profile Google Calendar sync, automatic Google Religious & National Holidays, and non-destructive hiding from settings.
 
 ---
 
@@ -112,6 +112,8 @@ Salsa TV Launcher contains **no analytics or tracking SDKs** and follows strict 
 | `REQUEST_DELETE_PACKAGES` | Used only when you explicitly tap **Uninstall** in App Storage Manager or App Management. |
 | `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | Used only when you enable the local **AdGuard DNS / Family Protection Shield**, which routes DNS queries to AdGuard DNS without external servers. |
 | `RECEIVE_BOOT_COMPLETED` | Starts the launcher and restores the optional DNS Shield after a device restart. |
+| `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, & `VIBRATE` | Optional. Used only when you attach a reminder alarm to a calendar event so alerts fire on time. |
+| `READ_CALENDAR` & `WRITE_CALENDAR` | Optional. Used only when a user profile connects its own Android Google Calendar account to view, sync, or create events. |
 
 ---
 
@@ -143,9 +145,9 @@ Salsa TV Launcher contains **no analytics or tracking SDKs** and follows strict 
 | :---: | :---: |
 | ![Economic dashboard on Android TV](docs/screenshots/economic_dashboard.png) | ![Live weather screen on Android TV](docs/screenshots/weather_screen.png) |
 
-| Voice and Universal Search | Choose TV or Mobile Mode |
-| :---: | :---: |
-| ![Universal and voice search in Salsa TV Launcher](docs/screenshots/voice_search.png) | ![Choose TV or Mobile mode](docs/screenshots/mode_selection.png) |
+| Voice and Universal Search |
+| :---: |
+| ![Universal and voice search in Salsa TV Launcher](docs/screenshots/voice_search.png) |
 
 | Live Bottom News Ticker |
 | :---: |

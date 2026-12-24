@@ -4,9 +4,27 @@
 
 ---
 
+## Version 6.0
+> **Note**: if the update fails, enter this Downloader code: 8829018.
+
+- 🔄 **First-Launch Auto Rotation & Adaptive Device Mode Popup**: Enabled automatic portrait/landscape rotation (`fullSensor`) on first launch before choosing TV or Mobile mode, and refined the TV/Mobile selector popup to fit cleanly in portrait, short phone landscape, and TV landscape without crowding.
+- 📱 **Mobile Mode Install Progress & Unopened New-App Dots**: Added iOS-style faded icon overlays with a live download progress ring during Google Play or external installs (`PackageInstaller.SessionCallback`) strictly in Mobile Mode, plus a profile-colored unread dot on newly installed apps and their dock/category folders until first opened.
+- ⚡ **Instant Startup & Smoothness**: Deduplicated concurrent cold-start package cache warm-ups and switched `allDeviceApps` and `allChannels` to eager cached startup streams so apps and channels display immediately on launch.
+- 📺 **Settings-Styled EPG Manager & IPTV Screen**: Redesigned the EPG Manager dialog and aligned IPTV surfaces, focus borders, and typography with the Settings design system, plus remote D-pad OK reorder saving fixes.
+- ⚙️ **Unified Settings (Control Center Removed)**: Removed Control Center, its top-bar button, and its Live UI toggle; moved Bluetooth & paired devices, TV inputs (HDMI/Tuner/AV), and Memory cleanup / RAM boost directly into **Settings → System**.
+- 🗓️ **Tradition-Specific Calendar Holiday Symbols**: Religious holiday markers and the calendar legend now display a **green crescent** for Islamic, **red cross** for Christian, and **blue Star of David** for Jewish holidays, hiding all religious markers when none are enabled.
+- ⏱️ **Event & Alarm Editor Improvements**: Added `-1m` / `+1m` minute controls and full portrait layout support in the Add Event or Alarm dialog.
+- 💾 **Complete Backup & Restore (Schema v3)**: Now backs up and restores all reminders, alarms, calendar events, and holidays (cancelling stale pre-restore alarms and rescheduling enabled alarms), alert settings/history, calendar config, mobile home page order & leading feed, custom app categories/overrides, widget page count, and sports IPTV flags alongside all existing settings, wallpapers, profiles, and IPTV playlists/channels.
+- ☁️ **Weather Leading Page Clipping Fix**: Clipped the animated Weather sky canvas and leading feed container to page bounds so drifting clouds and atmospheric effects never bleed into the Home page.
+- ⏰ **Lock-Screen Alarm Wakeup, Continuous Ringtone & Animated Swipe Thumb**: Alarms now automatically wake locked phones (`setAlarmClock`, wake lock, and silent full-screen intent over the lock screen without intrusive popups while active), loop long alarm/ringtone audio with audio focus and multi-URI fallback, and animate the center swipe button with concentric pulse rings and gentle bell/nudge motion while ringing.
+- 🪟 **Translucent Glass Blocks Over Dynamic Backgrounds**: Applied cohesive semi-transparent surfaces across dashboards, settings, calendar, IPTV, Store, profiles, search, and modal dialogs so live dynamic backgrounds shine cleanly behind UI cards and panels.
+- 📆 **Tablet Portrait Full-Width Calendar Layout**: In tablet portrait mode, the Month calendar now spans the full page width with selected-day and upcoming appointments stacked neatly underneath.
+- 🧹 **Cleanup**: Removed dead placeholder code and refreshed the splash screen drawable.
+
 ## Version 5.58
 > **Note**: if the update fails, enter this Downloader code: 8829018.
 
+- 📅 **Notifications, Reminders & Google Calendar Center**: Added a dedicated Notifications & Calendar hub accessible from the Top Bar bell icon with Month, 24-hour Full Day, and Upcoming Reminders views, create/edit support with optional **Linked Alarm** (`AlarmManager` notification + foreground ringing banner) or **Event Only**, independent per-user-profile Google Calendar sync (device Android Calendar or private `.ics` feed), auto-added Google Religious & National Holidays by country with non-destructive hide/show controls, and Open/PIN-Locked/Hidden profile access.
 - ⚽ **Mobile Portrait Football Filter Side Menu**: Added a left-anchored side menu (`All`, leagues, and teams) in Mobile Mode portrait Football layout (staying on the physical left edge even in RTL) to filter displayed matches, standings, and headlines directly without opening Settings/Customize.
 - 📱 **Mobile Mode UI Consistency**: Hid the **TV Apps Only** option in Mobile Mode inside both Live UI Settings (`More` tab) and Quick Control Center while keeping TV Mode unchanged, and removed unused `showOnlyTvApps` members from `SettingsViewModel`.
 - 🇺🇸 **English EPG Ordering**: Prioritized United States (`us`) guides at the top of the Open-EPG list when the app language is English (`en`, `en-US`, `en-GB`).

@@ -10,11 +10,9 @@ Conçu avec Kotlin et Jetpack Compose. Compatible avec Android 8.0+ (Android TV,
 
 ![Écran d'accueil de Salsa TV Launcher sur Android TV](docs/screenshots/home_fr.jpg)
 
-![Choisissez le mode TV ou Mobile lors de la configuration de Salsa TV Launcher](docs/screenshots/mode_selection.png)
-
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.57-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,8 +34,9 @@ La plupart des écrans d'accueil de téléviseurs connectés sont saturés de ba
 5. **Quatre portails de jeux et favoris web**: Jouez à des jeux web HTML5 avec souris virtuelle sur CrazyGames, Poki, Playhop et EasyGames (easy-games.io). Les favoris web incluent TechnoBaldy, YouTube Kids TV, Google et des sites personnalisés, avec récupération automatique des icônes HD et déclenchement automatique du clavier dans les champs de saisie.
 6. **Bouclier AdGuard DNS**: Filtre DNS local via VPN avec deux modes : Blocage des publicités et des traqueurs et Mode Famille protégé par code PIN. (Les sites web externes, YouTube et les portails de jeux peuvent toujours afficher leurs propres publicités tierces).
 7. **Recherche vocale et recherche approximative**: Recherche simultanément parmi les applications installées, les chaînes IPTV, le catalogue du Store et le web ou YouTube dans 32 langues avec tolérance aux fautes de frappe.
+8. **Centre de Notifications, Rappels et Google Calendar**: Ouvrez-le depuis l'icône cloche de la barre supérieure pour afficher le **Mois complet**, la **Journée complète (24h)** et les **Rappels à venir**. Créez ou modifiez des événements avec **Alarme liée** (notification exacte et bannière à l'écran) ou **Événement seul**, synchronisez le Google Calendar propre à chaque profil (via le calendrier de l'appareil ou un flux `.ics`), ajoutez automatiquement les fêtes religieuses et nationales Google par pays et masquez des éléments sans les supprimer.
 
-> Consultez l'historique complet des versions de la v3.1 à la v5.57 dans [CHANGELOG.md](CHANGELOG.md) et sur les [Versions GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Consultez l'historique complet des versions de la v3.1 à la v5.58 dans [CHANGELOG.md](CHANGELOG.md) et sur les [Versions GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
@@ -91,6 +90,7 @@ Ouvrez-les depuis la barre supérieure ou depuis l'économiseur d'écran des tab
 * **Centre d'actualités en direct**: Mise en page éditoriale en cartes complètes dans 5 catégories dédupliquées en 32 langues, avec lecteur vocal d'actualités optionnel (TTS).
 * **Tableau de bord économique**: Indicateurs de marché en direct, devises et indices financiers dans une interface claire et optimisée pour la TV.
 * **Hub sportif en direct pour 9 disciplines (365Scores)**: Scores en direct, probabilités de victoire, classements, meilleurs buteurs, gros titres et arrière-plans dynamiques de stades pour le football, basketball, tennis, handball, volleyball, football américain, hockey sur glace, baseball et rugby.
+* **Notifications et Google Calendar**: Agenda mensuel, journalier (24h) et rappels à venir accessible depuis la barre supérieure, avec alarmes liées, synchronisation par profil, jours fériés Google et masquage sans suppression.
 
 ---
 
@@ -112,6 +112,8 @@ Salsa TV Launcher ne contient aucun SDK d'analyse ou de traçage et respecte des
 | `REQUEST_DELETE_PACKAGES` | Utilisée uniquement lorsque vous appuyez explicitement sur Désinstaller dans le Gestionnaire de stockage ou la Gestion des apps. |
 | `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | Utilisée uniquement lors de l'activation du bouclier local AdGuard DNS / Protection Familiale, qui redirige les requêtes DNS vers AdGuard DNS sans passer par des serveurs externes. |
 | `RECEIVE_BOOT_COMPLETED` | Démarre le lanceur et rétablit le bouclier DNS optionnel après le redémarrage de l'appareil. |
+| `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, `VIBRATE` | Optionnelle. Utilisée uniquement lorsqu'une alarme de rappel est liée à un événement du calendrier. |
+| `READ_CALENDAR` & `WRITE_CALENDAR` | Optionnelle. Utilisée uniquement lorsqu'un profil associe son propre compte Google Calendar Android pour synchroniser ou créer des événements. |
 
 ---
 
@@ -143,9 +145,9 @@ Salsa TV Launcher ne contient aucun SDK d'analyse ou de traçage et respecte des
 | :---: | :---: |
 | ![Tableau de bord économique sur Android TV](docs/screenshots/economic_dashboard.png) | ![Écran de météo en direct sur Android TV](docs/screenshots/weather_screen.png) |
 
-| Recherche vocale et universelle | Choisissez le mode TV ou Mobile |
-| :---: | :---: |
-| ![Recherche universelle et vocale dans Salsa TV Launcher](docs/screenshots/voice_search.png) | ![Choisissez le mode TV ou Mobile](docs/screenshots/mode_selection.png) |
+| Recherche vocale et universelle |
+| :---: |
+| ![Recherche universelle et vocale dans Salsa TV Launcher](docs/screenshots/voice_search.png) |
 
 | Bandeau d'actualités inférieur en direct |
 | :---: |

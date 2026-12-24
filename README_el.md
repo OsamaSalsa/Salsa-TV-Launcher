@@ -10,11 +10,9 @@
 
 ![Αρχική οθόνη του Salsa TV Launcher σε Android TV](docs/screenshots/home_el.jpg)
 
-![Επιλέξτε λειτουργία Τηλεόρασης ή Κινητού κατά τη ρύθμιση του Salsa TV Launcher](docs/screenshots/mode_selection.png)
-
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.57-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,8 +34,9 @@
 5. **Τέσσερις πύλες παιχνιδιών και σελιδοδείκτες ιστού**: Παίξτε διαδικτυακά παιχνίδια HTML5 με υποστήριξη εικονικού ποντικιού στα CrazyGames, Poki, Playhop και EasyGames (easy-games.io). Οι σελιδοδείκτες ιστού περιλαμβάνουν τα TechnoBaldy, YouTube Kids TV, Google και προσαρμοσμένους ιστότοπους, με αυτόματη λήψη εικονιδίων HD και αυτόματο πληκτρολόγιο σε πεδία εισαγωγής.
 6. **Ασπίδα AdGuard DNS**: Τοπικό φίλτρο DNS μέσω VPN με δύο λειτουργίες: Αποκλεισμός διαφημίσεων και ιχνηλατών και Οικογενειακή λειτουργία με προστασία PIN. (Εξωτερικοί ιστότοποι, το YouTube και οι πύλες παιχνιδιών ενδέχεται να συνεχίσουν να εμφανίζουν διαφημίσεις τρίτων).
 7. **Φωνητική και έξυπνη ασαφής αναζήτηση**: Αναζητά ταυτόχρονα σε εγκατεστημένες εφαρμογές, κανάλια IPTV, καταχωρήσεις Καταστήματος και ερωτήματα ιστού ή YouTube σε 32 γλώσσες με ανοχή σε τυπογραφικά λάθη.
+8. **Κέντρο Ειδοποιήσεων, Υπενθυμίσεων & Google Calendar**: Ανοίξτε το από το εικονίδιο καμπάνας στην επάνω μπάρα για προβολή **Πλήρους Μήνα**, **Ημέρας (24 ώρες)** και **Επερχόμενων Υπενθυμίσεων**. Δημιουργήστε ή επεξεργαστείτε συμβάντα με **Συνδεδεμένο Ξυπνητήρι** ή **Μόνο Συμβάν**, συγχρονίστε ξεχωριστό λογαριασμό Google Calendar ανά προφίλ (ημερολόγιο συσκευής ή σύνδεσμος `.ics`), προσθέστε αυτόματα θρησκευτικές και εθνικές εορτές Google και αποκρύψτε στοιχεία χωρίς διαγραφή.
 
-> Δείτε το πλήρες ιστορικό εκδόσεων από v3.1 έως v5.57 στο [CHANGELOG.md](CHANGELOG.md) και στις [Κυκλοφορίες GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Δείτε το πλήρες ιστορικό εκδόσεων από v3.1 έως v5.58 στο [CHANGELOG.md](CHANGELOG.md) και στις [Κυκλοφορίες GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
@@ -91,6 +90,7 @@
 * **Κέντρο ζωντανών ειδήσεων**: Εκδοτική διάταξη πλήρων καρτών σε 5 κατηγορίες χωρίς διπλότυπα σε 32 γλώσσες, με προαιρετική φωνητική ανάγνωση ειδήσεων (TTS).
 * **Οικονομικός πίνακας**: Δείκτες αγοράς σε πραγματικό χρόνο, ισοτιμίες συναλλάγματος και οικονομικοί δείκτες σε μια καθαρή διάταξη για τηλεόραση.
 * **Ζωντανός αθλητικός κόμβος για 9 αθλήματα (365Scores)**: Ζωντανά αποτελέσματα, πιθανότητες νίκης, βαθμολογίες, πρώτοι σκόρερ, τίτλοι και δυναμικά φόντα γηπέδων για ποδόσφαιρο, μπάσκετ, τένις, χάντμπολ, βόλεϊ, αμερικανικό ποδόσφαιρο, χόκεϊ επί πάγου, μπέιζμπολ και ράγκμπι.
+* **Ειδοποιήσεις & Google Calendar**: Ημερολόγιο μήνα, 24ωρης ημέρας και υπενθυμίσεων από την επάνω μπάρα με ξυπνητήρια, συγχρονισμό ανά προφίλ, εορτές Google και απόκρυψη χωρίς διαγραφή.
 
 ---
 
@@ -112,6 +112,8 @@
 | `REQUEST_DELETE_PACKAGES` | Χρησιμοποιείται μόνο όταν πατήσετε ρητά Απεγκατάσταση στη Διαχείριση αποθήκευσης εφαρμογών. |
 | `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | Χρησιμοποιείται μόνο κατά την ενεργοποίηση της τοπικής ασπίδας AdGuard DNS / Οικογενειακής Προστασίας, η οποία δρομολογεί τα ερωτήματα DNS στο AdGuard DNS χωρίς εξωτερικούς διακομιστές. |
 | `RECEIVE_BOOT_COMPLETED` | Εκκινεί τον εκκινητή και επαναφέρει την προαιρετική ασπίδα DNS μετά από επανεκκίνηση της συσκευής. |
+| `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, `VIBRATE` | Προαιρετικό. Χρησιμοποιείται μόνο όταν συνδέετε ξυπνητήρι υπενθύμισης με ένα συμβάν ημερολογίου. |
+| `READ_CALENDAR` & `WRITE_CALENDAR` | Προαιρετικό. Χρησιμοποιείται μόνο όταν ένα προφίλ συνδέει τον δικό του λογαριασμό Google Calendar συσκευής. |
 
 ---
 
@@ -143,9 +145,9 @@
 | :---: | :---: |
 | ![Οικονομικός πίνακας σε Android TV](docs/screenshots/economic_dashboard.png) | ![Οθόνη ζωντανού καιρού σε Android TV](docs/screenshots/weather_screen.png) |
 
-| Φωνητική και καθολική αναζήτηση | Επιλέξτε λειτουργία Τηλεόρασης ή Κινητού |
-| :---: | :---: |
-| ![Καθολική και φωνητική αναζήτηση στο Salsa TV Launcher](docs/screenshots/voice_search.png) | ![Επιλέξτε λειτουργία Τηλεόρασης ή Κινητού](docs/screenshots/mode_selection.png) |
+| Φωνητική και καθολική αναζήτηση |
+| :---: |
+| ![Καθολική και φωνητική αναζήτηση στο Salsa TV Launcher](docs/screenshots/voice_search.png) |
 
 | Ζωντανή κάτω γραμμή ειδήσεων |
 | :---: |

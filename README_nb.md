@@ -10,11 +10,9 @@ Bygget med Kotlin og Jetpack Compose. Kompatibel med Android 8.0+ (Android TV, G
 
 ![Salsa TV-starter startskjerm på Android TV](docs/screenshots/home_nb.jpg)
 
-![Velg TV-modus eller mobilmodus under oppsett av Salsa TV-starter](docs/screenshots/mode_selection.png)
-
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.57-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,8 +34,9 @@ De fleste startskjermer på Smart-TV er overfylt med reklamebannere, videoer som
 5. **Fire spillportaler og nettbokmerker**: Spill HTML5-nettspill med virtuell musestøtte på CrazyGames, Poki, Playhop og EasyGames (easy-games.io). Nettbokmerker inkluderer TechnoBaldy, YouTube Kids TV, Google og egendefinerte nettsteder med automatisk henting av høyoppløselige ikoner og automatisk tastatur i inndatafelt.
 6. **AdGuard DNS-skjold**: Lokal VPN-basert DNS-filtrering med to moduser: Blokkering av annonser og sporere samt PIN-beskyttet familiemodus. (Eksterne nettsteder, YouTube og spillportaler kan fortsatt vise egne tredjepartsannonser).
 7. **Stemmesøk og smart fuzzy-søk**: Søker samtidig blant installerte apper, IPTV-kanaler, butikkelementer samt nett- og YouTube-forespørsler på tvers av 32 språk med toleranse for skrivefeil.
+8. **Senter for Varsler, Påminnelser & Google Kalender**: Åpne fra bjelleikonet i topplinjen for å se **Hel måned**, **Hel dag (24t)** og **Kommende påminnelser**. Opprett eller rediger hendelser med **Tilknyttet alarm** eller **Kun hendelse**, synkroniser hver profils egen Google Kalender (enhetskalender eller `.ics`-lenke), legg automatisk til religiøse og nasjonale helligdager fra Google og skjul uten å slette.
 
-> Se full versjonshistorikk fra v3.1 til v5.57 i [CHANGELOG.md](CHANGELOG.md) og på [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Se full versjonshistorikk fra v3.1 til v5.58 i [CHANGELOG.md](CHANGELOG.md) og på [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
@@ -91,6 +90,7 @@ De fleste startskjermer på Smart-TV er overfylt med reklamebannere, videoer som
 * **Direkte nyhetssenter**: Redaksjonelt helkortoppsett over 5 utvalgte seksjoner på 32 språk med valgfri tekst-til-tale-opplesing (TTS).
 * **Økonomi- og markedsdashboard**: Realtidsmarkedsindekser, valutaer og finansielle indikatorer i en oversiktlig TV-layout.
 * **Direktesendt sportssenter for 9 idretter (365Scores)**: Liveresultater, vinnersannsynligheter, tabeller, toppscorere, overskrifter og dynamiske stadionbakgrunner for fotball, basketball, tennis, håndball, volleyball, amerikansk fotball, ishockey, baseball og rugby.
+* **Varsler & Google Kalender**: Måneds-, 24-timers dags- og påminnelsesplanlegger fra topplinjen med tilknyttede alarmer, profilsynkronisering, Google-helligdager og skjuling uten sletting.
 
 ---
 
@@ -112,6 +112,8 @@ Salsa TV-starter inneholder ingen analyse- eller sporingsbiblioteker og følger 
 | `REQUEST_DELETE_PACKAGES` | Brukes kun når du uttrykkelig klikker på Avinstaller i lagringsbehandlingen eller appadministrasjonen. |
 | `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | Brukes kun ved aktivering av lokalt AdGuard DNS / familieskjold, som ruter DNS-forespørsler til AdGuard DNS lokalt på enheten. |
 | `RECEIVE_BOOT_COMPLETED` | Starte appen og gjenopprette det valgfrie DNS-skjoldet etter at enheten har startet på nytt. |
+| `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, `VIBRATE` | Valgfri. Brukes bare når du knytter en påminnelsesalarm til en kalenderhendelse. |
+| `READ_CALENDAR` & `WRITE_CALENDAR` | Valgfri. Brukes bare når en profil kobler til sin egen Android Google Kalender-konto. |
 
 ---
 
@@ -143,9 +145,9 @@ Salsa TV-starter inneholder ingen analyse- eller sporingsbiblioteker og følger 
 | :---: | :---: |
 | ![Økonomipanel på Android TV](docs/screenshots/economic_dashboard.png) | ![Værskjerm på Android TV](docs/screenshots/weather_screen.png) |
 
-| Stemmesøk og universelt søk | Valg av TV- eller mobilmodus |
-| :---: | :---: |
-| ![Universelt søk og stemmesøk i Salsa TV-starter](docs/screenshots/voice_search.png) | ![Valg av TV- eller mobilmodus](docs/screenshots/mode_selection.png) |
+| Stemmesøk og universelt søk |
+| :---: |
+| ![Universelt søk og stemmesøk i Salsa TV-starter](docs/screenshots/voice_search.png) |
 
 | Rullende nyhetslinje |
 | :---: |

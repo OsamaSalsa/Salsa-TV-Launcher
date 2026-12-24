@@ -10,11 +10,9 @@
 
 ![Головний екран лаунчера Salsa TV на Android TV](docs/screenshots/home_uk.jpg)
 
-![Оберіть режим ТВ або Мобільний під час налаштування лаунчера Salsa TV](docs/screenshots/mode_selection.png)
-
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.57-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,8 +34,9 @@
 5. **Чотири ігрові портали та веб-закладки**: Грайте в HTML5 веб-ігри з підтримкою віртуальної миші на CrazyGames, Poki, Playhop та EasyGames (easy-games.io). Веб-закладки включають TechnoBaldy, YouTube Kids TV, Google та власні сайти, з автоматичним завантаженням HD-іконок та автоматичним викликом клавіатури в полях введення.
 6. **Щит AdGuard DNS**: Локальний DNS-фільтр на базі VPN з двома режимами: «Блокування реклами та трекерів» і «Сімейний режим із захистом PIN-кодом». Зовнішні сайти, YouTube та ігрові портали можуть надалі показувати власну сторонню рекламу.
 7. **Голосовий та нечіткий пошук**: Одночасний пошук серед встановлених додатків, каналів IPTV, записів Магазину та запитів у мережі чи YouTube на 32 мовах із стійкістю до друкарських помилок.
+8. **Центр сповіщень, нагадувань і Google Календаря**: Відкривається зі значка дзвоника на верхній панелі з переглядом **Місяця**, **Повного дня (24 год)** і **Найближчих нагадувань**. Створюйте та редагуйте події зі **Зв'язаним будильником** або як **Лише подія**, синхронізуйте власний Google Календар для кожного профілю (календар пристрою або `.ics`), автоматично додавайте релігійні й національні свята Google та приховуйте елементи без видалення.
 
-> Повну історію версій від v3.1 до v5.57 дивіться у [CHANGELOG.md](CHANGELOG.md) та в [релізах GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Повну історію версій від v3.1 до v5.58 дивіться у [CHANGELOG.md](CHANGELOG.md) та в [релізах GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
@@ -91,6 +90,7 @@
 * **Центр новин**: Редакційна розкладка з повними картками за 5 категоріями без дублікатів на 32 мовах, із додатковим голосовим читанням новин (TTS).
 * **Економічний дашборд**: Ринкові показники в реальному часі, курси валют та фінансові індекси у чистому інтерфейсі для ТБ.
 * **Спортивний центр на 9 видів спорту (365Scores)**: Поточні рахунки, ймовірності перемоги, турнірні таблиці, найкращі гравці, заголовки та динамічні фони стадіонів для футболу, баскетболу, тенісу, гандболу, волейболу, американського футболу, хокею з шайбою, бейсболу та регбі.
+* **Сповіщення і Google Календар**: Планувальник на місяць, 24-годинний день і нагадування на верхній панелі з будильниками, синхронізацією для профілю, святами Google та приховуванням без видалення.
 
 ---
 
@@ -112,6 +112,8 @@ Salsa TV Launcher не містить SDK аналітики або відсте
 | `REQUEST_DELETE_PACKAGES` | Використовується лише при явному натисканні кнопки «Видалити» в диспетчері пам'яті додатків або керуванні додатками. |
 | `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | Використовується лише при увімкненні локального щита AdGuard DNS / сімейного захисту, який спрямовує DNS-запити до AdGuard DNS без зовнішніх серверів. |
 | `RECEIVE_BOOT_COMPLETED` | Запуск лаунчера та відновлення роботи додаткового щита DNS після перезавантаження пристрою. |
+| `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, `VIBRATE` | Необов'язково. Використовується лише при прив'язці будильника до події календаря. |
+| `READ_CALENDAR` & `WRITE_CALENDAR` | Необов'язково. Використовується лише тоді, коли профіль підключає власний обліковий запис Google Календаря. |
 
 ---
 
@@ -143,9 +145,9 @@ Salsa TV Launcher не містить SDK аналітики або відсте
 | :---: | :---: |
 | ![Економічний дашборд на Android TV](docs/screenshots/economic_dashboard.png) | ![Екран живої погоди на Android TV](docs/screenshots/weather_screen.png) |
 
-| Голосовий та універсальний пошук | Вибір режиму ТБ або Мобільний |
-| :---: | :---: |
-| ![Універсальний та голосовий пошук у Salsa TV Launcher](docs/screenshots/voice_search.png) | ![Вибір режиму ТБ або Мобільний](docs/screenshots/mode_selection.png) |
+| Голосовий та універсальний пошук |
+| :---: |
+| ![Універсальний та голосовий пошук у Salsa TV Launcher](docs/screenshots/voice_search.png) |
 
 | Живий рядок новин |
 | :---: |

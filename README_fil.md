@@ -10,11 +10,9 @@ Binuo gamit ang Kotlin at Jetpack Compose. Tugma sa Android 8.0+ (Android TV, Go
 
 ![Home screen ng Salsa TV Launcher sa Android TV](docs/screenshots/home_fil.jpg)
 
-![Pumili ng TV o Mobile mode kapag sine-set up ang Salsa TV Launcher](docs/screenshots/mode_selection.png)
-
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.57-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,8 +34,9 @@ Karamihan sa mga home screen ng smart TV ay puno ng mga promotional banner, auto
 5. **Apat na Portal ng Laro at Mga Web Bookmark**: Maglaro ng mga HTML5 web game na may suporta sa virtual mouse sa CrazyGames, Poki, Playhop, at EasyGames (easy-games.io). Kasama sa mga web bookmark ang TechnoBaldy, YouTube Kids TV, Google, at mga pasadyang site, na may awtomatikong pagkuha ng icon at pagbubukas ng keyboard sa mga input field.
 6. **Kalasag ng AdGuard DNS**: Lokal na VPN-based DNS filter na may dalawang mode: Pagharang sa Mga Ad at Tracker at Protektado ng PIN na Family Mode. (Ang mga panlabas na website, YouTube, at mga portal ng laro ay maaaring magpakita pa rin ng kanilang sariling mga third-party na ad).
 7. **Paghahanap gamit ang Boses at Matalinong Fuzzy Search**: Sabay-sabay na naghahanap sa mga naka-install na app, channel ng IPTV, mga entry sa Store, at mga query sa web o YouTube sa 32 wika na may pagpaparaya sa maling baybay.
+8. **Notifications, Reminders & Google Calendar Center**: Buksan mula sa bell icon sa Top Bar para sa view ng **Buong Buwan**, **Buong Araw (24h)**, at **Mga Paparating na Paalala**. Gumawa o mag-edit ng event na may **Naka-link na Alarm** o **Event Lang**, i-sync ang sariling Google Calendar ng bawat profile (device calendar o `.ics` link), awtomatikong magdagdag ng Google religious at national holidays, at magtago nang hindi binubura.
 
-> Tingnan ang buong kasaysayan ng bersyon mula v3.1 hanggang v5.57 sa [CHANGELOG.md](CHANGELOG.md) at sa [Mga Paglabas sa GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Tingnan ang buong kasaysayan ng bersyon mula v3.1 hanggang v5.58 sa [CHANGELOG.md](CHANGELOG.md) at sa [Mga Paglabas sa GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
@@ -91,6 +90,7 @@ Buksan ang mga ito mula sa Top Bar o mula sa screensaver ng dashboard:
 * **Live News Center**: Full-card editorial layout sa 5 kategoryang walang duplicate sa 32 wika, na may opsyonal na News Voice Reader (TTS).
 * **Dashboard ng Ekonomiya**: Mga real-time na indicator ng merkado, halaga ng palitan ng pera, at mga financial index sa isang maayos na layout ng TV.
 * **Live Sports Hub para sa 9 na Palakasan (365Scores)**: Mga live score, probabilidad ng panalo, standings, top scorers, headline, at dynamic na arena background para sa Football, Basketball, Tennis, Handball, Volleyball, American Football, Ice Hockey, Baseball, at Rugby.
+* **Notifications & Google Calendar**: Planner ng buwan, 24-oras na araw, at mga paalala mula sa Top Bar na may naka-link na alarm, sync bawat profile, awtomatikong holidays ng Google, at pagtatago nang hindi binubura.
 
 ---
 
@@ -112,6 +112,8 @@ Ang Salsa TV Launcher ay walang anumang analytics o tracking SDK at sumusunod sa
 | `REQUEST_DELETE_PACKAGES` | Ginagamit lamang kapag tahasang pinindot ang I-uninstall sa App Storage Manager o Pamamahala ng App. |
 | `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | Ginagamit lamang kapag pinapagana ang lokal na AdGuard DNS / kalasag ng Proteksyon sa Pamilya, na nagruruta ng mga query sa DNS sa AdGuard DNS nang walang panlabas na server. |
 | `RECEIVE_BOOT_COMPLETED` | Sinisimulan ang launcher at ibinabalik ang opsyonal na kalasag ng DNS pagkatapos mag-restart ang device. |
+| `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, `VIBRATE` | Opsyonal. Ginagamit lang kapag nagkabit ka ng reminder alarm sa isang calendar event. |
+| `READ_CALENDAR` & `WRITE_CALENDAR` | Opsyonal. Ginagamit lang kapag ikinonekta ng profile ang sarili nitong Android Google Calendar account. |
 
 ---
 
@@ -143,9 +145,9 @@ Ang Salsa TV Launcher ay walang anumang analytics o tracking SDK at sumusunod sa
 | :---: | :---: |
 | ![Dashboard ng ekonomiya sa Android TV](docs/screenshots/economic_dashboard.png) | ![Screen ng live na panahon sa Android TV](docs/screenshots/weather_screen.png) |
 
-| Paghahanap gamit ang Boses at Universal | Pumili ng TV o Mobile Mode |
-| :---: | :---: |
-| ![Universal at voice search sa Salsa TV Launcher](docs/screenshots/voice_search.png) | ![Pumili ng TV o Mobile mode](docs/screenshots/mode_selection.png) |
+| Paghahanap gamit ang Boses at Universal |
+| :---: |
+| ![Universal at voice search sa Salsa TV Launcher](docs/screenshots/voice_search.png) |
 
 | Live na Ticker ng Balita sa Ibaba |
 | :---: |

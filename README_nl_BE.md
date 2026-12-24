@@ -10,11 +10,9 @@ Gebouwd met Kotlin en Jetpack Compose. Compatibel met Android 8.0+ (Android TV, 
 
 ![Startscherm van Salsa TV Launcher op Android TV in België](docs/screenshots/home_nl_be.jpg)
 
-![Kies de tv- of mobiele modus bij het instellen van Salsa TV Launcher](docs/screenshots/mode_selection.png)
-
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.57-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,8 +34,9 @@ De meeste smart-tv-startschermen staan vol met reclamebanners, automatische vide
 5. **Vier gameportalen en webbladwijzers**: Speel HTML5-webgames met virtuele muisondersteuning op CrazyGames, Poki, Playhop en EasyGames (easy-games.io). Webbladwijzers omvatten TechnoBaldy, YouTube Kids TV, Google en aangepaste websites, met automatisch ophalen van pictogrammen in hoge resolutie en automatisch toetsenbord in invoervelden.
 6. **AdGuard DNS-schild**: Lokaal VPN-gebaseerd DNS-filter met twee modi: Blokkeren van advertenties en trackers en met PIN beveiligde gezinsmodus. (Externe websites, YouTube en gameportalen kunnen nog steeds eigen advertenties van derden tonen).
 7. **Spraakgestuurd en fuzzy zoeken**: Zoekt tegelijkertijd in geïnstalleerde apps, IPTV-kanalen, Store-items en web- of YouTube-zoekopdrachten in 32 talen met typfouttolerantie.
+8. **Meldingen-, Herinneringen- & Google Agenda-centrum**: Open via het belpictogram in de bovenbalk voor **Maandoverzicht**, **Dagoverzicht (24u)** en **Aankomende herinneringen**. Maak of bewerk afspraken met **Gekoppeld alarm** of **Alleen afspraak**, synchroniseer per profiel een eigen Google Agenda (apparaatagenda of `.ics`-link), voeg automatisch religieuze en nationale feestdagen van Google toe en verberg items zonder te verwijderen.
 
-> Bekijk de volledige releasegeschiedenis van v3.1 tot v5.57 in [CHANGELOG.md](CHANGELOG.md) en op [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Bekijk de volledige releasegeschiedenis van v3.1 tot v5.58 in [CHANGELOG.md](CHANGELOG.md) en op [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
@@ -91,6 +90,7 @@ Open deze via de bovenbalk of via de dashboard-schermbeveiliging:
 * **Live nieuwscentrum**: Redactionele lay-out met volledige kaarten in 5 ontdubbelde categorieën in 32 talen, met optionele nieuws-spraaklezer (TTS).
 * **Economisch dashboard**: Realtime marktindicatoren, valutakoersen en financiële indices in een overzichtelijke tv-lay-out.
 * **Live sport-hub voor 9 sporten (365Scores)**: Live tussenstanden, winstkansen, competitiestanden, topscorers, krantenkoppen en dynamische stadionachtergronden voor voetbal, basketbal, tennis, handbal, volleybal, American football, ijshockey, honkbal en rugby.
+* **Meldingen & Google Agenda**: Maand-, 24-uurs dag- en herinneringenplanner vanuit de bovenbalk met gekoppelde alarmen, synchronisatie per profiel, Google-feestdagen en verbergen zonder verwijderen.
 
 ---
 
@@ -112,6 +112,8 @@ Salsa TV Launcher bevat geen analyse- of tracking-SDK's en volgt strikte privacy
 | `REQUEST_DELETE_PACKAGES` | Wordt alleen gebruikt wanneer u expliciet op Verwijderen tikt in App-opslagbeheer of App-beheer. |
 | `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | Wordt alleen gebruikt bij het inschakelen van het lokale AdGuard DNS / Gezinsbeschermingsschild, dat DNS-verzoeken lokaal naar AdGuard DNS leidt. |
 | `RECEIVE_BOOT_COMPLETED` | Start de launcher en herstelt het optionele DNS-schild na het opnieuw opstarten van het apparaat. |
+| `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, `VIBRATE` | Optioneel. Alleen gebruikt wanneer u een wekker/herinnering aan een agenda-afspraak koppelt. |
+| `READ_CALENDAR` & `WRITE_CALENDAR` | Optioneel. Alleen gebruikt wanneer een profiel zijn eigen Android Google Agenda-account koppelt. |
 
 ---
 
@@ -143,9 +145,9 @@ Salsa TV Launcher bevat geen analyse- of tracking-SDK's en volgt strikte privacy
 | :---: | :---: |
 | ![Economisch dashboard op Android TV](docs/screenshots/economic_dashboard.png) | ![Live weerscherm op Android TV](docs/screenshots/weather_screen.png) |
 
-| Spraakgestuurd en universeel zoeken | Kies tv- of mobiele modus |
-| :---: | :---: |
-| ![Universeel en spraakgestuurd zoeken in Salsa TV Launcher](docs/screenshots/voice_search.png) | ![Kies tv- of mobiele modus](docs/screenshots/mode_selection.png) |
+| Spraakgestuurd en universeel zoeken |
+| :---: |
+| ![Universeel en spraakgestuurd zoeken in Salsa TV Launcher](docs/screenshots/voice_search.png) |
 
 | Live nieuwsticker onderaan |
 | :---: |

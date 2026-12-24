@@ -10,11 +10,9 @@ Kotlin ve Jetpack Compose ile geliştirildi. Android 8.0+ (Android TV, Google TV
 
 ![Android TV'de Salsa TV Launcher ana ekranı](docs/screenshots/home_tr.jpg)
 
-![Salsa TV Launcher'ı kurarken TV veya Mobil modunu seçin](docs/screenshots/mode_selection.png)
-
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.57-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,8 +34,9 @@ Kotlin ve Jetpack Compose ile geliştirildi. Android 8.0+ (Android TV, Google TV
 5. **Dört Oyun Portalı ve Web Yer İmleri**: CrazyGames, Poki, Playhop ve EasyGames (easy-games.io) üzerinde sanal fare desteğiyle HTML5 web oyunları oynayın. Web yer imleri arasında TechnoBaldy, YouTube Kids TV, Google ve özel siteler yer alır; yüksek çözünürlüklü simgeler ve giriş alanlarında otomatik klavye açılışı sunar.
 6. **AdGuard DNS Kalkanı**: İki moda sahip yerel VPN tabanlı DNS filtresi: Reklam ve Takipçi Engelleme ile PIN Korumalı Aile Modu. (Harici web siteleri, YouTube ve oyun portalları kendi üçüncü taraf reklamlarını göstermeye devam edebilir).
 7. **Sesli Arama ve Akıllı Yaklaşık Arama**: Yüklü uygulamalar, IPTV kanalları, Mağaza kayıtları ve web/YouTube sorgularını 32 dilde yazım hatalarına toleranslı olarak aynı anda arar.
+8. **Bildirimler, Hatırlatıcılar ve Google Takvim Merkezi**: Üst çubuktaki zil simgesinden açarak **Tam Ay**, **Tam Gün (24 saat)** ve **Yaklaşan Hatırlatıcılar** görünümlerine ulaşın. **Bağlı Alarm** veya **Yalnızca Etkinlik** seçeneğiyle etkinlik ekleyin/düzenleyin, her profil için ayrı Google Takvim hesabı (cihaz takvimi veya `.ics` akışı) eşitleyin, Google dini ve ulusal bayramlarını otomatik ekleyin ve silmeden gizleyin.
 
-> v3.1'den v5.57'e kadar olan tüm sürüm geçmişini [CHANGELOG.md](CHANGELOG.md) dosyasında ve [GitHub Sürümleri](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) sayfasında bulabilirsiniz.
+> v3.1'den v5.58'e kadar olan tüm sürüm geçmişini [CHANGELOG.md](CHANGELOG.md) dosyasında ve [GitHub Sürümleri](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) sayfasında bulabilirsiniz.
 
 ---
 
@@ -91,6 +90,7 @@ Bunları Üst Çubuktan veya Pano ekran koruyucusundan açabilirsiniz:
 * **Canlı Haber Merkezi**: 32 dilde 5 yinelenmeyen kategoride tam kartlı editoryal düzen, isteğe bağlı sesli haber okuyucu (TTS).
 * **Ekonomi Panosu**: TV için temiz bir arayüzde gerçek zamanlı piyasa göstergeleri, döviz kurları ve finansal endeksler.
 * **9 Branşlı Canlı Spor Merkezi (365Scores)**: Futbol, basketbol, tenis, hentbol, voleybol, Amerikan futbolu, buz hokeyi, beyzbol ve ragbi için canlı skorlar, kazanma olasılıkları, puan durumları, gol kralları, manşetler ve dinamik stadyum arka planları.
+* **Bildirimler ve Google Takvim**: Üst çubuktan erişilen aylık, 24 saatlik günlük ve hatırlatıcı planlayıcı; bağlı alarmlar, profile özel Google Takvim eşitleme, otomatik tatiller ve silmeden gizleme sunar.
 
 ---
 
@@ -112,6 +112,8 @@ Salsa TV Launcher hiçbir analiz veya takip SDK'sı içermez ve cihaz üzerinde 
 | `REQUEST_DELETE_PACKAGES` | Yalnızca Uygulama Depolama Yöneticisinde açıkça Kaldır'a dokunduğunuzda kullanılır. |
 | `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | Yalnızca DNS sorgularını harici sunucular olmadan AdGuard DNS'e yönlendiren yerel AdGuard DNS / Aile Korumasını etkinleştirdiğinizde kullanılır. |
 | `RECEIVE_BOOT_COMPLETED` | Cihaz yeniden başlatıldıktan sonra başlatıcıyı çalıştırır ve isteğe bağlı DNS kalkanını geri yükler. |
+| `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, `VIBRATE` | İsteğe bağlı. Yalnızca takvim etkinliklerine hatırlatma alarmı bağlandığında zamanında uyarı için kullanılır. |
+| `READ_CALENDAR` & `WRITE_CALENDAR` | İsteğe bağlı. Yalnızca bir profil kendi Android Google Takvim hesabını bağladığında etkinlikleri eşitlemek veya eklemek için kullanılır. |
 
 ---
 
@@ -143,9 +145,9 @@ Salsa TV Launcher hiçbir analiz veya takip SDK'sı içermez ve cihaz üzerinde 
 | :---: | :---: |
 | ![Android TV'de ekonomi panosu](docs/screenshots/economic_dashboard.png) | ![Android TV'de canlı hava durumu ekranı](docs/screenshots/weather_screen.png) |
 
-| Sesli ve Evrensel Arama | TV veya Mobil Modunu Seçin |
-| :---: | :---: |
-| ![Salsa TV Launcher'da evrensel ve sesli arama](docs/screenshots/voice_search.png) | ![TV veya Mobil modunu seçin](docs/screenshots/mode_selection.png) |
+| Sesli ve Evrensel Arama |
+| :---: |
+| ![Salsa TV Launcher'da evrensel ve sesli arama](docs/screenshots/voice_search.png) |
 
 | Canlı Alt Haber Bandı |
 | :---: |

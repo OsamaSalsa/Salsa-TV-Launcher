@@ -10,11 +10,9 @@ Xây dựng bằng Kotlin và Jetpack Compose. Tương thích với Android 8.0+
 
 ![Màn hình chính của Salsa TV Launcher trên Android TV](docs/screenshots/home_vi.jpg)
 
-![Chọn chế độ TV hoặc Di động khi thiết lập Salsa TV Launcher](docs/screenshots/mode_selection.png)
-
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.57-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,8 +34,9 @@ Hầu hết các màn hình chính Smart TV đều tràn ngập biểu ngữ qu�
 5. **Bốn cổng trò chơi và dấu trang web**: Chơi các trò chơi web HTML5 với hỗ trợ chuột ảo trên CrazyGames, Poki, Playhop và EasyGames (easy-games.io). Dấu trang web bao gồm TechnoBaldy, YouTube Kids TV, Google và các trang web tùy chỉnh, tự động tải biểu tượng độ phân giải cao và bật bàn phím ảo trong các ô nhập liệu.
 6. **Lá chắn AdGuard DNS**: Bộ lọc DNS cục bộ dựa trên VPN với hai chế độ: Chặn quảng cáo & theo dõi và Chế độ gia đình được bảo vệ bằng mã PIN. (Các trang web bên ngoài, YouTube và cổng trò chơi vẫn có thể hiển thị quảng cáo của bên thứ ba).
 7. **Tìm kiếm bằng giọng nói và tìm kiếm gần đúng thông minh**: Tìm kiếm đồng thời trong các ứng dụng đã cài đặt, kênh IPTV, mục trong Cửa hàng và truy vấn web hoặc YouTube bằng 32 ngôn ngữ với khả năng chịu lỗi chính tả cao.
+8. **Trung tâm Thông báo, Nhắc nhở & Google Calendar**: Mở từ biểu tượng chuông trên thanh trên cùng để xem **Cả tháng**, **Cả ngày (24 giờ)** và **Nhắc nhở sắp tới**. Tạo hoặc sửa sự kiện kèm **Báo thức liên kết** hoặc **Chỉ sự kiện**, đồng bộ tài khoản Google Calendar riêng cho từng hồ sơ (lịch thiết bị hoặc liên kết `.ics`), tự động thêm ngày lễ tôn giáo và quốc gia từ Google theo quốc gia và ẩn mục mà không cần xóa.
 
-> Xem toàn bộ lịch sử phát hành từ v3.1 đến v5.57 trong [CHANGELOG.md](CHANGELOG.md) và trên [Bản phát hành GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Xem toàn bộ lịch sử phát hành từ v3.1 đến v5.58 trong [CHANGELOG.md](CHANGELOG.md) và trên [Bản phát hành GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
@@ -91,6 +90,7 @@ Mở các bảng thông tin này từ Thanh trên cùng hoặc từ trình bảo
 * **Trung tâm tin tức trực tiếp**: Bố cục dạng thẻ hoàn chỉnh thuộc 5 chuyên mục chọn lọc bằng 32 ngôn ngữ, hỗ trợ trình đọc tin tức bằng giọng nói tùy chọn (TTS).
 * **Bảng kinh tế**: Chỉ số thị trường thời gian thực, tỷ giá hối đoái và chỉ số tài chính trong bố cục TV trực quan, rõ ràng.
 * **Trung tâm thể thao trực tiếp 9 môn (365Scores)**: Tỷ số trực tiếp, xác suất chiến thắng, bảng xếp hạng, vua phá lưới, tin tức tiêu điểm và hình nền sân vận động sống động cho bóng đá, bóng rổ, quần vợt, bóng ném, bóng chuyền, bóng bầu dục Mỹ, khúc côn cầu trên băng, bóng chày và bóng bầu dục rugby.
+* **Thông báo & Google Calendar**: Lịch tháng, ngày 24 giờ và danh sách nhắc nhở từ thanh trên cùng, hỗ trợ báo thức liên kết, đồng bộ theo hồ sơ, ngày lễ Google và ẩn không xóa.
 
 ---
 
@@ -112,6 +112,8 @@ Salsa TV Launcher không chứa bất kỳ SDK phân tích hoặc theo dõi nào
 | `REQUEST_DELETE_PACKAGES` | Chỉ được dùng khi bạn chủ động nhấn Gỡ cài đặt trong Trình quản lý bộ nhớ ứng dụng hoặc Quản lý ứng dụng. |
 | `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | Chỉ được dùng khi kích hoạt lá chắn AdGuard DNS / Bảo vệ gia đình cục bộ để định tuyến các truy vấn DNS đến máy chủ AdGuard DNS mà không qua máy chủ ngoài. |
 | `RECEIVE_BOOT_COMPLETED` | Khởi động trình khởi chạy và khôi phục lá chắn DNS tùy chọn sau khi khởi động lại thiết bị. |
+| `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, `VIBRATE` | Tùy chọn. Chỉ dùng khi bạn gắn báo thức nhắc nhở vào một sự kiện lịch. |
+| `READ_CALENDAR` & `WRITE_CALENDAR` | Tùy chọn. Chỉ dùng khi hồ sơ liên kết tài khoản Google Calendar trên thiết bị để đồng bộ hoặc thêm sự kiện. |
 
 ---
 
@@ -143,9 +145,9 @@ Salsa TV Launcher không chứa bất kỳ SDK phân tích hoặc theo dõi nào
 | :---: | :---: |
 | ![Bảng kinh tế trên Android TV](docs/screenshots/economic_dashboard.png) | ![Màn hình thời tiết trực tiếp trên Android TV](docs/screenshots/weather_screen.png) |
 
-| Tìm kiếm giọng nói và tổng hợp | Chọn chế độ TV hoặc Di động |
-| :---: | :---: |
-| ![Tìm kiếm tổng hợp và giọng nói trong Salsa TV Launcher](docs/screenshots/voice_search.png) | ![Chọn chế độ TV hoặc Di động](docs/screenshots/mode_selection.png) |
+| Tìm kiếm giọng nói và tổng hợp |
+| :---: |
+| ![Tìm kiếm tổng hợp và giọng nói trong Salsa TV Launcher](docs/screenshots/voice_search.png) |
 
 | Dòng tin tức trực tiếp phía dưới |
 | :---: |

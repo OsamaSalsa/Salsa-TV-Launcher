@@ -10,11 +10,9 @@ Kotlin اور Jetpack Compose کے ساتھ تیار کردہ۔ Android 8.0+ (An
 
 ![Android TV پر Salsa TV لانچر کی ہوم اسکرین](docs/screenshots/home_ur.jpg)
 
-![Salsa TV لانچر سیٹ اپ کرتے وقت ٹی وی موڈ یا موبائل موڈ منتخب کریں](docs/screenshots/mode_selection.png)
-
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.57-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -38,8 +36,9 @@ Kotlin اور Jetpack Compose کے ساتھ تیار کردہ۔ Android 8.0+ (An
 5. **چار گیمنگ پورٹلز اور ویب بُک مارکس**: CrazyGames، Poki، Playhop اور EasyGames (easy-games.io) پر ورچوئل ماؤس سپورٹ کے ساتھ HTML5 ویب گیمز کھیلیں۔ ویب بُک مارکس میں TechnoBaldy، YouTube Kids TV، Google اور کسٹم سائٹس شامل ہیں، جن میں ہائی ریزولیوشن آئیکنز کا خودکار حصول اور ان پٹ فیلڈز میں خودکار کی بورڈ کھلنے کی سہولت موجود ہے۔
 6. **AdGuard DNS شیلڈ**: مقامی VPN پر مبنی DNS فلٹرنگ دو طریقوں کے ساتھ: اشتہارات و ٹریکرز بلاکنگ اور پن کوڈ سے محفوظ فیملی موڈ۔ (بیرونی ویب سائٹس، یوٹیوب اور گیمنگ پورٹلز اپنے فریق ثالث کے اشتہارات دکھا سکتے ہیں)۔
 7. **وائس سرچ اور اسمارٹ فزی سرچ**: انسٹال شدہ ایپس، IPTV چینلز، اسٹور آئٹمز، اور ویب/یوٹیوب سوالات کو املا کی غلطیوں کی گنجائش کے ساتھ 32 زبانوں میں بیک وقت تلاش کرتا ہے۔
+8. **اطلاعات، یاددہانیاں اور Google کیلنڈر مرکز**: اوپری بار میں گھنٹی کے آئیکن سے کھول کر **پورا مہینہ**، **پورا دن (24 گھنٹے)** اور **آنے والی یاددہانیاں** دیکھیں۔ **الارم کے ساتھ** یا **صرف ایونٹ** کے طور پر ایونٹس بنائیں یا ترمیم کریں، ہر پروفائل کے لیے علیحدہ Google کیلنڈر (ڈیوائس کیلنڈر یا `.ics` لنک) سنک کریں، ملک کے مطابق Google کی مذہبی و قومی تعطیلات خودکار شامل کریں اور حذف کیے بغیر چھپائیں۔
 
-> v3.1 سے v5.57 تک کی مکمل ریلیز ہسٹری [CHANGELOG.md](CHANGELOG.md) اور [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) پر دیکھیں۔
+> v3.1 سے v5.58 تک کی مکمل ریلیز ہسٹری [CHANGELOG.md](CHANGELOG.md) اور [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) پر دیکھیں۔
 
 ---
 
@@ -93,6 +92,7 @@ Kotlin اور Jetpack Compose کے ساتھ تیار کردہ۔ Android 8.0+ (An
 * **لائیو نیوز سینٹر**: اختیاری ٹیکسٹ ٹو اسپیچ (TTS) ریڈر کے ساتھ 32 زبانوں میں 5 منتخب سیکشنز پر مشتمل ایڈیٹوریل فل کارڈ لے آؤٹ۔
 * **معیشت اور مارکیٹ ڈیش بورڈ**: ایک واضح ٹی وی لے آؤٹ میں حقیقی وقت کے مارکیٹ انڈیکس، کرنسیاں اور مالیاتی اشاریے۔
 * **9 کھیلوں کے لیے لائیو اسپورٹس سینٹر (365Scores)**: فٹ بال، باسکٹ بال، ٹینس، ہینڈ بال، والی بال، امریکی فٹ بال، آئس ہاکی، بیس بال اور رگبی کے لیے لائیو اسکورز، جیتنے کے امکانات، پوائنٹس ٹیبل، ٹاپ اسکوررز، سرخیاں اور متحرک اسٹیڈیم کے پس منظر۔
+* **اطلاعات اور Google کیلنڈر**: اوپری بار سے دستیاب ماہانہ، 24 گھنٹے یومیہ اور یاددہانیوں کا مرکز، جو منسلک الارم، ہر پروفائل کے لیے علیحدہ Google کیلنڈر سنک، خودکار تعطیلات اور بغیر حذف کیے چھپانے کی سہولت دیتا ہے۔
 
 ---
 
@@ -114,6 +114,8 @@ Salsa TV لانچر میں کوئی اینالیٹکس یا ٹریکنگ لائ�
 | `REQUEST_DELETE_PACKAGES` | صرف اس وقت استعمال ہوتا ہے جب آپ اسٹوریج مینیجر میں کسی ایپ کو ہٹانے (Uninstall) پر کلک کرتے ہیں۔ |
 | `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | صرف اس وقت استعمال ہوتا ہے جب آپ مقامی AdGuard DNS / فیملی شیلڈ فعال کرتے ہیں، جو درخواستوں کو مقامی طور پر AdGuard DNS پر بھیجتی ہے۔ |
 | `RECEIVE_BOOT_COMPLETED` | ڈیوائس کے دوبارہ شروع ہونے کے بعد لانچر چلانا اور اختیاری DNS شیلڈ کو خودکار طور پر بحال کرنا۔ |
+| `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, `VIBRATE` | اختیاری۔ صرف اس وقت استعمال ہوتا ہے جب آپ کسی کیلنڈر ایونٹ کے ساتھ یاددہانی الارم منسلک کریں۔ |
+| `READ_CALENDAR` & `WRITE_CALENDAR` | اختیاری۔ صرف اس وقت استعمال ہوتا ہے جب کوئی پروفائل اپنا Android Google کیلنڈر اکاؤنٹ منسلک کرے۔ |
 
 ---
 
@@ -145,9 +147,9 @@ Salsa TV لانچر میں کوئی اینالیٹکس یا ٹریکنگ لائ�
 | :---: | :---: |
 | ![Android TV پر معیشت کا ڈیش بورڈ](docs/screenshots/economic_dashboard.png) | ![Android TV پر موسم کی اسکرین](docs/screenshots/weather_screen.png) |
 
-| وائس سرچ اور یونیورسل سرچ | ٹی وی یا موبائل موڈ کا انتخاب |
-| :---: | :---: |
-| ![Salsa TV لانچر میں یونیورسل سرچ اور وائس سرچ](docs/screenshots/voice_search.png) | ![ٹی وی موڈ یا موبائل موڈ منتخب کریں](docs/screenshots/mode_selection.png) |
+| وائس سرچ اور یونیورسل سرچ |
+| :---: |
+| ![Salsa TV لانچر میں یونیورسل سرچ اور وائس سرچ](docs/screenshots/voice_search.png) |
 
 | نیچے چلنے والی لائیو پٹی (Ticker) |
 | :---: |

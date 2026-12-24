@@ -10,11 +10,9 @@
 
 ![หน้าจอหลักของ Salsa TV Launcher บน Android TV](docs/screenshots/home_th.jpg)
 
-![เลือกโหมด TV หรือ Mobile เมื่อตั้งค่า Salsa TV Launcher](docs/screenshots/mode_selection.png)
-
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.57-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,8 +34,9 @@
 5. **พอร์ทัลเกม 4 แห่งและบุ๊กมาร์กเว็บ**: เล่นเกมบนเว็บ HTML5 พร้อมรองรับเมาส์เสมือนจริงบน CrazyGames, Poki, Playhop และ EasyGames (easy-games.io) บุ๊กมาร์กเว็บรวมถึง TechnoBaldy, YouTube Kids TV, Google และเว็บไซต์ที่กำหนดเอง พร้อมดึงไอคอนความละเอียดสูงและเปิดแป้นพิมพ์อัตโนมัติในช่องป้อนข้อมูล
 6. **เกราะป้องกัน AdGuard DNS**: ตัวกรอง DNS ในเครื่องผ่าน VPN มีสองโหมด: การบล็อกโฆษณาและตัวติดตาม และโหมดครอบครัวที่ป้องกันด้วยรหัส PIN (เว็บไซต์ภายนอก YouTube และพอร์ทัลเกมอาจยังคงแสดงโฆษณาของบุคคลที่สามของตนเอง)
 7. **ค้นหาด้วยเสียงและการค้นหาแบบคลุมเครืออัจฉริยะ**: ค้นหาแอปที่ติดตั้ง ช่อง IPTV รายการในสโตร์ และการค้นหาบนเว็บหรือ YouTube พร้อมกันใน 32 ภาษา พร้อมรองรับการพิมพ์ผิด
+8. **ศูนย์การแจ้งเตือน เตือนความจำ และ Google Calendar**: เปิดจากไอคอนกระดิ่งบนแถบด้านบนเพื่อดูมุมมอง **รายเดือน**, **รายวัน (24 ชั่วโมง)** และ **รายการเตือนความจำถัดไป** สร้างหรือแก้ไขกิจกรรมพร้อม **ตั้งปลุกเชื่อมโยง** หรือ **เฉพาะกิจกรรม** ซิงค์บัญชี Google Calendar แยกตามโปรไฟล์ (ปฏิทินในเครื่องหรือลิงก์ `.ics`) เพิ่มวันหยุดทางศาสนาและวันหยุดประจำชาติจาก Google อัตโนมัติ และซ่อนรายการโดยไม่ลบ
 
-> ดูประวัติการเปิดตัวฉบับเต็มตั้งแต่ v3.1 ถึง v5.57 ใน [CHANGELOG.md](CHANGELOG.md) และบน [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
+> ดูประวัติการเปิดตัวฉบับเต็มตั้งแต่ v3.1 ถึง v5.58 ใน [CHANGELOG.md](CHANGELOG.md) และบน [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 
 ---
 
@@ -91,6 +90,7 @@
 * **ศูนย์ข่าวสด**: เลย์เอาต์การ์ดข่าวฉบับสมบูรณ์ใน 5 หมวดหมู่ที่ไม่มีข่าวซ้ำใน 32 ภาษา พร้อมระบบอ่านข่าวด้วยเสียง (TTS) ที่เป็นตัวเลือกเสริม
 * **แดชบอร์ดเศรษฐกิจ**: ตัวชี้วัดตลาดแบบเรียลไทม์ อัตราแลกเปลี่ยนเงินตรา และดัชนีทางการเงินในรูปแบบที่สะอาดตาสำหรับทีวี
 * **ศูนย์รวมกีฬาถ่ายทอดสด 9 ชนิด (365Scores)**: ผลการแข่งขันสด โอกาสชนะ ตารางคะแนน ดาวซัลโว ข่าวพาดหัว และพื้นหลังสนามแบบไดนามิกสำหรับฟุตบอล บาสเกตบอล เทนนิส แฮนด์บอล วอลเลย์บอล อเมริกันฟุตบอล ฮอกกี้น้ำแข็ง เบสบอล และรักบี้
+* **การแจ้งเตือนและ Google Calendar**: ตัววางแผนรายเดือน รายวัน 24 ชั่วโมง และรายการเตือนความจำบนแถบด้านบน พร้อมนาฬิกาปลุกเชื่อมโยง ซิงค์แยกตามโปรไฟล์ วันหยุด Google และซ่อนโดยไม่ลบ
 
 ---
 
@@ -112,6 +112,8 @@ Salsa TV Launcher ไม่มี SDK วิเคราะห์หรือต
 | `REQUEST_DELETE_PACKAGES` | ใช้เฉพาะเมื่อคุณแตะถอนการติดตั้งอย่างชัดเจนในตัวจัดการที่เก็บข้อมูลแอปหรือการจัดการแอป |
 | `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | ใช้เฉพาะเมื่อเปิดใช้งานเกราะป้องกัน AdGuard DNS / การปกป้องครอบครัวในเครื่อง ซึ่งจะกำหนดเส้นทางคำค้นหา DNS ไปยัง AdGuard DNS โดยไม่มีเซิร์ฟเวอร์ภายนอก |
 | `RECEIVE_BOOT_COMPLETED` | เริ่มลอนเชอร์และกู้คืนเกราะป้องกัน DNS ทางเลือกหลังจากรีสตาร์ทอุปกรณ์ |
+| `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, `VIBRATE` | ไม่บังคับ ใช้เฉพาะเมื่อคุณผูกนาฬิกาปลุกแจ้งเตือนกับกิจกรรมในปฏิทิน |
+| `READ_CALENDAR` & `WRITE_CALENDAR` | ไม่บังคับ ใช้เฉพาะเมื่อโปรไฟล์เชื่อมต่อบัญชี Google Calendar ของอุปกรณ์เพื่อซิงค์หรือสร้างกิจกรรม |
 
 ---
 
@@ -143,9 +145,9 @@ Salsa TV Launcher ไม่มี SDK วิเคราะห์หรือต
 | :---: | :---: |
 | ![แดชบอร์ดเศรษฐกิจบน Android TV](docs/screenshots/economic_dashboard.png) | ![หน้าจอสภาพอากาศสดบน Android TV](docs/screenshots/weather_screen.png) |
 
-| ค้นหาด้วยเสียงและค้นหาทั่วไป | เลือกโหมด TV หรือ Mobile |
-| :---: | :---: |
-| ![การค้นหาทั่วไปและด้วยเสียงใน Salsa TV Launcher](docs/screenshots/voice_search.png) | ![เลือกโหมด TV หรือ Mobile](docs/screenshots/mode_selection.png) |
+| ค้นหาด้วยเสียงและค้นหาทั่วไป |
+| :---: |
+| ![การค้นหาทั่วไปและด้วยเสียงใน Salsa TV Launcher](docs/screenshots/voice_search.png) |
 
 | แถบข่าวด่วนสดด้านล่าง |
 | :---: |

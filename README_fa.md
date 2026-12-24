@@ -10,11 +10,9 @@
 
 ![صفحه اصلی لانچر تلویزیون Salsa در Android TV](docs/screenshots/home_fa.jpg)
 
-![انتخاب حالت تلویزیون یا حالت موبایل هنگام راه‌اندازی لانچر Salsa TV](docs/screenshots/mode_selection.png)
-
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.57-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -38,8 +36,9 @@
 5. **چهار پورتال بازی و نشانک‌های وب**: بازی‌های تحت وب HTML5 را با پشتیبانی از ماوس مجازی در CrazyGames، Poki، Playhop و EasyGames (easy-games.io) اجرا کنید. نشانک‌های وب شامل TechnoBaldy، YouTube Kids TV، Google و وب‌سایت‌های دلخواه با دریافت خودکار نمادهای با کیفیت بالا و بالا آمدن خودکار کیبورد در کادرهای ورودی است.
 6. **سپر AdGuard DNS**: فیلترینگ محلی DNS مبتنی بر VPN با دو حالت: مسدودسازی تبلیغات و ردیاب‌ها، و حالت خانواده محافظت‌شده با پین کد. (سایت‌های خارجی، یوتیوب و پورتال‌های بازی ممکن است همچنان تبلیغات شخص ثالث خود را نمایش دهند).
 7. **جستجوی صوتی و جستجوی فازی هوشمند**: جستجوی همزمان میان برنامه‌های نصب‌شده، کانال‌های IPTV، موارد فروشگاه و درخواست‌های وب و یوتیوب در 32 زبان با تحمل خطاهای املایی.
+8. **مرکز اعلان‌ها، یادآورها و Google Calendar**: از نماد زنگ در نوار بالا باز کنید تا نمای **ماه کامل**، **روز کامل (۲۴ ساعت)** و **یادآورهای پیش‌رو** را ببینید. رویدادها را با **زنگ هشدار متصل** یا **فقط رویداد** بسازید و ویرایش کنید، حساب Google Calendar هر پروفایل را به‌طور جداگانه همگام‌سازی کنید (تقویم دستگاه یا لینک `.ics`)، تعطیلات مذهبی و ملی Google را بر اساس کشور خودکار اضافه کنید و بدون حذف کردن پنهان نمایید.
 
-> تاریخچه کامل نسخه‌ها از v3.1 تا v5.57 را در [CHANGELOG.md](CHANGELOG.md) و در [انتشارهای GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) مشاهده کنید.
+> تاریخچه کامل نسخه‌ها از v3.1 تا v5.58 را در [CHANGELOG.md](CHANGELOG.md) و در [انتشارهای GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) مشاهده کنید.
 
 ---
 
@@ -93,6 +92,7 @@
 * **مرکز اخبار زنده**: طرح‌بندی تحریری تمام کارت در 5 بخش دسته‌بندی‌شده به 32 زبان، با متن‌خوان صوتی اختیاری (TTS).
 * **داشبورد اقتصاد و بازارها**: شاخص‌های زنده بازار، ارزها و نشانگرهای مالی در یک طرح‌بندی تمیز و شفاف تلویزیونی.
 * **مرکز ورزش زنده برای 9 رشته ورزشی (365Scores)**: نتایج زنده، درصد شانس برد، جدول رده‌بندی، برترین گلزنان، عناوین خبری و پس‌زمینه‌های پویای ورزشگاه‌ها برای فوتبال، بسکتبال، تنیس، هندبال، والیبال، فوتبال آمریکایی، هاکی روی یخ، بیسبال و راگبی.
+* **اعلان‌ها و Google Calendar**: برنامه‌ریز ماهانه، روزانه ۲۴ ساعته و یادآورها در نوار بالا، با پشتیبانی از زنگ هشدار متصل، همگام‌سازی اختصاصی هر پروفایل، تعطیلات خودکار Google و پنهان‌سازی بدون حذف.
 
 ---
 
@@ -114,6 +114,8 @@
 | `REQUEST_DELETE_PACKAGES` | تنها زمانی استفاده می‌شود که صراحتاً روی دکمه لغو نصب در مدیریت حافظه یا مدیریت برنامه‌ها کلیک کنید. |
 | `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | تنها هنگام فعال‌سازی سپر AdGuard DNS / محافظت از خانواده محلی استفاده می‌شود که درخواست‌های DNS را در دستگاه به AdGuard هدایت می‌کند. |
 | `RECEIVE_BOOT_COMPLETED` | اجرای لانچر پس از راه‌اندازی مجدد دستگاه و فعال‌سازی خودکار سپر DNS در صورت انتخاب کاربر. |
+| `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, `VIBRATE` | اختیاری. فقط زمانی استفاده می‌شود که یک زنگ یادآور را به رویداد تقویم متصل کنید. |
+| `READ_CALENDAR` & `WRITE_CALENDAR` | اختیاری. فقط زمانی استفاده می‌شود که یک پروفایل حساب Google Calendar اندروید خود را متصل کند. |
 
 ---
 
@@ -145,9 +147,9 @@
 | :---: | :---: |
 | ![داشبورد اقتصاد در Android TV](docs/screenshots/economic_dashboard.png) | ![صفحه آب‌وهوای زنده در Android TV](docs/screenshots/weather_screen.png) |
 
-| جستجوی صوتی و فراگیر | انتخاب حالت تلویزیون یا موبایل |
-| :---: | :---: |
-| ![جستجوی صوتی و همه‌جانبه در لانچر Salsa TV](docs/screenshots/voice_search.png) | ![انتخاب حالت تلویزیون یا موبایل](docs/screenshots/mode_selection.png) |
+| جستجوی صوتی و فراگیر |
+| :---: |
+| ![جستجوی صوتی و همه‌جانبه در لانچر Salsa TV](docs/screenshots/voice_search.png) |
 
 | نوار زیرنویس زنده |
 | :---: |

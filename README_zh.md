@@ -10,11 +10,9 @@
 
 ![Android TV 上的 Salsa 电视启动器主屏幕](docs/screenshots/home_zh.jpg)
 
-![在设置 Salsa 电视启动器时选择电视模式或手机模式](docs/screenshots/mode_selection.png)
-
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.57-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,8 +34,9 @@
 5. **四大游戏门户与网页书签**: 在 CrazyGames、Poki、Playhop 和 EasyGames（easy-games.io）上畅玩支持虚拟鼠标的 HTML5 网页游戏。网页书签包含 TechnoBaldy、YouTube Kids TV、Google 以及自定义网站，支持高清图标自动抓取并在输入框自动弹出键盘。
 6. **AdGuard DNS 安全防护盾**: 基于本地 VPN 的 DNS 过滤，提供两种模式：广告与追踪拦截，以及受 PIN 码保护的家庭模式。（外部网站、YouTube 及游戏门户可能仍会展示其自身的第三方广告）。
 7. **语音搜索与智能模糊搜索**: 同时跨 32 种语言搜索已安装应用、IPTV 频道、商店条目以及网页和 YouTube 查询，具备强大的拼写容错能力。
+8. **通知、提醒与 Google 日历中心**：从顶部栏铃铛图标直接打开，可浏览**整月视图**、**全天视图（24小时）**和**即将到来的提醒**。创建或编辑日程时可选择**关联闹钟**或**仅作为日程**，为每个用户配置文件独立同步 Google 日历（设备日历或私有 `.ics` 订阅），自动按国家添加 Google 宗教及法定节假日，并支持在不删除的情况下隐藏条目。
 
-> 查看从 v3.1 到 v5.57 的完整版本历史，请参阅 [CHANGELOG.md](CHANGELOG.md) 和 [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)。
+> 查看从 v3.1 到 v5.58 的完整版本历史，请参阅 [CHANGELOG.md](CHANGELOG.md) 和 [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)。
 
 ---
 
@@ -91,6 +90,7 @@
 * **实时新闻资讯中心**: 精选 32 种语言的 5 大专题全卡片杂志版面，支持可选的文本语音朗读（TTS）。
 * **财经与全球市场仪表盘**: 实时全球股指、主流汇率走势与核心金融指标，在大屏电视上清晰易读。
 * **9 项主流运动实时体育中心（365Scores）**: 涵盖足球、篮球、网球、手球、排球、美式橄榄球、冰球、棒球和橄榄球的即时比分、胜率走势、积分榜、射手榜、新闻头条以及动态球场专属背景。
+* **通知与 Google 日历**：顶部栏直达的月视图、24小时日视图与提醒计划中心，支持闹钟关联、分配置文件同步 Google 日历、自动节假日以及不删除隐藏。
 
 ---
 
@@ -112,6 +112,8 @@ Salsa 电视启动器不含任何数据统计或追踪插件，在设备本地�
 | `REQUEST_DELETE_PACKAGES` | 仅在您于存储管理器或应用管理中主动点击卸载应用时调用系统卸载提示。 |
 | `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | 仅在您主动启用本地 AdGuard DNS / 家庭保护盾时调用，用于在设备本地将 DNS 请求安全分流至 AdGuard DNS，无任何外部服务器中转。 |
 | `RECEIVE_BOOT_COMPLETED` | 开机自动加载启动器，并在设备重启后自动恢复您选择的 DNS 保护盾服务。 |
+| `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, `VIBRATE` | 可选。仅在为日历日程关联提醒闹钟时用于准时响铃通知。 |
+| `READ_CALENDAR` & `WRITE_CALENDAR` | 可选。仅在用户配置文件绑定其 Android Google 日历账户时用于同步或添加日程。 |
 
 ---
 
@@ -143,9 +145,9 @@ Salsa 电视启动器不含任何数据统计或追踪插件，在设备本地�
 | :---: | :---: |
 | ![Android TV 全球财经仪表盘](docs/screenshots/economic_dashboard.png) | ![Android TV 实时天气大屏看板](docs/screenshots/weather_screen.png) |
 
-| 语音搜索与全局搜索 | 电视模式与手机模式选择 |
-| :---: | :---: |
-| ![Salsa 电视启动器全局与语音搜索](docs/screenshots/voice_search.png) | ![选择电视模式或手机模式](docs/screenshots/mode_selection.png) |
+| 语音搜索与全局搜索 |
+| :---: |
+| ![Salsa 电视启动器全局与语音搜索](docs/screenshots/voice_search.png) |
 
 | 底部实时走字栏 |
 | :---: |
