@@ -2,7 +2,7 @@
   "versionCode": 77,
   "versionName": "6.02",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "a526af35aabb644b96bab28735a0e621071326a869d2f366f88c7501b02d11f0",
+  "sha256": "4eb1342568aba3b2f1a1f8be52ec017d14b372f2ede2815b68053612d098484f",
   "size": 7852180,
   "chunks": [
     "chunk_01.txt",
@@ -14,6 +14,9 @@
     "Renamed Web YouTube to localized YouTube TV in Mobile Mode across all languages and unified localization for all built-in portals and web games.",
     "Added a compact built-in OGG fallback alarm tone used automatically on TVs with no stored system ringtones.",
     "Added notification-only alarm trigger actions to launch a chosen app/portal or open a specific IPTV channel directly without the full-screen alarm UI.",
+    "Added a Home News Ticker Bar toggle inside Mobile Mode Live UI Settings (Layout tab).",
+    "Fixed portrait Weather layouts across all three themes so cards stay flush at the bottom and rise strictly by the height of newly revealed info with no empty bottom space.",
+    "Restyled TV Live UI Settings to be completely borderless with calm Mobile-matched surfaces and accents while keeping its two-window layout and remote controls unchanged.",
     "Optimized APK size safely (compressed alarm tone, pruned unused/redundant translation entries) while preserving all animations, Weather effects, backgrounds, and splash logo quality.",
     "if the update fails, enter this Downloader code: 8829018."
   ]
