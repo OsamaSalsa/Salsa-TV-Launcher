@@ -4,6 +4,14 @@
 
 ---
 
+## Version 6.02
+> **Note**: if the update fails, enter this Downloader code: 8829018.
+
+- 🌍 **Full Built-in Portal & App Localization + Mobile YouTube TV**: Web YouTube now displays as localized `YouTube TV` / `يوتيوب TV` in Mobile Mode across all supported languages (keeping its standard name in TV Mode), and all built-in portals and web games (Downloader, Store, YouTube, TechnoBaldy, Facebook, Google, CrazyGames, Poki, Playhop, EasyGames) dynamically match the selected app language everywhere.
+- 🔔 **Built-in Fallback Alarm Tone for TV**: Bundled a compact OGG Vorbis marimba alarm sound used automatically on TV devices that lack system ringtones for both alarm playback/picker and notification channels.
+- 🎯 **Notification-Only App & IPTV Channel Alarms**: Added trigger action options in the reminder/alarm editor to launch any installed app/portal or open a specific IPTV channel directly at the scheduled time—playing only a short notification chime without showing the full-screen ringing alarm UI (Room schema migrated seamlessly v8 → v9).
+- 📦 **Safe APK Size Optimizations**: Compressed the built-in alarm tone from uncompressed WAV (~104 KB) to OGG Vorbis (~7.3 KB), removed 3,531 unused string entries and 3,025 redundant identical regional/English translation overrides across 33 locales (zero lost translations via Android fallback), and removed an unused icon definition—preserving full functionality, dynamic animations, Weather effects, backgrounds, and splash logo quality.
+
 ## Version 6.01
 > **Note**: if the update fails, enter this Downloader code: 8829018.
 

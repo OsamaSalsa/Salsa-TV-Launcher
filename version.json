@@ -1,9 +1,9 @@
 {
-  "versionCode": 76,
-  "versionName": "6.01",
+  "versionCode": 77,
+  "versionName": "6.02",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "1510dfb220e268b33fa281a561c9f51e5fbd87a8af396d37887604203595ba2d",
-  "size": 7827708,
+  "sha256": "a526af35aabb644b96bab28735a0e621071326a869d2f366f88c7501b02d11f0",
+  "size": 7852180,
   "chunks": [
     "chunk_01.txt",
     "chunk_02.txt",
@@ -11,9 +11,10 @@
     "chunk_04.txt"
   ],
   "changelog": [
-    "Added Delete / Uninstall option to the Mobile Mode long-press app menu with a smooth vanish burst animation.",
-    "Displayed actual app icons, clean titles, and a perimeter progress ring during Mobile Mode installs and Salsa Store downloads.",
-    "Improved TV alarm ringing initial remote focus so Right dismisses and Left snoozes for 5 minutes reliably.",
+    "Renamed Web YouTube to localized YouTube TV in Mobile Mode across all languages and unified localization for all built-in portals and web games.",
+    "Added a compact built-in OGG fallback alarm tone used automatically on TVs with no stored system ringtones.",
+    "Added notification-only alarm trigger actions to launch a chosen app/portal or open a specific IPTV channel directly without the full-screen alarm UI.",
+    "Optimized APK size safely (compressed alarm tone, pruned unused/redundant translation entries) while preserving all animations, Weather effects, backgrounds, and splash logo quality.",
     "if the update fails, enter this Downloader code: 8829018."
   ]
 }
