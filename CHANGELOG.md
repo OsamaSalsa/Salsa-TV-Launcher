@@ -14,6 +14,7 @@
 - ☁️ **Weather Portrait Bottom Alignment Fix**: Measured viewport and card heights dynamically across all three Weather themes in portrait mode so cards remain anchored flush to the bottom and lift strictly by the height of newly revealed sections with no empty bottom space.
 - 🎨 **Borderless TV Live UI Settings**: Removed all borders from TV Live UI Settings and aligned surfaces, corner radii, and monochrome icons with Mobile Mode's calm appearance while preserving the existing two-window layout and D-pad controls.
 - 📦 **Safe APK Size Optimizations**: Compressed the built-in alarm tone from uncompressed WAV (~104 KB) to OGG Vorbis (~7.3 KB), removed 3,531 unused string entries and 3,025 redundant identical regional/English translation overrides across 33 locales (zero lost translations via Android fallback), and removed an unused icon definition—preserving full functionality, dynamic animations, Weather effects, backgrounds, and splash logo quality.
+- ⭐ **Channel Reorder OK Fix**: Fixed confirming favorite channel reordering with the remote/on-screen OK button using an atomic Room transaction, resilient error handling so reorder mode never gets stuck, and fresh focus restoration when navigating back from the confirm button.
 
 ## Version 6.01
 > **Note**: if the update fails, enter this Downloader code: 8829018.
