@@ -4,6 +4,12 @@
 
 ---
 
+## Version 6.03
+> **Note**: if the update fails, enter this Downloader code: 8829018.
+
+- ☁️ **Weather Mobile Portrait Smooth Bottom-Anchored Lift**: Switched all three Weather themes in portrait mode to a bottom-anchored `reverseScrolling` viewport so the first card stays strictly flush at the bottom with zero empty space below at any point during entry, dragging, or stage expansion, rising gradually as each section unfolds. All dynamic sky animations, effects, backgrounds, and splash assets remain untouched.
+- 📅 **Calendar OK-Gated Text Input Fields**: Updated all six text input fields in Calendar dialogs to use `TvTextField` so browsing with D-pad/focus never opens the soft keyboard or accepts typing; editing starts only after pressing OK/Enter (or tapping) and exits cleanly back to browsing on Back or Done.
+
 ## Version 6.02
 > **Note**: if the update fails, enter this Downloader code: 8829018.
 

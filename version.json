@@ -1,8 +1,8 @@
 {
-  "versionCode": 77,
-  "versionName": "6.02",
+  "versionCode": 78,
+  "versionName": "6.03",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "2b3a50c0a2abc85e1d4209be625d25d88e0b0c4f37282fa9409268d88a21d213",
+  "sha256": "30d6c868675af3d525c3c624d633797cb7df2e4103e52f01f01345aea434660f",
   "size": 7852180,
   "chunks": [
     "chunk_01.txt",
@@ -11,14 +11,9 @@
     "chunk_04.txt"
   ],
   "changelog": [
-    "Renamed Web YouTube to localized YouTube TV in Mobile Mode across all languages and unified localization for all built-in portals and web games.",
-    "Added a compact built-in OGG fallback alarm tone used automatically on TVs with no stored system ringtones.",
-    "Added notification-only alarm trigger actions to launch a chosen app/portal or open a specific IPTV channel directly without the full-screen alarm UI.",
-    "Added a Home News Ticker Bar toggle inside Mobile Mode Live UI Settings (Layout tab).",
-    "Fixed portrait Weather layouts across all three themes so cards stay flush at the bottom and rise strictly by the height of newly revealed info with no empty bottom space.",
-    "Restyled TV Live UI Settings to be completely borderless with calm Mobile-matched surfaces and accents while keeping its two-window layout and remote controls unchanged.",
-    "Optimized APK size safely (compressed alarm tone, pruned unused/redundant translation entries) while preserving all animations, Weather effects, backgrounds, and splash logo quality.",
-    "Fixed confirming channel reorder with the OK button (atomic favorite order save, resilient error handling, and fresh focus restoration from the confirm button).",
+    "Fixed mobile portrait Weather scrolling across all three themes using bottom-anchored reverse scroll layout so cards never leave empty bottom space or jump to the middle, rising gradually as each stage expands.",
+    "Updated all Calendar dialog text input fields to require pressing OK/Enter (or tapping) before editing so the keyboard never opens or accepts typing while merely browsing.",
+    "Includes all v6.02 updates: localized portals and Mobile YouTube TV, built-in OGG TV fallback alarm tone, notification-only app/IPTV channel alarms, Mobile Home News Ticker toggle, borderless TV Live UI Settings, safe APK size optimizations, and channel reorder OK fix.",
     "if the update fails, enter this Downloader code: 8829018."
   ]
 }
