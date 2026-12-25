@@ -1,9 +1,9 @@
 {
-  "versionCode": 75,
-  "versionName": "6.0",
+  "versionCode": 76,
+  "versionName": "6.01",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "4a050ddd2af13860f936c4c9de22cb5c2f5c6c2ed8da839aea90de1db0f15a8a",
-  "size": 7811336,
+  "sha256": "1510dfb220e268b33fa281a561c9f51e5fbd87a8af396d37887604203595ba2d",
+  "size": 7827708,
   "chunks": [
     "chunk_01.txt",
     "chunk_02.txt",
@@ -11,12 +11,9 @@
     "chunk_04.txt"
   ],
   "changelog": [
-    "Fixed lock-screen alarm auto-wakeup, continuous looping alarm ringtone playback, and added active ringing pulse/wiggle motion to the swipe button.",
-    "Applied cohesive translucent glass styling to cards, panels, and popups across pages with dynamic backgrounds.",
-    "Updated portrait tablet Calendar to display full-width with selected-day and upcoming appointments stacked cleanly below.",
-    "Removed Control Center and moved Bluetooth, paired devices, TV inputs, and RAM boost into Settings -> System.",
-    "Added distinct calendar religious markers (green crescent, red cross, blue Star of David) shown only when enabled.",
-    "Completed Backup & Restore (Schema v3) and clipped Weather sky clouds cleanly on the portrait leading page.",
+    "Added Delete / Uninstall option to the Mobile Mode long-press app menu with a smooth vanish burst animation.",
+    "Displayed actual app icons, clean titles, and a perimeter progress ring during Mobile Mode installs and Salsa Store downloads.",
+    "Improved TV alarm ringing initial remote focus so Right dismisses and Left snoozes for 5 minutes reliably.",
     "if the update fails, enter this Downloader code: 8829018."
   ]
 }

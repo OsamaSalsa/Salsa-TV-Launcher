@@ -4,6 +4,13 @@
 
 ---
 
+## Version 6.01
+> **Note**: if the update fails, enter this Downloader code: 8829018.
+
+- 📱 **Mobile Mode Long-Press App Uninstall & Animation**: Added a Delete / Uninstall option to the long-press menu in Mobile Mode (Home, categories, and Kids Home) with a smooth tilt-and-burst vanish animation on the app tile.
+- ⬇️ **Real App Icon & Name During Downloads**: Updated Mobile Mode install overlays and Salsa Store downloads to display the downloading app's actual icon and clean title behind a crisp perimeter progress ring and compact percentage badge instead of generic download icons or placeholder `"downloading"` labels.
+- ⏰ **TV Alarm Remote Control Polish**: Refined initial focus acquisition when the alarm rings so D-pad Right dismisses and D-pad Left snoozes for 5 minutes reliably with the TV remote.
+
 ## Version 6.0
 > **Note**: if the update fails, enter this Downloader code: 8829018.
 
