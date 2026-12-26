@@ -1,9 +1,9 @@
 {
-  "versionCode": 78,
-  "versionName": "6.03",
+  "versionCode": 79,
+  "versionName": "6.04",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "30d6c868675af3d525c3c624d633797cb7df2e4103e52f01f01345aea434660f",
-  "size": 7852180,
+  "sha256": "fcfb321bfb5126d71b7134f9f20006d59bf2c7d28555a776ca6d63a6f2256991",
+  "size": 7959341,
   "chunks": [
     "chunk_01.txt",
     "chunk_02.txt",
@@ -11,9 +11,9 @@
     "chunk_04.txt"
   ],
   "changelog": [
-    "Fixed mobile portrait Weather scrolling across all three themes using bottom-anchored reverse scroll layout so cards never leave empty bottom space or jump to the middle, rising gradually as each stage expands.",
-    "Updated all Calendar dialog text input fields to require pressing OK/Enter (or tapping) before editing so the keyboard never opens or accepts typing while merely browsing.",
-    "Includes all v6.02 updates: localized portals and Mobile YouTube TV, built-in OGG TV fallback alarm tone, notification-only app/IPTV channel alarms, Mobile Home News Ticker toggle, borderless TV Live UI Settings, safe APK size optimizations, and channel reorder OK fix.",
+    "Dedicated RTL layouts across Economy, Weather, Sports, and News hubs with bidirectional isolation for match scores and metrics, Arabic Cairo font enforcement (default font retained for the clock), and fixed left-to-right keypad digit order in Downloader and PIN pads.",
+    "Improved TV-mode IPTV channel grid density and Economy TradingView chart visibility (larger viewport, right-aligned Y-axis, zero table clipping), plus portrait fixed-chart asset browsing, bottom-positioned Sports News, localized match detail tabs, and smart News auto-browse scrolling.",
+    "Added icon shape & external icon pack customization (transparent, circle, squircle) via long-press and Live UI Settings, Mobile swipe-down Universal Search & swipe-up All Apps, extra-large TV Top Bar clock option, and Telegram @usamasalsa support & QR code in About settings.",
     "if the update fails, enter this Downloader code: 8829018."
   ]
 }

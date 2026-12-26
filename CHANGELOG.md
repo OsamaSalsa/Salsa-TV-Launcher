@@ -4,6 +4,15 @@
 
 ---
 
+## Version 6.04
+> **Note**: if the update fails, enter this Downloader code: 8829018.
+
+- 🌐 **Dedicated RTL Hubs, Arabic Typography & Keypad Order**: Built dedicated right-to-left layouts and typography across Economy, Weather, Sports, and News hubs with clean bidirectional isolation for match scores and market metrics, applied the Arabic `Cairo` typeface across the UI (keeping the default font for the clock), and enforced standard left-to-right numeric keypad ordering (`1 2 3 / 4 5 6 / 7 8 9 / 0`) in Downloader and PIN pads even in RTL locales.
+- 📺 **TV-Mode IPTV Density & Economy Chart Polish**: Compacted the TV-mode IPTV header so significantly more live channels fit in view, and enlarged the TV-mode Economy TradingView chart with a right-aligned Y-axis and full visibility across commodities and currencies tables without clipping.
+- 📊 **Portrait Economy, Sports & Smart News Auto-Browse**: Pinned the TradingView chart at the top of portrait Economy with an independently scrollable lower asset list; moved Latest News cleanly to the end of portrait Sports sections, translated all four match detail tabs (`Summary`, `Stats`, `Lineups`, `H2H` / `Standings`) across languages, and matched the article reader dialog to the hub theme; updated News auto-browse to scroll the bottom strip as selection advances past visible cards and pause 3 seconds before switching categories.
+- 🎨 **Icon Shape & External Icon Pack Customization**: Added long-press Icon Settings and matching Mobile/TV Live UI controls supporting external icon packs alongside no-background, circular, and smooth squircle icon shapes.
+- 🔎 **Home Gestures, Extra-Large TV Clock & Telegram Support**: Configured Mobile Home swipe-down to open Universal Search and swipe-up to open All Apps; added an extra-large Top Bar clock option for TV Mode (leaving the default size unchanged); and added `@usamasalsa` Telegram contact + QR card in About settings while hiding the TV-only ADB Launcher Manager in Mobile Mode.
+
 ## Version 6.03
 > **Note**: if the update fails, enter this Downloader code: 8829018.
 
