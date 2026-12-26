@@ -1,9 +1,9 @@
 {
-  "versionCode": 79,
-  "versionName": "6.04",
+  "versionCode": 80,
+  "versionName": "6.05",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "4578f1c3c9dba314d9289f63e755e607b4c3fce4b6c90d36673e7d5306b1b211",
-  "size": 7959341,
+  "sha256": "eabb02999eb07c9dc911aedb3271c4b3727bebb1b5ccee5af906c5a5ea1947ac",
+  "size": 7944364,
   "chunks": [
     "chunk_01.txt",
     "chunk_02.txt",
@@ -11,9 +11,9 @@
     "chunk_04.txt"
   ],
   "changelog": [
-    "Dedicated RTL layouts across Economy, Weather, Sports, and News hubs with bidirectional isolation for match scores and metrics, Arabic Cairo font enforcement (default font retained for the clock), and fixed left-to-right keypad digit order in Downloader and PIN pads.",
-    "Improved TV-mode IPTV channel grid density and Economy TradingView chart visibility (larger viewport, right-aligned Y-axis, zero table clipping), plus portrait fixed-chart asset browsing, bottom-positioned Sports News, localized match detail tabs, and smart News auto-browse scrolling.",
-    "Moved tablet (Medium) Settings navigation to a mobile-style bottom bar displaying all six sections cleanly, updated startup splash to fill the full screen in both portrait and landscape via proportional zoom without stretching, added icon shape & external icon pack customization, Mobile swipe gestures, extra-large TV clock option, and Telegram @usamasalsa support & QR code in About settings.",
+    "Added Fast (https://fast.com) as a built-in web shortcut with a custom speedometer vector banner integrated across Home, Categories, Quick Access Dock, Settings, and Search.",
+    "Restored the compact left/start Settings navigation rail in TV Mode and landscape screens with full D-pad support to maximize vertical content space, while keeping the 6-tab bottom bar on portrait tablets in Mobile/Auto mode.",
+    "Converted the About Telegram QR code to a crisp vector drawable and includes all v6.04 updates: dedicated RTL hubs, TV IPTV/Economy chart polish, icon shape & pack customization, Mobile swipe gestures, extra-large TV clock option, and full-screen proportional splash zoom.",
     "if the update fails, enter this Downloader code: 8829018."
   ]
 }

@@ -4,6 +4,13 @@
 
 ---
 
+## Version 6.05
+> **Note**: if the update fails, enter this Downloader code: 8829018.
+
+- ⚡ **Built-in Fast.com Speed Test Shortcut**: Added **Fast** (`https://fast.com`) as a built-in web shortcut with a crisp studio-white speedometer vector banner integrated across Home, Categories, Quick Access Dock, Settings, and Search (with brand red accent/aurora).
+- 📺 **TV-Mode & Landscape Left Settings Rail**: Restored the compact side navigation rail on the left (and right/start in RTL) whenever in TV Mode or landscape orientation so vertical height is maximized for settings cards with full D-pad focus support, while preserving the 6-tab bottom bar on portrait tablets in Mobile/Auto mode.
+- 🧩 **Crisp Vector Telegram QR Code**: Converted the `@usamasalsa` Telegram QR code in About settings into a resolution-independent vector drawable, keeping the APK smaller and consistently sharp across all screen densities.
+
 ## Version 6.04
 > **Note**: if the update fails, enter this Downloader code: 8829018.
 
