@@ -12,7 +12,7 @@ KotlinとJetpack Composeで構築。Android 8.0以上（Android TV、Google TV�
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,7 +36,13 @@ KotlinとJetpack Composeで構築。Android 8.0以上（Android TV、Google TV�
 7. **音声検索＆インテリジェントあいまい検索**: インストール済みアプリ、IPTVチャンネル、ストアアイテム、WebやYouTubeの検索クエリを、誤字・脱字に強い検索アルゴリズムで32言語同時に検索します。
 8. **通知・リマインダー・Google カレンダーセンター**: トップバーのベルアイコンから開き、**月表示**・**1日表示（24時間）**・**今後のリマインダー**を切り替えられます。**アラーム連動**または**予定のみ**で予定を作成・編集し、プロフィールごとに独立した Google カレンダー（端末カレンダーまたは `.ics` URL）を同期、Google の宗教・国民の祝日を自動追加し、削除せずに非表示にできます。
 
-> v3.1からv5.58までの全変更履歴は [CHANGELOG.md](CHANGELOG.md) および [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) をご覧ください。
+> v3.1からv6.07までの全変更履歴は [CHANGELOG.md](CHANGELOG.md) および [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) をご覧ください。
+
+### v6.07 の新機能
+
+* **GitHub ホスト型セクションイントロ音楽**: **天気**、**ニュース**、**経済**、**スポーツ**向けのオンデマンド MP3 イントロを GitHub で配信（APK 約 ~7.8 MB の軽量さを維持）。HTTPS/MP3 検証、ローカルキャッシュ、オフライン時の無音フォールバックに対応。
+* **モバイルリーディングページとスクリーンセーバーの音声連携**: **モバイル・リーディングページ**を開いたときや戻ったときにイントロが再生され、離れると即座に停止します。BGM が有効な**ダッシュボード・スクリーンセーバー**では、まず各セクションの**イントロが先に再生**され、終了または失敗後に BGM が自動開始します（音声読み上げ有効時はニュースイントロをスキップ）。
+* **起動とアイコン・チャンネルロゴ表示の高速化**: スプラッシュ待機時間を短縮し、初期 IPTV プリロードを 1.5 秒遅延、Coil のメモリ・ディスクキャッシュを拡張し、TV アプリのアイコンとバナーを第 1 波で優先読み込みするように最適化。
 
 ---
 
@@ -55,7 +61,7 @@ KotlinとJetpack Composeで構築。Android 8.0以上（Android TV、Google TV�
 
 * **高速な並列プリロード**: 起動時にマルチコアプロセッサを活用してアプリパッケージ、アイコン、バナーを並列にデコードし、常に機敏な起動速度を維持します。
 * **60fpsの滑らかなアニメーション**: graphicsLayerによるハードウェアアクセラレーションを活用したフォーカス遷移はわずか110ms。軽量な放射状グラデーションにより、エントリークラスのTVボックスでも滑らかなスクロールを実現します。
-* **コンパクトなアプリサイズ（約~6.7 MB）**: R8コード圧縮、WebPバナー最適化、不要リソースの徹底排除により、極めて軽量なインストールサイズを実現。バックグラウンドでの追跡や分析タスクは一切実行されません。
+* **コンパクトなアプリサイズ（約~7.8 MB）**: R8コード圧縮、WebPバナー最適化、不要リソースの徹底排除により、極めて軽量なインストールサイズを実現。バックグラウンドでの追跡や分析タスクは一切実行されません。
 
 ---
 

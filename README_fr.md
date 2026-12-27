@@ -12,7 +12,7 @@ Conçu avec Kotlin et Jetpack Compose. Compatible avec Android 8.0+ (Android TV,
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,7 +36,13 @@ La plupart des écrans d'accueil de téléviseurs connectés sont saturés de ba
 7. **Recherche vocale et recherche approximative**: Recherche simultanément parmi les applications installées, les chaînes IPTV, le catalogue du Store et le web ou YouTube dans 32 langues avec tolérance aux fautes de frappe.
 8. **Centre de Notifications, Rappels et Google Calendar**: Ouvrez-le depuis l'icône cloche de la barre supérieure pour afficher le **Mois complet**, la **Journée complète (24h)** et les **Rappels à venir**. Créez ou modifiez des événements avec **Alarme liée** (notification exacte et bannière à l'écran) ou **Événement seul**, synchronisez le Google Calendar propre à chaque profil (via le calendrier de l'appareil ou un flux `.ics`), ajoutez automatiquement les fêtes religieuses et nationales Google par pays et masquez des éléments sans les supprimer.
 
-> Consultez l'historique complet des versions de la v3.1 à la v5.58 dans [CHANGELOG.md](CHANGELOG.md) et sur les [Versions GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Consultez l'historique complet des versions de la v3.1 à la v6.07 dans [CHANGELOG.md](CHANGELOG.md) et sur les [Versions GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+
+### Nouveautés de la v6.07
+
+* **Musique d'intro des rubriques hébergée sur GitHub**: Intros MP3 à la demande depuis GitHub (gardant l'APK compact à ~7,8 Mo) avec validation HTTPS/MP3, cache local et repli silencieux hors ligne pour **Météo**, **Actualités**, **Économie** et **Sports**.
+* **Coordination audio sur la Leading Page et l'Écran de veille**: Les intros se lancent désormais à l'ouverture ou au retour sur la **Leading Page mobile** et s'arrêtent aussitôt en la quittant. Dans l'**Écran de veille des tableaux de bord** avec musique de fond activée, l'intro de la rubrique joue **en premier** pendant que la musique de fond patiente, puis celle-ci démarre automatiquement dès la fin (intro Actualités ignorée si le lecteur vocal est activé).
+* **Démarrage plus rapide et affichage accéléré des icônes et logos**: Délais d'écran de démarrage réduits, préchargement IPTV différé de 1,5 s, caches mémoire/disque Coil élargis et préchauffage parallèle en deux vagues donnant la priorité aux icônes TV.
 
 ---
 
@@ -55,7 +61,7 @@ La plupart des écrans d'accueil de téléviseurs connectés sont saturés de ba
 
 * **Préchargement parallèle ultra-rapide**: Les paquets d'applications, les icônes et les bannières sont décodés simultanément sur les processeurs multi-cœurs au démarrage, assurant un lancement instantané sans blocage.
 * **Transitions fluides à 60 ips**: Les transitions matérielles de focus avec graphicsLayer ne prennent que 110 ms, et des dégradés radiaux légers préservent la fluidité du défilement même sur les boîtiers TV d'entrée de gamme.
-* **Application compacte (environ ~6.7 Mo)**: La réduction de code via R8, l'optimisation des bannières en WebP et l'absence d'éléments inutiles maintiennent une taille d'installation minime. L'application n'exécute aucun service d'analyse ou de traçage en arrière-plan.
+* **Application compacte (environ ~7.8 Mo)**: La réduction de code via R8, l'optimisation des bannières en WebP et l'absence d'éléments inutiles maintiennent une taille d'installation minime. L'application n'exécute aucun service d'analyse ou de traçage en arrière-plan.
 
 ---
 

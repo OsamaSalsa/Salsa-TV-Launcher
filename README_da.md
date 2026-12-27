@@ -12,7 +12,7 @@ Bygget med Kotlin og Jetpack Compose. Kompatibel med Android 8.0+ (Android TV, G
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,7 +36,13 @@ De fleste startskærme på Smart TV er overfyldte med reklamebannere, automatisk
 7. **Stemmesøgning og smart fuzzy-søgning**: Søger samtidigt blandt installerede apps, IPTV-kanaler, butikselementer samt web- og YouTube-forespørgsler på tværs af 32 sprog med stavefejlstolerance.
 8. **Center for Notifikationer, Påmindelser & Google Kalender**: Åbn fra klokkeikonet i toplinjen for at se **Hel måned**, **Hel dag (24t)** og **Kommende påmindelser**. Opret eller rediger begivenheder med **Tilknyttet alarm** eller **Kun begivenhed**, synkroniser hver profils egen Google Kalender (enhedens kalender eller `.ics`-feed), tilføj automatisk religiøse og nationale helligdage fra Google og skjul uden at slette.
 
-> Se hele versionshistorikken fra v3.1 til v5.58 i [CHANGELOG.md](CHANGELOG.md) og på [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Se hele versionshistorikken fra v3.1 til v6.07 i [CHANGELOG.md](CHANGELOG.md) og på [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+
+### Nyheder i v6.07
+
+* **GitHub-hostet intromusik til sektioner**: On-demand MP3-introer hostet på GitHub (bevarer APK-størrelsen på ~7.8 MB) med HTTPS- og MP3-validering, lokal caching og lydløs offline-fallback for **Vejr**, **Nyheder**, **Økonomi** og **Sport**.
+* **Lydkoordinering i Mobil-forside og Pauseskærm**: Introer afspilles nu ved åbning eller genbesøg af sektioner på **Mobil-forsiden (Leading Page)** og stopper med det samme, når du swiper væk. I **Dashboard-pauseskærmen** med baggrundsmusik aktiveret spilles sektionsintroen **først**, mens baggrundsmusikken venter og starter automatisk bagefter (springer nyhedsintro over, når oplæseren er aktiv).
+* **Hurtigere opstart samt app- og kanalikoner**: Afkortede splash-ventetider, 1,5s udskudt IPTV-preload, udvidet Coil-hukommelses- og diskcache bevaret ved mild hukommelsesrensning samt TV-prioriteret to-bølgers ikonopvarmning.
 
 ---
 
@@ -55,7 +61,7 @@ De fleste startskærme på Smart TV er overfyldte med reklamebannere, automatisk
 
 * **Hurtig parallel forudindlæsning**: App-pakker, ikoner og bannere afkodes samtidigt på flerkernede processorer under opstart, hvilket sikrer lynhurtig opstartstid.
 * **Glatte overgange med 60 billeder/sek**: Hardwareaccelererede fokusovergange via graphicsLayer tager kun 110 ms, og lette radiale gradienter sikrer ultrablød rulning selv på budget-TV-bokse.
-* **Kompakt installationsstørrelse (ca. 5,2 MB)**: R8-kodeoptimering, WebP-bannerkomprimering og nul ubrugte ressourcer holder installationen minimal. Ingen sporing eller analyse i baggrunden.
+* **Kompakt installationsstørrelse (ca. 7,8 MB)**: R8-kodeoptimering, WebP-bannerkomprimering og nul ubrugte ressourcer holder installationen minimal. Ingen sporing eller analyse i baggrunden.
 
 ---
 

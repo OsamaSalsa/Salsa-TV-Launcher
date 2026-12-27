@@ -12,7 +12,7 @@ Kotlin और Jetpack Compose से निर्मित। Android 8.0+ (Andr
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,7 +36,13 @@ Kotlin और Jetpack Compose से निर्मित। Android 8.0+ (Andr
 7. **वॉयस सर्च और स्मार्ट फ़ज़ी सर्च**: टाइपो सहनशीलता के साथ 32 भाषाओं में इंस्टॉल किए गए ऐप्स, IPTV चैनल, स्टोर आइटम और वेब/YouTube प्रश्नों को एक साथ खोजता है।
 8. **सूचनाएं, रिमाइंडर और Google कैलेंडर केंद्र**: टॉप बार के घंटी आइकन से खोलें और **पूरा महीना**, **पूरा दिन (24 घंटे)** और **आगामी रिमाइंडर** देखें। **लिंक्ड अलार्म** या **केवल इवेंट** विकल्प के साथ इवेंट जोड़ें/बदलें, हर प्रोफ़ाइल के लिए अलग Google कैलेंडर (डिवाइस कैलेंडर या `.ics` लिंक) सिंक करें, देश के अनुसार Google धार्मिक और राष्ट्रीय छुट्टियां स्वचालित रूप से जोड़ें और बिना हटाए छिपाएं।
 
-> v3.1 से v5.58 तक का पूरा संस्करण इतिहास [CHANGELOG.md](CHANGELOG.md) और [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) पर देखें।
+> v3.1 से v6.07 तक का पूरा संस्करण इतिहास [CHANGELOG.md](CHANGELOG.md) और [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) पर देखें।
+
+### v6.07 में नया क्या है
+
+* **GitHub-होस्टेड सेक्शन इंट्रो म्यूज़िक**: **मौसम**, **समाचार**, **अर्थव्यवस्था** और **खेल** के लिए GitHub से ऑन-डिमांड MP3 इंट्रो (जिससे APK ~7.8 MB का छोटा रहता है), HTTPS/MP3 सत्यापन, लोकल कैशिंग और ऑफलाइन साइलेंट फ़ॉलबैक के साथ।
+* **मोबाइल लीडिंग पेज और स्क्रीनसेवर ऑडियो समन्वय**: **मोबाइल लीडिंग पेज (Leading Page)** खोलने या लौटने पर इंट्रो अब साफ बजता है और बाहर जाने पर तुरंत रुक जाता है। बैकग्राउंड म्यूज़िक चालू होने पर **डैशबोर्ड स्क्रीनसेवर** में पहले सेक्शन **इंट्रो** बजता है और उसके खत्म या विफल होते ही बैकग्राउंड म्यूज़िक अपने आप शुरू हो जाता है (वॉइस रीडर चालू होने पर समाचार इंट्रो छोड़ दिया जाता है)।
+* **तेज़ ऐप स्टार्टअप और आइकन/चैनल लोगो लोडिंग**: स्प्लैश होल्ड समय कम किया गया, शुरुआती IPTV प्रीलोड 1.5 सेकंड बाद शिफ्ट किया गया, बड़े Coil मेमोरी/डिस्क कैश जोड़े गए और दो-चरणीय TV-प्रथम आइकन वार्म-अप लागू किया गया।
 
 ---
 
@@ -55,7 +61,7 @@ Kotlin और Jetpack Compose से निर्मित। Android 8.0+ (Andr
 
 * **तेज़ समानांतर प्रीलोडिंग**: बूट के समय मल्टी-कोर प्रोसेसर पर ऐप पैकेज, आइकन और बैनर समानांतर में डीकोड होते हैं, जिससे स्टार्टअप बेहद तेज़ और संवेदनशील रहता है।
 * **60fps सहज ट्रांज़िशन**: graphicsLayer के माध्यम से हार्डवेयर-त्वरित फ़ोकस ट्रांज़िशन में केवल 110ms का समय लगता है, और हल्के रेडियल ग्रेडिएंट बजट टीवी बॉक्स पर भी स्क्रॉलिंग को अत्यधिक सहज बनाए रखते हैं।
-* **कॉम्पैक्ट बिल्ड आकार (लगभग ~6.7 MB)**: R8 कोड श्रिंकिंग, WebP बैनर कम्प्रेशन और शून्य अप्रयुक्त संसाधन इंस्टॉलेशन को बेहद हल्का रखते हैं। बैकग्राउंड में कोई ट्रैकिंग या एनालिटिक्स नहीं चलता।
+* **कॉम्पैक्ट बिल्ड आकार (लगभग ~7.8 MB)**: R8 कोड श्रिंकिंग, WebP बैनर कम्प्रेशन और शून्य अप्रयुक्त संसाधन इंस्टॉलेशन को बेहद हल्का रखते हैं। बैकग्राउंड में कोई ट्रैकिंग या एनालिटिक्स नहीं चलता।
 
 ---
 

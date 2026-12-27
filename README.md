@@ -12,7 +12,7 @@ Built with Kotlin and Jetpack Compose. Compatible with Android 8.0+ (Android TV,
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,7 +36,13 @@ Most smart TV home screens are crowded with promotional banners, video auto-prev
 7. **Voice Search and Fuzzy Search**: Searches installed apps, IPTV channels, Store entries, and web or YouTube queries at the same time, across 32-language scripts, with typo-tolerant matching.
 8. **Notifications, Reminders & Google Calendar Center**: Open directly from the Top Bar bell icon to browse Month, 24-hour Full Day, and Upcoming Reminders views. Create or edit events with an optional **Linked Alarm** (exact alarm notification and on-screen ringing banner) or save as **Event Only**, sync each user profile's own Google Calendar (via device Android Calendar or a private HTTPS `.ics` feed), auto-add missing Google Religious and National Holidays by country, and hide or restore holidays and categories without deleting them.
 
-> See the full release history from v3.1 to v5.58 in [CHANGELOG.md](CHANGELOG.md) and on [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> See the full release history from v3.1 to v6.07 in [CHANGELOG.md](CHANGELOG.md) and on [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+
+### What's New in v6.07
+
+* **GitHub-Hosted Section Intro Music**: On-demand MP3 intros hosted on GitHub (keeping the compact ~7.8 MB APK size) with HTTPS & MP3 validation, local caching, and silent offline fallback when opening **Weather**, **News**, **Economy**, and **Sports**.
+* **Mobile Leading Page & Screensaver Audio Coordination**: Intros now play cleanly when opening or revisiting any hub on the **Mobile Leading Page** and stop immediately when swiping away. In **Dashboard Screensaver** (standalone or All-Dashboards cycle) with background music enabled, each section intro plays **first** while ambient music waits, then background music resumes automatically once the intro finishes or fails (skipped when News Voice Reader is on).
+* **Faster Startup & App/Channel Icons**: Streamlined splash hold timings, deferred initial IPTV preload by 1.5s, expanded Coil memory & disk caches across mild memory trims, switched channel/category flows to `WhileSubscribed`, and prioritized TV (Leanback) icons & banners in two-wave parallel warm-up.
 
 ---
 
@@ -55,7 +61,7 @@ Most smart TV home screens are crowded with promotional banners, video auto-prev
 
 * **Fast Parallel Preloading**: App packages, icons, and banners are decoded concurrently across multi-core CPUs at startup, so the launch stays responsive.
 * **Smooth 60fps Transitions**: Hardware `graphicsLayer` focus transitions take 110ms, and lightweight radial ambient gradients keep scrolling smooth even on entry-level TV boxes.
-* **Compact Build (about ~6.7 MB)**: R8 code shrinking, WebP banner optimization, and no unused assets keep the install small. The app runs no background analytics or tracking services.
+* **Compact Build (about ~7.8 MB)**: R8 code shrinking, WebP banner optimization, and no unused assets keep the install small. The app runs no background analytics or tracking services.
 
 ---
 

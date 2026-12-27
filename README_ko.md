@@ -12,7 +12,7 @@ Kotlin 및 Jetpack Compose로 제작. Android 8.0 이상(Android TV, Google TV, 
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,7 +36,13 @@ Kotlin 및 Jetpack Compose로 제작. Android 8.0 이상(Android TV, Google TV, 
 7. **음성 검색 및 지능형 퍼지 검색**: 설치된 앱, IPTV 채널, 스토어 항목, 웹 및 YouTube 검색 쿼리를 오타 교정 기능과 함께 32개 언어 전반에서 동시에 검색합니다.
 8. **알림, 리마인더 및 Google 캘린더 센터**: 상단 바의 종 아이콘에서 열어 **월간 보기**, **하루 종일(24시간)**, **예정된 알림**을 확인할 수 있습니다. **알람 연결** 또는 **일정만** 옵션으로 일정을 추가/수정하고, 프로필별 Google 캘린더(기기 캘린더 또는 `.ics` 링크)를 개별 동기화하며, Google 종교 및 국가 공휴일을 자동 추가하고 삭제 없이 숨길 수 있습니다.
 
-> v3.1부터 v5.58까지의 전체 버전 내역은 [CHANGELOG.md](CHANGELOG.md) 및 [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)에서 확인하세요.
+> v3.1부터 v6.07까지의 전체 버전 내역은 [CHANGELOG.md](CHANGELOG.md) 및 [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)에서 확인하세요.
+
+### v6.07 새로운 기능
+
+* **GitHub 호스팅 섹션 인트로 음악**: **날씨**, **뉴스**, **경제**, **스포츠** 섹션용 온디맨드 MP3 인트로를 GitHub에서 제공(약 ~7.8 MB의 가벼운 APK 크기 유지). HTTPS/MP3 검증, 로컬 캐싱 및 오프라인 무음 폴백 지원.
+* **모바일 리딩 페이지 및 화면 보호기 오디오 연동**: **모바일 리딩 페이지**를 열거나 다시 돌아올 때 인트로가 깔끔하게 재생되며 벗어나면 즉시 중지됩니다. 배경 음악이 켜진 **대시보드 화면 보호기**에서는 섹션 **인트로가 먼저** 재생되고 종료되거나 실패하면 배경 음악이 자동으로 시작됩니다(음성 리더 사용 시 뉴스 인트로 건너뜀).
+* **더 빠른 앱 실행 및 아이콘·채널 로고 표시**: 스플래시 대기 시간 단축, 초기 IPTV 프리로드 1.5초 지연, Coil 메모리·디스크 캐시 확장 및 TV 앱 아이콘을 우선 처리하는 2단계 병렬 워밍업 적용.
 
 ---
 
@@ -55,7 +61,7 @@ Kotlin 및 Jetpack Compose로 제작. Android 8.0 이상(Android TV, Google TV, 
 
 * **빠른 병렬 사전 로드**: 시작 시 멀티코어 프로세서를 활용하여 앱 패키지, 아이콘 및 배너를 병렬로 디코딩하므로 부팅 후 즉각적인 반응성을 유지합니다.
 * **60fps의 부드러운 전환**: graphicsLayer 기반 하드웨어 가속 포커스 전환은 단 110ms만 소요되며, 가벼운 방사형 그라데이션으로 저사양 TV 박스에서도 부드러운 스크롤을 보장합니다.
-* **컴팩트한 설치 용량 (약 ~6.7 MB)**: R8 코드 최적화, WebP 배너 압축 및 불필요한 리소스 완전 제거를 통해 초경량 설치 크기를 유지합니다. 백그라운드 추적이나 분석 프로세스는 일절 실행되지 않습니다.
+* **컴팩트한 설치 용량 (약 ~7.8 MB)**: R8 코드 최적화, WebP 배너 압축 및 불필요한 리소스 완전 제거를 통해 초경량 설치 크기를 유지합니다. 백그라운드 추적이나 분석 프로세스는 일절 실행되지 않습니다.
 
 ---
 

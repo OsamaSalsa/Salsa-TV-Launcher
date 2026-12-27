@@ -12,7 +12,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,7 +36,13 @@
 7. **语音搜索与智能模糊搜索**: 同时跨 32 种语言搜索已安装应用、IPTV 频道、商店条目以及网页和 YouTube 查询，具备强大的拼写容错能力。
 8. **通知、提醒与 Google 日历中心**：从顶部栏铃铛图标直接打开，可浏览**整月视图**、**全天视图（24小时）**和**即将到来的提醒**。创建或编辑日程时可选择**关联闹钟**或**仅作为日程**，为每个用户配置文件独立同步 Google 日历（设备日历或私有 `.ics` 订阅），自动按国家添加 Google 宗教及法定节假日，并支持在不删除的情况下隐藏条目。
 
-> 查看从 v3.1 到 v5.58 的完整版本历史，请参阅 [CHANGELOG.md](CHANGELOG.md) 和 [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)。
+> 查看从 v3.1 到 v6.07 的完整版本历史，请参阅 [CHANGELOG.md](CHANGELOG.md) 和 [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)。
+
+### v6.07 更新内容
+
+* **GitHub 托管分区开场音效**：为**天气**、**新闻**、**财经**和**体育**提供按需下载的 GitHub 托管 MP3 开场音乐（保持 ~7.8 MB 轻量 APK 体积），支持 HTTPS/MP3 校验、本地缓存与离线静默回退。
+* **手机引导页与屏保音频协同**：打开或返回**手机引导页（Leading Page）**时自动播放对应开场音效，离开时立即停止。在开启背景音乐的**仪表盘屏保**中，**先播放**分区开场音乐，待背景音乐暂停等待其结束或失败后再自动续播（开启语音播报时自动跳过新闻开场音效）。
+* **更快的冷启动与应用/频道图标加载**：缩短启动画面停留时间，将初始 IPTV 预加载延后 1.5 秒，扩大 Coil 内存/磁盘缓存并在轻度内存清理时予以保留，同时分两波优先预热 TV 图标与横幅。
 
 ---
 
@@ -55,7 +61,7 @@
 
 * **多核并行极速预加载**: 启动时利用多核处理器并行解码应用包、图标和横幅，确保开机与启动始终秒级响应。
 * **60 帧丝滑顺畅动画**: 基于 graphicsLayer 的硬件加速聚焦动效仅耗时 110ms，轻量级径向渐变即使在低配电视盒上也能保持极致丝滑的滚动体验。
-* **精巧安装包（仅约 ~6.7 MB）**: 经过 R8 代码缩减、WebP 横幅深度压缩并彻底清理未引用资源，安装包轻巧玲珑。后台绝无任何跟踪或数据收集任务运行。
+* **精巧安装包（仅约 ~7.8 MB）**: 经过 R8 代码缩减、WebP 横幅深度压缩并彻底清理未引用资源，安装包轻巧玲珑。后台绝无任何跟踪或数据收集任务运行。
 
 ---
 

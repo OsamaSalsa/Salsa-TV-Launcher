@@ -12,7 +12,7 @@ Byggd med Kotlin och Jetpack Compose. Kompatibel med Android 8.0+ (Android TV, G
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,7 +36,13 @@ De flesta hemskärmar på smart-TV är överbelamrade med reklambanners, automat
 7. **Röstsökning och smart oskarp sökning**: Söker samtidigt i installerade appar, IPTV-kanaler, butiksobjekt och sökfrågor för webb och YouTube över 32 språk med tolerans för stavfel.
 8. **Center för Aviseringar, Påminnelser & Google Kalender**: Öppna från klockikonen i toppfältet för att visa **Hel månad**, **Heldag (24h)** och **Kommande påminnelser**. Skapa eller redigera händelser med **Kopplat alarm** eller **Endast händelse**, synkronisera varje profils eget Google Kalender-konto (enhetskalender eller `.ics`-länk), lägg automatiskt till religiösa och nationella helgdagar från Google och dölj utan att radera.
 
-> Se hela versionshistoriken från v3.1 till v5.58 i [CHANGELOG.md](CHANGELOG.md) och på [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Se hela versionshistoriken från v3.1 till v6.07 i [CHANGELOG.md](CHANGELOG.md) och på [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+
+### Nyheter i v6.07
+
+* **GitHub-värdad intromusik för sektioner**: On-demand MP3-intron från GitHub (håller APK:n kompakt på ~7,8 MB) med HTTPS- och MP3-validering, lokal cache och tyst offline-reserv för **Väder**, **Nyheter**, **Ekonomi** och **Sport**.
+* **Ljudkoordinering i Mobilstartsida & Skärmsläckare**: Intron spelas nu upp när du öppnar eller återvänder till **Mobila Leading Page** och stoppar direkt när du sveper bort. I **Instrumentpanel-skärmsläckaren** med bakgrundsmusik aktiverad spelas sektionens intro **först** medan bakgrundsmusiken väntar och startar automatiskt efteråt (hoppar över nyhetsintrot när röstuppläsning är aktiv).
+* **Snabbare appstart samt app- och kanalikoner**: Kortare väntetider på startskärmen, 1,5 s uppskjuten initial IPTV-förladdning, större Coil-minnes- och diskcache samt tvåvågs förladdning med prioritet för TV-ikoner.
 
 ---
 
@@ -55,7 +61,7 @@ De flesta hemskärmar på smart-TV är överbelamrade med reklambanners, automat
 
 * **Snabb parallell förladdning**: App-paket, ikoner och banners avkodas parallellt på flerkärniga processorer vid start, vilket håller uppstarten blixtsnabb.
 * **Mjuka övergångar i 60 bilder/sek**: Hårdvaruaccelererade fokusövergångar via graphicsLayer tar bara 110 ms, och lätta radiella gradienter håller rullningen extremt mjuk även på enklare TV-boxar.
-* **Kompakt installationsstorlek (ca 5,2 MB)**: R8-kodoptimering, WebP-bannerkomprimering och noll oanvända resurser håller installationen mycket lätt. Inga spårnings- eller analysprocesser körs i bakgrunden.
+* **Kompakt installationsstorlek (ca 7,8 MB)**: R8-kodoptimering, WebP-bannerkomprimering och noll oanvända resurser håller installationen mycket lätt. Inga spårnings- eller analysprocesser körs i bakgrunden.
 
 ---
 

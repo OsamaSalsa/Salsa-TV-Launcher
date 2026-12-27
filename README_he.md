@@ -12,7 +12,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -38,7 +38,13 @@
 7. **חיפוש קולי וחיפוש חכם עמום**: מחפש בו-זמנית באפליקציות מותקנות, ערוצי IPTV, רשומות בחנות ושאילתות באינטרנט או ביוטיוב ב-32 שפות עם סובלנות לשגיאות כתיב.
 8. **מרכז התראות, תזכורות ויומן Google Calendar**: פתחו מסמל הפעמון בסרגל העליון לתצוגת **חודש מלא**, **יום מלא (24 שעות)** ו**תזכורות קרובות**. צרו או ערכו אירועים עם **שעון מעורר מקושר** או כ**אירוע בלבד**, סנכרנו חשבון Google Calendar נפרד לכל פרופיל (יומן המכשיר או קישור `.ics`), הוסיפו אוטומטית חגים דתיים ולאומיים מ-Google לפי מדינה והסתירו פריטים בלי למחוק.
 
-> ראו את היסטוריית הגרסאות המלאה מ-v3.1 עד v5.58 ב-[CHANGELOG.md](CHANGELOG.md) וב[מהדורות GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> ראו את היסטוריית הגרסאות המלאה מ-v3.1 עד v6.07 ב-[CHANGELOG.md](CHANGELOG.md) וב[מהדורות GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+
+### מה חדש בגרסה v6.07
+
+* **מוזיקת פתיח למדורים המאוחסנת ב-GitHub**: פתיחי MP3 לפי דרישה מ-GitHub (השומרים על גודל APK קומפקטי של ~7.8 MB) עם אימות HTTPS/MP3, שמירה במטמון מקומי ודילוג שקט במצב לא מקוון עבור **מזג אוויר**, **חדשות**, **כלכלה** ו**ספורט**.
+* **תיאום שמע ב-Leading Page ובשומר המסך**: הפתיחים מתנגנים כעת בעת פתיחה או חזרה ל-**Leading Page במצב נייד** ונעצרים מיד ביציאה. ב**שומר המסך של הלוחות** כשמוזיקת הרקע מופעלת, הפתיח מנוגן **קודם** בזמן שמוזיקת הרקע ממתינה ומתחילה אוטומטית בסיום (פתיח החדשות מדולג כשהקראן הקולי פועל).
+* **פתיחה מהירה יותר והצגת סמלי אפליקציות וערוצים**: קיצור השהיות מסך הפתיחה, דחיית טעינת IPTV מוקדמת ב-1.5 שניות, הרחבת מטמון Coil לזיכרון ולדיסק וטעינת סמלי TV בעדיפות ראשונה בשני גלים.
 
 ---
 
@@ -57,7 +63,7 @@
 
 * **טעינה מוקדמת מהירה ומקבילית**: חבילות אפליקציות, סמלים ובאנרים מעובדים בו-זמנית על פני מעבדים מרובי ליבות בעת ההפעלה, כך שהתגובה נשארת מיידית.
 * **מעברים חלקים ב-60 פריימים לשנייה**: מעברי פוקוס מואצי חומרה באמצעות graphicsLayer אורכים 110 אלפיות השנייה בלבד, ומעברי צבע עדינים שומרים על גלילה חלקה אפילו בסטרימרים בסיסיים.
-* **קובץ התקנה קומפקטי (כ-~6.7 מגה-בייט)**: כיווץ קוד באמצעות R8, אופטימיזציית באנרים ב-WebP והסרת קבצים שאינם בשימוש שומרים על משקל התקנה מזערי. האפליקציה אינה מפעילה שירותי מעקב או ניתוח ברקע.
+* **קובץ התקנה קומפקטי (כ-~7.8 מגה-בייט)**: כיווץ קוד באמצעות R8, אופטימיזציית באנרים ב-WebP והסרת קבצים שאינם בשימוש שומרים על משקל התקנה מזערי. האפליקציה אינה מפעילה שירותי מעקב או ניתוח ברקע.
 
 ---
 

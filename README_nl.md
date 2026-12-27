@@ -12,7 +12,7 @@ Gebouwd met Kotlin en Jetpack Compose. Compatibel met Android 8.0+ (Android TV, 
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,7 +36,13 @@ De meeste smart-tv-startschermen staan vol met reclamebanners, automatische vide
 7. **Spraakgestuurd en fuzzy zoeken**: Zoekt tegelijkertijd in geïnstalleerde apps, IPTV-kanalen, Store-items en web- of YouTube-zoekopdrachten in 32 talen met typfouttolerantie.
 8. **Meldingen-, Herinneringen- & Google Agenda-centrum**: Open via het belpictogram in de bovenbalk voor **Maandoverzicht**, **Dagoverzicht (24u)** en **Aankomende herinneringen**. Maak of bewerk afspraken met **Gekoppeld alarm** of **Alleen afspraak**, synchroniseer per gebruikersprofiel een eigen Google Agenda (apparaatagenda of `.ics`-link), voeg automatisch religieuze en nationale feestdagen van Google toe en verberg items zonder te verwijderen.
 
-> Bekijk de volledige releasegeschiedenis van v3.1 tot v5.58 in [CHANGELOG.md](CHANGELOG.md) en op [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Bekijk de volledige releasegeschiedenis van v3.1 tot v6.07 in [CHANGELOG.md](CHANGELOG.md) en op [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+
+### Nieuw in v6.07
+
+* **Sectie-intromuziek gehost op GitHub**: On-demand MP3-intro's via GitHub (houdt de APK compact op ~7,8 MB) met HTTPS- en MP3-controle, lokale cache en stille offline-fallback voor **Weer**, **Nieuws**, **Economie** en **Sport**.
+* **Audiocoördinatie in Mobiele Voorpagina & Schermbeveiliging**: Intro's spelen nu netjes af bij het openen of terugkeren naar de **Mobiele Leading Page** en stoppen direct bij verlaten. In het **Dashboard-schermbeveiliger** met achtergrondmuziek aan speelt de sectie-intro **eerst** terwijl achtergrondmuziek wacht en daarna automatisch start (nieuwsintro overgeslagen als stemlezer actief is).
+* **Snellere opstart en snellere app-/zendericonen**: Kortere splash-wachttijden, 1,5 s uitgestelde initiële IPTV-preload, grotere Coil-geheugen- en schijfcache bij lichte geheugenopschoning en tweegolfs voorladen met voorrang voor TV-iconen.
 
 ---
 
@@ -55,7 +61,7 @@ De meeste smart-tv-startschermen staan vol met reclamebanners, automatische vide
 
 * **Snel parallel vooraf laden**: App-pakketten, pictogrammen en banners worden bij het opstarten gelijktijdig op meerdere CPU-kernen gedecodeerd, waardoor het starten responsief blijft.
 * **Vloeiende overgangen met 60 fps**: Hardwarematige focusovergangen via graphicsLayer duren slechts 110 ms en lichte radiale verlopen zorgen voor soepel scrollen, zelfs op budget tv-boxen.
-* **Compacte build (ongeveer ~6.7 MB)**: R8-codeverkleining, WebP-banneroptimalisatie en het weglaten van ongebruikte bestanden houden de installatie uiterst compact. De app voert op de achtergrond geen analyse- of trackingservices uit.
+* **Compacte build (ongeveer ~7.8 MB)**: R8-codeverkleining, WebP-banneroptimalisatie en het weglaten van ongebruikte bestanden houden de installatie uiterst compact. De app voert op de achtergrond geen analyse- of trackingservices uit.
 
 ---
 

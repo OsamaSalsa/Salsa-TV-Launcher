@@ -12,7 +12,7 @@ Xây dựng bằng Kotlin và Jetpack Compose. Tương thích với Android 8.0+
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,7 +36,13 @@ Hầu hết các màn hình chính Smart TV đều tràn ngập biểu ngữ qu�
 7. **Tìm kiếm bằng giọng nói và tìm kiếm gần đúng thông minh**: Tìm kiếm đồng thời trong các ứng dụng đã cài đặt, kênh IPTV, mục trong Cửa hàng và truy vấn web hoặc YouTube bằng 32 ngôn ngữ với khả năng chịu lỗi chính tả cao.
 8. **Trung tâm Thông báo, Nhắc nhở & Google Calendar**: Mở từ biểu tượng chuông trên thanh trên cùng để xem **Cả tháng**, **Cả ngày (24 giờ)** và **Nhắc nhở sắp tới**. Tạo hoặc sửa sự kiện kèm **Báo thức liên kết** hoặc **Chỉ sự kiện**, đồng bộ tài khoản Google Calendar riêng cho từng hồ sơ (lịch thiết bị hoặc liên kết `.ics`), tự động thêm ngày lễ tôn giáo và quốc gia từ Google theo quốc gia và ẩn mục mà không cần xóa.
 
-> Xem toàn bộ lịch sử phát hành từ v3.1 đến v5.58 trong [CHANGELOG.md](CHANGELOG.md) và trên [Bản phát hành GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Xem toàn bộ lịch sử phát hành từ v3.1 đến v6.07 trong [CHANGELOG.md](CHANGELOG.md) và trên [Bản phát hành GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+
+### Điểm mới trong v6.07
+
+* **Nhạc mở đầu chuyên mục lưu trên GitHub**: Nhạc nền MP3 theo yêu cầu từ GitHub (giữ APK gọn nhẹ ở mức ~7,8 MB) có xác thực HTTPS/MP3, lưu đệm cục bộ và tự im lặng khi ngoại tuyến cho **Thời tiết**, **Tin tức**, **Kinh tế** và **Thể thao**.
+* **Điều phối âm thanh trên Leading Page & Trình bảo vệ màn hình**: Nhạc mở đầu nay phát mượt mà khi mở hoặc quay lại **Mobile Leading Page** và dừng ngay khi rời trang. Trong **Trình bảo vệ màn hình Bảng điều khiển** khi bật nhạc nền, nhạc mở đầu chuyên mục phát **trước** rồi nhạc nền tự động tiếp tục sau khi kết thúc (bỏ qua intro Tin tức khi đang bật Đọc giọng nói).
+* **Khởi động nhanh hơn & tải biểu tượng ứng dụng/kênh nhanh hơn**: Rút ngắn thời gian chờ splash, hoãn tải trước IPTV ban đầu 1,5 giây, mở rộng bộ nhớ đệm Coil và ưu tiên nạp biểu tượng TV trong đợt đầu tiên.
 
 ---
 
@@ -55,7 +61,7 @@ Hầu hết các màn hình chính Smart TV đều tràn ngập biểu ngữ qu�
 
 * **Tải trước song song siêu tốc**: Các gói ứng dụng, biểu tượng và biểu ngữ được giải mã đồng thời trên bộ xử lý đa lõi khi khởi động, giúp giao diện luôn phản hồi tức thì.
 * **Chuyển cảnh mượt mà 60fps**: Hiệu ứng chuyển tiêu điểm bằng phần cứng qua graphicsLayer chỉ mất 110 ms, và các dải màu nhẹ nhàng giúp thao tác cuộn luôn mượt mà ngay cả trên TV box cấu hình cơ bản.
-* **Kích thước nhỏ gọn (khoảng ~6.7 MB)**: Tối ưu hóa mã nguồn bằng R8, nén biểu ngữ WebP và loại bỏ tài nguyên không dùng giúp dung lượng cài đặt cực nhẹ. Ứng dụng không chạy bất kỳ dịch vụ theo dõi hay phân tích nền nào.
+* **Kích thước nhỏ gọn (khoảng ~7.8 MB)**: Tối ưu hóa mã nguồn bằng R8, nén biểu ngữ WebP và loại bỏ tài nguyên không dùng giúp dung lượng cài đặt cực nhẹ. Ứng dụng không chạy bất kỳ dịch vụ theo dõi hay phân tích nền nào.
 
 ---
 

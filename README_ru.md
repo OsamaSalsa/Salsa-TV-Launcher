@@ -12,7 +12,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,7 +36,13 @@
 7. **Голосовой и нечеткий поиск**: Одновременный поиск среди установленных приложений, каналов IPTV, записей Магазина и запросов в сети или YouTube на 32 языках с устойчивостью к опечаткам.
 8. **Центр уведомлений, напоминаний и Google Календаря**: Открывается по значку колокольчика на верхней панели и включает **Месяц**, **Полный день (24 ч)** и **Ближайшие напоминания**. Создавайте и редактируйте события со **Связанным будильником** или в режиме **Только событие**, синхронизируйте отдельный аккаунт Google Календаря для каждого профиля (календарь устройства или ссылка `.ics`), автоматически добавляйте религиозные и национальные праздники Google по стране и скрывайте элементы без удаления.
 
-> Полную историю версий от v3.1 до v5.58 смотрите в [CHANGELOG.md](CHANGELOG.md) и в [релизах GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Полную историю версий от v3.1 до v6.07 смотрите в [CHANGELOG.md](CHANGELOG.md) и в [релизах GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+
+### Что нового в v6.07
+
+* **Вступительная музыка разделов на GitHub**: Потоковые MP3-интро с GitHub (размер APK остаётся компактным — ~7,8 МБ) с проверкой HTTPS/MP3, локальным кэшем и тихим офлайн-резервом для разделов **Погода**, **Новости**, **Экономика** и **Спорт**.
+* **Согласование звука на Leading Page и в заставке**: Интро теперь воспроизводятся при открытии или возврате на **мобильную Leading Page** и сразу останавливаются при выходе. В **заставке панелей** при включённой фоновой музыке сначала играет **интро раздела**, а фоновая музыка ждёт и запускается автоматически после его завершения (интро Новостей пропускается при активном голосовом дикторе).
+* **Более быстрый старт и загрузка иконок приложений и логотипов каналов**: Сокращены задержки заставки, отложен начальный предзагрузчик IPTV на 1,5 с, расширен кэш памяти и диска Coil и добавлена двухволновая предзагрузка с приоритетом TV-иконок.
 
 ---
 
@@ -55,7 +61,7 @@
 
 * **Быстрая параллельная предзагрузка**: Пакеты приложений, иконки и баннеры декодируются параллельно на многоядерных процессорах при запуске, благодаря чему старт остается отзывчивым.
 * **Плавные анимации со скоростью 60 кадров/с**: Аппаратные переходы фокуса graphicsLayer занимают всего 110 мс, а легкие радиальные градиенты сохраняют плавность прокрутки даже на базовых ТВ-приставках.
-* **Компактная сборка (около ~6.7 МБ)**: Сжатие кода R8, оптимизация баннеров WebP и удаление неиспользуемых ресурсов сохраняют размер установки минимальным. Приложение не запускает фоновых служб аналитики или отслеживания.
+* **Компактная сборка (около ~7.8 МБ)**: Сжатие кода R8, оптимизация баннеров WebP и удаление неиспользуемых ресурсов сохраняют размер установки минимальным. Приложение не запускает фоновых служб аналитики или отслеживания.
 
 ---
 

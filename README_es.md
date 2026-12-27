@@ -12,7 +12,7 @@ Creado con Kotlin y Jetpack Compose. Compatible con Android 8.0+ (Android TV, Go
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,7 +36,13 @@ La mayoría de las pantallas de inicio de smart TV están saturadas de banners p
 7. **Búsqueda por voz y búsqueda difusa**: Busca simultáneamente en aplicaciones instaladas, canales IPTV, entradas de la Tienda y consultas en la web o YouTube en 32 idiomas con tolerancia a erratas.
 8. **Centro de Notificaciones, Recordatorios y Google Calendar**: Ábrelo desde el icono de campana en la barra superior para ver el **Mes completo**, el **Día completo (24 h)** y los **Próximos recordatorios**. Crea o edita eventos con **Alarma vinculada** (notificación exacta y aviso en pantalla) o **Solo evento**, sincroniza la cuenta de Google Calendar propia de cada perfil (mediante el calendario del dispositivo o enlace `.ics`), añade automáticamente festivos religiosos y nacionales de Google por país y oculta elementos sin borrarlos.
 
-> Consulta el historial completo de versiones de v3.1 a v5.58 en [CHANGELOG.md](CHANGELOG.md) y en [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Consulta el historial completo de versiones de v3.1 a v6.07 en [CHANGELOG.md](CHANGELOG.md) y en [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+
+### Novedades en la v6.07
+
+* **Música de introducción por secciones alojada en GitHub**: Intros MP3 bajo demanda desde GitHub (manteniendo el APK compacto en ~7.8 MB) con validación HTTPS/MP3, caché local y respaldo silencioso sin conexión para **Clima**, **Noticias**, **Economía** y **Deportes**.
+* **Audio coordinado en Leading Page y Salvapantallas**: Las intros ahora se reproducen al abrir o volver a la **Leading Page móvil** y se detienen al salir. En el **Salvapantallas de Paneles** (individual o en ciclo automático) con música de fondo activa, suena **primero** la intro y al terminar o fallar inicia automáticamente la música de fondo (omite la intro de Noticias si el lector de voz está activado).
+* **Inicio más rápido e iconos de apps y canales más ágiles**: Tiempos de pantalla inicial reducidos, precarga inicial de IPTV diferida 1,5 s, caché Coil en memoria y disco ampliada ante recortes leves, y precalentamiento paralelo en dos oleadas priorizando los iconos de TV.
 
 ---
 
@@ -55,7 +61,7 @@ La mayoría de las pantallas de inicio de smart TV están saturadas de banners p
 
 * **Precarga paralela rápida**: Los paquetes de apps, iconos y banners se decodifican de forma concurrente en procesadores multinúcleo al inicio, garantizando una respuesta inmediata.
 * **Transiciones fluidas a 60 fps**: Las transiciones de foco por hardware con graphicsLayer tardan solo 110 ms, y los degradados ambientales ligeros mantienen el desplazamiento fluido incluso en TV boxes básicos.
-* **Compilación compacta (alrededor de ~6.7 MB)**: La reducción de código con R8, la optimización de banners en WebP y la ausencia de recursos innecesarios mantienen la instalación muy ligera. No se ejecutan servicios en segundo plano de análisis ni rastreo.
+* **Compilación compacta (alrededor de ~7.8 MB)**: La reducción de código con R8, la optimización de banners en WebP y la ausencia de recursos innecesarios mantienen la instalación muy ligera. No se ejecutan servicios en segundo plano de análisis ni rastreo.
 
 ---
 

@@ -12,7 +12,7 @@ Dibina dengan Kotlin dan Jetpack Compose. Serasi dengan Android 8.0+ (Android TV
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,7 +36,13 @@ Kebanyakan skrin utama smart TV dipenuhi sepanduk promosi, pratonton video autom
 7. **Carian Suara dan Carian Samar Pintar**: Mencari aplikasi terpasang, saluran IPTV, entri Gedung dan carian web atau YouTube serentak dalam 32 bahasa dengan toleransi kesilapan ejaan.
 8. **Pusat Pemberitahuan, Peringatan & Google Calendar**: Buka daripada ikon loceng di bar atas untuk paparan **Bulan Penuh**, **Hari Penuh (24 jam)** dan **Peringatan Akan Datang**. Cipta atau sunting acara dengan **Penggera Dipautkan** atau **Acara Sahaja**, segerakkan akaun Google Calendar berasingan bagi setiap profil (kalendar peranti atau pautan `.ics`), tambah cuti keagamaan dan kebangsaan Google secara automatik serta sembunyikan tanpa memadam.
 
-> Lihat sejarah keluaran penuh dari v3.1 hingga v5.58 dalam [CHANGELOG.md](CHANGELOG.md) dan di [Keluaran GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Lihat sejarah keluaran penuh dari v3.1 hingga v6.07 dalam [CHANGELOG.md](CHANGELOG.md) dan di [Keluaran GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+
+### Baharu dalam v6.07
+
+* **Muzik Intro Bahagian Dihoskan di GitHub**: Intro MP3 atas permintaan daripada GitHub (mengekalkan APK padat pada ~7.8 MB) dengan pengesahan HTTPS/MP3, cache tempatan, dan sandaran senyap luar talian untuk **Cuaca**, **Berita**, **Ekonomi** dan **Sukan**.
+* **Penyelarasan Audio Leading Page & Penyelamat Skrin**: Intro kini dimainkan dengan kemas apabila membuka atau kembali ke **Leading Page mudah alih** serta berhenti serta-merta apabila keluar. Dalam **Penyelamat Skrin Papan Pemuka** dengan muzik latar aktif, intro bahagian dimainkan **terlebih dahulu** sebelum muzik latar bersambung secara automatik (intro Berita dilangkau apabila Pembaca Suara aktif).
+* **Permulaan Lebih Pantas & Ikon Aplikasi/Saluran Lebih Laju**: Memendekkan masa menunggu skrin percikan, menangguhkan pramuat IPTV awal sebanyak 1.5 saat, memperbesar cache memori & cakera Coil, dan mengutamakan pemanasan ikon TV dalam dua gelombang.
 
 ---
 
@@ -55,7 +61,7 @@ Kebanyakan skrin utama smart TV dipenuhi sepanduk promosi, pratonton video autom
 
 * **Pramuat Selari Pantas**: Pakej aplikasi, ikon dan sepanduk dinyahkod serentak pada pemproses berbilang teras semasa permulaan, memastikan kelancaran tindak balas.
 * **Peralihan Lancar 60fps**: Peralihan fokus perkakasan graphicsLayer hanya mengambil masa 110 ms, dan kecerunan ambient ringan mengekalkan penatalan yang lancar walaupun pada kotak TV asas.
-* **Binaan Kompak (kira-kira ~6.7 MB)**: Pengurangan kod R8, pengoptimuman sepanduk WebP dan ketiadaan fail tidak terpakai mengekalkan saiz pemasangan yang amat kecil. Aplikasi tidak menjalankan sebarang perkhidmatan analitik atau penjejakan di latar belakang.
+* **Binaan Kompak (kira-kira ~7.8 MB)**: Pengurangan kod R8, pengoptimuman sepanduk WebP dan ketiadaan fail tidak terpakai mengekalkan saiz pemasangan yang amat kecil. Aplikasi tidak menjalankan sebarang perkhidmatan analitik atau penjejakan di latar belakang.
 
 ---
 

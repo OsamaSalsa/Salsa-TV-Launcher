@@ -4,6 +4,23 @@
 
 ---
 
+## Version 6.07
+> **Note**: if the update fails, enter this Downloader code: 8829018.
+
+- 🎵 **GitHub-Hosted Section Intro Audio (Prayer, News, Sports, Economy & Weather)**: Added lightweight on-demand MP3 intros hosted on GitHub (`prayer_media/ramadan_intro.mp3`, `news_media/news_intro.mp3`, `sports_media/sports_intro.mp3`, `economic_media/economic_intro.mp3`, and `weather_media/weather_intro.mp3`) with HTTPS validation, MP3 header checks, atomic local caching, and silent offline fallback — keeping the APK compact.
+- 📱 **Leading Page Intro Audio Fix**: Enabled intro playback for all five intro-supported hubs inside the Mobile Home Leading Page (including Prayer Times), gated by active page visibility so intros play freshly when opening or revisiting the Leading Page and stop immediately when swiping away.
+- 🖥️ **Screensaver Intro-First Audio Coordination**: When launching News, Weather, Economy, or Sports in Dashboard Screensaver (standalone or All-Dashboards cycle) with background music enabled, the section's intro now plays first while background music waits (including offline synth fallback and a 300ms startup gate for local MP3s), then background music starts automatically as soon as the intro ends or fails. Inactive intros stop cleanly on slide switch or exit, and News skips its intro when Voice Reader is on.
+- ⚡ **Faster Cold Startup & App/Channel Icon Loading**: Streamlined splash hold timings, deferred initial IPTV playlist preload by 1.5s, expanded Coil memory/disk caches while preserving them across mild memory trims, switched `allChannels` and `rawCategories` to `WhileSubscribed(5000)`, and prioritized Leanback (TV) app icons & banners in Wave 1 warm-up before non-TV apps.
+- 📦 **Compact Release APK (`7.8 MB`)**: Signed with the consistent V2 release-compatible key for seamless OTA updates, with regenerated SHA-256 checksum and split `update_apk` chunks.
+
+## Version 6.06
+> **Note**: if the update fails, enter this Downloader code: 8829018.
+
+- 🕌 **Prayer Times, Adhan, Daily Adhkar & Ramadan Alerts (Arabic, Persian & Urdu)**: Dedicated Prayer Times screen keeping all five daily prayers visible even when muted, Hijri & Gregorian dates, weather/time-matched Emerald Mosque theme, Google Calendar Islamic occasions, a bottom strip of upcoming non-prayer daily alerts, 10 Muezzin voices plus offline chime, full-screen Adhan alert themes (Emerald/Navy), independent `Full Adhan` vs `Short Chime • 15s` and `Full Dua` vs `Short Chime • 15s` modes, Wake-Up Dua, Morning Adhkar (capped at Sunrise), Evening Adhkar (capped at Maghrib), Sleep Adhkar (default `22:30`), Ramadan Suhoor/Imsak/Iftar alerts, unified Calculation Method & Madhab picker (Auto or manual), and `±10` min per-prayer offsets.
+- 🖥️ **System Screensaver Stability, Customize Shortcut & Default Picker**: Fixed `SalsaDreamService` crashes when launched as Android's default system screensaver (lifecycle/ViewTree/Back/WebView guards), wired Android's Screen saver **Customize** button directly to **Settings → Screensaver**, and added a **Default System Screensaver** row inside Screensaver settings with live status refresh.
+- 🌍 **Complete 32-Language Audit & AR/FA/UR README Documentation**: Completed all missing non-prayer translations across all 32 supported locales (1,328/1,328 non-prayer strings; 189 Prayer Times strings strictly in Arabic, Persian, and Urdu with 1,517/1,517 total), added full Prayer Times documentation to `README_ar.md`, `README_fa.md`, and `README_ur.md`, and fixed short-chime auto-dismiss notification cleanup.
+- 📦 **Compact Release APK (`7.8 MB`)**: Signed with the consistent V2 release-compatible key for seamless OTA updates, with regenerated SHA-256 checksum and split `update_apk` chunks.
+
 ## Version 6.05
 > **Note**: if the update fails, enter this Downloader code: 8829018.
 

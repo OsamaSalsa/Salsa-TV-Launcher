@@ -12,7 +12,7 @@ Kotlin ve Jetpack Compose ile geliştirildi. Android 8.0+ (Android TV, Google TV
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,7 +36,13 @@ Kotlin ve Jetpack Compose ile geliştirildi. Android 8.0+ (Android TV, Google TV
 7. **Sesli Arama ve Akıllı Yaklaşık Arama**: Yüklü uygulamalar, IPTV kanalları, Mağaza kayıtları ve web/YouTube sorgularını 32 dilde yazım hatalarına toleranslı olarak aynı anda arar.
 8. **Bildirimler, Hatırlatıcılar ve Google Takvim Merkezi**: Üst çubuktaki zil simgesinden açarak **Tam Ay**, **Tam Gün (24 saat)** ve **Yaklaşan Hatırlatıcılar** görünümlerine ulaşın. **Bağlı Alarm** veya **Yalnızca Etkinlik** seçeneğiyle etkinlik ekleyin/düzenleyin, her profil için ayrı Google Takvim hesabı (cihaz takvimi veya `.ics` akışı) eşitleyin, Google dini ve ulusal bayramlarını otomatik ekleyin ve silmeden gizleyin.
 
-> v3.1'den v5.58'e kadar olan tüm sürüm geçmişini [CHANGELOG.md](CHANGELOG.md) dosyasında ve [GitHub Sürümleri](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) sayfasında bulabilirsiniz.
+> v3.1'den v6.07'e kadar olan tüm sürüm geçmişini [CHANGELOG.md](CHANGELOG.md) dosyasında ve [GitHub Sürümleri](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) sayfasında bulabilirsiniz.
+
+### v6.07 Yenilikleri
+
+* **GitHub Barındırmalı Bölüm Giriş Müziği**: **Hava Durumu**, **Haberler**, **Ekonomi** ve **Spor** için GitHub'dan isteğe bağlı MP3 giriş müzikleri (APK boyutunu ~7.8 MB seviyesinde kompakt tutar); HTTPS/MP3 doğrulama, yerel önbellekleme ve çevrimdışı sessiz geri dönüş içerir.
+* **Mobil Leading Page ve Ekran Koruyucu Ses Eşgüdümü**: Giriş müzikleri artık **Mobil Leading Page** açıldığında veya geri dönüldüğünde çalar ve çıkıldığında anında durur. Arka plan müziği açıkken **Pano Ekran Koruyucusu**nda önce bölüm **giriş müziği** çalar, ardından arka plan müziği otomatik olarak başlar (Sesli Okuyucu açıkken Haber girişi atlanır).
+* **Daha Hızlı Başlangıç ve Uygulama/Kanal İkonu Yükleme**: Açılış ekranı beklemeleri kısaltıldı, ilk IPTV önyüklemesi 1,5 sn ertelendi, Coil bellek/disk önbellekleri büyütüldü ve TV ikonlarına öncelik veren iki dalgalı önyükleme eklendi.
 
 ---
 
@@ -55,7 +61,7 @@ Kotlin ve Jetpack Compose ile geliştirildi. Android 8.0+ (Android TV, Google TV
 
 * **Hızlı Paralel Ön Yükleme**: Uygulama paketleri, simgeler ve afişler açılışta çok çekirdekli işlemcilerde eşzamanlı olarak çözülür, böylece başlatma gecikmesiz kalır.
 * **60 fps Akıcı Geçişler**: Donanım tabanlı graphicsLayer odak geçişleri yalnızca 110 ms sürer ve hafif radyal gradyanlar temel seviye TV kutularında bile kaydırmayı pürüzsüz tutar.
-* **Kompakt Boyut (yaklaşık ~6.7 MB)**: R8 kod küçültme, WebP afiş optimizasyonu ve kullanılmayan varlıkların kaldırılması kurulum boyutunu son derece küçük tutar. Uygulama arka planda hiçbir analiz veya takip hizmeti çalıştırmaz.
+* **Kompakt Boyut (yaklaşık ~7.8 MB)**: R8 kod küçültme, WebP afiş optimizasyonu ve kullanılmayan varlıkların kaldırılması kurulum boyutunu son derece küçük tutar. Uygulama arka planda hiçbir analiz veya takip hizmeti çalıştırmaz.
 
 ---
 

@@ -12,7 +12,7 @@ Rakennettu Kotlinilla ja Jetpack Composella. Yhteensopiva Android 8.0+:n kanssa 
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,7 +36,13 @@ Useimmat äly-TV:n aloitusnäytöt ovat täynnä mainosbannereita, automaattises
 7. **Äänihaku ja älykäs sumea haku**: Hakee samanaikaisesti asennetuista sovelluksista, IPTV-kanavista, sovelluskaupan kohteista sekä verkko- ja YouTube-hauista 32 kielellä sietäen kirjoitusvirheitä.
 8. **Ilmoitus-, muistutus- & Google-kalenterikeskus**: Avaa yläpalkin kellokuvakkeesta nähdäksesi **Koko kuukausi**-, **Koko päivä (24h)**- ja **Tulevat muistutukset** -näkymät. Luo tai muokkaa tapahtumia **Linkitetty hälytys**- tai **Vain tapahtuma** -tilassa, synkronoi kunkin profiilin oma Google-kalenteri (laitteen kalenteri tai `.ics`-syöte), lisää Googlen uskonnolliset ja kansalliset pyhäpäivät automaattisesti ja piilota poistamatta.
 
-> Katso koko versiohistoria v3.1:stä v5.58:een tiedostossa [CHANGELOG.md](CHANGELOG.md) ja [GitHub-julkaisuissa](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Katso koko versiohistoria v3.1:stä v6.07:een tiedostossa [CHANGELOG.md](CHANGELOG.md) ja [GitHub-julkaisuissa](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+
+### Uutta versiossa v6.07
+
+* **GitHubissa isännöity osioiden intromusiikki**: Tarvittaessa ladattavat MP3-introt GitHubista (pitää APK:n koon ~7,8 Mt:ssa) HTTPS- ja MP3-tarkistuksella, paikallisella välimuistilla ja äänettömällä offline-varajärjestelmällä osioille **Sää**, **Uutiset**, **Talous** ja **Urheilu**.
+* **Äänikoordinointi etusivulla ja näytönsäästäjässä**: Introt toistuvat nyt **Mobiilietusivulla (Leading Page)** avattaessa tai palatessa ja pysähtyvät heti poistuttaessa. **Näytönsäästäjän tietopaneeleissa** taustamusiikin ollessa päällä osion intro soi **ensin** taustamusiikin odottaessa, minkä jälkeen taustamusiikki käynnistyy automaattisesti (uutisintro ohitetaan puheenlukijan ollessa käytössä).
+* **Nopeampi käynnistys ja sovellus-/kanavakuvakkeet**: Lyhennetyt aloitusruudun viiveet, 1,5 s viivästetty IPTV-esilataus, suuremmat Coil-muisti- ja levyvälimuistit sekä kaksivaiheinen TV-kuvakkeiden priorisointi.
 
 ---
 
@@ -55,7 +61,7 @@ Useimmat äly-TV:n aloitusnäytöt ovat täynnä mainosbannereita, automaattises
 
 * **Nopea rinnakkainen esilataus**: Sovelluspaketit, kuvakkeet ja bannerit puretaan rinnakkain moniydinsuorittimilla käynnistyksen yhteydessä, mikä pitää käynnistymisajan salamannopeana.
 * **Sujuvat siirtymät 60 kuvaa/s**: Laitteistokiihdytetyt graphicsLayer-tarkennussiirtymät vievät vain 110 ms, ja kevyet säteittäiset liukuvärit pitävät vierityksen silkkisen pehmeänä jopa edullisissa TV-bokseissa.
-* **Kompakti asennuskoko (n. 5,2 Mt)**: R8-koodinoptimointi, WebP-banneripakkaus ja nolla käyttämätöntä resurssia pitävät asennuksen erittäin kevyenä. Taustalla ei pyöri seuranta- tai analytiikkaprosesseja.
+* **Kompakti asennuskoko (n. 7,8 Mt)**: R8-koodinoptimointi, WebP-banneripakkaus ja nolla käyttämätöntä resurssia pitävät asennuksen erittäin kevyenä. Taustalla ei pyöri seuranta- tai analytiikkaprosesseja.
 
 ---
 

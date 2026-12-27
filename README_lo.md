@@ -12,7 +12,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,7 +36,13 @@
 7. **ຄົ້ນຫາດ້ວຍສຽງ ແລະ ຄົ້ນຫາແບບຄຸມເຄືອອັດສະລິຍະ**: ຄົ້ນຫາແອັບທີ່ຕິດຕັ້ງ, ຊ່ອງ IPTV, ລາຍການໃນຮ້ານຄ້າ ແລະ ຄຳຖາມເວັບ/YouTube ພ້ອມກັນໃນ 32 ພາສາ ໂດຍຮອງຮັບການພິມຜິດ.
 8. **ສູນການແຈ້ງເຕືອນ, ການເຕືອນຄວາມຈຳ ແລະ Google Calendar**: ເປີດຈາກໄອຄອນກະດິ່ງໃນແຖບດ້ານເທິງເພື່ອເບິ່ງ **ເດືອນເຕັມ**, **ມື້ເຕັມ (24 ຊົ່ວໂມງ)** ແລະ **ລາຍການເຕືອນທີ່ຈະມາເຖິງ**. ສ້າງ ຫຼື ແກ້ໄຂເຫດການພ້ອມ **ໂມງປຸກເຊື່ອມໂຍງ** ຫຼື **ສະເພາະເຫດການ**, ຊິງຄ໌ບັນຊີ Google Calendar ແຍກຕາມໂປຣໄຟລ໌, ເພີ່ມວັນພັກສາສະໜາ ແລະ ວັນຊາດຈາກ Google ອັດຕະໂນມັດ ແລະ ເຊື່ອງໂດຍບໍ່ລຶບ.
 
-> ເບິ່ງປະຫວັດການອັບເດດທັງໝົດແຕ່ v3.1 ເຖິງ v5.58 ໃນ [CHANGELOG.md](CHANGELOG.md) ແລະ ໃນ [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> ເບິ່ງປະຫວັດການອັບເດດທັງໝົດແຕ່ v3.1 ເຖິງ v6.07 ໃນ [CHANGELOG.md](CHANGELOG.md) ແລະ ໃນ [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+
+### ສິ່ງໃໝ່ໃນເວີຊັນ v6.07
+
+* **ດົນຕີເປີດຫົວຂໍ້ທີ່ໂຮສຕ໌ເທິງ GitHub**: ໄຟລ໌ MP3 ແນະນຳຕາມຄວາມຕ້ອງການຈາກ GitHub (ຮັກສາຂະໜາດ APK ໃຫ້ກະທັດຮັດ ~7.8 MB) ພ້ອມການກວດສອບ HTTPS/MP3, ແຄຊໃນເຄື່ອງ ແລະ ຂ້າມແບບງຽບເມື່ອອອບລາຍ ສຳລັບ **ສະພາບອາກາດ**, **ຂ່າວ**, **ເສດຖະກິດ** ແລະ **ກິລາ**.
+* **ການປະສານສຽງໃນໜ້າຫຼັກມືຖື ແລະ ພັກໜ້າຈໍ**: ດົນຕີເປີດຫົວຂໍ້ຫຼິ້ນອັດຕະໂນມັດເມື່ອເປີດ ຫຼື ກັບຄືນສູ່ **Leading Page** ແລະ ຢຸດທັນທີເມື່ອອອກ. ໃນ **ພັກໜ້າຈໍແດຊບອດ** ທີ່ເປີດເພງພື້ນຫຼັງ, ດົນຕີເປີດຫົວຂໍ້ຈະຫຼິ້ນ**ກ່ອນ** ແລ້ວເພງພື້ນຫຼັງຈຶ່ງເລີ່ມອັດຕະໂນມັດເມື່ອຈົບ (ຂ້າມອິນໂທຂ່າວເມື່ອເປີດຕົວອ່ານສຽງ).
+* **ເປີດແອັບ ແລະ ສະແດງໄອຄອນ/ໂລໂກ້ຊ່ອງໄວຂຶ້ນ**: ຫຼຸດເວລາໜ້າຈໍເລີ່ມຕົ້ນ, ເລື່ອນການໂຫຼດ IPTV ເບື້ອງຕົ້ນອອກ 1.5 ວິນາທີ, ຂະຫຍາຍແຄຊ Coil ແລະ ຈັດລຳດັບຄວາມສຳຄັນໃຫ້ໄອຄອນແອັບ TV ໃນຮອບທຳອິດ.
 
 ---
 
@@ -55,7 +61,7 @@
 
 * **ການໂຫຼດລ່ວງໜ້າແບບຂະໜານໄວ**: ຊຸດແອັບ, ໄອຄອນ ແລະ ປ້າຍໂຄສະນາຈະຖືກຖອດລະຫັດພ້ອມກັນເທິງໂປຣເຊສເຊີຫຼາຍແກນເມື່ອເປີດເຄື່ອງ ເຮັດໃຫ້ການເລີ່ມຕົ້ນຕອບສະໜອງໄດ້ທັນທີ.
 * **ການເຄື່ອນໄຫວລຽບນຽນ 60fps**: ການປ່ຽນຈຸດໂຟກັດດ້ວຍຮາດແວຜ່ານ graphicsLayer ໃຊ້ເວລາພຽງ 110ms, ແລະ ການໄລ່ສີແບບລັດສະໝີເບົາໆ ຊ່ວຍໃຫ້ການເລື່ອນລຽບນຽນເຖິງແມ່ນວ່າຈະຢູ່ໃນກ່ອງ TV ລາຄາປະຢັດ.
-* **ຂະໜາດຕິດຕັ້ງກະທັດຮັດ (ປະມານ ~6.7 MB)**: ການບີບອັດໂຄ້ດ R8, ການບີບອັດປ້າຍ WebP ແລະ ການຕັດໄຟລ໌ທີ່ບໍ່ໄດ້ໃຊ້ອອກທັງໝົດ ເຮັດໃຫ້ຂະໜາດຕິດຕັ້ງເບົາທີ່ສຸດ. ບໍ່ມີການຕິດຕາມ ຫຼື ວິເຄາະຂໍ້ມູນໃນພື້ນຫຼັງ.
+* **ຂະໜາດຕິດຕັ້ງກະທັດຮັດ (ປະມານ ~7.8 MB)**: ການບີບອັດໂຄ້ດ R8, ການບີບອັດປ້າຍ WebP ແລະ ການຕັດໄຟລ໌ທີ່ບໍ່ໄດ້ໃຊ້ອອກທັງໝົດ ເຮັດໃຫ້ຂະໜາດຕິດຕັ້ງເບົາທີ່ສຸດ. ບໍ່ມີການຕິດຕາມ ຫຼື ວິເຄາະຂໍ້ມູນໃນພື້ນຫຼັງ.
 
 ---
 

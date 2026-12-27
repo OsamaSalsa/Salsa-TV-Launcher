@@ -12,7 +12,7 @@ Bygget med Kotlin og Jetpack Compose. Kompatibel med Android 8.0+ (Android TV, G
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,7 +36,13 @@ De fleste startskjermer på Smart-TV er overfylt med reklamebannere, videoer som
 7. **Stemmesøk og smart fuzzy-søk**: Søker samtidig blant installerte apper, IPTV-kanaler, butikkelementer samt nett- og YouTube-forespørsler på tvers av 32 språk med toleranse for skrivefeil.
 8. **Senter for Varsler, Påminnelser & Google Kalender**: Åpne fra bjelleikonet i topplinjen for å se **Hel måned**, **Hel dag (24t)** og **Kommende påminnelser**. Opprett eller rediger hendelser med **Tilknyttet alarm** eller **Kun hendelse**, synkroniser hver profils egen Google Kalender (enhetskalender eller `.ics`-lenke), legg automatisk til religiøse og nasjonale helligdager fra Google og skjul uten å slette.
 
-> Se full versjonshistorikk fra v3.1 til v5.58 i [CHANGELOG.md](CHANGELOG.md) og på [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Se full versjonshistorikk fra v3.1 til v6.07 i [CHANGELOG.md](CHANGELOG.md) og på [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+
+### Nytt i v6.07
+
+* **GitHub-vertet intromusikk for seksjoner**: På forespørsel-MP3-introer fra GitHub (beholder APK-størrelsen på ~7,8 MB) med HTTPS- og MP3-validering, lokal hurtigbufring og stille frakoblet reserve for **Vær**, **Nyheter**, **Økonomi** og **Sport**.
+* **Lydkoordinering i Mobil-forside og Pauseskjerm**: Introer spilles nå av når du åpner eller vender tilbake til **Mobil-forsiden (Leading Page)** og stopper umiddelbart når du sveiper bort. I **Infopanel-pauseskjermen** med bakgrunnsmusikk på spilles seksjonsintroen **først** mens bakgrunnsmusikken venter og starter automatisk etterpå (nyhetsintro hoppes over når taleoppleser er aktiv).
+* **Raskere oppstart og raskere app-/kanal-ikoner**: Kortere ventetider på startskjermen, 1,5 s utsatt IPTV-forhåndslasting, større Coil-minne- og diskhurtigbuffer og to-bølgers ikonforhåndslasting med prioritet for TV-ikoner.
 
 ---
 
@@ -55,7 +61,7 @@ De fleste startskjermer på Smart-TV er overfylt med reklamebannere, videoer som
 
 * **Rask parallell forhåndslasting**: App-pakker, ikoner og bannere dekodes parallelt på flerkjernede prosessorer ved oppstart, noe som holder starttiden lynrask.
 * **Myke overganger i 60 bilder/sek**: Maskinvareakselererte fokusoverganger via graphicsLayer tar bare 110 ms, og lette radielle gradienter holder rullingen silkemyk selv på enkle TV-bokser.
-* **Kompakt installasjonsstørrelse (ca. 5,2 MB)**: R8-kodeoptimalisering, WebP-bannerkomprimering og null ubrukte ressurser holder installasjonen svært lett. Ingen sporings- eller analyseprosesser kjører i bakgrunnen.
+* **Kompakt installasjonsstørrelse (ca. 7,8 MB)**: R8-kodeoptimalisering, WebP-bannerkomprimering og null ubrukte ressurser holder installasjonen svært lett. Ingen sporings- eller analyseprosesser kjører i bakgrunnen.
 
 ---
 

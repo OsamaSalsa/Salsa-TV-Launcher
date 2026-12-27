@@ -12,7 +12,7 @@ Entwickelt mit Kotlin und Jetpack Compose. Kompatibel mit Android 8.0+ (Android 
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,7 +36,13 @@ Die meisten Smart-TV-Oberflächen sind überladen mit Werbebannern, automatische
 7. **Sprachsuche und intelligente Fuzzy-Suche**: Durchsucht gleichzeitig installierte Apps, IPTV-Kanäle, Store-Einträge und Web- oder YouTube-Suchanfragen in 32 Sprachen mit Tippfehlertoleranz.
 8. **Benachrichtigungs-, Erinnerungs- & Google-Kalender-Zentrale**: Über das Glockensymbol in der oberen Leiste öffnen für **Monatsansicht**, **Ganztagesansicht (24 Std.)** und **Anstehende Erinnerungen**. Ereignisse mit **Verknüpftem Wecker** oder **Nur Ereignis** erstellen/bearbeiten, pro Profil ein eigenes Google-Kalender-Konto (Gerätekalender oder `.ics`-Feed) synchronisieren, religiöse und nationale Feiertage automatisch ergänzen und Einträge ohne Löschen ausblenden.
 
-> Den vollständigen Versionsverlauf von v3.1 bis v5.58 finden Sie im [CHANGELOG.md](CHANGELOG.md) und in den [GitHub-Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Den vollständigen Versionsverlauf von v3.1 bis v6.07 finden Sie im [CHANGELOG.md](CHANGELOG.md) und in den [GitHub-Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+
+### Neu in v6.07
+
+* **Über GitHub gehostete Sektions-Intromusik**: On-Demand-MP3-Intros von GitHub (hält die APK kompakt bei ~7,8 MB) mit HTTPS- und MP3-Prüfung, lokalem Cache und lautlosem Offline-Fallback für **Wetter**, **Nachrichten**, **Wirtschaft** und **Sport**.
+* **Audiokoordination auf Mobile-Startseite & Bildschirmschoner**: Intros starten jetzt sauber beim Öffnen oder erneuten Besuch der **Mobile-Leading-Page** und stoppen sofort beim Wegwischen. Im **Dashboard-Bildschirmschoner** (einzeln oder im Wechsel) spielt bei aktiver Hintergrundmusik **zuerst** das Sektions-Intro, danach setzt die Hintergrundmusik automatisch ein (ohne News-Intro bei aktivem Vorleser).
+* **Schnellerer Start & schnellere App-/Sender-Icons**: Verkürzte Splash-Wartezeiten, um 1,5 s verzögertes IPTV-Preloading, größere Coil-Speicher-/Disk-Caches bei leichten Speicherbereinigungen und priorisiertes Zwei-Wellen-Vorladen für TV-Icons und Banner.
 
 ---
 
@@ -55,7 +61,7 @@ Die meisten Smart-TV-Oberflächen sind überladen mit Werbebannern, automatische
 
 * **Schnelles paralleles Vorabladen**: App-Pakete, Symbole und Banner werden beim Start gleichzeitig auf mehreren CPU-Kernen dekodiert, sodass der Start reaktionsschnell bleibt.
 * **Flüssige Übergänge mit 60 Bildern/s**: Hardwarebeschleunigte Fokus-Übergänge mit graphicsLayer dauern lediglich 110 ms, und leichte radiale Farbverläufe halten das Scrollen selbst auf Einsteiger-TV-Boxen flüssig.
-* **Kompakte Dateigröße (ca. ~6.7 MB)**: R8-Code-Bereinigung, WebP-Banneroptimierung und der Verzicht auf ungenutzte Ressourcen halten die Installation extrem schlank. Die App führt im Hintergrund keine Analyse- oder Tracking-Dienste aus.
+* **Kompakte Dateigröße (ca. ~7.8 MB)**: R8-Code-Bereinigung, WebP-Banneroptimierung und der Verzicht auf ungenutzte Ressourcen halten die Installation extrem schlank. Die App führt im Hintergrund keine Analyse- oder Tracking-Dienste aus.
 
 ---
 

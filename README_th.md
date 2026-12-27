@@ -12,7 +12,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,7 +36,13 @@
 7. **ค้นหาด้วยเสียงและการค้นหาแบบคลุมเครืออัจฉริยะ**: ค้นหาแอปที่ติดตั้ง ช่อง IPTV รายการในสโตร์ และการค้นหาบนเว็บหรือ YouTube พร้อมกันใน 32 ภาษา พร้อมรองรับการพิมพ์ผิด
 8. **ศูนย์การแจ้งเตือน เตือนความจำ และ Google Calendar**: เปิดจากไอคอนกระดิ่งบนแถบด้านบนเพื่อดูมุมมอง **รายเดือน**, **รายวัน (24 ชั่วโมง)** และ **รายการเตือนความจำถัดไป** สร้างหรือแก้ไขกิจกรรมพร้อม **ตั้งปลุกเชื่อมโยง** หรือ **เฉพาะกิจกรรม** ซิงค์บัญชี Google Calendar แยกตามโปรไฟล์ (ปฏิทินในเครื่องหรือลิงก์ `.ics`) เพิ่มวันหยุดทางศาสนาและวันหยุดประจำชาติจาก Google อัตโนมัติ และซ่อนรายการโดยไม่ลบ
 
-> ดูประวัติการเปิดตัวฉบับเต็มตั้งแต่ v3.1 ถึง v5.58 ใน [CHANGELOG.md](CHANGELOG.md) และบน [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
+> ดูประวัติการเปิดตัวฉบับเต็มตั้งแต่ v3.1 ถึง v6.07 ใน [CHANGELOG.md](CHANGELOG.md) และบน [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
+
+### มีอะไรใหม่ใน v6.07
+
+* **เพลงอินโทรประจำหมวดหมู่ที่โฮสต์บน GitHub**: เพลงเปิด MP3 แบบออนดีมานด์จาก GitHub (คงขนาด APK ที่กะทัดรัด ~7.8 MB) พร้อมการตรวจสอบ HTTPS/MP3, แคชในเครื่อง และการข้ามแบบเงียบเมื่อออฟไลน์สำหรับ **สภาพอากาศ**, **ข่าว**, **เศรษฐกิจ** และ **กีฬา**
+* **การประสานเสียงในหน้า Leading Page และพักหน้าจอ**: เพลงอินโทรเล่นอัตโนมัติเมื่อเปิดหรือกลับมายัง **Leading Page บนมือถือ** และหยุดทันทีเมื่อปัดออก ในโหมด **พักหน้าจอแดชบอร์ด** ที่เปิดเพลงพื้นหลังไว้ เพลงอินโทรจะเล่น**ก่อน**แล้วเพลงพื้นหลังจึงเริ่มอัตโนมัติเมื่อจบ (ข้ามอินโทรข่าวเมื่อเปิดเสียงอ่านข่าว)
+* **เปิดแอปและแสดงไอคอน/โลโก้ช่องได้เร็วขึ้น**: ลดเวลาหน่วงหน้าจอเริ่มต้น เลื่อนการโหลด IPTV ล่วงหน้าออกไป 1.5 วินาที ขยายแคชรูปภาพ Coil และให้ความสำคัญกับไอคอนแอป TV ในคลื่นโหลดแรก
 
 ---
 
@@ -55,7 +61,7 @@
 
 * **การโหลดล่วงหน้าแบบขนานที่รวดเร็ว**: แพ็กเกจแอป ไอคอน และแบนเนอร์จะถูกถอดรหัสพร้อมกันบนซีพียูหลายคอร์เมื่อเริ่มต้นระบบ ทำให้การเปิดแอปตอบสนองได้อย่างรวดเร็วทันใจ
 * **การเปลี่ยนภาพราบรื่น 60fps**: การเปลี่ยนโฟกัสด้วยฮาร์ดแวร์ graphicsLayer ใช้เวลาเพียง 110 มิลลิวินาที และการไล่ระดับสีแบบเรเดียลที่บางเบาช่วยให้การเลื่อนดูราบรื่นแม้ในกล่องทีวีระดับเริ่มต้น
-* **ขนาดกะทัดรัด (ประมาณ ~6.7 MB)**: การย่อขนาดโค้ด R8 การปรับแต่งแบนเนอร์ WebP และการไม่มีไฟล์ที่ไม่จำเป็นช่วยให้การติดตั้งมีขนาดเล็กมาก แอปไม่มีบริการวิเคราะห์หรือติดตามทำงานอยู่เบื้องหลัง
+* **ขนาดกะทัดรัด (ประมาณ ~7.8 MB)**: การย่อขนาดโค้ด R8 การปรับแต่งแบนเนอร์ WebP และการไม่มีไฟล์ที่ไม่จำเป็นช่วยให้การติดตั้งมีขนาดเล็กมาก แอปไม่มีบริการวิเคราะห์หรือติดตามทำงานอยู่เบื้องหลัง
 
 ---
 

@@ -12,7 +12,7 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-5.58-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -36,7 +36,13 @@
 7. **Φωνητική και έξυπνη ασαφής αναζήτηση**: Αναζητά ταυτόχρονα σε εγκατεστημένες εφαρμογές, κανάλια IPTV, καταχωρήσεις Καταστήματος και ερωτήματα ιστού ή YouTube σε 32 γλώσσες με ανοχή σε τυπογραφικά λάθη.
 8. **Κέντρο Ειδοποιήσεων, Υπενθυμίσεων & Google Calendar**: Ανοίξτε το από το εικονίδιο καμπάνας στην επάνω μπάρα για προβολή **Πλήρους Μήνα**, **Ημέρας (24 ώρες)** και **Επερχόμενων Υπενθυμίσεων**. Δημιουργήστε ή επεξεργαστείτε συμβάντα με **Συνδεδεμένο Ξυπνητήρι** ή **Μόνο Συμβάν**, συγχρονίστε ξεχωριστό λογαριασμό Google Calendar ανά προφίλ (ημερολόγιο συσκευής ή σύνδεσμος `.ics`), προσθέστε αυτόματα θρησκευτικές και εθνικές εορτές Google και αποκρύψτε στοιχεία χωρίς διαγραφή.
 
-> Δείτε το πλήρες ιστορικό εκδόσεων από v3.1 έως v5.58 στο [CHANGELOG.md](CHANGELOG.md) και στις [Κυκλοφορίες GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Δείτε το πλήρες ιστορικό εκδόσεων από v3.1 έως v6.07 στο [CHANGELOG.md](CHANGELOG.md) και στις [Κυκλοφορίες GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+
+### Τι νέο υπάρχει στην έκδοση v6.07
+
+* **Μουσική εισαγωγής ενοτήτων μέσω GitHub**: Εισαγωγικά MP3 κατ' απαίτηση από το GitHub (διατηρώντας το APK στα ~7.8 MB) με έλεγχο HTTPS/MP3, τοπική cache και αθόρυβη εφεδρεία εκτός σύνδεσης για **Καιρό**, **Ειδήσεις**, **Οικονομία** και **Αθλητικά**.
+* **Συγχρονισμός ήχου σε Leading Page & Προφύλαξη Οθόνης**: Οι εισαγωγές παίζουν καθαρά κατά το άνοιγμα ή την επιστροφή στην **Αρχική Σελίδα Ροής (Leading Page)** και σταματούν αμέσως κατά την έξοδο. Στην **Προφύλαξη Οθόνης Πινάκων** με ενεργή μουσική φόντου, παίζει **πρώτα** η εισαγωγή και στη συνέχεια ξεκινά αυτόματα η μουσική φόντου (παραλείπεται στα Νέα όταν είναι ενεργός ο φωνητικός αναγνώστης).
+* **Ταχύτερη εκκίνηση & εικονίδια εφαρμογών/καναλιών**: Συντομευμένοι χρόνοι εκκίνησης splash, καθυστέρηση 1,5s στην προφόρτωση IPTV, μεγαλύτερη μνήμη cache εικόνων Coil και φόρτωση εικονιδίων TV κατά προτεραιότητα σε δύο κύματα.
 
 ---
 
@@ -55,7 +61,7 @@
 
 * **Γρήγορη παράλληλη προφόρτωση**: Τα πακέτα εφαρμογών, τα εικονίδια και τα banner αποκωδικοποιούνται ταυτόχρονα σε επεξεργαστές πολλαπλών πυρήνων κατά την εκκίνηση, διατηρώντας άμεση την απόκριση.
 * **Ομαλές μεταβάσεις στα 60 fps**: Οι μεταβάσεις εστίασης υλικού με graphicsLayer διαρκούν μόλις 110 ms, και οι ελαφριές ακτινικές διαβαθμίσεις διατηρούν την κύλιση ομαλή ακόμη και σε οικονομικά TV box.
-* **Συμπαγές μέγεθος (περίπου ~6.7 MB)**: Η μείωση κώδικα R8, η βελτιστοποίηση banner σε WebP και η απουσία περιττών στοιχείων διατηρούν την εγκατάσταση εξαιρετικά ελαφριά. Η εφαρμογή δεν εκτελεί υπηρεσίες ανάλυσης ή παρακολούθησης στο παρασκήνιο.
+* **Συμπαγές μέγεθος (περίπου ~7.8 MB)**: Η μείωση κώδικα R8, η βελτιστοποίηση banner σε WebP και η απουσία περιττών στοιχείων διατηρούν την εγκατάσταση εξαιρετικά ελαφριά. Η εφαρμογή δεν εκτελεί υπηρεσίες ανάλυσης ή παρακολούθησης στο παρασκήνιο.
 
 ---
 
