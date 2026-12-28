@@ -217,7 +217,7 @@ The app shows a safety warning before it disables the stock launcher. You can re
 
 ## Tech Stack
 
-* **Language**: [Kotlin](https://kotlinlang.org/)
+* **Language & Source Breakdown**: [Kotlin](https://kotlinlang.org/) (~71.8% Kotlin, ~28.1% Android XML resources, ~0.1% Gradle Kotlin DSL — no Python in the app itself; `scripts/` contains only offline Python helpers for generating translated README files)
 * **UI framework**: [Jetpack Compose (Material 3)](https://developer.android.com/jetpack/compose)
 * **Architecture**: MVVM with Coroutines and StateFlow
 * **Image loading**: [Coil](https://coil-kt.github.io/coil/)

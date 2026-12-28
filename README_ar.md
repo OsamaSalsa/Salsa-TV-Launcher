@@ -248,7 +248,7 @@ adb install -r salsa-tv-launcher.apk
 
 ## التقنيات المستخدمة
 
-* **لغة البرمجة**: [Kotlin](https://kotlinlang.org/)
+* **لغة البرمجة وتوزيع الملفات**: [Kotlin](https://kotlinlang.org/) (نحو 71.8% Kotlin، و28.1% موارد XML للأندرويد، و0.1% Gradle Kotlin DSL — التطبيق لا يستخدم Python نهائياً؛ مجلد `scripts/` يحتوي فقط على أدوات مساعدة لتوليد ملفات التوثيق المترجمة)
 * **إطار واجهة المستخدم**: [Jetpack Compose (Material 3)](https://developer.android.com/jetpack/compose)
 * **المعمارية البرمجية**: معمارية MVVM مع Coroutines و StateFlow
 * **تحميل الصور**: [Coil](https://coil-kt.github.io/coil/)

@@ -1,0 +1,5 @@
+# Exclude offline documentation generator scripts from GitHub's Languages bar
+# so the repository is not mislabeled as "Python 100%" (the Android app itself
+# is written in Kotlin/Jetpack Compose and kept local via .gitignore).
+scripts/** linguist-detectable=false
+scripts/** linguist-documentation
