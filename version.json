@@ -1,9 +1,9 @@
 {
-  "versionCode": 83,
-  "versionName": "6.08",
+  "versionCode": 84,
+  "versionName": "6.09",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "0a67c94dad19255ce4a5280b926b92de66c2e443d7b8ab3c1e6b3e132c3a26f6",
-  "size": 8280917,
+  "sha256": "79030d8f523b9dcda4567b62a1904c1c83ead2df5fe9b465d4a63f69dbdab513",
+  "size": 8445221,
   "chunks": [
     "chunk_01.txt",
     "chunk_02.txt",
@@ -11,15 +11,11 @@
     "chunk_04.txt"
   ],
   "changelog": [
-    "Redesigned the First-Install Setup Wizard (strictly on fresh installs) with full 33-language localization, a dark dimmed dynamic background, Settings-matched borderless translucent surfaces, a scrollable language list first, Default Launcher right after (revealing Launcher Manager alongside Allow only if needed), no Display Over Other Apps permission, and an inline language-matched Favorite Channels search & star picker that opens Live UI Settings on finish.",
-    "Added a GitHub-hosted app-opening startup intro audio player (startup_media/startup_intro.mp3) triggered strictly on fresh app open without replaying during alarms, Adhan alerts, or external app returns.",
-    "Added News Sources management in News (both themes, portrait & landscape): enable/disable and rename default sources, specialize Arabic news by Arab country, add curated per-language suggestions, and add/edit/delete external RSS/Atom feeds.",
-    "Fixed the 12H chart timeframe in the Economy screen by fetching universally supported 4H bars from TradingView and aggregating them live into accurate 12H OHLC candles.",
-    "Added an alert volume control covering Calendar and Prayer Times alerts, plus remote Left/Right dismissal for active alarms and Adhan alerts.",
-    "Converted the Next Prayer slot into a live background audio player when Adhan continues playing in the background, with full remote stop control.",
-    "Updated Screensaver behavior to follow system screensaver selection and timeout strictly, silenced Leading Page intro audio while keeping main pages unchanged, removed unused Calendar alert settings, and optimized Prayer Times settings scrolling.",
-    "Improved TV Settings side-rail sizing and typography so all titles and labels wrap cleanly without truncation, and scaled the Month Calendar grid to fit completely on TV by default without scrolling.",
-    "Preserved active category tabs, drawers, scroll positions, pages, and open launcher screens when returning from apps or games (opening Contacts only at cold startup), and removed Quick Access settings and legacy dock files completely.",
+    "Comprehensive TV remote / D-pad smoothness overhaul: fixed Settings FocusRequester recreation and removed InputMode.Touch blocking guards so sidebar focus works immediately, added RTL-aware Right/Left entry directly from Settings category titles into their detail panels without pressing OK, and added startup-park arrow fallbacks on Home and Kids Mode.",
+    "Bundled startup_media/startup_intro.mp3 inside the APK assets (with GitHub copy included) for instant offline cold-start playback alongside the splash screen, continuing smoothly to natural completion even after the splash screen fades out.",
+    "Added a Setup Wizard button in Settings (Essentials) to re-open the initial setup flow at any time.",
+    "Added RTL-aware D-pad Right/Left jumps from the Setup Wizard language list and Favorite Channels search/list straight to Next/Finish and Back buttons.",
+    "Updated Setup Wizard Launcher Manager rules: hidden initially, revealed only after trying the standard Default Launcher option while still not default (persisted across re-opens), shown strictly in landscape orientation, with a clear note to use it only if the standard method fails.",
     "if the update fails, enter this Downloader code: 8829018."
   ]
 }

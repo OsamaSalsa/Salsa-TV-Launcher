@@ -4,6 +4,15 @@
 
 ---
 
+## Version 6.09
+> **Note**: if the update fails, enter this Downloader code: 8829018.
+
+- 🎮 **Comprehensive TV Remote / D-Pad Smoothness Audit**: Eliminated `FocusRequester` recreation on recomposition in Settings controls (`SettingsClickableRow` & `SettingsActionButton`), removed `InputMode.Touch` guards blocking sidebar focus and arrow navigation in Settings, added RTL-aware Right/Left arrow entry directly from Settings category items into their details panel (without needing to press `OK`), added `enter = { FocusRequester.Default }` on Settings detail panels, and added startup-park arrow fallbacks on Home and Kids Mode so the remote responds immediately.
+- 🔊 **Bundled Startup Intro Audio**: Bundled `startup_media/startup_intro.mp3` inside APK assets (and in the repository's `startup_media/` folder) with asset-first fallback in `RemoteIntroAudioCache` for instant offline playback on cold launch alongside the splash screen, letting the sound continue naturally to the end even after the splash screen fades out.
+- 🧭 **Re-Open Setup Wizard from Settings**: Added a dedicated Setup Wizard row inside Settings (**Essentials**) to revisit language, default launcher, permissions, and favorite channels at any time.
+- ⌨️ **Setup Wizard D-Pad Jumps & Launcher Manager Rules**: Added RTL-aware Right/Left D-pad jumps from every language row and Favorite Channels search/row straight to **Next / Finish** and **Back**. Updated **Launcher Manager** in the Default Launcher step so it stays hidden initially, appears only after trying the standard method while not yet default (persisted across re-opens), appears strictly in landscape orientation, and includes a hint to use it only if the standard method fails.
+- 📦 **Compact Release APK (`8.05 MB`)**: Signed with the identical V2 release-compatible key (`dfc2da2b7e937ba592ae75b053a78f09d9e4e59193fa927385e42a538a8d8d1e`) for seamless in-place OTA updates, with regenerated SHA-256 checksum (`79030d8f523b9dcda4567b62a1904c1c83ead2df5fe9b465d4a63f69dbdab513`) and verified 4-part base64 `update_apk` chunks.
+
 ## Version 6.08
 > **Note**: if the update fails, enter this Downloader code: 8829018.
 
@@ -15,7 +24,9 @@
 - 🕌 **Prayer Times Background Audio Player & Smooth Settings**: Transformed the Next Prayer card into an interactive background audio player when Adhan continues playing after hiding the overlay (with remote stop support restoring Next Prayer cleanly), and eliminated lag when opening Prayer Times settings by switching to lazy keyed scrolling with background alarm rescheduling.
 - 🖥️ **System-Driven Screensaver & Silent Leading Pages**: Aligned Screensaver activation strictly with Android's system screensaver selection and timeout, silenced Leading Page intro audio while preserving intro audio on standalone main pages, removed unused legacy files (`DefaultLauncherDialog.kt`, `QuickAccessEdgeDock.kt`), and restored the TV Leanback banner.
 - 📺 **TV Settings Labels, Full Default Calendar & Persistent Return State**: Widened the TV Settings side rail and refined multi-line labels to eliminate text truncation, scaled the default Month Calendar view to display all weeks cleanly on TV without clipping, preserved the active category tab, drawer, scroll position, page, and open screen across external app/game launches (opening Contacts only on cold startup), and removed Quick Access settings and legacy dock files.
-- 📦 **Compact Release APK**: Signed with the consistent V2 release-compatible key matching v6.07 for seamless in-place OTA updates, with regenerated SHA-256 checksum (`0a67c94dad19255ce4a5280b926b92de66c2e443d7b8ab3c1e6b3e132c3a26f6`) and split `update_apk` chunks.
+- ↔️ **Calendar RTL Support, Arabic LTR/RTL Distinction & Play Protect Hardening**: Updated the Calendar screen and all event/alarm/country/sync dialogs to follow RTL layout direction cleanly when an RTL language is active, kept plain Arabic (`العربية`) in LTR while applying RTL exclusively to `العربية (RTL)` across the entire app and Setup Wizard (with full 33-language wizard translations restored), and hardened release builds for Play Protect compatibility by removing homoglyph obfuscation dictionaries, unused `USE_EXACT_ALARM`, and redundant cleartext manifest attributes.
+- ✨ **Setup Wizard Welcome Step Restoration, Borderless Glass Styling & Mobile Live Wallpaper Exit Save**: Restored the Welcome screen immediately following language selection in the First-Install Setup Wizard, rendered the dimmed dynamic background through a borderless translucent glass card matching Settings design, removed manual wallpaper apply buttons in Mobile Live UI Settings so live browsing acts as a real-time preview and automatically applies to system/lock screen on sheet close, and reinforced Google Play Protect compliance by keeping restricted overlay permissions (`SYSTEM_ALERT_WINDOW`) completely omitted.
+- 📦 **Compact Release APK**: Signed with the consistent V2 release-compatible key matching previous releases for seamless in-place OTA updates, with regenerated SHA-256 checksum (`2622b0a0a8082cdc99f4bc64ba2d8f91811a04fe5956c17efbe68f5034abf624`) and split `update_apk` chunks.
 
 ## Version 6.07
 > **Note**: if the update fails, enter this Downloader code: 8829018.
