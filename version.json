@@ -1,9 +1,9 @@
 {
-  "versionCode": 84,
-  "versionName": "6.09",
+  "versionCode": 85,
+  "versionName": "6.10",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "79030d8f523b9dcda4567b62a1904c1c83ead2df5fe9b465d4a63f69dbdab513",
-  "size": 8445221,
+  "sha256": "96cfdeaf2de6636f71baf97717b424f124d78f63c257c19139dab0e2501f62c4",
+  "size": 8752269,
   "chunks": [
     "chunk_01.txt",
     "chunk_02.txt",
@@ -11,11 +11,11 @@
     "chunk_04.txt"
   ],
   "changelog": [
-    "Comprehensive TV remote / D-pad smoothness overhaul: fixed Settings FocusRequester recreation and removed InputMode.Touch blocking guards so sidebar focus works immediately, added RTL-aware Right/Left entry directly from Settings category titles into their detail panels without pressing OK, and added startup-park arrow fallbacks on Home and Kids Mode.",
-    "Bundled startup_media/startup_intro.mp3 inside the APK assets (with GitHub copy included) for instant offline cold-start playback alongside the splash screen, continuing smoothly to natural completion even after the splash screen fades out.",
-    "Added a Setup Wizard button in Settings (Essentials) to re-open the initial setup flow at any time.",
-    "Added RTL-aware D-pad Right/Left jumps from the Setup Wizard language list and Favorite Channels search/list straight to Next/Finish and Back buttons.",
-    "Updated Setup Wizard Launcher Manager rules: hidden initially, revealed only after trying the standard Default Launcher option while still not default (persisted across re-opens), shown strictly in landscape orientation, with a clear note to use it only if the standard method fails.",
+    "Added 4K Slideshow Background mode refreshing automatically every 15 minutes from a chosen category or All categories, with Next Photo support and prefetching.",
+    "Added smooth preload-then-crossfade wallpaper transitions for manual changes and Slideshow Background: the previous wallpaper stays fully visible until the next image finishes downloading completely from the internet, then fades smoothly (~1.5s, eye-comfort easing).",
+    "Hardened background alarm delivery and added an exact-alarm permission state change listener so calendar and prayer reminders trigger reliably even when the app is closed.",
+    "Refined Home defaults & top bar: borderless, shadowless white top bar icons (inverting on focus) with smaller closer tooltip labels; plain white icon labels enabled by default; sharp 0dp borderless app/channel tiles with black card backgrounds at 50% default opacity; and 80% default wallpaper visibility.",
+    "Completed full Setup Wizard translations across all 33 locales (strictly keeping Prayer/Adhan mentions inside Arabic, Persian, and Urdu only), added collapsed system-default language dropdown, enlarged 2-column Favorite Channels picker, and rendered the Setup Wizard directly over the default wallpaper at 40% visibility with 80% transparent window and inner control blocks.",
     "if the update fails, enter this Downloader code: 8829018."
   ]
 }
