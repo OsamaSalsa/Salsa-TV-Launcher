@@ -1,9 +1,9 @@
 {
-  "versionCode": 85,
-  "versionName": "6.10",
+  "versionCode": 86,
+  "versionName": "6.11",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "93ad63db01f5fd8e6986e20837cb9215c5939d738278a41c2620730aaf06213a",
-  "size": 8707909,
+  "sha256": "e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293",
+  "size": 8654385,
   "chunks": [
     "chunk_01.txt",
     "chunk_02.txt",
@@ -11,11 +11,10 @@
     "chunk_04.txt"
   ],
   "changelog": [
-    "Added 4K Slideshow Background mode refreshing automatically every 15 minutes from a chosen category or All categories, with Next Photo support and prefetching.",
-    "Added smooth preload-then-crossfade wallpaper transitions for manual changes and Slideshow Background: the previous wallpaper stays fully visible until the next image finishes downloading completely from the internet, then fades smoothly (~1.5s, eye-comfort easing).",
-    "Hardened background alarm delivery and added an exact-alarm permission state change listener so calendar and prayer reminders trigger reliably even when the app is closed.",
-    "Refined Home defaults & top bar: borderless, shadowless white top bar icons (inverting on focus) with smaller closer tooltip labels; plain white icon labels enabled by default; sharp 0dp borderless app/channel tiles with black card backgrounds at 50% default opacity; and 80% default wallpaper visibility.",
-    "Completed full Setup Wizard translations across all 33 locales (strictly keeping Prayer/Adhan mentions inside Arabic, Persian, and Urdu only), added collapsed system-default language dropdown, enlarged 2-column Favorite Channels picker, and rendered the Setup Wizard directly over the default wallpaper at 40% visibility with 80% transparent window and inner control blocks.",
+    "Fixed Live UI Settings D-pad handling (moved key listener ahead of focusable target), prevented Kids Mode profile-state re-emissions from closing Live UI Settings, removed duplicate animated aurora loops inside the HUD windows, and prevented exit focus theft so remote arrows work immediately after closing Live UI Settings.",
+    "Made TV remote navigation smoother across all pages by restoring D-pad focus to the originating top-bar icon when exiting Settings, Weather, Economy, Sports, News, Alerts, Prayer, Network, IPTV, or Search, adding an immediate arrow-key recovery guard on Home, tightening page exit transitions, and fixing key-listener ordering in IPTV player, Alarm, and Adhan overlays.",
+    "Shortened Home top bar labels and tooltips across all supported languages (e.g. Weather, Economy, Sports, News, Alerts, Prayer, TV, Live UI, Settings), anchored tooltips tightly beneath each focused icon, and applied the Cairo font for Arabic tooltip labels.",
+    "Updated the Setup Wizard background to use the active dynamic main background dimmed by 50% with translucent window and inner control blocks at 80% visibility.",
     "if the update fails, enter this Downloader code: 8829018."
   ]
 }

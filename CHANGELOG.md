@@ -4,6 +4,15 @@
 
 ---
 
+## Version 6.11
+> **Note**: if the update fails, enter this Downloader code: 8829018.
+
+- 🎛️ **Live UI Settings Fix**: Fixed remote D-pad event routing inside `LiveUiSettingsOverlay` so UP/DOWN/LEFT/RIGHT/OK respond immediately, removed duplicate animated aurora loops inside the floating HUD windows, stopped focus clearing from racing with overlay opening, prevented Kids Mode state re-emissions from closing Live UI Settings, and disabled focus retention during overlay exit animations so remote arrows work immediately afterward.
+- 🎮 **Full-App TV Remote Focus Recovery & Smoothness**: Restored D-pad focus directly to the originating top-bar icon when exiting Settings, Weather, Economy, Sports, News, Alerts, Prayer, Network, IPTV, Universal Search, Profile Switcher, or Live UI Settings; added an instant arrow-key recovery guard on Home whenever focus is lost; tightened exit transitions; replaced native `PopupWindow` tooltips with a single RTL/LTR-accurate in-tree tooltip; and fixed `.onPreviewKeyEvent`/`.onKeyEvent` ordering in `IptvPlayerOverlay`, `AlarmRingingUi`, and `AdhanAlertOverlay`.
+- 🏷️ **Concise Top Menu Labels & Cairo Tooltip Positioning**: Shortened Home top menu labels and tooltips across all supported languages (e.g., `الطقس` / `Weather`, `الاقتصاد` / `Economy`, `الرياضة` / `Sports`, `الأخبار` / `News`, `الواجهة` / `Live UI`, `الإعدادات` / `Settings`), positioned tooltips tightly directly beneath each focused icon regardless of header height, and applied the **Cairo** font to Arabic tooltip labels.
+- 🪄 **Setup Wizard Backdrop & Opacity Update**: Configured the Setup Wizard (`الشاشة المساعدة`) to display the active dynamic main background dimmed by `50%` with translucent window and inner control blocks set to `80%` visibility (`alpha = 0.80f`).
+- 📦 **Compact Release APK (`8.25 MB`)**: Signed with the identical compact key for in-place updates, with verified SHA-256 checksum (`e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`) and 4-part base64 `update_apk` chunks.
+
 ## Version 6.10
 > **Note**: if the update fails, enter this Downloader code: 8829018.
 
