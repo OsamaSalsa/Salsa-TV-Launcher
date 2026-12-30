@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – Peluncur TV
+# Salsa – Peluncur TV (v6.11)
 
 **Peluncur dan layar beranda Android TV bebas iklan dengan pemutar IPTV bawaan, pusat media, dan dukungan Google TV. Juga berfungsi di ponsel dan tablet Android.**
 
@@ -12,7 +12,8 @@ Dibuat dengan Kotlin dan Jetpack Compose. Kompatibel dengan Android 8.0+ (Androi
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -28,21 +29,25 @@ Dibuat dengan Kotlin dan Jetpack Compose. Kompatibel dengan Android 8.0+ (Androi
 Sebagian besar layar beranda smart TV dipenuhi banner promosi, pratinjau video otomatis, dan baris bersponsor. Salsa TV Launcher adalah peluncur bebas iklan: tidak menampilkan iklan sendiri dan tidak menyertakan SDK analitik atau pelacakan. Menggabungkan alat TV dan seluler harian Anda dalam satu hub ringan.
 
 1. **Pemutar IPTV dengan Favorit**: Pemutar yang mendukung banyak daftar putar M3U dan panduan XMLTV EPG dengan favorit 1 klik di Beranda, zapping saluran numerik 0–9, dan pemulihan kesalahan cerdas (Saluran Berikutnya plus coba lagi otomatis 15 detik). Menekan OK tiga kali pada kartu IPTV kosong membuka hadiah tersembunyi.
-2. **YouTube TV (TV dan Ponsel)**: Pengalaman penuh YouTube TV Leanback di Mode TV dan Mode Ponsel, dengan stabilitas SurfaceView dan H.264, lapisan transparan, dan judul dalam 32 bahasa. Dalam Mode Ponsel, overlay D-Pad dan Kembali transparan di kanan bawah bersembunyi saat pemutaran, menyisakan 15% area bawah untuk Lewati Iklan dan kontrol.
-3. **Pengunduh (Downloader)**: Pengunduh APK dan file cepat dalam 32 bahasa (misalnya Downloader dan داونلودر), dengan pemasangan APK 1 klik dan penyimpanan langsung ke folder Unduhan.
+2. **YouTube TV (TV dan Ponsel)**: Pengalaman penuh YouTube TV Leanback di Mode TV dan Mode Ponsel, dengan stabilitas SurfaceView dan H.264, lapisan transparan, dan judul dalam 33 bahasa. Dalam Mode Ponsel, overlay D-Pad dan Kembali transparan di kanan bawah bersembunyi saat pemutaran, menyisakan 15% area bawah untuk Lewati Iklan dan kontrol.
+3. **Pengunduh (Downloader)**: Pengunduh APK dan file cepat dalam 33 bahasa (misalnya Downloader dan داونلودر), dengan pemasangan APK 1 klik dan penyimpanan langsung ke folder Unduhan.
 4. **Toko Langsung (Live Store)**: Katalog aplikasi daring dinamis tanpa daftar bawaan statis. Mencakup peramban web, media sosial, pemutar media, dan utilitas dalam 9 kategori.
 5. **Empat Portal Game dan Penanda Web**: Mainkan game web HTML5 dengan dukungan mouse virtual di CrazyGames, Poki, Playhop, dan EasyGames (easy-games.io). Penanda web mencakup TechnoBaldy, YouTube Kids TV, Google, dan situs khusus, dengan pengambilan ikon resolusi tinggi dan papan ketik otomatis pada kolom input.
 6. **Perisai AdGuard DNS**: Filter DNS lokal berbasis VPN dengan dua mode: Pemblokiran Iklan & Pelacak serta Mode Keluarga Dilindungi PIN. (Situs web eksternal, YouTube, dan portal game mungkin masih menampilkan iklan pihak ketiga mereka sendiri).
-7. **Pencarian Suara dan Pencarian Samar Cerdas**: Mencari aplikasi terpasang, saluran IPTV, entri Toko, serta kueri web atau YouTube secara bersamaan dalam 32 bahasa dengan toleransi kesalahan ketik.
+7. **Pencarian Suara dan Pencarian Samar Cerdas**: Mencari aplikasi terpasang, saluran IPTV, entri Toko, serta kueri web atau YouTube secara bersamaan dalam 33 bahasa dengan toleransi kesalahan ketik.
 8. **Pusat Notifikasi, Pengingat & Google Kalender**: Buka dari ikon lonceng di bilah atas untuk melihat tampilan **Sebulan Penuh**, **Sehari Penuh (24 jam)**, dan **Pengingat Mendatang**. Buat atau edit acara dengan **Alarm Terkait** atau **Acara Saja**, sinkronkan akun Google Kalender masing-masing profil (kalender perangkat atau tautan `.ics`), tambahkan otomatis hari libur keagamaan dan nasional Google sesuai negara, serta sembunyikan tanpa menghapus.
 
-> Lihat riwayat rilis lengkap dari v3.1 hingga v6.07 di [CHANGELOG.md](CHANGELOG.md) dan di [Rilis GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Lihat riwayat rilis lengkap dari v3.1 hingga v6.11 di [CHANGELOG.md](CHANGELOG.md) dan di [Rilis GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
-### Yang Baru di v6.07
+### Yang Baru di v6.11
 
-* **Musik Intro Bagian dari GitHub**: Intro MP3 on-demand dari GitHub (menjaga ukuran APK tetap ringkas ~7.8 MB) dengan validasi HTTPS/MP3, cache lokal, dan fallback senyap saat offline untuk **Cuaca**, **Berita**, **Ekonomi**, dan **Olahraga**.
-* **Koordinasi Audio Leading Page & Screensaver**: Intro kini berputar otomatis saat membuka atau kembali ke **Halaman Utama Mobile (Leading Page)** dan langsung berhenti saat keluar. Di **Screensaver Dasbor** dengan musik latar aktif, intro bagian diputar **lebih dulu** sementara musik latar menunggu lalu otomatis mulai setelah intro selesai (melewati intro Berita saat Pembaca Suara aktif).
-* **Pembukaan Aplikasi & Pemuatan Ikon Lebih Cepat**: Penundaan layar pembuka dipercepat, preload IPTV awal ditunda 1,5 detik, cache memori & disk Coil diperluas, serta pemanasan ikon dua gelombang memprioritaskan ikon aplikasi TV.
+Versi stabil terbaru: **v6.11** (Build 86 • APK ringkas `8,25 MB` • SHA-256 terverifikasi)
+
+* **Perbaikan Live UI & respons remote instan (v6.11)**: Memperbaiki navigasi D-pad di Live UI Settings, menghapus loop aurora ganda, mencegah penutupan di Mode Anak, dan melepas fokus saat keluar.
+* **Pemulihan fokus di seluruh aplikasi (v6.09 & v6.11)**: Saat keluar dari Pengaturan, Cuaca, Ekonomi, Olahraga, Berita, Notifikasi, Jaringan, IPTV, Pencarian, Profil, atau Live UI, fokus langsung kembali ke ikon asal; tooltip bawaan tanpa `PopupWindow` dan perbaikan urutan tombol di pemutar IPTV & alarm.
+* **Label menu ringkas & font Cairo (v6.11)**: Nama menu atas lebih singkat dalam **33 bahasa** tepat di bawah ikon dengan font **Cairo** untuk bahasa Arab.
+* **Wizard Pengaturan Awal (v6.08–v6.11)**: Latar dinamis utama diredupkan **50%** dengan blok transparan **80% terlihat** (`alpha = 0.80f`), pemilih bahasa ringkas, Launcher Manager di lanskap bila diperlukan, dan pemilih kanal favorit 2 kolom.
+* **Slideshow 4K, RSS & sinkronisasi (v6.08–v6.10)**: Slideshow 4K tiap 15 menit dengan transisi halus, visibilitas latar **80%**, kartu hitam tanpa bingkai (`0dp`, `50%`), **Pengelola Sumber RSS/Atom**, grafik `12H`, sinkronisasi otomatis Google Calendar tiap 15 menit, suara pembuka offline, dan kompatibilitas Play Protect.
 
 ---
 
@@ -51,7 +56,7 @@ Sebagian besar layar beranda smart TV dipenuhi banner promosi, pratinjau video o
 * **Layar Beranda Bersih**: Kisi bawah tidak memiliki tombol edit yang mengganggu. Susun ulang aplikasi dengan menekan lama OK di TV atau dengan menyeret di Mode Ponsel. Kursor TV terparkir rapi dan jam utama mengecil menjadi bilah atas ringkas saat digulir lebih dari 240dp.
 * **Desain Visual Rata (Flat)**: Garis tepi rata dan sorotan fokus yang tajam di setiap layar, kartu, dialog, dan tombol, tanpa bayangan jatuh atau halo kabur.
 * **Kontrol Tata Letak, Kaca, dan Warna**: Pilih ikon bilah atas (Pusat Kontrol, Pengaturan Langsung, atau Keduanya) dan tampilkan atau sembunyikan label menu atas (tersembunyi secara default). Atur posisi mulai aplikasi (6 tingkat, default 450), 3 hingga 7 ikon per baris, dan opasitas kaca dari 10% hingga 100%. Tersedia juga: warna dinamis Material You, 8 warna aksen per profil, dan HUD Pengaturan Langsung di Beranda.
-* **Jam, Tanggal, dan Salam Multibahasa**: Antarmuka dan tipografi lengkap dalam 32 bahasa, termasuk Cairo untuk Arab dan Playpen Sans Arabic / Comic Relief untuk anak-anak. Pilihan jam 12j atau 24j dengan detik opsional dan 3 ukuran. Format tanggal internasional atau AS, serta salam puitis yang berganti setiap jam.
+* **Jam, Tanggal, dan Salam Multibahasa**: Antarmuka dan tipografi lengkap dalam 33 bahasa, termasuk Cairo untuk Arab dan Playpen Sans Arabic / Comic Relief untuk anak-anak. Pilihan jam 12j atau 24j dengan detik opsional dan 3 ukuran. Format tanggal internasional atau AS, serta salam puitis yang berganti setiap jam.
 * **Mode Ponsel dan Dok Akses Cepat**: Dirancang untuk ponsel dan tablet Android selain TV. Geser dok akses cepat vertikal dalam orientasi lanskap atau gunakan dok bawah tetap dalam potret. Aplikasi tampil dengan ikon tanpa bingkai dan mendukung penyusunan ulang sentuh langsung.
 * **Ticker Berita Langsung Bawah (Opsional)**: Dinonaktifkan secara default dan disembunyikan di Mode Anak. Aktifkan di Pengaturan Live UI untuk menampilkan bilah mengalir dari ujung ke ujung di Beranda. Menampilkan Berita Terkini dengan kode warna, Ekonomi (indeks saham, 4 valas dan 4 kripto/logam dengan panah tren hijau/merah, serta agenda kalender ekonomi berbendera negara), Olahraga (berita sepak bola dan 3 laga terakhir tiap liga berlogo klub), dan Cuaca (buletin dan perkiraan 5 hari berikon mini). Navigasi D-pad dan sentuh tetap lancar.
 
@@ -61,7 +66,7 @@ Sebagian besar layar beranda smart TV dipenuhi banner promosi, pratinjau video o
 
 * **Pramuat Paralel Cepat**: Paket aplikasi, ikon, dan banner didekodekan secara bersamaan di prosesor multi-core saat booting, menjaga peluncuran tetap responsif.
 * **Transisi Mulus 60fps**: Transisi fokus perangkat keras graphicsLayer hanya membutuhkan 110 ms, dan gradien ambient ringan menjaga pengguliran tetap mulus bahkan di kotak TV murah.
-* **Ukuran Ringkas (sekitar ~7.8 MB)**: Penyusutan kode R8, optimasi banner WebP, dan ketiadaan aset tak terpakai menjaga ukuran unduhan tetap kecil. Aplikasi tidak menjalankan layanan analitik atau pelacakan di latar belakang.
+* **Ukuran Ringkas (sekitar ~8.25 MB)**: Penyusutan kode R8, optimasi banner WebP, dan ketiadaan aset tak terpakai menjaga ukuran unduhan tetap kecil. Aplikasi tidak menjalankan layanan analitik atau pelacakan di latar belakang.
 
 ---
 
@@ -93,7 +98,7 @@ Sebagian besar layar beranda smart TV dipenuhi banner promosi, pratinjau video o
 Buka dasbor ini dari Bilah Atas atau dari screensaver dasbor:
 
 * **Cuaca Langsung**: Tampilan 4 tahap lanskap yang diawali langit beranimasi; geser ke atas untuk kartu perkiraan. Dilengkapi mode potret, perkiraan 7 hari, data per jam, pencarian kota langsung, dan deteksi GPS, dalam °C atau °F.
-* **Pusat Berita Langsung**: Tata letak kartu editorial lengkap dalam 5 kategori tanpa duplikat dalam 32 bahasa, dilengkapi pembaca suara berita opsional (TTS).
+* **Pusat Berita Langsung**: Tata letak kartu editorial lengkap dalam 5 kategori tanpa duplikat dalam 33 bahasa, dilengkapi pembaca suara berita opsional (TTS).
 * **Dasbor Ekonomi**: Indikator pasar waktu nyata, nilai tukar mata uang, dan indeks keuangan dalam tata letak TV yang bersih.
 * **Pusat Olahraga Langsung 9 Cabang (365Scores)**: Skor langsung, peluang menang, klasemen liga, pencetak gol terbanyak, berita utama, dan latar belakang arena dinamis untuk sepak bola, bola basket, tenis, bola tangan, bola voli, sepak bola Amerika, hoki es, bisbol, dan rugbi.
 * **Notifikasi & Google Kalender**: Perencana bulanan, harian 24 jam, dan pengingat dari bilah atas dengan alarm terkait, sinkronisasi per profil, hari libur Google, dan sembunyikan tanpa hapus.
@@ -179,6 +184,8 @@ Unduh APK terbaru ke Android TV atau perangkat seluler Anda:
 
 👉 **Tautan pendek Downloader (kode AFTVnews 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(pemendek URL pihak ketiga Downloader)*
 
+**Checksum SHA-256 (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+
 ### Opsi 2: Pasang melalui ADB
 
 ```bash
@@ -235,6 +242,22 @@ Salsa TV Launcher sepenuhnya gratis. Untuk bantuan, pertanyaan, atau saran, kiri
 
 Dirancang dan dikembangkan oleh © Osama Salsa. Repositori ini menampung APK rilis resmi, dokumentasi multibahasa, log perubahan, tangkapan layar, dan manifes pembaruan OTA terverifikasi (version.json).
 
+## Pertanyaan Umum
+
+### Apa versi terbaru Salsa TV Launcher?
+Versi terbaru adalah **v6.11** (Build 86, `8,25 MB`).
+
+### Bagaimana cara pasang lewat Downloader?
+Masukkan kode **`8829018`** (atau `https://aftv.news/8829018`) di aplikasi Downloader untuk memasang **v6.11**.
+
+### Apakah gratis, bebas iklan, dan mendukung IPTV?
+Ya, gratis, tanpa iklan sendiri atau pelacak, mendukung M3U/XMLTV EPG dan **33 bahasa**.
+
+**Kata kunci**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
+
+*Launcher Android TV, Google TV & IPTV bebas iklan — Versi terbaru: v6.11 (8,25 MB).*
+
+---
 <div align="center">
   <sub>Dibuat untuk menghadirkan pengalaman peluncur TV yang bersih, cepat, dan bebas iklan di seluruh dunia.</sub>
 </div>

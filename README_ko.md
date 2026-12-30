@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – TV 런처
+# Salsa – TV 런처 (v6.11)
 
 **내장 IPTV 플레이어, 미디어 센터 및 Google TV 지원을 갖춘 Android TV용 무광고 홈 화면 및 런처. Android 스마트폰 및 태블릿에서도 작동합니다.**
 
@@ -12,7 +12,8 @@ Kotlin 및 Jetpack Compose로 제작. Android 8.0 이상(Android TV, Google TV, 
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -28,21 +29,25 @@ Kotlin 및 Jetpack Compose로 제작. Android 8.0 이상(Android TV, Google TV, 
 대부분의 스마트 TV 홈 화면은 광고 배너, 자동 재생 동영상 및 스폰서 행으로 어수선합니다. Salsa TV Launcher는 완전한 무광고 런처입니다. 자체 광고를 일절 표시하지 않으며 추적이나 분석 SDK도 포함되어 있지 않습니다. 일상적인 TV 및 모바일 도구를 가볍고 빠른 단 하나의 허브로 통합합니다.
 
 1. **즐겨찾기가 포함된 IPTV 플레이어**: 멀티 M3U 재생목록 및 XMLTV EPG 프로그램 안내 지원. 홈 화면 원클릭 즐겨찾기, 0–9 숫자 키 채널 전환, 스마트 오류 복구(다음 채널 전환 및 15초 자동 재시도)를 탑재했습니다. 빈 IPTV 카드에서 OK를 세 번 누르면 숨겨진 선물이 열립니다.
-2. **TV용 YouTube (TV 및 모바일)**: TV 및 모바일 모드 모두에서 완벽한 YouTube TV Leanback 환경을 제공합니다. SurfaceView 및 H.264 안정성, 반투명 오버레이, 32개 언어 타이틀 라벨을 지원합니다. 모바일 모드에서는 재생 중 우측 하단의 반투명 D-Pad 및 뒤로 가기 오버레이가 자동으로 숨겨져 하단 15%를 광고 건너뛰기 버튼 및 컨트롤 전용으로 확보합니다.
-3. **다운로더 (Downloader)**: APK 및 일반 파일 초고속 다운로드 기능. 32개 언어로 완벽히 번역되었으며, 원클릭 APK 설치 및 다운로드 폴더 자동 저장을 지원합니다.
+2. **TV용 YouTube (TV 및 모바일)**: TV 및 모바일 모드 모두에서 완벽한 YouTube TV Leanback 환경을 제공합니다. SurfaceView 및 H.264 안정성, 반투명 오버레이, 33개 언어 타이틀 라벨을 지원합니다. 모바일 모드에서는 재생 중 우측 하단의 반투명 D-Pad 및 뒤로 가기 오버레이가 자동으로 숨겨져 하단 15%를 광고 건너뛰기 버튼 및 컨트롤 전용으로 확보합니다.
+3. **다운로더 (Downloader)**: APK 및 일반 파일 초고속 다운로드 기능. 33개 언어로 완벽히 번역되었으며, 원클릭 APK 설치 및 다운로드 폴더 자동 저장을 지원합니다.
 4. **라이브 스토어 (Live Store)**: 고정된 목록이 없는 온라인 앱 카탈로그. 9개 카테고리에 걸쳐 웹 브라우저, 소셜 미디어, 미디어 플레이어 및 유틸리티를 제공합니다.
 5. **4개 게임 포털 및 웹 북마크**: CrazyGames, Poki, Playhop, EasyGames(easy-games.io)에서 가상 마우스 지원으로 HTML5 웹 게임을 즐길 수 있습니다. 웹 북마크에는 TechnoBaldy, YouTube Kids TV, Google 및 사용자 정의 사이트가 포함되며 고해상도 아이콘 자동 가져오기 및 텍스트 필드 자동 키보드 표시를 지원합니다.
 6. **AdGuard DNS 쉴드**: 로컬 VPN 기반 DNS 필터링. '광고 및 트래커 차단'과 'PIN 보호 패밀리 모드'의 두 가지 모드를 지원합니다. (외부 웹사이트, YouTube 및 게임 포털은 자체 타사 광고를 계속 표시할 수 있습니다).
-7. **음성 검색 및 지능형 퍼지 검색**: 설치된 앱, IPTV 채널, 스토어 항목, 웹 및 YouTube 검색 쿼리를 오타 교정 기능과 함께 32개 언어 전반에서 동시에 검색합니다.
+7. **음성 검색 및 지능형 퍼지 검색**: 설치된 앱, IPTV 채널, 스토어 항목, 웹 및 YouTube 검색 쿼리를 오타 교정 기능과 함께 33개 언어 전반에서 동시에 검색합니다.
 8. **알림, 리마인더 및 Google 캘린더 센터**: 상단 바의 종 아이콘에서 열어 **월간 보기**, **하루 종일(24시간)**, **예정된 알림**을 확인할 수 있습니다. **알람 연결** 또는 **일정만** 옵션으로 일정을 추가/수정하고, 프로필별 Google 캘린더(기기 캘린더 또는 `.ics` 링크)를 개별 동기화하며, Google 종교 및 국가 공휴일을 자동 추가하고 삭제 없이 숨길 수 있습니다.
 
-> v3.1부터 v6.07까지의 전체 버전 내역은 [CHANGELOG.md](CHANGELOG.md) 및 [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)에서 확인하세요.
+> v3.1부터 v6.11까지의 전체 버전 내역은 [CHANGELOG.md](CHANGELOG.md) 및 [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)에서 확인하세요.
 
-### v6.07 새로운 기능
+### v6.11 새로운 기능
 
-* **GitHub 호스팅 섹션 인트로 음악**: **날씨**, **뉴스**, **경제**, **스포츠** 섹션용 온디맨드 MP3 인트로를 GitHub에서 제공(약 ~7.8 MB의 가벼운 APK 크기 유지). HTTPS/MP3 검증, 로컬 캐싱 및 오프라인 무음 폴백 지원.
-* **모바일 리딩 페이지 및 화면 보호기 오디오 연동**: **모바일 리딩 페이지**를 열거나 다시 돌아올 때 인트로가 깔끔하게 재생되며 벗어나면 즉시 중지됩니다. 배경 음악이 켜진 **대시보드 화면 보호기**에서는 섹션 **인트로가 먼저** 재생되고 종료되거나 실패하면 배경 음악이 자동으로 시작됩니다(음성 리더 사용 시 뉴스 인트로 건너뜀).
-* **더 빠른 앱 실행 및 아이콘·채널 로고 표시**: 스플래시 대기 시간 단축, 초기 IPTV 프리로드 1.5초 지연, Coil 메모리·디스크 캐시 확장 및 TV 앱 아이콘을 우선 처리하는 2단계 병렬 워밍업 적용.
+최신 안정 버전: **v6.11** (Build 86 • 경량 APK `8.25 MB` • SHA-256 검증 완료)
+
+* **Live UI 수정 및 리모컨 즉시 반응 (v6.11)**: Live UI 설정의 방향키 처리를 수정하고 중복 오로라 루프를 제거했으며, 키즈 모드 종료 오류를 막고 닫힐 때 포커스를 즉시 해제합니다.
+* **앱 전체 리모컨 포커스 복구 (v6.09 & v6.11)**: 설정, 날씨, 경제, 스포츠, 뉴스, 알림, 네트워크, IPTV, 검색, 프로필, Live UI에서 나갈 때 원래 아이콘으로 포커스가 바로 돌아옵니다. `PopupWindow` 없는 내장 툴팁과 IPTV 플레이어·알람 키 순서 수정 포함.
+* **간결한 메뉴 이름과 Cairo 글꼴 (v6.11)**: **33개 언어**의 상단 메뉴 이름을 줄여 아이콘 바로 아래에 배치하고 아랍어에 **Cairo** 글꼴을 적용했습니다.
+* **초기 설정 마법사 업데이트 (v6.08–v6.11)**: 동적 메인 배경을 **50% 어둡게** 표시하고 반투명 블록을 **80% 가시성**(`alpha = 0.80f`)으로 조정했으며, 접이식 언어 선택기, 가로 전용 Launcher Manager, 2열 즐겨찾기 채널 선택을 지원합니다.
+* **4K 슬라이드쇼, RSS 관리 및 자동 동기화 (v6.08–v6.10)**: 15분마다 전환되는 4K 슬라이드쇼와 부드러운 크로스페이드, 기본 배경 **80%**, 테두리 없는 검은 카드(`0dp`, `50%`), **RSS/Atom 뉴스 소스 관리자**, 경제 `12H` 캔들 차트, Google 캘린더 15분 자동 동기화, 오프라인 시작음 및 Play Protect 강화.
 
 ---
 
@@ -51,7 +56,7 @@ Kotlin 및 Jetpack Compose로 제작. Android 8.0 이상(Android TV, Google TV, 
 * **깔끔한 홈 화면**: 하단 그리드에 불필요한 편집 버튼이 없습니다. TV에서는 OK 버튼을 길게 누르고, 모바일 모드에서는 터치 드래그로 앱 순서를 변경할 수 있습니다. TV 커서는 눈에 띄지 않게 숨겨지며, 중앙 시계는 240dp 이상 스크롤 시 컴팩트한 상단 바로 자동 축소됩니다.
 * **플랫 비주얼 디자인**: 모든 화면, 카드, 대화상자 및 버튼에 그림자나 흐릿한 후광이 없는 완전한 플랫 테두리와 포커스 프레임을 적용했습니다.
 * **레이아웃, 반투명 효과 및 색상 제어**: 상단 바 아이콘(제어 센터, 직접 설정 또는 둘 다)을 선택하고 상단 메뉴 레이블 표시/숨김(기본값 숨김)을 설정할 수 있습니다. 앱 시작 위치(6단계, 기본값 450), 행당 3~7개의 아이콘 수, 10%~100% 반투명도를 조정할 수 있습니다. 또한 Material You 동적 색상, 프로필당 8가지 액센트 색상 팔레트, 홈 화면의 Live UI 설정 바도 지원합니다.
-* **다국어 시계, 날짜 및 인사말**: UI 및 글꼴이 32개 언어를 완벽하게 지원합니다. 초 표시 선택이 가능한 12시간 또는 24시간 시계 및 3가지 크기를 제공합니다. 미국식 또는 국제식 날짜 형식과 월 명칭을 지원합니다. 인사말은 사용자 지정 또는 시간대별 감성 문구로 변경됩니다.
+* **다국어 시계, 날짜 및 인사말**: UI 및 글꼴이 33개 언어를 완벽하게 지원합니다. 초 표시 선택이 가능한 12시간 또는 24시간 시계 및 3가지 크기를 제공합니다. 미국식 또는 국제식 날짜 형식과 월 명칭을 지원합니다. 인사말은 사용자 지정 또는 시간대별 감성 문구로 변경됩니다.
 * **모바일 모드 및 빠른 실행 바**: TV뿐만 아니라 Android 스마트폰 및 태블릿을 위해 설계되었습니다. 가로 모드에서는 스와이프로 수직 빠른 실행 바를 열고, 세로 모드에서는 고정형 하단 도크를 사용합니다. 사이드로드 앱 및 모바일 앱은 프레임 없는 아이콘으로 표시되며 터치 드래그 정렬을 완벽히 지원합니다.
 * **실시간 하단 뉴스 및 정보 티커 (선택 사항)**: 기본적으로 비활성화되어 있으며 키즈 모드에서는 숨겨집니다. Live UI 설정에서 활성화하면 홈 화면 하단에 부드럽게 흐르는 전폭 티커가 표시됩니다. 색상으로 구분된 속보, 경제(증시 지수, 4개 통화, 상승/하락 화살표가 있는 4개 암호화폐/원자재, 국가 국기가 있는 경제 캘린더), 스포츠(축구 헤드라인 및 클럽 엠블럼이 있는 리그별 최근 3경기), 날씨(날씨 요약 및 미니 아이콘이 있는 5일 예보)를 순환합니다. 리모컨 및 터치 탐색에 전혀 지장을 주지 않습니다.
 
@@ -61,7 +66,7 @@ Kotlin 및 Jetpack Compose로 제작. Android 8.0 이상(Android TV, Google TV, 
 
 * **빠른 병렬 사전 로드**: 시작 시 멀티코어 프로세서를 활용하여 앱 패키지, 아이콘 및 배너를 병렬로 디코딩하므로 부팅 후 즉각적인 반응성을 유지합니다.
 * **60fps의 부드러운 전환**: graphicsLayer 기반 하드웨어 가속 포커스 전환은 단 110ms만 소요되며, 가벼운 방사형 그라데이션으로 저사양 TV 박스에서도 부드러운 스크롤을 보장합니다.
-* **컴팩트한 설치 용량 (약 ~7.8 MB)**: R8 코드 최적화, WebP 배너 압축 및 불필요한 리소스 완전 제거를 통해 초경량 설치 크기를 유지합니다. 백그라운드 추적이나 분석 프로세스는 일절 실행되지 않습니다.
+* **컴팩트한 설치 용량 (약 ~8.25 MB)**: R8 코드 최적화, WebP 배너 압축 및 불필요한 리소스 완전 제거를 통해 초경량 설치 크기를 유지합니다. 백그라운드 추적이나 분석 프로세스는 일절 실행되지 않습니다.
 
 ---
 
@@ -93,7 +98,7 @@ Kotlin 및 Jetpack Compose로 제작. Android 8.0 이상(Android TV, Google TV, 
 상단 바 또는 화면 보호기에서 다음 대시보드를 열 수 있습니다:
 
 * **실시간 날씨**: 애니메이션 하늘로 시작하여 위로 스와이프하면 예보 카드가 나타나는 4단계 가로 뷰. 세로 모드, 7일 예보, 시간별 데이터, 도시 직접 검색 및 GPS 위치 기반 도시 감지, 섭씨/화씨 전환을 지원합니다.
-* **실시간 뉴스 센터**: 32개 언어로 큐레이션된 5개 섹션의 풀 카드 에디토리얼 레이아웃. 선택적 텍스트 음성 변환(TTS) 지원.
+* **실시간 뉴스 센터**: 33개 언어로 큐레이션된 5개 섹션의 풀 카드 에디토리얼 레이아웃. 선택적 텍스트 음성 변환(TTS) 지원.
 * **경제 및 시장 대시보드**: 실시간 시장 지수, 환율 및 주요 금융 지표를 깔끔한 TV 레이아웃으로 표시합니다.
 * **9개 종목 실시간 스포츠 센터 (365Scores)**: 축구, 농구, 테니스, 핸드볼, 배구, 미식축구, 아이스하키, 야구, 럭비의 실시간 점수, 승리 확률, 순위표, 득점 순위, 헤드라인 및 동적 경기장 배경을 제공합니다.
 * **알림 및 Google 캘린더**: 상단 바에서 여는 월간·24시간 일간·리마인더 플래너로, 알람 연결, 프로필별 Google 캘린더 동기화, Google 공휴일 자동 추가, 삭제 없는 숨김을 지원합니다.
@@ -179,6 +184,8 @@ Salsa TV 런처는 분석이나 추적 라이브러리를 포함하지 않으며
 
 👉 **Downloader 앱용 단축 링크 (AFTVnews 코드 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(Downloader용 외부 단축 링크)*
 
+**SHA-256 체크섬 (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+
 ### 방법 2: ADB를 통한 설치
 
 ```bash
@@ -235,6 +242,22 @@ Salsa TV 런처는 완전 무료입니다. 지원, 질문 또는 제안 사항�
 
 기획 및 개발: © Osama Salsa. 이 저장소는 공식 빌드 APK, 다국어 문서, 변경 내역, 스크린샷 및 서명된 자동 업데이트 메타데이터(version.json)를 호스팅합니다.
 
+## 자주 묻는 질문
+
+### Salsa TV Launcher의 최신 버전은?
+최신 버전은 **v6.11** (Build 86, `8.25 MB`)입니다.
+
+### Downloader 코드로 설치하려면?
+Downloader 앱에서 **`8829018`** (또는 `https://aftv.news/8829018`)을 입력해 **v6.11**을 설치하세요.
+
+### 무료이고 광고 없이 IPTV를 지원하나요?
+네, 무료·무광고·무추적이며 M3U/XMLTV EPG와 **33개 언어**를 지원합니다.
+
+**키워드**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
+
+*광고 없는 Android TV, Google TV, IPTV 런처 — 최신 버전: v6.11 (8.25 MB).*
+
+---
 <div align="center">
   <sub>전 세계 사용자에게 깔끔하고 빠르며 광고 없는 홈 화면 환경을 제공하기 위해 제작되었습니다.</sub>
 </div>

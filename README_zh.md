@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – 电视启动器
+# Salsa – 电视启动器 (v6.11)
 
 **专为 Android TV 打造的无广告桌面与启动器，集成 IPTV 播放器、媒体中心及 Google TV 支持。同样适用于 Android 手机与平板电脑。**
 
@@ -12,7 +12,8 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -28,21 +29,25 @@
 大多数智能电视的主屏幕充斥着广告横幅、自动播放视频和赞助商推荐栏。Salsa TV Launcher 是一款完全无广告的启动器：不展示任何自身广告，不包含任何追踪或分析 SDK。它将日常的电视和移动工具整合到一个轻量、飞速的中心中。
 
 1. **支持收藏夹的 IPTV 播放器**: 支持多 M3U 播放列表和 XMLTV EPG 电子节目指南，主屏一键添加收藏，0–9 数字键快速切台，智能错误恢复（自动切至下一频道并在 15 秒内自动重试）。在空白 IPTV 卡片上按三次 OK 键可解锁隐藏彩蛋。
-2. **YouTube TV（电视与手机双模式）**: 在电视和手机模式下均提供完整的 YouTube TV Leanback 体验，具备 SurfaceView 和 H.264 解码稳定性、半透明悬浮层以及 32 种语言的标题标识。在手机模式下，右下角的半透明方向键和返回键会在播放时自动隐藏，为跳过广告按钮和播放控制留出底部 15% 屏幕空间。
-3. **极速下载器（Downloader）**: 快速下载 APK 和通用文件，完整本地化支持 32 种语言，支持一键安装 APK 并自动保存至“下载”文件夹。
+2. **YouTube TV（电视与手机双模式）**: 在电视和手机模式下均提供完整的 YouTube TV Leanback 体验，具备 SurfaceView 和 H.264 解码稳定性、半透明悬浮层以及 33 种语言的标题标识。在手机模式下，右下角的半透明方向键和返回键会在播放时自动隐藏，为跳过广告按钮和播放控制留出底部 15% 屏幕空间。
+3. **极速下载器（Downloader）**: 快速下载 APK 和通用文件，完整本地化支持 33 种语言，支持一键安装 APK 并自动保存至“下载”文件夹。
 4. **实时应用商店（Live Store）**: 无硬编码固定列表的在线应用目录。涵盖 9 大类别的网络浏览器、社交平台、媒体播放器和实用工具。
 5. **四大游戏门户与网页书签**: 在 CrazyGames、Poki、Playhop 和 EasyGames（easy-games.io）上畅玩支持虚拟鼠标的 HTML5 网页游戏。网页书签包含 TechnoBaldy、YouTube Kids TV、Google 以及自定义网站，支持高清图标自动抓取并在输入框自动弹出键盘。
 6. **AdGuard DNS 安全防护盾**: 基于本地 VPN 的 DNS 过滤，提供两种模式：广告与追踪拦截，以及受 PIN 码保护的家庭模式。（外部网站、YouTube 及游戏门户可能仍会展示其自身的第三方广告）。
-7. **语音搜索与智能模糊搜索**: 同时跨 32 种语言搜索已安装应用、IPTV 频道、商店条目以及网页和 YouTube 查询，具备强大的拼写容错能力。
+7. **语音搜索与智能模糊搜索**: 同时跨 33 种语言搜索已安装应用、IPTV 频道、商店条目以及网页和 YouTube 查询，具备强大的拼写容错能力。
 8. **通知、提醒与 Google 日历中心**：从顶部栏铃铛图标直接打开，可浏览**整月视图**、**全天视图（24小时）**和**即将到来的提醒**。创建或编辑日程时可选择**关联闹钟**或**仅作为日程**，为每个用户配置文件独立同步 Google 日历（设备日历或私有 `.ics` 订阅），自动按国家添加 Google 宗教及法定节假日，并支持在不删除的情况下隐藏条目。
 
-> 查看从 v3.1 到 v6.07 的完整版本历史，请参阅 [CHANGELOG.md](CHANGELOG.md) 和 [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)。
+> 查看从 v3.1 到 v6.11 的完整版本历史，请参阅 [CHANGELOG.md](CHANGELOG.md) 和 [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)。
 
-### v6.07 更新内容
+### v6.11 更新内容
 
-* **GitHub 托管分区开场音效**：为**天气**、**新闻**、**财经**和**体育**提供按需下载的 GitHub 托管 MP3 开场音乐（保持 ~7.8 MB 轻量 APK 体积），支持 HTTPS/MP3 校验、本地缓存与离线静默回退。
-* **手机引导页与屏保音频协同**：打开或返回**手机引导页（Leading Page）**时自动播放对应开场音效，离开时立即停止。在开启背景音乐的**仪表盘屏保**中，**先播放**分区开场音乐，待背景音乐暂停等待其结束或失败后再自动续播（开启语音播报时自动跳过新闻开场音效）。
-* **更快的冷启动与应用/频道图标加载**：缩短启动画面停留时间，将初始 IPTV 预加载延后 1.5 秒，扩大 Coil 内存/磁盘缓存并在轻度内存清理时予以保留，同时分两波优先预热 TV 图标与横幅。
+最新稳定版本：**v6.11**（Build 86 • 精简 APK `8.25 MB` • 已通过 SHA-256 校验）
+
+* **Live UI 修复与遥控器即时响应 (v6.11)**：修复了 Live UI Settings 内的方向键响应，移除了重复的极光循环动画，防止儿童模式误关闭，并在退出时释放焦点，使方向键立即恢复可用。
+* **全应用遥控器焦点恢复 (v6.09 & v6.11)**：从设置、天气、财经、体育、新闻、提醒、网络、IPTV、搜索、账户或 Live UI 返回首页时，焦点自动回到原图标；改用无 `PopupWindow` 的内置悬浮提示，并修复 IPTV 播放器与闹钟界面的按键响应顺序。
+* **精简顶部菜单标签与 Cairo 字体 (v6.11)**：在全部 **33 种语言**中缩短顶部菜单名称，紧贴图标正下方显示，并为阿拉伯语标签启用 **Cairo** 字体。
+* **首次安装向导升级 (v6.08–v6.11)**：采用主界面动态背景并调暗 **50%**，半透明窗口与控件可见度为 **80%**（`alpha = 0.80f`），内置折叠式语言选择器、按需显示的横屏 Launcher Manager 和双栏收藏频道选择器。
+* **4K 幻灯片背景、RSS 管理与自动同步 (v6.08–v6.10)**：新增每 15 分钟轮换的 4K 幻灯片背景与柔和交叉淡入，默认壁纸可见度 **80%**、无边框黑色卡片（`0dp`、`50%`）、**RSS/Atom 新闻源管理器**、财经 `12H` K 线、Google 日历 15 分钟自动同步、内置离线启动音效及 Play Protect 安全加固。
 
 ---
 
@@ -51,7 +56,7 @@
 * **清爽极简主屏**: 底部网格没有任何杂乱的编辑按钮。在电视上长按 OK 键，或在手机模式下触摸拖动即可重新排列应用。电视光标优雅自动隐藏，中央大时钟在滚动超过 240dp 后自动缩小为紧凑的顶栏。
 * **纯粹扁平化视觉设计**: 所有屏幕、卡片、对话框和按钮均采用纯扁平边缘和聚焦框，绝无任何投影或模糊发光杂乱效果。
 * **布局、毛玻璃与色彩控制**: 自选顶栏图标（控制中心、直达设置或两者兼备），可自由显示或隐藏顶部菜单文字标签（默认隐藏）。设置应用起始位置（6 档调节，默认 450），每行 3 至 7 个图标，毛玻璃不透明度 10% 至 100%。此外还支持 Material You 动态色彩、每用户专属的 8 种主题色调以及主屏 Live UI 实时调控栏。
-* **多语言时钟、日期与问候语**: 界面与字体全面支持 32 种语言。12 小时制或 24 小时制时钟，可选显示秒数及 3 种字号大小。支持美式或国际日期格式及区域月份命名。问候语可自定义或随小时动态展示诗意短句。
+* **多语言时钟、日期与问候语**: 界面与字体全面支持 33 种语言。12 小时制或 24 小时制时钟，可选显示秒数及 3 种字号大小。支持美式或国际日期格式及区域月份命名。问候语可自定义或随小时动态展示诗意短句。
 * **手机模式与快速访问栏**: 除电视外，专为 Android 手机和平板电脑量身打造。横屏时滑动呼出垂直快捷栏，竖屏时使用固定底部栏。侧载应用与手机原生应用均以无边框图标展示，支持触控拖曳排序。
 * **实时滚动资讯栏（可选）**: 默认关闭且在儿童模式下隐藏。在 Live UI 设置中开启后，将在主屏底部展示贯穿全屏的平滑走字栏。按序轮播彩色突发新闻、财经数据（股指、4 种外币汇率、带红绿涨跌箭头的 4 种加密货币/贵金属、带国旗的财经日历）、体育（足球头条及各联赛最近 3 场比赛与队标）以及天气（天气概况与 5 天迷你图标预报）。完全不影响遥控器或触控操作。
 
@@ -61,7 +66,7 @@
 
 * **多核并行极速预加载**: 启动时利用多核处理器并行解码应用包、图标和横幅，确保开机与启动始终秒级响应。
 * **60 帧丝滑顺畅动画**: 基于 graphicsLayer 的硬件加速聚焦动效仅耗时 110ms，轻量级径向渐变即使在低配电视盒上也能保持极致丝滑的滚动体验。
-* **精巧安装包（仅约 ~7.8 MB）**: 经过 R8 代码缩减、WebP 横幅深度压缩并彻底清理未引用资源，安装包轻巧玲珑。后台绝无任何跟踪或数据收集任务运行。
+* **精巧安装包（仅约 ~8.25 MB）**: 经过 R8 代码缩减、WebP 横幅深度压缩并彻底清理未引用资源，安装包轻巧玲珑。后台绝无任何跟踪或数据收集任务运行。
 
 ---
 
@@ -93,7 +98,7 @@
 可从主屏顶栏或屏保中直接打开以下全屏仪表盘：
 
 * **实时天气看板**: 以动态天空开始的 4 阶段横向画卷，向上滑动展开多维度预报卡片。支持竖屏展示、7 天趋势预报、逐小时数据、城市直接搜索与 GPS 自动定位，摄氏度与华氏度一键切换。
-* **实时新闻资讯中心**: 精选 32 种语言的 5 大专题全卡片杂志版面，支持可选的文本语音朗读（TTS）。
+* **实时新闻资讯中心**: 精选 33 种语言的 5 大专题全卡片杂志版面，支持可选的文本语音朗读（TTS）。
 * **财经与全球市场仪表盘**: 实时全球股指、主流汇率走势与核心金融指标，在大屏电视上清晰易读。
 * **9 项主流运动实时体育中心（365Scores）**: 涵盖足球、篮球、网球、手球、排球、美式橄榄球、冰球、棒球和橄榄球的即时比分、胜率走势、积分榜、射手榜、新闻头条以及动态球场专属背景。
 * **通知与 Google 日历**：顶部栏直达的月视图、24小时日视图与提醒计划中心，支持闹钟关联、分配置文件同步 Google 日历、自动节假日以及不删除隐藏。
@@ -179,6 +184,8 @@ Salsa 电视启动器不含任何数据统计或追踪插件，在设备本地�
 
 👉 **Downloader 电视下载短码（AFTVnews 代码 8829018）**: [https://aftv.news/8829018](https://aftv.news/8829018) *(Downloader 外部直连短链)*
 
+**SHA-256 校验和 (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+
 ### 方式二：通过电脑 ADB 命令无线安装
 
 ```bash
@@ -235,6 +242,22 @@ Salsa 电视启动器完全免费开源。如需技术支持、咨询疑问或�
 
 设计与开发：© Osama Salsa。本官方代码仓库托管官方编译发布的 APK 安装包、多语言文档、更新日志、界面截图以及具备数字签名的在线更新元数据（version.json）。
 
+## 常见问题
+
+### Salsa TV Launcher 的最新版本是什么？
+最新稳定版是 **v6.11**（Build 86，`8.25 MB`）。
+
+### 如何通过 Downloader 安装？
+在 Downloader 中输入代码 **`8829018`**（或 `https://aftv.news/8829018`）即可下载安装 **v6.11**。
+
+### 是否免费、无广告且支持 IPTV？
+是的，完全免费、无内置广告或追踪，支持 M3U/XMLTV EPG 和 **33 种语言**。
+
+**关键词**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
+
+*无广告 Android TV / Google TV / IPTV 启动器 — 最新版本：v6.11 (8.25 MB).*
+
+---
 <div align="center">
   <sub>致力于为全球用户打造纯净、飞速、无广告的卓越电视桌面体验。</sub>
 </div>

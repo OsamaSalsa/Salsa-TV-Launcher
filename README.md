@@ -2,22 +2,25 @@
 
 <div align="center">
 
-# Salsa TV Launcher
+# Salsa TV Launcher (v6.11) — Ad-Free Android TV, Google TV & IPTV Launcher
 
-**Ad-free Android TV launcher and home screen with a built-in IPTV player, media center, and Google TV support. Also works on Android phones and tablets.**
+**Fast, lightweight, ad-free Android TV & Google TV home screen launcher with a built-in M3U/XMLTV IPTV player, 4K slideshow wallpapers, live dashboards, Google Calendar sync, and 33 languages. Also works on Android phones, tablets, and TV boxes.**
 
-Built with Kotlin and Jetpack Compose. Compatible with Android 8.0+ (Android TV, Google TV, TV boxes, and mobile phones/tablets).
+Latest version: **v6.11** (Build 86 • `8.25 MB` compact APK) • Built with Kotlin and Jetpack Compose for Android 8.0+ • Downloader Code: **`8829018`**
 
-![Salsa TV Launcher home screen on Android TV](docs/screenshots/home.jpg)
+![Salsa TV Launcher v6.11 home screen on Android TV](docs/screenshots/home.jpg)
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4.svg?style=for-the-badge&logo=jetpackcompose)](https://developer.android.com/jetpack/compose)
+
+[Download APK v6.11](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk) • [Features](#features) • [What's New in v6.11](#whats-new-in-v611) • [Installation](#installation) • [Screenshots](#screenshots) • [FAQ](#frequently-asked-questions) • [Changelog](CHANGELOG.md)
 
 </div>
 
@@ -25,101 +28,111 @@ Built with Kotlin and Jetpack Compose. Compatible with Android 8.0+ (Android TV,
 
 ## Features
 
-Most smart TV home screens are crowded with promotional banners, video auto-previews, and sponsored rows. Salsa TV Launcher is an ad-free launcher: it shows no ads of its own and includes no analytics or tracking SDKs. It combines everyday TV and mobile tools in one lightweight hub.
+Most smart TV home screens are crowded with promotional banners, video auto-previews, and sponsored rows. **Salsa TV Launcher** is a clean, **ad-free Android TV and Google TV launcher** with zero analytics or tracking SDKs. It combines everyday TV, IPTV, streaming, gaming, and mobile tools in one fast, lightweight hub (**`8.25 MB`**).
 
-1. **IPTV Player with Favorites**: Multi-playlist M3U and XMLTV EPG player with one-click favorites on Home, numeric `0–9` channel zapping, and smart error recovery (`Next Channel` plus 15-second auto-retry). Pressing `OK` three times on the empty IPTV card unlocks a hidden gift.
-2. **YouTube TV (TV and Mobile)**: Full YouTube TV Leanback experience in both TV Mode and Mobile Mode, with `SurfaceView` and H.264 stability, transparent overlays, and names in 32 languages. In Mobile Mode, a transparent bottom-right D-Pad and Back overlay hides during playback and leaves the bottom 15% clear for **Skip Ad** and player controls.
-3. **Downloader**: Fast APK and file downloader, localized in all 32 languages (for example **Downloader** and **داونلودر**), with one-click APK installation and saving to `Downloads`.
-4. **Live Store**: Online app catalog with no hardcoded bundled app lists. It includes web browsers, social media, players, and utilities across 9 categories.
-5. **Four Gaming Portals and Web Bookmarks**: Play HTML5 web games with virtual mouse support on CrazyGames, Poki, Playhop, and EasyGames (`easy-games.io`). Web bookmarks include TechnoBaldy, YouTube Kids TV, Google, and custom sites, with auto-fetched high-resolution icons and automatic keyboard triggers on input fields.
+1. **IPTV Player with Favorites & EPG**: Multi-playlist M3U and XMLTV EPG player with one-click favorites on Home, numeric `0–9` channel zapping, and smart error recovery (`Next Channel` plus 15-second auto-retry). Pressing `OK` three times on the empty IPTV card unlocks a hidden gift.
+2. **YouTube TV (TV and Mobile)**: Full YouTube TV Leanback experience in both TV Mode and Mobile Mode, with `SurfaceView` and H.264 stability, transparent overlays, and localized labels across **33 languages**. In Mobile Mode, a transparent bottom-right D-Pad and Back overlay hides during playback and leaves the bottom 15% clear for **Skip Ad** and player controls.
+3. **Built-in APK Downloader**: Fast APK and file downloader localized in all **33 languages** (for example **Downloader** and **داونلودر**), with one-click APK installation and saving to `Downloads`.
+4. **Live App Store**: Online app catalog with no hardcoded bundled app lists. Includes web browsers, social media, media players, and utilities across 9 categories.
+5. **Four Web Gaming Portals & Bookmarks**: Play HTML5 web games with virtual mouse support on CrazyGames, Poki, Playhop, and EasyGames (`easy-games.io`). Web bookmarks include TechnoBaldy, YouTube Kids TV, Google, and custom sites, with auto-fetched high-resolution icons and automatic keyboard triggers on input fields.
 6. **AdGuard DNS Shield**: Local VPN-based DNS filter with two modes: **Ads & Trackers Blocking** and **PIN-Protected Family Mode**. External websites, YouTube, and gaming portals may still show their own third-party ads.
-7. **Voice Search and Fuzzy Search**: Searches installed apps, IPTV channels, Store entries, and web or YouTube queries at the same time, across 32-language scripts, with typo-tolerant matching.
-8. **Notifications, Reminders & Google Calendar Center**: Open directly from the Top Bar bell icon to browse Month, 24-hour Full Day, and Upcoming Reminders views. Create or edit events with an optional **Linked Alarm** (exact alarm notification and on-screen ringing banner) or save as **Event Only**, sync each user profile's own Google Calendar (via device Android Calendar or a private HTTPS `.ics` feed), auto-add missing Google Religious and National Holidays by country, and hide or restore holidays and categories without deleting them.
+7. **Voice Search & Fuzzy Universal Search**: Searches installed apps, IPTV channels, Store entries, and web or YouTube queries simultaneously across **33-language** scripts with typo-tolerant matching.
+8. **Notifications, Reminders & Auto Google Calendar Sync**: Open directly from the Top Bar bell icon to browse full-screen Month, 24-hour Day, and Upcoming Reminders views with full RTL support. Create or edit events with an optional **Linked Alarm** (exact alarm notification, ringing banner, unified alert volume slider, and remote Left/Right dismissal) or save as **Event Only**. Automatically syncs each profile's Google Calendar every 15 minutes (via device Android Calendar or private HTTPS `.ics` feed), auto-adds Google Religious and National Holidays by country, and supports hiding or restoring categories without deleting them.
+9. **Custom News Sources Manager (RSS / Atom)**: Manage per-language news feeds directly from the News Center—toggle or rename defaults, add one-tap curated suggestions, localize regional feeds, or add/edit/delete custom RSS/Atom sources with URL validation and one-tap reset.
+10. **First-Install Setup Wizard (33 Languages)**: Guided onboarding on fresh installs (and re-openable anytime from **Settings > Essentials**) displaying the active dynamic main background dimmed by **50%** with translucent window and inner control blocks at **80% visibility**, collapsed system-default language picker, Default Launcher step with landscape-only **Launcher Manager** reveal fallback, inline 2-column Favorite Channels picker, and Google Calendar/holiday defaults.
 
-> See the full release history from v3.1 to v6.07 in [CHANGELOG.md](CHANGELOG.md) and on [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> See the full release history from v3.1 to **v6.11** in [CHANGELOG.md](CHANGELOG.md) and on [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
-### What's New in v6.07
+---
 
-* **GitHub-Hosted Section Intro Music**: On-demand MP3 intros hosted on GitHub (keeping the compact ~7.8 MB APK size) with HTTPS & MP3 validation, local caching, and silent offline fallback when opening **Weather**, **News**, **Economy**, and **Sports**.
-* **Mobile Leading Page & Screensaver Audio Coordination**: Intros now play cleanly when opening or revisiting any hub on the **Mobile Leading Page** and stop immediately when swiping away. In **Dashboard Screensaver** (standalone or All-Dashboards cycle) with background music enabled, each section intro plays **first** while ambient music waits, then background music resumes automatically once the intro finishes or fails (skipped when News Voice Reader is on).
-* **Faster Startup & App/Channel Icons**: Streamlined splash hold timings, deferred initial IPTV preload by 1.5s, expanded Coil memory & disk caches across mild memory trims, switched channel/category flows to `WhileSubscribed`, and prioritized TV (Leanback) icons & banners in two-wave parallel warm-up.
+### What's New in v6.11
+
+**Latest release: v6.11 (versionCode 86 • `8.25 MB` compact APK • SHA-256 verified)**
+
+* **Live UI Settings D-Pad Fix & Exit Focus Release (v6.11)**: Fixed D-pad routing inside `LiveUiSettingsOverlay` so UP/DOWN/LEFT/RIGHT/OK respond immediately, removed duplicate animated aurora loops inside the HUD windows, prevented Kids Mode profile-state re-emissions from closing the overlay, and disabled focus retention during exit animations so remote arrows work immediately after closing Live UI Settings.
+* **Full-App TV Remote Focus Recovery & Smooth Navigation (v6.09 & v6.11)**: Returning to Home from **Settings, Weather, Economy, Sports, News, Alerts, Network, IPTV, Universal Search, Profile Switcher, or Live UI Settings** now restores D-pad focus straight to the originating top-bar icon, backed by an instant arrow-key recovery guard on Home. Added RTL-aware Left/Right jumps in Settings, eliminated `FocusRequester` churn, tightened exit transitions, replaced native `PopupWindow` tooltips with a single RTL/LTR-accurate in-tree tooltip, and fixed key-listener ordering in **IPTV Player** and **Alarm** overlays.
+* **Concise Top Menu Labels & Cairo Arabic Tooltips (v6.11)**: Shortened Home top menu labels and tooltips across all **33 languages** (e.g., *Weather*, *Economy*, *Sports*, *News*, *Alerts*, *TV*, *Live UI*, *Settings*), anchored tooltips tightly directly beneath each focused icon regardless of header height, and applied the **Cairo** font for Arabic tooltip labels.
+* **Setup Wizard Backdrop & Opacity Update (v6.08–v6.11)**: Updated the 33-language Setup Wizard to display the active dynamic main background dimmed by **50%** with translucent window and inner control blocks set to **80% visibility** (`alpha = 0.80f`), complete with a collapsed system-default language picker, landscape-only **Launcher Manager** reveal, and an enlarged 2-column Favorite Channels picker.
+* **4K Slideshow Background & Preload-Then-Crossfade Transitions (v6.10)**: Added a **15-minute auto-rotating 4K Slideshow Background** (by category or All) with next-photo prefetch and manual **Next Photo** skip, smooth preload-then-crossfade transitions (`1.5s` main backdrop / `1.1s` dimmed overlays, `250ms` with Reduce Motion), default wallpaper visibility at **80%**, sharp `0dp` borderless black channel/app cards at **50% opacity** with ambient glow, and borderless white Top Bar icons inverting on focus.
+* **Bundled Offline Startup Intro Audio & Section Intros (v6.07–v6.09)**: Bundled `startup_intro.mp3` inside the APK for instant offline launch audio alongside the splash screen (never replaying on alarms or external app returns), paired with on-demand GitHub-hosted MP3 intros for **Weather, News, Economy, and Sports** and intro-first **Screensaver** audio coordination.
+* **News Sources Manager, Economy 12H Candles & Hardened Alarms (v6.08 & v6.10)**: Added custom RSS/Atom feed management in News, live-aggregated **12H OHLC candlestick charts** in Economy, automatic **15-minute background Google Calendar sync**, unified alert volume with remote Left/Right dismissal, hardened background alarms (`SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED`), retired persistent keep-alive notifications, system-driven screensaver timing, and Play Protect release hardening.
 
 ---
 
 ## Home Screen and Customization
 
 * **Clean Home Screen**: The bottom grid has no Edit button. Reorder apps with **Long Press OK** on TV, or with long-press drag in Mobile Mode. The TV cursor parks unobtrusively, and the hero clock shrinks into a compact top bar once rows scroll past `240dp`.
-* **Flat Visual Design**: Flat borders and focus highlights on every screen, card, dialog, and button, with no drop shadows or blur halos.
-* **Layout, Glass, and Color Controls**: Choose top bar icons (**Control Center**, **Direct Settings**, or **Both**) and show or hide top menu labels (hidden by default). Set **Apps Start Position** (6 named levels, default `450`), **3–7 icons per row**, and glassmorphic opacity from 10% to 100%. Also available: **Material You** dynamic colors, **8 per-profile accent shades**, and a **Live UI Settings HUD** on Home.
-* **Multilingual Clock, Date, and Greeting**: The full UI and typography support 32 languages, including Cairo for Arabic and Playpen Sans Arabic and Comic Relief for Kids. Clock options are 12h or 24h, with optional seconds and 3 sizes. Date formats are US or International, plus Arabic Levant and Iraq month names. Greetings can be custom or poetic and change by hour.
-* **Mobile Mode and Quick Access Dock**: Built for Android phones and tablets alongside TVs. Swipe in a vertical Quick Access Dock in landscape, or use a persistent bottom dock in portrait. Optional sideloaded and phone apps appear with frameless icons, and touch drag-to-reorder works directly.
-* **Live Bottom News Ticker (optional)**: Off by default and hidden in Kids Mode. Enable it in Live UI Settings to show a smooth, edge-to-edge ticker on Home. It cycles through color-coded **Breaking News**, **Economy** (stock indices, 4 forex and 4 crypto or metals with green and red trend arrows, and economic calendar events with country flags), **Sports** (football headlines and the latest 3 matches per league with club crests), and **Weather** (bulletin and 5-day forecast with mini icons). D-pad and touch scrolling remain unobstructed.
+* **Flat Visual Design & Sharp Cards**: Flat borders and focus highlights on every screen, card, dialog, and button with no drop shadows or blur halos. App and channel cards default to sharp `0dp` borderless corners with black card backgrounds at `50%` opacity and dynamic ambient glow.
+* **Layout, Glass, Wallpaper Slideshow & Color Controls**: Borderless white Top Bar icons invert cleanly to white background with black icon on focus, with concise labels positioned tightly underneath. Choose Top Bar icons (**Control Center**, **Direct Settings**, or **Both**), **Apps Start Position** (6 levels, default `450`), **3–7 icons per row**, glassmorphic opacity (`10%–100%`), **4K Slideshow Background** (15-min rotation + manual skip), default **80% wallpaper visibility**, **Material You** dynamic colors, **8 per-profile accent shades**, and the **Live UI Settings HUD**.
+* **Multilingual Clock, Date, and Greeting (33 Languages)**: Full UI and typography across **33 languages**, including **Cairo** for Arabic (supporting both LTR Arabic and RTL Arabic) and **Playpen Sans Arabic** / **Comic Relief** for Kids. Clock options are 12h or 24h with optional seconds and 3 sizes; date formats are US or International plus Levant/Iraq month names; greetings change by hour or stay custom.
+* **Mobile Mode and Quick Access Dock**: Built for Android phones and tablets alongside TVs. Swipe in a vertical Quick Access Dock in landscape, or use a persistent bottom dock in portrait. Optional sideloaded and phone apps appear with frameless icons and direct touch drag-to-reorder.
+* **Live Bottom News Ticker (optional)**: Off by default and hidden in Kids Mode. Enable it in Live UI Settings to show a smooth edge-to-edge ticker cycling through **Breaking News**, **Economy** (stock indices, 4 forex, 4 crypto/metals with trend arrows, and economic calendar events with flags), **Sports** (football headlines and latest 3 matches per league with club crests), and **Weather** (bulletin and 5-day forecast).
 
 ---
 
 ## Performance
 
-* **Fast Parallel Preloading**: App packages, icons, and banners are decoded concurrently across multi-core CPUs at startup, so the launch stays responsive.
-* **Smooth 60fps Transitions**: Hardware `graphicsLayer` focus transitions take 110ms, and lightweight radial ambient gradients keep scrolling smooth even on entry-level TV boxes.
-* **Compact Build (about ~7.8 MB)**: R8 code shrinking, WebP banner optimization, and no unused assets keep the install small. The app runs no background analytics or tracking services.
+* **Fast Parallel Preloading**: App packages, icons, and banners are decoded concurrently across multi-core CPUs at startup, prioritizing Leanback TV icons/banners in Wave 1 while deferring initial IPTV preload for instant Home responsiveness.
+* **Smooth 60fps Transitions**: Hardware `graphicsLayer` focus transitions, tightened page exits, in-tree Top Bar tooltips, and lightweight radial ambient gradients keep scrolling fluid even on budget TV boxes.
+* **Compact Build (`8.25 MB`)**: R8 code shrinking, WebP banner optimization, and zero unused assets keep the APK tiny with no background analytics or tracking services.
 
 ---
 
 ## Screensaver and Ambient Sleep Mode
 
-* **External Handover (`Disabled`)**: Releases `FLAG_KEEP_SCREEN_ON` so your Android TV's system screensaver or an external ambient app takes over.
-* **Built-In Ambient Sleep (`Enabled`)**: The default timeout is 10 minutes, with options of 2, 5, 10, 15, and 30 minutes and an instant Live Preview. Five modes are available:
-  * **Clock Mode (8 themes)**: Classic Minimalist, Emerald Aurora Reflection (mirrored clock and weather pills), Tech Activity Rings (RAM, storage, and CPU telemetry), Royal Gold Chronograph (sweeping hands, telemetry sub-dials, and a translucent crown watermark), and 4 Kids Kawaii Alarm themes matched to the Kids Mode backgrounds.
-  * **4K Wallpaper and Info**: A 45-degree corner gradient shows 4K nature or Aurora backdrops (9 Aurora palettes) with the clock, date, and greeting.
-  * **Cinematic Video and Local USB Playback (`m.youtube.com` and `Media3`)**: 5 ambient video presets, custom YouTube URLs or IDs, cached official YouTube titles in the app language, and local or USB video files through the Storage Access Framework (SAF).
-  * **Photo Slideshow**: Plays custom storage or USB folders, selected images, or 4K packs. Motion options are Ken Burns, Gentle Zoom, and Static. There are 6 transitions, 7 particle overlays (Snow, Fireflies, Rain, Autumn Leaves, Sakura, Stars, Bokeh), background music or MP3, and night dimming.
-  * **Smart Info Dashboards and Broadcast Text (12 themes)**: Auto-cycles Weather, News, Economy, and Sports dashboards, or shows 12 animated Broadcast Text backdrops (Aurora Silk, Synthwave 80s, Cosmic Orbit, Royal Arabesque, Audio Equalizer, Crystal Prism, and 6 classics) with a TTS Voice Reader and calm music tracks.
+* **System-Driven Screensaver (`Disabled` / External Handover)**: Aligns cleanly with Android TV's system screensaver selection and timeout by releasing `FLAG_KEEP_SCREEN_ON`.
+* **Built-In Ambient Sleep (`Enabled`)**: Default timeout is 10 minutes (options: 2, 5, 10, 15, 30 min) with instant Live Preview. Five modes are available:
+  * **Clock Mode (8 themes)**: Classic Minimalist, Emerald Aurora Reflection, Tech Activity Rings (RAM/storage/CPU telemetry), Royal Gold Chronograph, and 4 Kids Kawaii Alarm themes matched to Kids Mode backgrounds.
+  * **4K Wallpaper and Info**: 45-degree corner gradient showcasing 4K nature or Aurora backdrops (9 palettes) with preload-then-crossfade transitions, clock, date, and greeting.
+  * **Cinematic Video and Local USB Playback (`m.youtube.com` & `Media3`)**: 5 ambient video presets, custom YouTube URLs/IDs, localized cached YouTube titles, and local/USB videos via Storage Access Framework (SAF).
+  * **Photo Slideshow**: Custom storage/USB folders, selected images, or 4K packs with Ken Burns, Gentle Zoom, or Static motion, 6 transitions, 7 particle overlays (Snow, Fireflies, Rain, Autumn Leaves, Sakura, Stars, Bokeh), background music/MP3, and night dimming.
+  * **Smart Info Dashboards & Broadcast Text (12 themes)**: Auto-cycles Weather, News, Economy, and Sports dashboards (intro-first audio coordination), or displays 12 animated Broadcast Text backdrops with TTS Voice Reader and calm music tracks.
 
 ---
 
 ## Profiles, Kids Mode, and Privacy Controls
 
-* **Multi-User Profiles**: Each user has separate preferences for accent color, wallpaper, screensaver, language, IPTV playlists and favorites, weather city and units, and sports favorites. Each profile also sets Open, PIN-Locked, or Hidden access for Apps, Games, Web, IPTV, Notifications, Settings, and Live UI.
-* **Kids Mode with Mandatory PIN**: Four themes are available: Rainbow Unicorn, Magic Garden, Space Explorer, and Dino Jungle (1920×1080 GitHub themes). A **Kids Double-Tap (`2×`)** guard protects restricted buttons, sound effects are playful, and Family Protection DNS locks automatically.
-* **PINs and Admin Recovery**: There is no default PIN (the old `1234` was removed). Creating a PIN requires entering it twice. Optional settings include a Profile Entry Lock, encrypted JSON backup and restore (with password protection or PIN exclusion), and a `Main` Admin **Master PIN** for recovery.
-* **App Storage Manager and 10 System Shortcuts**: View user apps sorted by APK size (MB), uninstall unused apps, and open Wi-Fi, Ethernet, Display, Sound, Date and Time, Developer Options, System Settings, App Info, Storage Manager, and **Launcher Manager (Local ADB)**.
+* **Multi-User Profiles**: Separate preferences per profile for accent color, wallpaper/slideshow, screensaver, language, IPTV playlists & favorites, weather city & units, Google Calendar sync, and sports favorites. Control Open, PIN-Locked, or Hidden access per section (Apps, Games, Web, IPTV, Notifications, Settings, Live UI).
+* **Kids Mode with Mandatory PIN**: Four 1920×1080 GitHub themes (Rainbow Unicorn, Magic Garden, Space Explorer, Dino Jungle), **Kids Double-Tap (`2×`)** protection, playful sound effects, and automatic Family Protection DNS lock.
+* **PINs and Admin Recovery**: No default PIN. Creating a PIN requires double entry. Includes optional Profile Entry Lock, encrypted JSON backup/restore, and a `Main` Admin **Master PIN** for recovery.
+* **App Storage Manager & 10 System Shortcuts**: User apps sorted by APK size (MB), one-tap uninstall, plus direct shortcuts to Wi-Fi, Ethernet, Display, Sound, Date & Time, Developer Options, System Settings, App Info, Storage Manager, and **Launcher Manager (Local ADB)**.
 
-> **Important note on Kids and Family Protection Mode**: Exiting Family Protection Mode inside the launcher requires your 4-digit PIN. However, a launcher alone cannot stop a child from leaving through another installed app or the system Home button. To prevent that, set Salsa TV Launcher as the device's **Default Home App** and also lock **System Settings** (or other launchers and browsers) with the App Lock PIN.
+> **Important note on Kids and Family Protection Mode**: Exiting Family Protection Mode inside the launcher requires your 4-digit PIN. To prevent children from leaving through another app or the system Home button, set Salsa TV Launcher as the device's **Default Home App** and lock **System Settings** (or other launchers/browsers) with the App Lock PIN.
 
 ---
 
 ## Integrated Live Dashboards
 
-Open these from the Top Bar or the Dashboard screensaver:
+Open these from the Top Bar (with concise labels and instant focus recovery on exit) or from the Dashboard Screensaver:
 
-* **Live Weather**: A 4-stage landscape reveal starts with an animated sky, then swipe up to show forecast cards. Includes portrait mode, a 7-day forecast, hourly metrics, direct city search, and GPS city detection, with °C or °F.
-* **Live News Center**: Full-card editorial layout across 5 deduplicated categories in 32 languages, with an optional News Voice Reader (TTS).
-* **Economic Dashboard**: Live market indicators, currencies, and financial indices in a clean TV layout.
+* **Live Weather**: 4-stage landscape reveal starting with an animated sky, swipe up for forecast cards, portrait mode, 7-day forecast, hourly metrics, direct city search, GPS city detection, and °C/°F.
+* **Live News Center**: Full-card editorial layout across 5 deduplicated categories in **33 languages**, built-in **News Sources Manager** (custom RSS/Atom feeds, suggestions, regional localization), and optional TTS Voice Reader.
+* **Economic Dashboard**: Live market indicators, currencies, financial indices, and real-time aggregated **12H OHLC candlestick charts** from 4H bars in a clean TV layout.
 * **9-Sport Live Sports Hub (365Scores)**: Live scores, win probabilities, standings, top players, headlines, and dynamic arena backgrounds for Football, Basketball, Tennis, Handball, Volleyball, American Football, Ice Hockey, Baseball, and Rugby.
-* **Notifications & Google Calendar**: Full Month, 24-hour Day, and Upcoming Reminders planner accessible from the Top Bar, supporting event-linked alarms, per-profile Google Calendar sync, automatic Google Religious & National Holidays, and non-destructive hiding from settings.
+* **Notifications & Google Calendar**: Full Month (scaled cleanly for TV), 24-hour Day, and Upcoming Reminders planner with full RTL support, event-linked alarms, automatic **15-minute background Google Calendar sync**, Google Religious & National Holidays, and non-destructive hiding.
 
 ---
 
 ## Security and Permissions
 
-Salsa TV Launcher contains **no analytics or tracking SDKs** and follows strict on-device privacy practices:
+Salsa TV Launcher contains **no analytics or tracking SDKs**, is hardened for Google Play Protect compatibility, and enforces strict on-device privacy:
 
-* **HTTPS by default** (`network_security_config.xml`): Cleartext HTTP is disabled globally (`cleartextTrafficPermitted="false"`), with only narrowly scoped legacy exceptions where needed.
-* **WebView Safe Browsing**: Google Safe Browsing is active in embedded WebViews (`EnableSafeBrowsing=true`), with metrics opt-out (`MetricsOptOut=true`).
-* **Verified OTA updates**: `AppUpdateManager` checks `version.json` and GitHub Releases. Before installing an update, it verifies the **SHA-256 checksum**, the **package name**, and the matching **APK signing certificate**.
-* **No broad storage or media permissions** (no `MANAGE_EXTERNAL_STORAGE` and no `READ_MEDIA_*`): Wallpapers, slideshows, videos, and audio use Android's zero-permission **Photo Picker** and the **Storage Access Framework (SAF)**. Downloads are saved to `Downloads` through MediaStore on Android 10+.
+* **HTTPS by default** (`network_security_config.xml`): Cleartext HTTP is disabled globally (`cleartextTrafficPermitted="false"`).
+* **WebView Safe Browsing**: Enabled inside embedded WebViews (`EnableSafeBrowsing=true`) with metrics opt-out (`MetricsOptOut=true`).
+* **Verified OTA updates**: `AppUpdateManager` checks `version.json` and GitHub Releases, verifying **SHA-256 checksum**, **package name**, and matching **APK signing certificate** before installing.
+* **Minimal permissions**: No `MANAGE_EXTERNAL_STORAGE`, no `READ_MEDIA_*`, no `SYSTEM_ALERT_WINDOW`, and no `USE_EXACT_ALARM`. Media selection uses Android's zero-permission **Photo Picker** and **Storage Access Framework (SAF)**; downloads save to `Downloads` via MediaStore on Android 10+.
 
 | Permission | Why It Is Needed |
 | :--- | :--- |
 | `INTERNET` & `ACCESS_NETWORK_STATE` | Streaming IPTV channels, loading Weather, News, Economy, and Sports dashboards, the Store catalog, and GitHub OTA updates. |
-| `ACCESS_COARSE_LOCATION` | Optional city-level location for the local Weather widget and dashboard. No fine GPS tracking. |
-| `RECORD_AUDIO` | Optional. Used only when you start **Voice Search** to search apps, IPTV channels, or the web by voice. |
-| `REQUEST_INSTALL_PACKAGES` | Used only when you explicitly install an APK through the Downloader, the Store, or the GitHub OTA Updater. |
-| `REQUEST_DELETE_PACKAGES` | Used only when you explicitly tap **Uninstall** in App Storage Manager or App Management. |
-| `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | Used only when you enable the local **AdGuard DNS / Family Protection Shield**, which routes DNS queries to AdGuard DNS without external servers. |
-| `RECEIVE_BOOT_COMPLETED` | Starts the launcher and restores the optional DNS Shield after a device restart. |
-| `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, & `VIBRATE` | Optional. Used only when you attach a reminder alarm to a calendar event so alerts fire on time. |
-| `READ_CALENDAR` & `WRITE_CALENDAR` | Optional. Used only when a user profile connects its own Android Google Calendar account to view, sync, or create events. |
+| `ACCESS_COARSE_LOCATION` | Optional city-level location for local Weather and region-aware defaults. No fine GPS tracking. |
+| `RECORD_AUDIO` | Optional. Used only when starting **Voice Search** for apps, IPTV channels, or the web. |
+| `REQUEST_INSTALL_PACKAGES` | Used only when explicitly installing an APK via Downloader, Store, or GitHub OTA Updater. |
+| `REQUEST_DELETE_PACKAGES` | Used only when explicitly tapping **Uninstall** in App Storage Manager or App Management. |
+| `FOREGROUND_SERVICE` & `BIND_VPN_SERVICE` | Used only when enabling the local **AdGuard DNS / Family Protection Shield**, routing DNS locally to AdGuard DNS. |
+| `RECEIVE_BOOT_COMPLETED` | Starts the launcher, restores the optional DNS Shield, and reschedules event alarms after device reboot. |
+| `POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, & `VIBRATE` | Optional. Used only when attaching a reminder alarm to a calendar event so alerts fire reliably on time. |
+| `READ_CALENDAR` & `WRITE_CALENDAR` | Optional. Used only when a profile connects its Android Google Calendar account to view, sync, or create events. |
 
 ---
 
@@ -129,7 +142,7 @@ Salsa TV Launcher contains **no analytics or tracking SDKs** and follows strict 
 
 | Home Screen and Ambient Glow | 4K Wallpaper and Custom Photos |
 | :---: | :---: |
-| ![Salsa TV Launcher home screen with ambient glow](docs/screenshots/home_screen.png) | ![4K wallpaper grid in Salsa TV Launcher](docs/screenshots/wallpaper_grid.png) |
+| ![Salsa TV Launcher v6.11 home screen with ambient glow](docs/screenshots/home_screen.png) | ![4K wallpaper grid in Salsa TV Launcher](docs/screenshots/wallpaper_grid.png) |
 
 | Integrated IPTV Player | App Store |
 | :---: | :---: |
@@ -169,15 +182,17 @@ Salsa TV Launcher contains **no analytics or tracking SDKs** and follows strict 
 
 ## Installation
 
-> **Platform note**: Salsa TV Launcher runs natively on **Android TV, Google TV, and TV boxes** with D-pad remote navigation. It also supports **Android phones and tablets** through Mobile Mode, which offers touch drag-to-reorder, Portrait, Landscape, and Auto orientation, frameless mobile app icons, and a bottom dock (portrait) or swipe-in Quick Access Dock (landscape). TV-only tools, such as the local ADB `Launcher Manager` and remote-control shortcuts, are for TV devices. On phones and tablets, set the default launcher in the standard Android Home settings.
+> **Platform note**: Salsa TV Launcher runs natively on **Android TV, Google TV, and TV boxes** with smooth D-pad remote navigation. It also supports **Android phones and tablets** through Mobile Mode (touch drag-to-reorder, Portrait/Landscape/Auto orientation, frameless icons, bottom dock, and swipe-in Quick Access Dock).
 
-### Option 1: Direct APK download
+### Option 1: Direct APK download (v6.11)
 
-Download the latest APK to your Android TV or mobile device:
+Download the latest compact release APK (**`v6.11`**, `8.25 MB`):
 
-👉 **[Download the latest Salsa TV Launcher APK](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**
+👉 **[Download Salsa TV Launcher v6.11 APK](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**
 
 👉 **Downloader short link (AFTVnews code `8829018`)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(third-party Downloader URL shortener)*
+
+**SHA-256 Checksum (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
 
 ### Option 2: Install via ADB
 
@@ -193,10 +208,10 @@ adb install -r salsa-tv-launcher.apk
 
 Use the built-in **Launcher Manager** over local ADB, without an external PC:
 
-1. Open **Settings > System & TV Shortcuts** inside Salsa TV Launcher and select **Launcher Manager**. On mobile, use **Set / Change Default Launcher** in Android Home settings.
+1. Open **Settings > System & TV Shortcuts** and select **Launcher Manager** (on mobile, use **Set / Change Default Launcher** in Android Home settings).
 2. Follow the 3-step TV wizard: enable **Developer Options and USB/Network Debugging**, tap **Connect** (approve *"Always allow"* once on your TV), then tap **Set as HOME**.
 
-The app shows a safety warning before it disables the stock launcher. You can restore the stock launcher at any time with one tap.
+The app shows a safety warning before disabling the stock launcher, and you can restore it anytime with one tap.
 
 ---
 
@@ -204,20 +219,42 @@ The app shows a safety warning before it disables the stock launcher. You can re
 
 | Remote Key | Action |
 | :--- | :--- |
-| **D-pad arrows** | Fast navigation across apps, channels, and settings. |
+| **D-pad arrows** | Instant, smooth navigation with automatic focus recovery after exiting any screen or overlay. |
 | **OK / D-pad center** | Launch the selected app or play an IPTV channel. |
-| **Long Press OK** | Opens the App and Channel Management menu: reorder, PIN lock, hide, move to Games, App Info, and uninstall. |
-| **Number keys (`0–9`)** | **Quick channel zap**: jump to any IPTV channel number from Home, the Channel Browser, or the Player. Press `OK` to confirm and `Back` to edit. |
-| **Menu (`☰`)** | Context-aware: opens **Settings** on Home, **IPTV Settings** in IPTV (where `INFO` or `GUIDE` toggles the player overlay), and **Virtual Mouse Mode** in Web Portals and Games. |
-| **Settings key (`KEYCODE_SETTINGS`)** | Opens the Quick Control Center or goes directly to Settings, depending on your Top Bar icon preference. |
-| **Back** | Returns to the previous screen, or stays on Home without exiting to the OS. |
-| **Double-tap (`2×`)** | **Kids Mode protection**: the first press on Settings, Menu, Profiles, IPTV, or Long-Press `OK` shows a 2-second hint. A second press within 2 seconds opens the PIN dialog. |
+| **Long Press OK** | Opens App and Channel Management: reorder, PIN lock, hide, move to Games, App Info, and uninstall. |
+| **Number keys (`0–9`)** | **Quick channel zap**: jump to any IPTV channel number from Home, Channel Browser, or Player (`OK` confirms, `Back` edits). |
+| **Menu (`☰`)** | Context-aware: opens **Settings** on Home, **IPTV Settings** in IPTV (`INFO`/`GUIDE` toggles player overlay), and **Virtual Mouse Mode** in Web Portals and Games. |
+| **Settings key (`KEYCODE_SETTINGS`)** | Opens Quick Control Center or goes directly to Settings, depending on your Top Bar icon preference. |
+| **Back** | Returns to the previous screen (restoring focus to the originating icon), or stays on Home without exiting to the OS. |
+| **Double-tap (`2×`)** | **Kids Mode protection**: first press on restricted actions shows a 2-second hint; second press within 2 seconds opens the PIN dialog. |
+
+---
+
+## Frequently Asked Questions
+
+### What is the latest version of Salsa TV Launcher?
+The latest stable release is **v6.11** (Build 86, `8.25 MB` compact APK), featuring full-app remote focus recovery, Live UI Settings D-pad fixes, concise top menu labels with Cairo Arabic tooltips, a 50%-dimmed Setup Wizard with 80%-visible blocks, and 4K Slideshow backgrounds.
+
+### Is Salsa TV Launcher completely free and ad-free?
+Yes. Salsa TV Launcher is free, shows no ads of its own, and includes zero analytics or tracking SDKs. It also offers an optional local **AdGuard DNS Shield** for system-wide ad/tracker blocking and Family Mode.
+
+### Does Salsa TV Launcher support IPTV (M3U & XMLTV EPG)?
+Yes. It includes a built-in multi-playlist M3U player with XMLTV EPG, one-click Home favorites, `0–9` numeric channel zapping, and smart 15-second auto-retry error recovery.
+
+### How do I install Salsa TV Launcher on Android TV or Google TV using Downloader?
+Install the Downloader app on your TV, enter code **`8829018`** (or open `https://aftv.news/8829018`), and install **Salsa TV Launcher v6.11**. You can also download the APK directly from [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest) or install it via ADB.
+
+### Does it work on Android phones and tablets as well as TV boxes?
+Yes. **Mobile Mode** adapts the layout with touch drag-to-reorder, Portrait/Landscape/Auto orientation, frameless icons, a bottom dock in portrait, and a swipe-in Quick Access Dock in landscape.
+
+### How many languages are supported?
+Salsa TV Launcher supports **33 languages** with localized UI, voice/fuzzy search, News feeds, Setup Wizard, and documentation, including both LTR Arabic and RTL Arabic with Cairo typography.
 
 ---
 
 ## Tech Stack
 
-* **Language & Source Breakdown**: [Kotlin](https://kotlinlang.org/) (~71.8% Kotlin, ~28.1% Android XML resources, ~0.1% Gradle Kotlin DSL — no Python in the app itself; `scripts/` contains only offline Python helpers for generating translated README files)
+* **Language**: [Kotlin](https://kotlinlang.org/) (Android XML resources + Gradle Kotlin DSL; offline Python scripts in `scripts/` are used only for docs generation)
 * **UI framework**: [Jetpack Compose (Material 3)](https://developer.android.com/jetpack/compose)
 * **Architecture**: MVVM with Coroutines and StateFlow
 * **Image loading**: [Coil](https://coil-kt.github.io/coil/)
@@ -233,8 +270,10 @@ Salsa TV Launcher is free. For support, questions, or suggestions, email [osamas
 
 ## License and Copyright
 
-Designed and developed by **© Osama Salsa**. This repository hosts the official compiled release APK, multilingual documentation, the changelog, screenshots, and verified OTA auto-update manifests (`version.json`).
+Designed and developed by **© Osama Salsa**. This repository hosts the official compiled release APK (`v6.11`), multilingual documentation across 33 languages, changelog, screenshots, and verified OTA auto-update manifests (`version.json`).
+
+**Keywords**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `android-tv-box`, `downloader-8829018`, `4k-slideshow-wallpaper`, `kotlin`, `jetpack-compose`, `kids-mode`, `adguard-dns`, `salsa-tv-launcher`
 
 <div align="center">
-  <sub>Made for a clean, fast, ad-free launcher experience worldwide.</sub>
+  <sub>Made for a clean, fast, ad-free Android TV & mobile launcher experience worldwide — Latest release: v6.11.</sub>
 </div>

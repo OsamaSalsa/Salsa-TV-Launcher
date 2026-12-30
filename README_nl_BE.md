@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – TV-launcher
+# Salsa – TV-launcher (v6.11)
 
 **Reclamevrije Android TV-launcher en startscherm met ingebouwde IPTV-speler, mediacenter en Google TV-ondersteuning. Werkt eveneens op Android-smartphones en -tablets.**
 
@@ -12,7 +12,8 @@ Gebouwd met Kotlin en Jetpack Compose. Compatibel met Android 8.0+ (Android TV, 
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -28,21 +29,25 @@ Gebouwd met Kotlin en Jetpack Compose. Compatibel met Android 8.0+ (Android TV, 
 De meeste smart-tv-startschermen staan vol met reclamebanners, automatische videovoorvertoningen en gesponsorde rijen. Salsa TV Launcher is een advertentievrije launcher: hij toont geen eigen advertenties en bevat geen analyse- of tracking-SDK's. Het combineert uw dagelijkse tv- en mobiele tools in één lichte hub.
 
 1. **IPTV-speler met favorieten**: Speler met ondersteuning voor meerdere M3U-afspeellijsten en XMLTV EPG met favorieten in 1 klik op het startscherm, numeriek zappen 0–9 en slim foutenherstel (Volgend kanaal plus 15 seconden automatisch opnieuw proberen). Driemaal op OK drukken op de lege IPTV-kaart ontgrendelt een verborgen geschenk.
-2. **YouTube TV (TV en Mobiel)**: Volledige YouTube TV Leanback-ervaring in zowel tv- als mobiele modus, met SurfaceView- en H.264-stabiliteit, transparante overlays en namen in 32 talen. In mobiele modus verbergt een transparante D-pad en Terug-overlay rechtsonder zich tijdens het afspelen en blijft de onderste 15% vrij voor Advertentie overslaan en bedieningselementen.
-3. **Downloader**: Snelle APK- en bestandsdownloader gelokaliseerd in 32 talen (bijvoorbeeld Downloader en داونلودر), met 1-klik APK-installatie en direct opslaan in Downloads.
+2. **YouTube TV (TV en Mobiel)**: Volledige YouTube TV Leanback-ervaring in zowel tv- als mobiele modus, met SurfaceView- en H.264-stabiliteit, transparante overlays en namen in 33 talen. In mobiele modus verbergt een transparante D-pad en Terug-overlay rechtsonder zich tijdens het afspelen en blijft de onderste 15% vrij voor Advertentie overslaan en bedieningselementen.
+3. **Downloader**: Snelle APK- en bestandsdownloader gelokaliseerd in 33 talen (bijvoorbeeld Downloader en داونلودر), met 1-klik APK-installatie en direct opslaan in Downloads.
 4. **Live winkel (Live Store)**: Online app-catalogus zonder vast gecodeerde lijsten. Bevat webbrowsers, sociale media, spelers en hulpprogramma's in 9 categorieën.
 5. **Vier gameportalen en webbladwijzers**: Speel HTML5-webgames met virtuele muisondersteuning op CrazyGames, Poki, Playhop en EasyGames (easy-games.io). Webbladwijzers omvatten TechnoBaldy, YouTube Kids TV, Google en aangepaste websites, met automatisch ophalen van pictogrammen in hoge resolutie en automatisch toetsenbord in invoervelden.
 6. **AdGuard DNS-schild**: Lokaal VPN-gebaseerd DNS-filter met twee modi: Blokkeren van advertenties en trackers en met PIN beveiligde gezinsmodus. (Externe websites, YouTube en gameportalen kunnen nog steeds eigen advertenties van derden tonen).
-7. **Spraakgestuurd en fuzzy zoeken**: Zoekt tegelijkertijd in geïnstalleerde apps, IPTV-kanalen, Store-items en web- of YouTube-zoekopdrachten in 32 talen met typfouttolerantie.
+7. **Spraakgestuurd en fuzzy zoeken**: Zoekt tegelijkertijd in geïnstalleerde apps, IPTV-kanalen, Store-items en web- of YouTube-zoekopdrachten in 33 talen met typfouttolerantie.
 8. **Meldingen-, Herinneringen- & Google Agenda-centrum**: Open via het belpictogram in de bovenbalk voor **Maandoverzicht**, **Dagoverzicht (24u)** en **Aankomende herinneringen**. Maak of bewerk afspraken met **Gekoppeld alarm** of **Alleen afspraak**, synchroniseer per profiel een eigen Google Agenda (apparaatagenda of `.ics`-link), voeg automatisch religieuze en nationale feestdagen van Google toe en verberg items zonder te verwijderen.
 
-> Bekijk de volledige releasegeschiedenis van v3.1 tot v6.07 in [CHANGELOG.md](CHANGELOG.md) en op [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Bekijk de volledige releasegeschiedenis van v3.1 tot v6.11 in [CHANGELOG.md](CHANGELOG.md) en op [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
-### Nieuw in v6.07
+### Nieuw in v6.11
 
-* **Sectie-intromuziek gehost op GitHub**: On-demand MP3-intro's via GitHub (houdt de APK compact op ~7,8 MB) met HTTPS- en MP3-controle, lokale cache en stille offline-fallback voor **Weer**, **Nieuws**, **Economie** en **Sport**.
-* **Audiocoördinatie in Mobiele Voorpagina & Schermbeveiliging**: Intro's spelen nu netjes af bij het openen of terugkeren naar de **Mobiele Leading Page** en stoppen direct bij verlaten. In het **Dashboard-schermbeveiliger** met achtergrondmuziek aan speelt de sectie-intro **eerst** terwijl achtergrondmuziek wacht en daarna automatisch start (nieuwsintro overgeslagen als stemlezer actief is).
-* **Snellere opstart en snellere app-/zendericonen**: Kortere splash-wachttijden, 1,5 s uitgestelde initiële IPTV-preload, grotere Coil-geheugen- en schijfcache bij lichte geheugenopschoning en tweegolfs voorladen met voorrang voor TV-iconen.
+Nieuwste stabiele versie: **v6.11** (Build 86 • compacte APK `8,25 MB` • SHA-256 geverifieerd)
+
+* **Live UI-fix & directe afstandsbediening (v6.11)**: D-pad-navigatie in Live UI Settings hersteld, dubbele aurora-lussen verwijderd, onbedoeld sluiten in Kindermodus voorkomen en focus bij sluiten vrijgegeven.
+* **Volledig focusherstel in alle schermen (v6.09 & v6.11)**: Bij terugkeer vanuit Instellingen, Weer, Economie, Sport, Nieuws, Meldingen, Netwerk, IPTV, Zoeken, Profielen of Live UI keert de focus direct terug naar het juiste icoon; interne tooltips zonder `PopupWindow` en herstelde toetsvolgorde in IPTV-speler en alarmen.
+* **Korte menunamen & Cairo-lettertype (v6.11)**: Kortere labels in **33 talen**, strak onder elk gefocust icoon met **Cairo** voor Arabisch.
+* **Installatiewizard (v6.08–v6.11)**: Dynamische hoofdachtergrond **50% verduisterd** met transparante blokken op **80% zichtbaarheid** (`alpha = 0.80f`), compacte taalkeuze, Launcher Manager in liggende stand indien nodig en 2-koloms favorietenkiezer.
+* **4K-diavoorstelling, RSS & synchronisatie (v6.08–v6.10)**: 4K-diavoorstelling elke 15 min met vloeiende overgang, **80% achtergrondzichtbaarheid**, zwarte randloze kaarten (`0dp`, `50%`), **RSS/Atom-bronnenbeheer**, `12H`-grafieken in Economie, automatische Google Calendar-sync elke 15 min, offline opstartgeluid en Play Protect-hardening.
 
 ---
 
@@ -51,7 +56,7 @@ De meeste smart-tv-startschermen staan vol met reclamebanners, automatische vide
 * **Schoon startscherm**: Het onderste raster heeft geen storende bewerkknop. Verplaats apps door lang op OK te drukken op tv of door slepen in mobiele modus. De tv-cursor parkeert onopvallend en de centrale klok krimpt naar een compacte bovenbalk zodra er meer dan 240dp wordt gescrold.
 * **Plat visueel ontwerp**: Strakke platte randen en duidelijke focusmarkeringen op elk scherm, kaart, dialoogvenster en knop, zonder slagschaduwen of wazige halo's.
 * **Bediening van lay-out, glas en kleuren**: Kies pictogrammen voor de bovenbalk (Bedieningspaneel, Directe instellingen of Beide) en toon of verberg labels van het bovenmenu (standaard verborgen). Stel de startpositie van apps in (6 niveaus, standaard 450), 3 tot 7 pictogrammen per rij en glasdekking van 10% tot 100%. Ook beschikbaar: dynamische Material You-kleuren, 8 accenttinten per profiel en een Live UI-instellings-HUD op het startscherm.
-* **Meertalige klok, datum en begroeting**: Volledige gebruikersinterface en typografie in 32 talen, inclusief Cairo voor Arabisch en Playpen Sans Arabic / Comic Relief voor kinderen. Klokopties in 12-uurs of 24-uurs met optionele seconden en 3 formaten. Internationale of Amerikaanse datumnotaties en begroetingen die elk uur wisselen.
+* **Meertalige klok, datum en begroeting**: Volledige gebruikersinterface en typografie in 33 talen, inclusief Cairo voor Arabisch en Playpen Sans Arabic / Comic Relief voor kinderen. Klokopties in 12-uurs of 24-uurs met optionele seconden en 3 formaten. Internationale of Amerikaanse datumnotaties en begroetingen die elk uur wisselen.
 * **Mobiele modus en sneltoegangs-dock**: Ontworpen voor Android-telefoons en -tablets naast televisies. Veeg een verticaal sneltoegangs-dock in liggende modus tevoorschijn of gebruik een vast dock onderaan in staande modus. Apps verschijnen met randloze pictogrammen en ondersteunen direct aanpassen via aanraking.
 * **Live nieuwsticker onderaan (optioneel)**: Standaard uitgeschakeld en verborgen in de kindermodus. Schakel hem in via Live UI-instellingen om een vloeiende balk van rand tot rand te tonen op het startscherm. Wisselt af tussen kleurgecodeerd Laatste nieuws, Economie (aandelenindices, 4 forex- en 4 crypto/metaalparen met groene en rode trendpijlen en economische kalendergebeurtenissen met landsvlaggen), Sport (voetbalkoppen en de laatste 3 wedstrijden per competitie met clubemblemen) en Weer (weerbericht en 5-daagse voorspelling met minipictogrammen). D-pad en aanraaknavigatie blijven ongehinderd.
 
@@ -61,7 +66,7 @@ De meeste smart-tv-startschermen staan vol met reclamebanners, automatische vide
 
 * **Snel parallel vooraf laden**: App-pakketten, pictogrammen en banners worden bij het opstarten gelijktijdig op meerdere CPU-kernen gedecodeerd, waardoor het starten responsief blijft.
 * **Vloeiende overgangen met 60 fps**: Hardwarematige focusovergangen via graphicsLayer duren slechts 110 ms en lichte radiale verlopen zorgen voor soepel scrollen, zelfs op budget tv-boxen.
-* **Compacte build (ongeveer ~7.8 MB)**: R8-codeverkleining, WebP-banneroptimalisatie en het weglaten van ongebruikte bestanden houden de installatie uiterst compact. De app voert op de achtergrond geen analyse- of trackingservices uit.
+* **Compacte build (ongeveer ~8.25 MB)**: R8-codeverkleining, WebP-banneroptimalisatie en het weglaten van ongebruikte bestanden houden de installatie uiterst compact. De app voert op de achtergrond geen analyse- of trackingservices uit.
 
 ---
 
@@ -93,7 +98,7 @@ De meeste smart-tv-startschermen staan vol met reclamebanners, automatische vide
 Open deze via de bovenbalk of via de dashboard-schermbeveiliging:
 
 * **Live weer**: Een 4-fasen liggende weergave begint met een geanimeerde lucht; veeg omhoog om voorspellingskaarten te tonen. Bevat staande modus, 7-daagse voorspelling, uurgegevens, direct zoeken naar steden en GPS-detectie, in °C of °F.
-* **Live nieuwscentrum**: Redactionele lay-out met volledige kaarten in 5 ontdubbelde categorieën in 32 talen, met optionele nieuws-spraaklezer (TTS).
+* **Live nieuwscentrum**: Redactionele lay-out met volledige kaarten in 5 ontdubbelde categorieën in 33 talen, met optionele nieuws-spraaklezer (TTS).
 * **Economisch dashboard**: Realtime marktindicatoren, valutakoersen en financiële indices in een overzichtelijke tv-lay-out.
 * **Live sport-hub voor 9 sporten (365Scores)**: Live tussenstanden, winstkansen, competitiestanden, topscorers, krantenkoppen en dynamische stadionachtergronden voor voetbal, basketbal, tennis, handbal, volleybal, American football, ijshockey, honkbal en rugby.
 * **Meldingen & Google Agenda**: Maand-, 24-uurs dag- en herinneringenplanner vanuit de bovenbalk met gekoppelde alarmen, synchronisatie per profiel, Google-feestdagen en verbergen zonder verwijderen.
@@ -179,6 +184,8 @@ Download de nieuwste APK naar uw Android TV of mobiele apparaat:
 
 👉 **Korte link voor Downloader (AFTVnews-code 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(externe URL-verkorter voor Downloader)*
 
+**SHA-256-controlesom (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+
 ### Optie 2: Installeren via ADB
 
 ```bash
@@ -235,6 +242,22 @@ Salsa TV Launcher is gratis. Voor ondersteuning, vragen of suggesties kunt u een
 
 Ontworpen en ontwikkeld door © Osama Salsa. Deze repository bevat de officiële release-APK, meertalige documentatie, changelog, screenshots en geverifieerde OTA-updatemanifesten (version.json).
 
+## Veelgestelde vragen
+
+### Wat is de nieuwste versie van Salsa TV Launcher?
+De nieuwste versie is **v6.11** (Build 86, `8,25 MB` APK).
+
+### Hoe installeer ik via Downloader?
+Voer code **`8829018`** (of `https://aftv.news/8829018`) in bij Downloader om **v6.11** te installeren.
+
+### Is het gratis, reclamevrij en geschikt voor IPTV?
+Ja, gratis, zonder eigen advertenties of trackers, met M3U/XMLTV EPG en **33 talen**.
+
+**Trefwoorden**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
+
+*Reclamevrije Android TV, Google TV & IPTV Launcher — Nieuwste versie: v6.11 (8,25 MB).*
+
+---
 <div align="center">
   <sub>Gemaakt voor een schone, snelle en advertentievrije tv-ervaring wereldwijd.</sub>
 </div>

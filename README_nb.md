@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – TV-starter
+# Salsa – TV-starter (v6.11)
 
 **Annonsefri startskjerm og appstarter for Android TV med integrert IPTV-spiller, mediesenter og støtte for Google TV. Fungerer også på Android-telefoner og -nettbrett.**
 
@@ -12,7 +12,8 @@ Bygget med Kotlin og Jetpack Compose. Kompatibel med Android 8.0+ (Android TV, G
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -28,21 +29,25 @@ Bygget med Kotlin og Jetpack Compose. Kompatibel med Android 8.0+ (Android TV, G
 De fleste startskjermer på Smart-TV er overfylt med reklamebannere, videoer som spilles av automatisk og sponsede rader. Salsa TV Launcher er helt fri for annonser: den viser ingen egne annonser og inneholder ingen sporings- eller analysebiblioteker. Den samler daglige TV- og mobilverktøy i et lett og lynraskt knutepunkt.
 
 1. **IPTV-spiller med favoritter**: Støtte for flere M3U-spillelister og XMLTV EPG-programguide med ett-klikks favoritter direkte på startskjermen, nummertastbytte 0–9 og smart feilhåndtering (neste kanal pluss automatisk nytt forsøk i 15 sekunder). Tre trykk på OK på et tomt IPTV-kort åpner en hemmelig gave.
-2. **YouTube for TV (TV og mobil)**: Fullverdig YouTube TV Leanback-opplevelse i både TV- og mobilmodus, med SurfaceView- og H.264-stabilitet, gjennomsiktige overlegg og titler på 32 språk. I mobilmodus skjules det gjennomsiktige D-Pad- og Tilbake-overlegget nede til høyre under avspilling og gir 15% ledig plass nederst til hopp over annonse-knappen og kontroller.
-3. **Nedlaster (Downloader)**: Rask nedlaster for APK- og generelle filer, fullt oversatt til 32 språk, med ett-klikks installasjon av APK-pakker og lagring i Nedlastinger-mappen.
+2. **YouTube for TV (TV og mobil)**: Fullverdig YouTube TV Leanback-opplevelse i både TV- og mobilmodus, med SurfaceView- og H.264-stabilitet, gjennomsiktige overlegg og titler på 33 språk. I mobilmodus skjules det gjennomsiktige D-Pad- og Tilbake-overlegget nede til høyre under avspilling og gir 15% ledig plass nederst til hopp over annonse-knappen og kontroller.
+3. **Nedlaster (Downloader)**: Rask nedlaster for APK- og generelle filer, fullt oversatt til 33 språk, med ett-klikks installasjon av APK-pakker og lagring i Nedlastinger-mappen.
 4. **Live Butikk (Live Store)**: Nettbasert appkatalog uten forhåndsdefinerte statiske lister. Inkluderer nettlesere, sosiale medier, mediespillere og verktøy fordelt på 9 kategorier.
 5. **Fire spillportaler og nettbokmerker**: Spill HTML5-nettspill med virtuell musestøtte på CrazyGames, Poki, Playhop og EasyGames (easy-games.io). Nettbokmerker inkluderer TechnoBaldy, YouTube Kids TV, Google og egendefinerte nettsteder med automatisk henting av høyoppløselige ikoner og automatisk tastatur i inndatafelt.
 6. **AdGuard DNS-skjold**: Lokal VPN-basert DNS-filtrering med to moduser: Blokkering av annonser og sporere samt PIN-beskyttet familiemodus. (Eksterne nettsteder, YouTube og spillportaler kan fortsatt vise egne tredjepartsannonser).
-7. **Stemmesøk og smart fuzzy-søk**: Søker samtidig blant installerte apper, IPTV-kanaler, butikkelementer samt nett- og YouTube-forespørsler på tvers av 32 språk med toleranse for skrivefeil.
+7. **Stemmesøk og smart fuzzy-søk**: Søker samtidig blant installerte apper, IPTV-kanaler, butikkelementer samt nett- og YouTube-forespørsler på tvers av 33 språk med toleranse for skrivefeil.
 8. **Senter for Varsler, Påminnelser & Google Kalender**: Åpne fra bjelleikonet i topplinjen for å se **Hel måned**, **Hel dag (24t)** og **Kommende påminnelser**. Opprett eller rediger hendelser med **Tilknyttet alarm** eller **Kun hendelse**, synkroniser hver profils egen Google Kalender (enhetskalender eller `.ics`-lenke), legg automatisk til religiøse og nasjonale helligdager fra Google og skjul uten å slette.
 
-> Se full versjonshistorikk fra v3.1 til v6.07 i [CHANGELOG.md](CHANGELOG.md) og på [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Se full versjonshistorikk fra v3.1 til v6.11 i [CHANGELOG.md](CHANGELOG.md) og på [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
-### Nytt i v6.07
+### Nytt i v6.11
 
-* **GitHub-vertet intromusikk for seksjoner**: På forespørsel-MP3-introer fra GitHub (beholder APK-størrelsen på ~7,8 MB) med HTTPS- og MP3-validering, lokal hurtigbufring og stille frakoblet reserve for **Vær**, **Nyheter**, **Økonomi** og **Sport**.
-* **Lydkoordinering i Mobil-forside og Pauseskjerm**: Introer spilles nå av når du åpner eller vender tilbake til **Mobil-forsiden (Leading Page)** og stopper umiddelbart når du sveiper bort. I **Infopanel-pauseskjermen** med bakgrunnsmusikk på spilles seksjonsintroen **først** mens bakgrunnsmusikken venter og starter automatisk etterpå (nyhetsintro hoppes over når taleoppleser er aktiv).
-* **Raskere oppstart og raskere app-/kanal-ikoner**: Kortere ventetider på startskjermen, 1,5 s utsatt IPTV-forhåndslasting, større Coil-minne- og diskhurtigbuffer og to-bølgers ikonforhåndslasting med prioritet for TV-ikoner.
+Siste stabile versjon: **v6.11** (Build 86 • kompakt APK `8,25 MB` • SHA-256 bekreftet)
+
+* **Live UI-fiks & umiddelbar fjernkontroll (v6.11)**: Rettet D-pad i Live UI Settings, fjernet dupliserte nordlysløkker, hindret utilsiktet lukking i barnemodus og slapp fokus ved lukking.
+* **Fokusgjenoppretting i hele appen (v6.09 & v6.11)**: Når du forlater Innstillinger, Vær, Økonomi, Sport, Nyheter, Varsler, Nettverk, IPTV, Søk, Profiler eller Live UI, går fokus rett tilbake til opprinnelig ikon; innebygde verktøytips uten `PopupWindow` og rettet tastereplikk i IPTV-spiller og alarmer.
+* **Korte menynavn & Cairo-skrift (v6.11)**: Kortere toppmenynavn på **33 språk**, tett under ikonet med **Cairo** for arabisk.
+* **Oppsettveiviser (v6.08–v6.11)**: Dynamisk bakgrunn dempet **50 %** med gjennomsiktige blokker på **80 % synlighet** (`alpha = 0.80f`), kompakt språkvelger, Launcher Manager i liggende modus ved behov og 2-spalters favorittliste.
+* **4K-lysbildefremvisning, RSS & synkronisering (v6.08–v6.10)**: 4K-lysbildefremvisning hvert 15. min med myke overganger, **80 %** bakgrunnssynlighet, svarte kantløse kort (`0dp`, `50 %`), **RSS/Atom-kildebehandler**, `12H`-lys i Økonomi, auto-sync Google Calendar hvert 15. min, offline oppstartslyd og Play Protect-herding.
 
 ---
 
@@ -51,7 +56,7 @@ De fleste startskjermer på Smart-TV er overfylt med reklamebannere, videoer som
 * **Ren startskjerm**: Det nederste rutenettet har ingen forstyrrende redigeringsknapp. Endre rekkefølge på apper med et langt trykk på OK på TV, eller ved å dra i mobilmodus. TV-markøren parkeres diskret, og midtklokken krymper til en kompakt topplinje ved rulling over 240dp.
 * **Flatt visuelt design**: Helt flate kanter og fokusrammer over alle skjermer, kort, dialoger og knapper, uten skygger eller uskarpe glorier.
 * **Layout-, glass- og fargekontroller**: Velg ikoner i topplinjen (Kontrollsenter, Direkteinnstillinger eller Begge) med mulighet til å vise eller skjule toppmenyetiketter (skjult som standard). Angi startposisjon for apper (6 nivåer, standard 450), 3 til 7 ikoner per rad og glassopasitet fra 10% til 100%. Dessuten: dynamiske Material You-farger, 8 aksentfarger per profil og en Live UI-innstillingslinje direkte på startskjermen.
-* **Flerspråklig klokke, dato og hilsener**: Hele grensesnittet og typografien støtter 32 språk fullt ut. Klokkevalg for 12 eller 24 timer med valgfrie sekunder og 3 størrelser. Amerikanske eller internasjonale datoformater og månedsvarianter. Hilsener er enten tilpassbare eller poetiske og endres hver time.
+* **Flerspråklig klokke, dato og hilsener**: Hele grensesnittet og typografien støtter 33 språk fullt ut. Klokkevalg for 12 eller 24 timer med valgfrie sekunder og 3 størrelser. Amerikanske eller internasjonale datoformater og månedsvarianter. Hilsener er enten tilpassbare eller poetiske og endres hver time.
 * **Mobilmodus og hurtigtilgangsfelt**: Utviklet for Android-telefoner og -nettbrett i tillegg til TV-enheter. Sveip frem et vertikalt hurtigtilgangsfelt i liggende modus, eller bruk en fast dokkinglinje i stående modus. Sidestilte apper og telefonapper vises med rammeløse ikoner med berøringsstøtte for omorganisering.
 * **Rullende nyhets- og informasjonslinje (valgfritt)**: Deaktivert som standard og skjult i barnemodus. Aktiver i Live UI-innstillingene for å vise en jevn kant-til-kant-linje nederst på startskjermen. Den veksler mellom fargekodede toppsaker, økonomi (børsindekser, 4 valutaer, 4 kryptoer eller metaller med grønne og røde retningspiler samt kalenderhendelser med nasjonsflagg), sport (fotballoverskrifter og de 3 siste kampene per liga med klubblogoer) og vær (sammendrag og 5-dagersvarsel med mini-ikoner). Navigering med fjernkontroll eller berøring forblir fullstendig sømløs.
 
@@ -61,7 +66,7 @@ De fleste startskjermer på Smart-TV er overfylt med reklamebannere, videoer som
 
 * **Rask parallell forhåndslasting**: App-pakker, ikoner og bannere dekodes parallelt på flerkjernede prosessorer ved oppstart, noe som holder starttiden lynrask.
 * **Myke overganger i 60 bilder/sek**: Maskinvareakselererte fokusoverganger via graphicsLayer tar bare 110 ms, og lette radielle gradienter holder rullingen silkemyk selv på enkle TV-bokser.
-* **Kompakt installasjonsstørrelse (ca. 7,8 MB)**: R8-kodeoptimalisering, WebP-bannerkomprimering og null ubrukte ressurser holder installasjonen svært lett. Ingen sporings- eller analyseprosesser kjører i bakgrunnen.
+* **Kompakt installasjonsstørrelse (ca. 8,25 MB)**: R8-kodeoptimalisering, WebP-bannerkomprimering og null ubrukte ressurser holder installasjonen svært lett. Ingen sporings- eller analyseprosesser kjører i bakgrunnen.
 
 ---
 
@@ -93,7 +98,7 @@ De fleste startskjermer på Smart-TV er overfylt med reklamebannere, videoer som
 Åpne disse infopanelene fra topplinjen eller fra pauseskjermen:
 
 * **Direktesendt vær**: 4-trinns horisontal visning som starter med animert himmel; sveip oppover for varselkort. Inkluderer stående visning, 7-dagersvarsel, timedata, direktebysøk og GPS-posisjonering med Celsius eller Fahrenheit.
-* **Direkte nyhetssenter**: Redaksjonelt helkortoppsett over 5 utvalgte seksjoner på 32 språk med valgfri tekst-til-tale-opplesing (TTS).
+* **Direkte nyhetssenter**: Redaksjonelt helkortoppsett over 5 utvalgte seksjoner på 33 språk med valgfri tekst-til-tale-opplesing (TTS).
 * **Økonomi- og markedsdashboard**: Realtidsmarkedsindekser, valutaer og finansielle indikatorer i en oversiktlig TV-layout.
 * **Direktesendt sportssenter for 9 idretter (365Scores)**: Liveresultater, vinnersannsynligheter, tabeller, toppscorere, overskrifter og dynamiske stadionbakgrunner for fotball, basketball, tennis, håndball, volleyball, amerikansk fotball, ishockey, baseball og rugby.
 * **Varsler & Google Kalender**: Måneds-, 24-timers dags- og påminnelsesplanlegger fra topplinjen med tilknyttede alarmer, profilsynkronisering, Google-helligdager og skjuling uten sletting.
@@ -179,6 +184,8 @@ Last ned den nyeste APK-filen til din Android TV eller mobile enhet:
 
 👉 **Kortkobling for Downloader-appen (AFTVnews-kode 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(ekstern snarvei for Downloader)*
 
+**SHA-256 sjekksum (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+
 ### Alternativ 2: Installer via ADB
 
 ```bash
@@ -235,6 +242,22 @@ Salsa TV-starter er helt gratis. For brukerstøtte, spørsmål eller forslag kan
 
 Designet og utviklet av © Osama Salsa. Dette repositoriet inneholder den offisielle kompilerte APK-filen, flerspråklig dokumentasjon, endringslogg, skjermbilder og signerte oppdateringsdata (version.json).
 
+## Ofte stilte spørsmål
+
+### Hva er siste versjon av Salsa TV Launcher?
+Siste versjon er **v6.11** (Build 86, `8,25 MB`).
+
+### Hvordan installere via Downloader?
+Bruk koden **`8829018`** (eller `https://aftv.news/8829018`) i Downloader for å installere **v6.11**.
+
+### Er den gratis, reklamefri og med IPTV?
+Ja, gratis, uten reklame eller sporing, med M3U/XMLTV EPG og **33 språk**.
+
+**Nøkkelord**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
+
+*Reklamefri Android TV, Google TV & IPTV Launcher — Siste versjon: v6.11 (8,25 MB).*
+
+---
 <div align="center">
   <sub>Laget for å gi en ren, rask og annonsefri startskjermopplevelse over hele verden.</sub>
 </div>

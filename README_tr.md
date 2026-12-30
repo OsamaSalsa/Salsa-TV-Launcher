@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – TV Başlatıcı
+# Salsa – TV Başlatıcı (v6.11)
 
 **Dahili IPTV oynatıcı, medya merkezi ve Google TV desteği sunan, Android TV için reklamsız başlatıcı ve ana ekran. Android telefonlarda ve tabletlerde de çalışır.**
 
@@ -12,7 +12,8 @@ Kotlin ve Jetpack Compose ile geliştirildi. Android 8.0+ (Android TV, Google TV
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -28,21 +29,25 @@ Kotlin ve Jetpack Compose ile geliştirildi. Android 8.0+ (Android TV, Google TV
 Çoğu akıllı TV ana ekranı promosyon afişleri, otomatik video önizlemeleri ve sponsorlu satırlarla doludur. Salsa TV Launcher reklamsız bir başlatıcıdır: Kendi reklamlarını göstermez, analiz veya takip SDK'ları içermez. Günlük TV ve mobil araçlarınızı tek bir hafif merkezde birleştirir.
 
 1. **Favorili IPTV Oynatıcı**: Birden çok M3U çalma listesi ve XMLTV EPG desteği, Ana Ekranda 1 tıkla favoriler, 0–9 sayısal kanal geçişi ve akıllı hata kurtarma (Sonraki Kanal ve 15 saniyelik otomatik yeniden deneme). Boş IPTV kartında üç kez OK tuşuna basmak gizli bir hediyeyi açar.
-2. **YouTube TV (TV ve Mobil)**: Hem TV hem de Mobil Modda tam YouTube TV Leanback deneyimi; SurfaceView ve H.264 kararlılığı, şeffaf katmanlar ve 32 dilde başlıklar. Mobil Modda, sağ alttaki şeffaf D-Pad ve Geri katmanı oynatma sırasında gizlenerek alt %15'lik alanı Reklamı Atla ve kontroller için açık bırakır.
-3. **İndirici (Downloader)**: 32 dilde yerelleştirilmiş hızlı APK ve dosya indirici (örneğin Downloader ve داونلودر); tek tıkla APK kurulumu ve İndirilenler klasörüne doğrudan kaydetme.
+2. **YouTube TV (TV ve Mobil)**: Hem TV hem de Mobil Modda tam YouTube TV Leanback deneyimi; SurfaceView ve H.264 kararlılığı, şeffaf katmanlar ve 33 dilde başlıklar. Mobil Modda, sağ alttaki şeffaf D-Pad ve Geri katmanı oynatma sırasında gizlenerek alt %15'lik alanı Reklamı Atla ve kontroller için açık bırakır.
+3. **İndirici (Downloader)**: 33 dilde yerelleştirilmiş hızlı APK ve dosya indirici (örneğin Downloader ve داونلودر); tek tıkla APK kurulumu ve İndirilenler klasörüne doğrudan kaydetme.
 4. **Canlı Mağaza (Live Store)**: Sabit kodlanmış listeler içermeyen dinamik çevrimiçi uygulama kataloğu. 9 kategoride web tarayıcıları, sosyal medya, oynatıcılar ve yardımcı araçlar içerir.
 5. **Dört Oyun Portalı ve Web Yer İmleri**: CrazyGames, Poki, Playhop ve EasyGames (easy-games.io) üzerinde sanal fare desteğiyle HTML5 web oyunları oynayın. Web yer imleri arasında TechnoBaldy, YouTube Kids TV, Google ve özel siteler yer alır; yüksek çözünürlüklü simgeler ve giriş alanlarında otomatik klavye açılışı sunar.
 6. **AdGuard DNS Kalkanı**: İki moda sahip yerel VPN tabanlı DNS filtresi: Reklam ve Takipçi Engelleme ile PIN Korumalı Aile Modu. (Harici web siteleri, YouTube ve oyun portalları kendi üçüncü taraf reklamlarını göstermeye devam edebilir).
-7. **Sesli Arama ve Akıllı Yaklaşık Arama**: Yüklü uygulamalar, IPTV kanalları, Mağaza kayıtları ve web/YouTube sorgularını 32 dilde yazım hatalarına toleranslı olarak aynı anda arar.
+7. **Sesli Arama ve Akıllı Yaklaşık Arama**: Yüklü uygulamalar, IPTV kanalları, Mağaza kayıtları ve web/YouTube sorgularını 33 dilde yazım hatalarına toleranslı olarak aynı anda arar.
 8. **Bildirimler, Hatırlatıcılar ve Google Takvim Merkezi**: Üst çubuktaki zil simgesinden açarak **Tam Ay**, **Tam Gün (24 saat)** ve **Yaklaşan Hatırlatıcılar** görünümlerine ulaşın. **Bağlı Alarm** veya **Yalnızca Etkinlik** seçeneğiyle etkinlik ekleyin/düzenleyin, her profil için ayrı Google Takvim hesabı (cihaz takvimi veya `.ics` akışı) eşitleyin, Google dini ve ulusal bayramlarını otomatik ekleyin ve silmeden gizleyin.
 
-> v3.1'den v6.07'e kadar olan tüm sürüm geçmişini [CHANGELOG.md](CHANGELOG.md) dosyasında ve [GitHub Sürümleri](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) sayfasında bulabilirsiniz.
+> v3.1'den v6.11'e kadar olan tüm sürüm geçmişini [CHANGELOG.md](CHANGELOG.md) dosyasında ve [GitHub Sürümleri](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) sayfasında bulabilirsiniz.
 
-### v6.07 Yenilikleri
+### v6.11 Yenilikleri
 
-* **GitHub Barındırmalı Bölüm Giriş Müziği**: **Hava Durumu**, **Haberler**, **Ekonomi** ve **Spor** için GitHub'dan isteğe bağlı MP3 giriş müzikleri (APK boyutunu ~7.8 MB seviyesinde kompakt tutar); HTTPS/MP3 doğrulama, yerel önbellekleme ve çevrimdışı sessiz geri dönüş içerir.
-* **Mobil Leading Page ve Ekran Koruyucu Ses Eşgüdümü**: Giriş müzikleri artık **Mobil Leading Page** açıldığında veya geri dönüldüğünde çalar ve çıkıldığında anında durur. Arka plan müziği açıkken **Pano Ekran Koruyucusu**nda önce bölüm **giriş müziği** çalar, ardından arka plan müziği otomatik olarak başlar (Sesli Okuyucu açıkken Haber girişi atlanır).
-* **Daha Hızlı Başlangıç ve Uygulama/Kanal İkonu Yükleme**: Açılış ekranı beklemeleri kısaltıldı, ilk IPTV önyüklemesi 1,5 sn ertelendi, Coil bellek/disk önbellekleri büyütüldü ve TV ikonlarına öncelik veren iki dalgalı önyükleme eklendi.
+En güncel kararlı sürüm: **v6.11** (Build 86 • `8,25 MB` kompakt APK • SHA-256 doğrulandı)
+
+* **Live UI ve anında kumanda tepkisi (v6.11)**: Live UI ayarlarında D-pad yönlendirmesi düzeltildi, yinelenen aurora döngüleri kaldırıldı, Çocuk Modu kapanma hatası giderildi ve çıkışta odak kilidi serbest bırakıldı.
+* **Tüm uygulamada odak kurtarma (v6.09 & v6.11)**: Ayarlar, Hava Durumu, Ekonomi, Spor, Haberler, Uyarılar, Ağ, IPTV, Arama, Profiller veya Live UI'dan çıkınca odak doğrudan açılan simgeye döner; `PopupWindow` yerine dahili ipucu ve IPTV oynatıcı/alarm tuş sırası düzeltmesi eklendi.
+* **Kısa menü adları ve Cairo fontu (v6.11)**: **33 dilde** daha kısa üst menü adları simgelerin hemen altına taşındı; Arapça ipuçları için **Cairo** yazı tipi kullanılıyor.
+* **Kurulum Sihirbazı güncellemesi (v6.08–v6.11)**: Dinamik ana arka plan **%50 karartılmış**, yarı saydam bloklar **%80 görünürlükte** (`alpha = 0.80f`), daraltılmış dil seçici, gerektiğinde yatay modda Launcher Manager ve 2 sütunlu favori kanal seçici.
+* **4K Slayt Arka Plan, RSS ve eşitleme (v6.08–v6.10)**: 15 dakikada bir yenilenen 4K slayt gösterisi, yumuşak geçişler, **%80** varsayılan arka plan görünürlüğü, çerçevesiz siyah kartlar (`0dp`, `%50`), **RSS/Atom haber kaynak yöneticisi**, Ekonomide `12H` mum grafiği, 15 dakikalık Google Takvim eşitleme, çevrimdışı açılış sesi ve Play Protect uyumluluğu.
 
 ---
 
@@ -51,7 +56,7 @@ Kotlin ve Jetpack Compose ile geliştirildi. Android 8.0+ (Android TV, Google TV
 * **Temiz Ana Ekran**: Alt ızgarada karmaşa yaratan bir düzenleme butonu bulunmaz. TV'de OK tuşuna uzun basarak veya Mobil Modda sürükleyerek uygulamaları yeniden sıralayın. TV imleci göze çarpmayacak şekilde park eder ve merkezi saat, satırlar 240dp kaydırıldığında kompakt bir üst çubuğa dönüşür.
 * **Düz Görsel Tasarım**: Gölge veya bulanık haleler olmadan her ekranda, kartta, iletişim kutusunda ve düğmede düz kenarlıklar ve keskin odak vurguları.
 * **Düzen, Cam ve Renk Kontrolleri**: Üst çubuk simgelerini seçin (Kontrol Merkezi, Doğrudan Ayarlar veya Her İkisi) ve üst menü etiketlerini gösterin veya gizleyin (varsayılan olarak gizlidir). Uygulamaların başlangıç konumunu (6 seviye, varsayılan 450), satır başına 3 ila 7 simge ve %10 ila %100 cam şeffaflığı olarak ayarlayın. Ayrıca: dinamik Material You renkleri, profil başına 8 vurgu tonu ve ana ekranda Canlı UI Ayarları HUD paneli.
-* **Çok Dilli Saat, Tarih ve Selamlama**: Arapça için Cairo ve çocuklar için Playpen Sans Arabic / Comic Relief dahil 32 dilde tam arayüz ve tipografi. İsteğe bağlı saniyeli 12s veya 24s saat formatları ve 3 boyut. Uluslararası veya ABD tarih formatları ve saat başı değişen özel veya şiirsel selamlamalar.
+* **Çok Dilli Saat, Tarih ve Selamlama**: Arapça için Cairo ve çocuklar için Playpen Sans Arabic / Comic Relief dahil 33 dilde tam arayüz ve tipografi. İsteğe bağlı saniyeli 12s veya 24s saat formatları ve 3 boyut. Uluslararası veya ABD tarih formatları ve saat başı değişen özel veya şiirsel selamlamalar.
 * **Mobil Mod ve Hızlı Erişim Çekmecesi**: Televizyonların yanı sıra Android telefonlar ve tabletler için tasarlandı. Yatay modda dikey bir Hızlı Erişim Çekmecesini kaydırarak açın veya dikey modda sabit bir alt çubuk kullanın. Harici uygulamalar çerçevesiz simgelerle görünür ve doğrudan dokunmatik sıralamayı destekler.
 * **Canlı Alt Haber Bandı (İsteğe Bağlı)**: Varsayılan olarak devre dışıdır ve Çocuk Modunda gizlidir. Ana ekranda uçtan uca akıcı bir bant göstermek için Live UI ayarlarından etkinleştirin. Renk kodlu Son Dakika Haberleri, Ekonomi (hisse senedi endeksleri, 4 forex ve yeşil/kırmızı trend oklarına sahip 4 kripto/metal ile ülke bayraklı ekonomik takvim olayları), Spor (futbol manşetleri ve kulüp armalarıyla lig başına son 3 maç) ve Hava Durumu (bülten ve mini simgelerle 5 günlük tahmin) arasında geçiş yapar. D-pad ve dokunmatik gezinme engellenmez.
 
@@ -61,7 +66,7 @@ Kotlin ve Jetpack Compose ile geliştirildi. Android 8.0+ (Android TV, Google TV
 
 * **Hızlı Paralel Ön Yükleme**: Uygulama paketleri, simgeler ve afişler açılışta çok çekirdekli işlemcilerde eşzamanlı olarak çözülür, böylece başlatma gecikmesiz kalır.
 * **60 fps Akıcı Geçişler**: Donanım tabanlı graphicsLayer odak geçişleri yalnızca 110 ms sürer ve hafif radyal gradyanlar temel seviye TV kutularında bile kaydırmayı pürüzsüz tutar.
-* **Kompakt Boyut (yaklaşık ~7.8 MB)**: R8 kod küçültme, WebP afiş optimizasyonu ve kullanılmayan varlıkların kaldırılması kurulum boyutunu son derece küçük tutar. Uygulama arka planda hiçbir analiz veya takip hizmeti çalıştırmaz.
+* **Kompakt Boyut (yaklaşık ~8.25 MB)**: R8 kod küçültme, WebP afiş optimizasyonu ve kullanılmayan varlıkların kaldırılması kurulum boyutunu son derece küçük tutar. Uygulama arka planda hiçbir analiz veya takip hizmeti çalıştırmaz.
 
 ---
 
@@ -93,7 +98,7 @@ Kotlin ve Jetpack Compose ile geliştirildi. Android 8.0+ (Android TV, Google TV
 Bunları Üst Çubuktan veya Pano ekran koruyucusundan açabilirsiniz:
 
 * **Canlı Hava Durumu**: Animasyonlu gökyüzüyle başlayan 4 aşamalı yatay görünüm; tahmin kartlarını görmek için yukarı kaydırın. Dikey mod, 7 günlük tahmin, saatlik veriler, doğrudan şehir arama ve GPS algılama içerir (°C veya °F).
-* **Canlı Haber Merkezi**: 32 dilde 5 yinelenmeyen kategoride tam kartlı editoryal düzen, isteğe bağlı sesli haber okuyucu (TTS).
+* **Canlı Haber Merkezi**: 33 dilde 5 yinelenmeyen kategoride tam kartlı editoryal düzen, isteğe bağlı sesli haber okuyucu (TTS).
 * **Ekonomi Panosu**: TV için temiz bir arayüzde gerçek zamanlı piyasa göstergeleri, döviz kurları ve finansal endeksler.
 * **9 Branşlı Canlı Spor Merkezi (365Scores)**: Futbol, basketbol, tenis, hentbol, voleybol, Amerikan futbolu, buz hokeyi, beyzbol ve ragbi için canlı skorlar, kazanma olasılıkları, puan durumları, gol kralları, manşetler ve dinamik stadyum arka planları.
 * **Bildirimler ve Google Takvim**: Üst çubuktan erişilen aylık, 24 saatlik günlük ve hatırlatıcı planlayıcı; bağlı alarmlar, profile özel Google Takvim eşitleme, otomatik tatiller ve silmeden gizleme sunar.
@@ -179,6 +184,8 @@ Android TV'nize veya mobil cihazınıza en son APK'yı indirin:
 
 👉 **Downloader kısa bağlantısı (AFTVnews kodu 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(üçüncü taraf Downloader bağlantı kısaltıcısı)*
 
+**SHA-256 Sağlama Toplamı (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+
 ### Seçenek 2: ADB ile Kurulum
 
 ```bash
@@ -235,6 +242,22 @@ Salsa TV Launcher tamamen ücretsizdir. Destek, sorular veya önerileriniz için
 
 Tasarım ve geliştirme: © Osama Salsa. Bu depo resmi derlenmiş yayın APK'sını, çok dilli belgeleri, değişiklik günlüğünü, ekran görüntülerini ve doğrulanmış OTA güncelleme bildirimlerini (version.json) barındırır.
 
+## Sık Sorulan Sorular
+
+### Salsa TV Launcher'ın en son sürümü nedir?
+En son sürüm **v6.11** (Build 86, `8,25 MB` kompakt APK).
+
+### Downloader ile nasıl kurulur?
+Downloader uygulamasında **`8829018`** kodunu (veya `https://aftv.news/8829018`) girerek **v6.11** sürümünü kurabilirsiniz.
+
+### Ücretsiz, reklamsız ve IPTV destekli mi?
+Evet, ücretsiz ve reklamsızdır; M3U/XMLTV EPG ve **33 dil** destekler.
+
+**Anahtar kelimeler**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
+
+*Reklamsız Android TV, Google TV ve IPTV Başlatıcı — Son sürüm: v6.11 (8,25 MB).*
+
+---
 <div align="center">
   <sub>Dünya çapında temiz, hızlı ve reklamsız bir televizyon deneyimi için tasarlandı.</sub>
 </div>

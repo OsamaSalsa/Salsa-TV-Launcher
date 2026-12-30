@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – TV Launcher
+# Salsa – TV Launcher (v6.11)
 
 **Walang ad na Android TV launcher at home screen na may built-in na IPTV player, media center, at suporta sa Google TV. Gumagana rin sa mga Android phone at tablet.**
 
@@ -12,7 +12,8 @@ Binuo gamit ang Kotlin at Jetpack Compose. Tugma sa Android 8.0+ (Android TV, Go
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -28,21 +29,25 @@ Binuo gamit ang Kotlin at Jetpack Compose. Tugma sa Android 8.0+ (Android TV, Go
 Karamihan sa mga home screen ng smart TV ay puno ng mga promotional banner, auto-preview ng video, at mga naka-sponsor na hanay. Ang Salsa TV Launcher ay isang launcher na walang ad: hindi ito nagpapakita ng sariling mga ad at walang kasamang analytics o tracking SDKs. Pinagsasama nito ang iyong pang-araw-araw na mga kagamitan sa TV at mobile sa isang magaan na hub.
 
 1. **IPTV Player na may Mga Paborito**: Player na sumusuporta sa maramihang playlist ng M3U at gabay ng XMLTV EPG na may 1-click na mga paborito sa Home, numerong 0–9 na pagpapalit ng channel, at matalinong pagbawi sa error (Susunod na Channel at 15 segundong auto-retry). Ang pagpindot ng OK nang tatlong beses sa bakanteng IPTV card ay nagbubukas ng nakatagong regalo.
-2. **YouTube TV (TV at Mobile)**: Buong karanasan sa YouTube TV Leanback sa parehong TV Mode at Mobile Mode, na may katatagan ng SurfaceView at H.264, transparent na overlays, at mga pamagat sa 32 wika. Sa Mobile Mode, ang transparent na D-Pad at Back sa ibabang kanan ay kusang nagtatago habang nagpe-play upang iwanang malinis ang ibabang 15% para sa Laktawan ang Ad at mga kontrol.
-3. **Tagapag-download (Downloader)**: Mabilis na tagapag-download ng APK at file na naka-localize sa 32 wika (halimbawa Downloader at داونلودر), na may 1-click na pag-install ng APK at direktang pag-save sa Downloads.
+2. **YouTube TV (TV at Mobile)**: Buong karanasan sa YouTube TV Leanback sa parehong TV Mode at Mobile Mode, na may katatagan ng SurfaceView at H.264, transparent na overlays, at mga pamagat sa 33 wika. Sa Mobile Mode, ang transparent na D-Pad at Back sa ibabang kanan ay kusang nagtatago habang nagpe-play upang iwanang malinis ang ibabang 15% para sa Laktawan ang Ad at mga kontrol.
+3. **Tagapag-download (Downloader)**: Mabilis na tagapag-download ng APK at file na naka-localize sa 33 wika (halimbawa Downloader at داونلودر), na may 1-click na pag-install ng APK at direktang pag-save sa Downloads.
 4. **Live na Tindahan (Live Store)**: Online na katalogo ng app na walang naka-hardcode na mga listahan. Kabilang ang mga web browser, social media, mga player, at mga utility sa 9 na kategorya.
 5. **Apat na Portal ng Laro at Mga Web Bookmark**: Maglaro ng mga HTML5 web game na may suporta sa virtual mouse sa CrazyGames, Poki, Playhop, at EasyGames (easy-games.io). Kasama sa mga web bookmark ang TechnoBaldy, YouTube Kids TV, Google, at mga pasadyang site, na may awtomatikong pagkuha ng icon at pagbubukas ng keyboard sa mga input field.
 6. **Kalasag ng AdGuard DNS**: Lokal na VPN-based DNS filter na may dalawang mode: Pagharang sa Mga Ad at Tracker at Protektado ng PIN na Family Mode. (Ang mga panlabas na website, YouTube, at mga portal ng laro ay maaaring magpakita pa rin ng kanilang sariling mga third-party na ad).
-7. **Paghahanap gamit ang Boses at Matalinong Fuzzy Search**: Sabay-sabay na naghahanap sa mga naka-install na app, channel ng IPTV, mga entry sa Store, at mga query sa web o YouTube sa 32 wika na may pagpaparaya sa maling baybay.
+7. **Paghahanap gamit ang Boses at Matalinong Fuzzy Search**: Sabay-sabay na naghahanap sa mga naka-install na app, channel ng IPTV, mga entry sa Store, at mga query sa web o YouTube sa 33 wika na may pagpaparaya sa maling baybay.
 8. **Notifications, Reminders & Google Calendar Center**: Buksan mula sa bell icon sa Top Bar para sa view ng **Buong Buwan**, **Buong Araw (24h)**, at **Mga Paparating na Paalala**. Gumawa o mag-edit ng event na may **Naka-link na Alarm** o **Event Lang**, i-sync ang sariling Google Calendar ng bawat profile (device calendar o `.ics` link), awtomatikong magdagdag ng Google religious at national holidays, at magtago nang hindi binubura.
 
-> Tingnan ang buong kasaysayan ng bersyon mula v3.1 hanggang v6.07 sa [CHANGELOG.md](CHANGELOG.md) at sa [Mga Paglabas sa GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Tingnan ang buong kasaysayan ng bersyon mula v3.1 hanggang v6.11 sa [CHANGELOG.md](CHANGELOG.md) at sa [Mga Paglabas sa GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
-### Mga Bago sa v6.07
+### Mga Bago sa v6.11
 
-* **Section Intro Music na Naka-host sa GitHub**: On-demand na MP3 intro mula sa GitHub (pinapanatiling maliit ang ~7.8 MB na APK) na may HTTPS at MP3 validation, lokal na cache, at tahimik na offline fallback para sa **Panahon**, **Balita**, **Ekonomiya**, at **Palakasan**.
-* **Audio Coordination sa Leading Page at Screensaver**: Tumutugtog na ngayon ang mga intro kapag binuksan o binalikan ang **Mobile Leading Page** at agad humihinto kapag lumabas. Sa **Dashboard Screensaver** na may background music, nauunang tumugtog ang **intro** habang naghihintay ang background music at awtomatikong magpapatuloy pagkatapos (nilalaktawan ang intro ng Balita kapag naka-on ang Voice Reader).
-* **Mas Mabilis na Pagbubukas at Mga Icon ng App/Channel**: Pinaikling paghihintay sa splash screen, 1.5s na ipinagpalibang paunang IPTV preload, mas malaking Coil memory at disk cache, at TV-first na dalawang-yugtong pag-preload ng mga icon.
+Pinakabagong stable na bersyon: **v6.11** (Build 86 • `8.25 MB` compact APK • beripikadong SHA-256)
+
+* **Live UI fix at agarang tugon ng remote (v6.11)**: Inayos ang D-pad sa Live UI Settings, inalis ang dobleng aurora loop, pinigilan ang pagsasara sa Kids Mode, at binitawan ang focus pagkasara.
+* **Buong app focus recovery (v6.09 & v6.11)**: Pagkalabas sa Settings, Weather, Economy, Sports, News, Alerts, Network, IPTV, Search, Profiles, o Live UI, babalik ang focus sa pinagmulang icon; built-in tooltips na walang `PopupWindow` at maayos na key handling sa IPTV player at alarm.
+* **Maiikling label ng menu at Cairo font (v6.11)**: Mas maiikling pangalan sa top menu sa **33 wika** malapit sa ilalim ng icon, gamit ang **Cairo** para sa Arabic.
+* **Setup Wizard update (v6.08–v6.11)**: Aktibong dynamic background na pinadilim ng **50%** at translucent blocks na **80% visible** (`alpha = 0.80f`), compact language picker, landscape-only Launcher Manager fallback, at 2-column favorite channels.
+* **4K Slideshow, RSS manager at sync (v6.08–v6.10)**: 4K slideshow bawat 15 min na may smooth crossfade, **80%** wallpaper visibility, borderless black cards (`0dp`, `50%`), **RSS/Atom News Sources Manager**, `12H` candles, auto Google Calendar sync bawat 15 min, offline startup audio, at Play Protect hardening.
 
 ---
 
@@ -51,7 +56,7 @@ Karamihan sa mga home screen ng smart TV ay puno ng mga promotional banner, auto
 * **Malinis na Home Screen**: Ang ibabang grid ay walang magulong Edit button. Muling ayusin ang mga app gamit ang matagal na pagpindot sa OK sa TV o sa pamamagitan ng pag-drag sa Mobile Mode. Ang cursor ng TV ay maayos na pumarada at ang orasan ay lumiliit sa isang compact na top bar kapag nag-scroll nang lampas sa 240dp.
 * **Patag na Visual Design**: Patag na mga border at malinaw na focus highlight sa bawat screen, card, dialog, at button, na walang drop shadow o malabong halo.
 * **Mga Kontrol sa Layout, Salamin, at Kulay**: Pumili ng mga icon sa itaas na bar (Control Center, Direktang Mga Setting, o Pareho) at ipakita o itago ang mga label ng menu (nakatago bilang default). I-set ang posisyon ng pagsisimula ng apps (6 na antas, default 450), 3 hanggang 7 icon bawat hilera, at opacity ng salamin mula 10% hanggang 100%. Available din: dynamic na kulay ng Material You, 8 accent shade bawat profile, at Live UI HUD sa Home.
-* **Multilingual na Orasan, Petsa, at Pagbati**: Kumpletong UI at typography sa 32 wika, kabilang ang Cairo para sa Arabic at Playpen Sans Arabic / Comic Relief para sa mga bata. Mga format ng orasan na 12h o 24h na may opsyonal na segundo at 3 sukat. Mga format ng petsa sa US o International, at mga pagbati na nagbabago bawat oras.
+* **Multilingual na Orasan, Petsa, at Pagbati**: Kumpletong UI at typography sa 33 wika, kabilang ang Cairo para sa Arabic at Playpen Sans Arabic / Comic Relief para sa mga bata. Mga format ng orasan na 12h o 24h na may opsyonal na segundo at 3 sukat. Mga format ng petsa sa US o International, at mga pagbati na nagbabago bawat oras.
 * **Mobile Mode at Quick Access Dock**: Binuo para sa mga Android phone at tablet kasama ng mga TV. I-swipe ang vertical na Quick Access Dock sa landscape o gumamit ng nakatakdang bottom dock sa portrait. Ang mga sideloaded app ay lumalabas na may frameless na icon at sumusuporta sa direktang pag-reorder sa pamamagitan ng touch.
 * **Live na Ticker ng Balita sa Ibaba (Opsyonal)**: Naka-off bilang default at nakatago sa Kids Mode. I-on ito sa mga setting ng Live UI upang magpakita ng tuloy-tuloy na ticker sa Home. Nagpapakita ito ng Breaking News na may color-code, Ekonomiya (mga stock index, 4 forex at 4 crypto/metal na may berde at pulang arrow, at mga kaganapan sa kalendaryong pang-ekonomiya na may mga bandila), Palakasan (mga headline ng football at 3 pinakabagong laban bawat liga na may crest ng club), at Panahon (ulat at 5-araw na pagtataya na may mini icons). Ang pag-navigate gamit ang D-pad at touch ay nananatiling malaya.
 
@@ -61,7 +66,7 @@ Karamihan sa mga home screen ng smart TV ay puno ng mga promotional banner, auto
 
 * **Mabilis na Parallel Preloading**: Ang mga package ng app, icon, at banner ay sabay-sabay na nade-decode sa mga multi-core CPU sa pagsisimula, kaya nananatiling mabilis ang pagtugon.
 * **Makinis na 60fps Transitions**: Ang hardware graphicsLayer focus transition ay tumatagal lamang ng 110 ms, at ang magaang radial gradient ay nagpapanatili ng maayos na pag-scroll kahit sa mga basic na TV box.
-* **Magaan na Build (humigit-kumulang ~7.8 MB)**: Ang pagpapaliit ng code gamit ang R8, pag-optimize ng WebP banner, at pag-aalis ng mga hindi ginagamit na asset ay nagpapanatiling napakaliit ng pag-install. Walang background analytics o tracking services.
+* **Magaan na Build (humigit-kumulang ~8.25 MB)**: Ang pagpapaliit ng code gamit ang R8, pag-optimize ng WebP banner, at pag-aalis ng mga hindi ginagamit na asset ay nagpapanatiling napakaliit ng pag-install. Walang background analytics o tracking services.
 
 ---
 
@@ -93,7 +98,7 @@ Karamihan sa mga home screen ng smart TV ay puno ng mga promotional banner, auto
 Buksan ang mga ito mula sa Top Bar o mula sa screensaver ng dashboard:
 
 * **Live na Panahon**: Isang 4-stage landscape reveal na nagsisimula sa animated na kalangitan; mag-swipe pataas upang ipakita ang mga forecast card. May kasamang portrait mode, 7-araw na pagtataya, data bawat oras, direktang paghahanap ng lungsod, at GPS detection, sa °C o °F.
-* **Live News Center**: Full-card editorial layout sa 5 kategoryang walang duplicate sa 32 wika, na may opsyonal na News Voice Reader (TTS).
+* **Live News Center**: Full-card editorial layout sa 5 kategoryang walang duplicate sa 33 wika, na may opsyonal na News Voice Reader (TTS).
 * **Dashboard ng Ekonomiya**: Mga real-time na indicator ng merkado, halaga ng palitan ng pera, at mga financial index sa isang maayos na layout ng TV.
 * **Live Sports Hub para sa 9 na Palakasan (365Scores)**: Mga live score, probabilidad ng panalo, standings, top scorers, headline, at dynamic na arena background para sa Football, Basketball, Tennis, Handball, Volleyball, American Football, Ice Hockey, Baseball, at Rugby.
 * **Notifications & Google Calendar**: Planner ng buwan, 24-oras na araw, at mga paalala mula sa Top Bar na may naka-link na alarm, sync bawat profile, awtomatikong holidays ng Google, at pagtatago nang hindi binubura.
@@ -179,6 +184,8 @@ I-download ang pinakabagong APK sa iyong Android TV o mobile device:
 
 👉 **Maikling link ng Downloader (AFTVnews code 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(third-party na tagapagpaikli ng link ng Downloader)*
 
+**SHA-256 checksum (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+
 ### Opsyon 2: Pag-install sa pamamagitan ng ADB
 
 ```bash
@@ -235,6 +242,22 @@ Ang Salsa TV Launcher ay ganap na libre. Para sa tulong, mga tanong, o mungkahi,
 
 Idinisenyo at binuo ni © Osama Salsa. Ang repositoryong ito ay naglalaman ng opisyal na release APK, multilingual na dokumentasyon, changelog, mga screenshot, at na-verify na OTA update manifest (version.json).
 
+## Mga Madalas Itanong
+
+### Ano ang pinakabagong bersyon ng Salsa TV Launcher?
+Ang pinakabago ay **v6.11** (Build 86, `8.25 MB`).
+
+### Paano i-install gamit ang Downloader?
+Ilagay ang code **`8829018`** (o `https://aftv.news/8829018`) sa Downloader para makuha ang **v6.11**.
+
+### Libre ba ito, walang ads, at may IPTV?
+Oo, libre, walang sariling ads o tracker, may M3U/XMLTV EPG at **33 wika**.
+
+**Mga keyword**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
+
+*Ad-free Android TV, Google TV at IPTV Launcher — Pinakabagong bersyon: v6.11 (8.25 MB).*
+
+---
 <div align="center">
   <sub>Ginawa upang magbigay ng malinis, mabilis, at walang ad na karanasan sa TV sa buong mundo.</sub>
 </div>

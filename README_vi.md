@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – Trình khởi chạy TV
+# Salsa – Trình khởi chạy TV (v6.11)
 
 **Trình khởi chạy và màn hình chính Android TV không quảng cáo với trình phát IPTV tích hợp, trung tâm đa phương tiện và hỗ trợ Google TV. Hoạt động trên cả điện thoại và máy tính bảng Android.**
 
@@ -12,7 +12,8 @@ Xây dựng bằng Kotlin và Jetpack Compose. Tương thích với Android 8.0+
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -28,21 +29,25 @@ Xây dựng bằng Kotlin và Jetpack Compose. Tương thích với Android 8.0+
 Hầu hết các màn hình chính Smart TV đều tràn ngập biểu ngữ quảng cáo, video tự phát và các hàng nội dung được tài trợ. Salsa TV Launcher là một trình khởi chạy hoàn toàn không có quảng cáo: không hiển thị quảng cáo riêng và không chứa SDK phân tích hoặc theo dõi. Ứng dụng kết hợp các công cụ TV và di động hàng ngày của bạn trong một trung tâm gọn nhẹ duy nhất.
 
 1. **Trình phát IPTV có danh sách yêu thích**: Trình phát hỗ trợ nhiều danh sách phát M3U và lịch phát sóng XMLTV EPG với mục yêu thích 1 lần chạm ngay trên Trang chủ, chuyển kênh nhanh bằng phím số 0–9 và tự động khắc phục lỗi thông minh (Kênh tiếp theo cùng tính năng tự động thử lại sau 15 giây). Nhấn OK ba lần trên thẻ IPTV trống sẽ mở khóa một phần quà ẩn.
-2. **YouTube TV (TV và Di động)**: Trải nghiệm YouTube TV Leanback đầy đủ ở cả Chế độ TV và Chế độ Di động, với độ ổn định từ SurfaceView và H.264, lớp phủ trong suốt và tiêu đề bằng 32 ngôn ngữ. Ở Chế độ Di động, bàn phím D-Pad và nút Quay lại trong suốt ở góc dưới cùng bên phải sẽ tự động ẩn trong khi phát, nhường lại 15% diện tích phía dưới cho nút Bỏ qua quảng cáo và các nút điều khiển.
-3. **Trình tải xuống (Downloader)**: Trình tải tệp và APK tốc độ cao được bản địa hóa bằng 32 ngôn ngữ (ví dụ: Downloader và داونلودر), hỗ trợ cài đặt APK chỉ với 1 lần chạm và lưu trực tiếp vào thư mục Tải xuống.
+2. **YouTube TV (TV và Di động)**: Trải nghiệm YouTube TV Leanback đầy đủ ở cả Chế độ TV và Chế độ Di động, với độ ổn định từ SurfaceView và H.264, lớp phủ trong suốt và tiêu đề bằng 33 ngôn ngữ. Ở Chế độ Di động, bàn phím D-Pad và nút Quay lại trong suốt ở góc dưới cùng bên phải sẽ tự động ẩn trong khi phát, nhường lại 15% diện tích phía dưới cho nút Bỏ qua quảng cáo và các nút điều khiển.
+3. **Trình tải xuống (Downloader)**: Trình tải tệp và APK tốc độ cao được bản địa hóa bằng 33 ngôn ngữ (ví dụ: Downloader và داونلودر), hỗ trợ cài đặt APK chỉ với 1 lần chạm và lưu trực tiếp vào thư mục Tải xuống.
 4. **Cửa hàng trực tiếp (Live Store)**: Danh mục ứng dụng trực tuyến linh hoạt không có danh sách cố định. Bao gồm trình duyệt web, mạng xã hội, trình phát đa phương tiện và tiện ích thuộc 9 danh mục.
 5. **Bốn cổng trò chơi và dấu trang web**: Chơi các trò chơi web HTML5 với hỗ trợ chuột ảo trên CrazyGames, Poki, Playhop và EasyGames (easy-games.io). Dấu trang web bao gồm TechnoBaldy, YouTube Kids TV, Google và các trang web tùy chỉnh, tự động tải biểu tượng độ phân giải cao và bật bàn phím ảo trong các ô nhập liệu.
 6. **Lá chắn AdGuard DNS**: Bộ lọc DNS cục bộ dựa trên VPN với hai chế độ: Chặn quảng cáo & theo dõi và Chế độ gia đình được bảo vệ bằng mã PIN. (Các trang web bên ngoài, YouTube và cổng trò chơi vẫn có thể hiển thị quảng cáo của bên thứ ba).
-7. **Tìm kiếm bằng giọng nói và tìm kiếm gần đúng thông minh**: Tìm kiếm đồng thời trong các ứng dụng đã cài đặt, kênh IPTV, mục trong Cửa hàng và truy vấn web hoặc YouTube bằng 32 ngôn ngữ với khả năng chịu lỗi chính tả cao.
+7. **Tìm kiếm bằng giọng nói và tìm kiếm gần đúng thông minh**: Tìm kiếm đồng thời trong các ứng dụng đã cài đặt, kênh IPTV, mục trong Cửa hàng và truy vấn web hoặc YouTube bằng 33 ngôn ngữ với khả năng chịu lỗi chính tả cao.
 8. **Trung tâm Thông báo, Nhắc nhở & Google Calendar**: Mở từ biểu tượng chuông trên thanh trên cùng để xem **Cả tháng**, **Cả ngày (24 giờ)** và **Nhắc nhở sắp tới**. Tạo hoặc sửa sự kiện kèm **Báo thức liên kết** hoặc **Chỉ sự kiện**, đồng bộ tài khoản Google Calendar riêng cho từng hồ sơ (lịch thiết bị hoặc liên kết `.ics`), tự động thêm ngày lễ tôn giáo và quốc gia từ Google theo quốc gia và ẩn mục mà không cần xóa.
 
-> Xem toàn bộ lịch sử phát hành từ v3.1 đến v6.07 trong [CHANGELOG.md](CHANGELOG.md) và trên [Bản phát hành GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Xem toàn bộ lịch sử phát hành từ v3.1 đến v6.11 trong [CHANGELOG.md](CHANGELOG.md) và trên [Bản phát hành GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
-### Điểm mới trong v6.07
+### Điểm mới trong v6.11
 
-* **Nhạc mở đầu chuyên mục lưu trên GitHub**: Nhạc nền MP3 theo yêu cầu từ GitHub (giữ APK gọn nhẹ ở mức ~7,8 MB) có xác thực HTTPS/MP3, lưu đệm cục bộ và tự im lặng khi ngoại tuyến cho **Thời tiết**, **Tin tức**, **Kinh tế** và **Thể thao**.
-* **Điều phối âm thanh trên Leading Page & Trình bảo vệ màn hình**: Nhạc mở đầu nay phát mượt mà khi mở hoặc quay lại **Mobile Leading Page** và dừng ngay khi rời trang. Trong **Trình bảo vệ màn hình Bảng điều khiển** khi bật nhạc nền, nhạc mở đầu chuyên mục phát **trước** rồi nhạc nền tự động tiếp tục sau khi kết thúc (bỏ qua intro Tin tức khi đang bật Đọc giọng nói).
-* **Khởi động nhanh hơn & tải biểu tượng ứng dụng/kênh nhanh hơn**: Rút ngắn thời gian chờ splash, hoãn tải trước IPTV ban đầu 1,5 giây, mở rộng bộ nhớ đệm Coil và ưu tiên nạp biểu tượng TV trong đợt đầu tiên.
+Phiên bản ổn định mới nhất: **v6.11** (Build 86 • APK gọn `8,25 MB` • SHA-256 đã xác minh)
+
+* **Sửa lỗi Live UI & điều khiển từ xa tức thì (v6.11)**: Sửa điều hướng D-pad trong Live UI Settings, xóa vòng lặp aurora trùng lặp, ngăn đóng nhầm trong Chế độ trẻ em và giải phóng tiêu điểm khi thoát.
+* **Khôi phục tiêu điểm toàn ứng dụng (v6.09 & v6.11)**: Khi thoát Cài đặt, Thời tiết, Kinh tế, Thể thao, Tin tức, Thông báo, Mạng, IPTV, Tìm kiếm, Hồ sơ hoặc Live UI, tiêu điểm tự trở về biểu tượng gốc; tooltip tích hợp không dùng `PopupWindow` và sửa thứ tự phím trong trình phát IPTV & báo thức.
+* **Nhãn menu ngắn gọn & phông Cairo (v6.11)**: Tên menu trên cùng ngắn hơn với **33 ngôn ngữ**, sát ngay dưới biểu tượng và dùng phông **Cairo** cho tiếng Ả Rập.
+* **Trình hướng dẫn cài đặt (v6.08–v6.11)**: Nền động chính làm tối **50%** với khối mờ **hiển thị 80%** (`alpha = 0.80f`), bộ chọn ngôn ngữ gọn, Launcher Manager ở chế độ ngang khi cần và chọn kênh yêu thích 2 cột.
+* **Trình chiếu 4K, RSS & đồng bộ (v6.08–v6.10)**: Trình chiếu 4K mỗi 15 phút với chuyển cảnh mượt, độ rõ hình nền **80%**, thẻ đen không viền (`0dp`, `50%`), **Trình quản lý nguồn RSS/Atom**, biểu đồ nến `12H`, tự động đồng bộ Google Calendar mỗi 15 phút, âm thanh khởi động ngoại tuyến và tương thích Play Protect.
 
 ---
 
@@ -51,7 +56,7 @@ Hầu hết các màn hình chính Smart TV đều tràn ngập biểu ngữ qu�
 * **Màn hình chính tinh gọn**: Lưới ứng dụng phía dưới không có nút chỉnh sửa gây rối mắt. Sắp xếp lại ứng dụng bằng cách nhấn giữ OK trên TV hoặc kéo thả ở Chế độ Di động. Con trỏ TV tự động ẩn kín đáo và đồng hồ chính thu nhỏ thành thanh trên cùng gọn gàng khi cuộn quá 240dp.
 * **Thiết kế phẳng hiện đại**: Đường viền phẳng và điểm nhấn tiêu điểm sắc nét trên mọi màn hình, thẻ, hộp thoại và nút bấm, không có bóng đổ hay quầng sáng mờ.
 * **Kiểm soát bố cục, kính mờ và màu sắc**: Chọn biểu tượng thanh trên cùng (Trung tâm điều khiển, Cài đặt trực tiếp hoặc Cả hai) và bật hoặc ẩn nhãn menu phía trên (mặc định ẩn). Điều chỉnh vị trí bắt đầu ứng dụng (6 mức, mặc định 450), 3 đến 7 biểu tượng mỗi hàng và độ trong suốt từ 10% đến 100%. Ngoài ra còn có: màu sắc động Material You, 8 tông màu nhấn cho mỗi hồ sơ và bảng cài đặt Live UI HUD ngay trên màn hình chính.
-* **Đồng hồ, ngày tháng và lời chào đa ngôn ngữ**: Giao diện người dùng và kiểu chữ hoàn chỉnh bằng 32 ngôn ngữ, bao gồm Cairo cho tiếng Ả Rập và Playpen Sans Arabic / Comic Relief cho trẻ em. Định dạng đồng hồ 12h hoặc 24h kèm giây tùy chọn và 3 kích cỡ. Định dạng ngày tháng quốc tế hoặc Mỹ, cùng lời chào đổi mới theo từng giờ.
+* **Đồng hồ, ngày tháng và lời chào đa ngôn ngữ**: Giao diện người dùng và kiểu chữ hoàn chỉnh bằng 33 ngôn ngữ, bao gồm Cairo cho tiếng Ả Rập và Playpen Sans Arabic / Comic Relief cho trẻ em. Định dạng đồng hồ 12h hoặc 24h kèm giây tùy chọn và 3 kích cỡ. Định dạng ngày tháng quốc tế hoặc Mỹ, cùng lời chào đổi mới theo từng giờ.
 * **Chế độ Di động và thanh truy cập nhanh**: Thiết kế tối ưu cho điện thoại và máy tính bảng Android bên cạnh TV. Vuốt để mở thanh truy cập nhanh dạng dọc khi ở chế độ xoay ngang hoặc thanh cố định phía dưới khi ở chế độ dọc. Ứng dụng ngoài xuất hiện với biểu tượng không viền và hỗ trợ sắp xếp trực tiếp bằng cảm ứng.
 * **Dòng tin tức trực tiếp phía dưới (tùy chọn)**: Tắt theo mặc định và ẩn trong Chế độ Trẻ em. Bật tính năng này trong cài đặt Live UI để hiển thị dải tin mượt mà tràn màn hình ở Trang chủ. Dải tin luân phiên hiển thị Tin nóng nổi bật, Kinh tế (chỉ số chứng khoán, 4 cặp ngoại hối và 4 loại tiền điện tử/kim loại có mũi tên xu hướng xanh/đỏ, cùng các sự kiện lịch kinh tế kèm cờ quốc gia), Thể thao (tiêu đề bóng đá và 3 trận đấu gần nhất theo giải kèm logo câu lạc bộ) và Thời tiết (bản tin và dự báo 5 ngày kèm biểu tượng nhỏ). Việc điều hướng bằng D-pad và cảm ứng luôn mượt mà.
 
@@ -61,7 +66,7 @@ Hầu hết các màn hình chính Smart TV đều tràn ngập biểu ngữ qu�
 
 * **Tải trước song song siêu tốc**: Các gói ứng dụng, biểu tượng và biểu ngữ được giải mã đồng thời trên bộ xử lý đa lõi khi khởi động, giúp giao diện luôn phản hồi tức thì.
 * **Chuyển cảnh mượt mà 60fps**: Hiệu ứng chuyển tiêu điểm bằng phần cứng qua graphicsLayer chỉ mất 110 ms, và các dải màu nhẹ nhàng giúp thao tác cuộn luôn mượt mà ngay cả trên TV box cấu hình cơ bản.
-* **Kích thước nhỏ gọn (khoảng ~7.8 MB)**: Tối ưu hóa mã nguồn bằng R8, nén biểu ngữ WebP và loại bỏ tài nguyên không dùng giúp dung lượng cài đặt cực nhẹ. Ứng dụng không chạy bất kỳ dịch vụ theo dõi hay phân tích nền nào.
+* **Kích thước nhỏ gọn (khoảng ~8.25 MB)**: Tối ưu hóa mã nguồn bằng R8, nén biểu ngữ WebP và loại bỏ tài nguyên không dùng giúp dung lượng cài đặt cực nhẹ. Ứng dụng không chạy bất kỳ dịch vụ theo dõi hay phân tích nền nào.
 
 ---
 
@@ -93,7 +98,7 @@ Hầu hết các màn hình chính Smart TV đều tràn ngập biểu ngữ qu�
 Mở các bảng thông tin này từ Thanh trên cùng hoặc từ trình bảo vệ màn hình bảng thông tin:
 
 * **Thời tiết trực tiếp**: Giao diện xoay ngang 4 giai đoạn bắt đầu với bầu trời động; vuốt lên để hiển thị các thẻ dự báo. Bao gồm chế độ dọc, dự báo 7 ngày, dữ liệu theo từng giờ, tìm kiếm thành phố trực tiếp và định vị GPS, hiển thị theo °C hoặc °F.
-* **Trung tâm tin tức trực tiếp**: Bố cục dạng thẻ hoàn chỉnh thuộc 5 chuyên mục chọn lọc bằng 32 ngôn ngữ, hỗ trợ trình đọc tin tức bằng giọng nói tùy chọn (TTS).
+* **Trung tâm tin tức trực tiếp**: Bố cục dạng thẻ hoàn chỉnh thuộc 5 chuyên mục chọn lọc bằng 33 ngôn ngữ, hỗ trợ trình đọc tin tức bằng giọng nói tùy chọn (TTS).
 * **Bảng kinh tế**: Chỉ số thị trường thời gian thực, tỷ giá hối đoái và chỉ số tài chính trong bố cục TV trực quan, rõ ràng.
 * **Trung tâm thể thao trực tiếp 9 môn (365Scores)**: Tỷ số trực tiếp, xác suất chiến thắng, bảng xếp hạng, vua phá lưới, tin tức tiêu điểm và hình nền sân vận động sống động cho bóng đá, bóng rổ, quần vợt, bóng ném, bóng chuyền, bóng bầu dục Mỹ, khúc côn cầu trên băng, bóng chày và bóng bầu dục rugby.
 * **Thông báo & Google Calendar**: Lịch tháng, ngày 24 giờ và danh sách nhắc nhở từ thanh trên cùng, hỗ trợ báo thức liên kết, đồng bộ theo hồ sơ, ngày lễ Google và ẩn không xóa.
@@ -179,6 +184,8 @@ Tải tệp APK mới nhất về thiết bị Android TV hoặc di động củ
 
 👉 **Liên kết ngắn Downloader (mã AFTVnews 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(dịch vụ rút gọn liên kết Downloader của bên thứ ba)*
 
+**Mã kiểm tra SHA-256 (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+
 ### Cách 2: Cài đặt thông qua ADB
 
 ```bash
@@ -235,6 +242,22 @@ Salsa TV Launcher hoàn toàn miễn phí. Để nhận hỗ trợ, đặt câu 
 
 Được thiết kế và phát triển bởi © Osama Salsa. Kho lưu trữ này chứa tệp APK chính thức, tài liệu đa ngôn ngữ, nhật ký thay đổi, ảnh chụp màn hình và bảng kê cập nhật OTA đã xác minh (version.json).
 
+## Câu hỏi thường gặp
+
+### Phiên bản mới nhất của Salsa TV Launcher là gì?
+Phiên bản mới nhất là **v6.11** (Build 86, `8,25 MB`).
+
+### Cài đặt qua Downloader như thế nào?
+Nhập mã **`8829018`** (hoặc `https://aftv.news/8829018`) trong ứng dụng Downloader để cài **v6.11**.
+
+### Ứng dụng có miễn phí, không quảng cáo và hỗ trợ IPTV không?
+Có, hoàn toàn miễn phí, không quảng cáo riêng hay theo dõi, hỗ trợ M3U/XMLTV EPG và **33 ngôn ngữ**.
+
+**Từ khóa**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
+
+*Launcher Android TV, Google TV & IPTV không quảng cáo — Phiên bản mới nhất: v6.11 (8,25 MB).*
+
+---
 <div align="center">
   <sub>Tạo ra nhằm mang lại trải nghiệm xem truyền hình tinh gọn, mượt mà và không quảng cáo trên toàn thế giới.</sub>
 </div>

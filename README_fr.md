@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – Lanceur pour TV
+# Salsa – Lanceur pour TV (v6.11)
 
 **Lanceur et écran d'accueil sans publicité pour Android TV avec lecteur IPTV intégré, centre multimédia et prise en charge de Google TV. Fonctionne également sur smartphones et tablettes Android.**
 
@@ -12,7 +12,8 @@ Conçu avec Kotlin et Jetpack Compose. Compatible avec Android 8.0+ (Android TV,
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -28,21 +29,25 @@ Conçu avec Kotlin et Jetpack Compose. Compatible avec Android 8.0+ (Android TV,
 La plupart des écrans d'accueil de téléviseurs connectés sont saturés de bannières publicitaires, d'aperçus vidéo automatiques et de lignes sponsorisées. Salsa TV Launcher est un lanceur sans publicité : il n'affiche aucune publicité interne et n'inclut aucun SDK d'analyse ou de traçage. Il réunit vos outils quotidiens pour TV et mobile en un seul centre épuré et rapide.
 
 1. **Lecteur IPTV avec favoris**: Lecteur prenant en charge plusieurs listes M3U et guides XMLTV EPG avec favoris en 1 clic sur l'écran d'accueil, zapping numérique 0–9 et récupération intelligente des erreurs (Chaîne suivante plus nouvelle tentative automatique après 15 secondes). Appuyer trois fois sur OK sur la carte IPTV vide débloque un cadeau secret.
-2. **YouTube TV (TV et Mobile)**: Expérience complète de YouTube TV Leanback en mode TV et en mode Mobile, avec stabilité SurfaceView et H.264, calques transparents et libellés en 32 langues. En mode Mobile, une croix directionnelle et un bouton Retour transparents en bas à droite s'estompent pendant la lecture, laissant les 15% inférieurs libres pour Passer l'annonce et les commandes.
-3. **Téléchargeur (Downloader)**: Téléchargeur rapide de fichiers et d'APK localisé en 32 langues (par exemple Downloader et داونلودر), avec installation d'APK en 1 clic et enregistrement direct dans Téléchargements.
+2. **YouTube TV (TV et Mobile)**: Expérience complète de YouTube TV Leanback en mode TV et en mode Mobile, avec stabilité SurfaceView et H.264, calques transparents et libellés en 33 langues. En mode Mobile, une croix directionnelle et un bouton Retour transparents en bas à droite s'estompent pendant la lecture, laissant les 15% inférieurs libres pour Passer l'annonce et les commandes.
+3. **Téléchargeur (Downloader)**: Téléchargeur rapide de fichiers et d'APK localisé en 33 langues (par exemple Downloader et داونلودر), avec installation d'APK en 1 clic et enregistrement direct dans Téléchargements.
 4. **Magasin en direct (Live Store)**: Catalogue d'applications en ligne sans listes codées en dur. Comprend des navigateurs web, réseaux sociaux, lecteurs et utilitaires répartis en 9 catégories.
 5. **Quatre portails de jeux et favoris web**: Jouez à des jeux web HTML5 avec souris virtuelle sur CrazyGames, Poki, Playhop et EasyGames (easy-games.io). Les favoris web incluent TechnoBaldy, YouTube Kids TV, Google et des sites personnalisés, avec récupération automatique des icônes HD et déclenchement automatique du clavier dans les champs de saisie.
 6. **Bouclier AdGuard DNS**: Filtre DNS local via VPN avec deux modes : Blocage des publicités et des traqueurs et Mode Famille protégé par code PIN. (Les sites web externes, YouTube et les portails de jeux peuvent toujours afficher leurs propres publicités tierces).
-7. **Recherche vocale et recherche approximative**: Recherche simultanément parmi les applications installées, les chaînes IPTV, le catalogue du Store et le web ou YouTube dans 32 langues avec tolérance aux fautes de frappe.
+7. **Recherche vocale et recherche approximative**: Recherche simultanément parmi les applications installées, les chaînes IPTV, le catalogue du Store et le web ou YouTube dans 33 langues avec tolérance aux fautes de frappe.
 8. **Centre de Notifications, Rappels et Google Calendar**: Ouvrez-le depuis l'icône cloche de la barre supérieure pour afficher le **Mois complet**, la **Journée complète (24h)** et les **Rappels à venir**. Créez ou modifiez des événements avec **Alarme liée** (notification exacte et bannière à l'écran) ou **Événement seul**, synchronisez le Google Calendar propre à chaque profil (via le calendrier de l'appareil ou un flux `.ics`), ajoutez automatiquement les fêtes religieuses et nationales Google par pays et masquez des éléments sans les supprimer.
 
-> Consultez l'historique complet des versions de la v3.1 à la v6.07 dans [CHANGELOG.md](CHANGELOG.md) et sur les [Versions GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Consultez l'historique complet des versions de la v3.1 à la v6.11 dans [CHANGELOG.md](CHANGELOG.md) et sur les [Versions GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
-### Nouveautés de la v6.07
+### Nouveautés de la v6.11
 
-* **Musique d'intro des rubriques hébergée sur GitHub**: Intros MP3 à la demande depuis GitHub (gardant l'APK compact à ~7,8 Mo) avec validation HTTPS/MP3, cache local et repli silencieux hors ligne pour **Météo**, **Actualités**, **Économie** et **Sports**.
-* **Coordination audio sur la Leading Page et l'Écran de veille**: Les intros se lancent désormais à l'ouverture ou au retour sur la **Leading Page mobile** et s'arrêtent aussitôt en la quittant. Dans l'**Écran de veille des tableaux de bord** avec musique de fond activée, l'intro de la rubrique joue **en premier** pendant que la musique de fond patiente, puis celle-ci démarre automatiquement dès la fin (intro Actualités ignorée si le lecteur vocal est activé).
-* **Démarrage plus rapide et affichage accéléré des icônes et logos**: Délais d'écran de démarrage réduits, préchargement IPTV différé de 1,5 s, caches mémoire/disque Coil élargis et préchauffage parallèle en deux vagues donnant la priorité aux icônes TV.
+Dernière version stable : **v6.11** (Build 86 • APK compact de `8,25 Mo` • SHA-256 vérifié)
+
+* **Live UI et réactivité immédiate de la télécommande (v6.11)** : Navigation D-pad corrigée dans Live UI Settings, boucles d'aurore dupliquées supprimées, fermeture parasite en Mode Enfants éliminée et libération du focus à la sortie.
+* **Récupération globale du focus TV (v6.09 & v6.11)** : En quittant Paramètres, Météo, Économie, Sports, Actualités, Alertes, Réseau, IPTV, Recherche, Profils ou Live UI, le focus revient directement sur l'icône d'origine avec garde de secours, infobulles intégrées sans `PopupWindow` et touches corrigées dans le lecteur IPTV et les alarmes.
+* **Libellés courts et police Cairo pour l'arabe (v6.11)** : Titres du menu supérieur raccourcis en **33 langues**, placés juste sous chaque icône focalisée avec la police **Cairo** en arabe.
+* **Assistant de configuration initiale (v6.08–v6.11)** : Fond dynamique principal assombri à **50 %** avec blocs translucides à **80 % de visibilité** (`alpha = 0.80f`), sélecteur de langue compact, Launcher Manager en paysage si nécessaire et favoris IPTV sur 2 colonnes.
+* **Diaporama 4K, flux RSS et synchronisation (v6.08–v6.10)** : Diaporama 4K toutes les 15 min avec fondu enchaîné fluide, visibilité du fond à **80 %**, cartes noires sans bordure (`0dp`, `50 %`), **Gestionnaire de sources RSS/Atom**, bougies `12H` en Économie, synchro Google Calendar toutes les 15 min, audio de démarrage hors ligne et durcissement Play Protect.
 
 ---
 
@@ -51,7 +56,7 @@ La plupart des écrans d'accueil de téléviseurs connectés sont saturés de ba
 * **Écran d'accueil épuré**: La grille inférieure n'a aucun bouton d'édition superflu. Réorganisez les applications par un appui long sur OK sur TV ou par glisser-déposer en mode Mobile. Le curseur TV se gare discrètement et l'horloge centrale se transforme en barre supérieure compacte dès que le défilement dépasse 240dp.
 * **Design visuel plat**: Bordures plates et surbrillances de mise au point nettes sur chaque écran, carte, dialogue et bouton, sans ombres portées ni halos flous.
 * **Contrôles de disposition, verre et couleurs**: Choisissez les icônes de la barre supérieure (Centre de contrôle, Paramètres directs ou les Deux) et affichez ou masquez les libellés du menu supérieur (masqués par défaut). Réglez la position de départ des apps (6 niveaux, 450 par défaut), de 3 à 7 icônes par rangée et l'opacité du verre de 10% à 100%. Également disponibles : couleurs dynamiques Material You, 8 nuances d'accent par profil et interface HUD de réglages en direct sur l'accueil.
-* **Horloge, date et salutations multilingues**: Interface et typographie intégrales en 32 langues, y compris Cairo pour l'arabe et Playpen Sans Arabic / Comic Relief pour les enfants. Horloge 12h ou 24h avec secondes facultatives et 3 tailles. Formats de date internationaux ou américains, et salutations personnalisées ou poétiques qui changent chaque heure.
+* **Horloge, date et salutations multilingues**: Interface et typographie intégrales en 33 langues, y compris Cairo pour l'arabe et Playpen Sans Arabic / Comic Relief pour les enfants. Horloge 12h ou 24h avec secondes facultatives et 3 tailles. Formats de date internationaux ou américains, et salutations personnalisées ou poétiques qui changent chaque heure.
 * **Mode Mobile et dock d'accès rapide**: Conçu pour les smartphones et tablettes Android en plus des téléviseurs. Faites glisser un dock vertical d'accès rapide en mode paysage ou utilisez une barre inférieure fixe en mode portrait. Les applications externes et mobiles apparaissent avec des icônes sans cadre, avec réorganisation tactile directe.
 * **Bandeau d'actualités inférieur en direct (optionnel)**: Désactivé par défaut et masqué en Mode Enfants. Activez-le dans les réglages Live UI pour afficher un bandeau fluide bord à bord sur l'accueil. Il fait défiler les Actualités urgentes avec code couleur, l'Économie (indices boursiers, 4 devises et 4 cryptos/métaux avec flèches de tendance vertes et rouges, et événements du calendrier économique avec drapeaux de pays), le Sport (titres du football et les 3 derniers matchs par ligue avec écussons des clubs) et la Météo (bulletin et prévisions sur 5 jours avec mini-icônes). La navigation par D-pad et par toucher reste totalement fluide.
 
@@ -93,7 +98,7 @@ La plupart des écrans d'accueil de téléviseurs connectés sont saturés de ba
 Ouvrez-les depuis la barre supérieure ou depuis l'économiseur d'écran des tableaux de bord :
 
 * **Météo en direct**: Révélation en 4 étapes en mode paysage débutant par un ciel animé ; glissez vers le haut pour découvrir les cartes de prévisions. Comprend un mode portrait, des prévisions sur 7 jours, des données heure par heure, la recherche directe de ville et la détection GPS, en °C ou °F.
-* **Centre d'actualités en direct**: Mise en page éditoriale en cartes complètes dans 5 catégories dédupliquées en 32 langues, avec lecteur vocal d'actualités optionnel (TTS).
+* **Centre d'actualités en direct**: Mise en page éditoriale en cartes complètes dans 5 catégories dédupliquées en 33 langues, avec lecteur vocal d'actualités optionnel (TTS).
 * **Tableau de bord économique**: Indicateurs de marché en direct, devises et indices financiers dans une interface claire et optimisée pour la TV.
 * **Hub sportif en direct pour 9 disciplines (365Scores)**: Scores en direct, probabilités de victoire, classements, meilleurs buteurs, gros titres et arrière-plans dynamiques de stades pour le football, basketball, tennis, handball, volleyball, football américain, hockey sur glace, baseball et rugby.
 * **Notifications et Google Calendar**: Agenda mensuel, journalier (24h) et rappels à venir accessible depuis la barre supérieure, avec alarmes liées, synchronisation par profil, jours fériés Google et masquage sans suppression.
@@ -179,6 +184,8 @@ Téléchargez le dernier APK sur votre Android TV ou appareil mobile:
 
 👉 **Lien court Downloader (code AFTVnews 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(raccourcisseur d'URL tiers de Downloader)*
 
+**Empreinte SHA-256 (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+
 ### Option 2 : Installation via ADB
 
 ```bash
@@ -235,6 +242,22 @@ Salsa TV Launcher est gratuit. Pour toute question, assistance ou suggestion, é
 
 Conçu et développé par © Osama Salsa. Ce dépôt héberge l'APK officiel, la documentation multilingue, le journal des modifications, les captures d'écran et les manifestes de mise à jour OTA vérifiés (version.json).
 
+## Foire aux questions
+
+### Quelle est la dernière version de Salsa TV Launcher ?
+La dernière version est la **v6.11** (Build 86, APK compact de `8,25 Mo`).
+
+### Comment installer via Downloader ?
+Entrez le code **`8829018`** (ou `https://aftv.news/8829018`) dans Downloader pour installer la **v6.11**.
+
+### Est-ce gratuit, sans publicité et compatible IPTV ?
+Oui, gratuit, sans pub ni traceur, avec lecteur M3U/XMLTV EPG et **33 langues**.
+
+**Mots-clés**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
+
+*Lanceur Android TV, Google TV et IPTV sans pub — Dernière version : v6.11 (8,25 MB).*
+
+---
 <div align="center">
   <sub>Créé pour offrir une expérience de lanceur TV épurée, rapide et sans publicité à travers le monde.</sub>
 </div>

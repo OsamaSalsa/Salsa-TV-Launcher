@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – TV-käynnistin
+# Salsa – TV-käynnistin (v6.11)
 
 **Mainokseton aloitusnäyttö ja sovelluskäynnistin Android TV:lle integroidulla IPTV-soittimella, mediakeskuksella ja Google TV -tuella. Toimii myös Android-puhelimilla ja -tableteilla.**
 
@@ -12,7 +12,8 @@ Rakennettu Kotlinilla ja Jetpack Composella. Yhteensopiva Android 8.0+:n kanssa 
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.07-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -28,21 +29,25 @@ Rakennettu Kotlinilla ja Jetpack Composella. Yhteensopiva Android 8.0+:n kanssa 
 Useimmat äly-TV:n aloitusnäytöt ovat täynnä mainosbannereita, automaattisesti toistuvia videoita ja sponsoroituja rivejä. Salsa TV Launcher on täysin mainokseton: se ei näytä omia mainoksia eikä sisällä seuranta- tai analytiikkakirjastoja. Se yhdistää päivittäiset TV- ja mobiilityökalut yhteen kevyeen ja salamannopeaan keskukseen.
 
 1. **IPTV-soitin suosikeilla**: Monien M3U-soittolistojen ja XMLTV EPG -ohjelmaoppaan tuki yhdellä napsautuksella aloitusnäytöstä, numeropainikkeilla kanavanvaihto 0–9 ja älykäs virheidenhallinta (seuraava kanava sekä automaattinen uudelleenyritys 15 sekunnin ajan). Kolme OK-painallusta tyhjällä IPTV-kortilla avaa piilotetun lahjan.
-2. **YouTube TV:lle (TV ja mobiili)**: Täysi YouTube TV Leanback -kokemus sekä TV- että mobiilitilassa, SurfaceView- ja H.264-vakaudella, läpinäkyvillä peittokuvilla ja otsikoilla 32 kielellä. Mobiilitilassa oikean alakulman läpinäkyvä D-Pad ja Takaisin -peittokuva piiloutuu toiston aikana ja jättää alareunan alimmat 15 % vapaaksi Ohita mainos -painikkeelle ja säätimille.
-3. **Lataaja (Downloader)**: Nopea lataustyökalu APK- ja yleisille tiedostoille, täysin lokalisoitu 32 kielelle, yhdellä napsautuksella tapahtuvalla APK-asennuksella ja tallennuksella Lataukset-kansioon.
+2. **YouTube TV:lle (TV ja mobiili)**: Täysi YouTube TV Leanback -kokemus sekä TV- että mobiilitilassa, SurfaceView- ja H.264-vakaudella, läpinäkyvillä peittokuvilla ja otsikoilla 33 kielellä. Mobiilitilassa oikean alakulman läpinäkyvä D-Pad ja Takaisin -peittokuva piiloutuu toiston aikana ja jättää alareunan alimmat 15 % vapaaksi Ohita mainos -painikkeelle ja säätimille.
+3. **Lataaja (Downloader)**: Nopea lataustyökalu APK- ja yleisille tiedostoille, täysin lokalisoitu 33 kielelle, yhdellä napsautuksella tapahtuvalla APK-asennuksella ja tallennuksella Lataukset-kansioon.
 4. **Live-sovelluskauppa (Live Store)**: Online-sovelluskatalogi ilman kiinteitä luetteloita. Sisältää verkkoselaimia, sosiaalisen median sovelluksia, mediasoittimia ja apuohjelmia 9 kategoriassa.
 5. **Neljä peliportaalia ja verkkokirjanmerkit**: Pelaa HTML5-verkkopelejä virtuaalihiiren tuella CrazyGames-, Poki-, Playhop- ja EasyGames-alustoilla (easy-games.io). Verkkokirjanmerkkeihin kuuluvat TechnoBaldy, YouTube Kids TV, Google ja omat verkkosivustot korkearesoluutioisten kuvakkeiden automaattisella haulla ja automaattisella näppäimistöllä tekstikentissä.
 6. **AdGuard DNS -kilpi**: Paikallinen VPN-pohjainen DNS-suodatus kahdella tilalla: Mainosten ja seurannan esto sekä PIN-suojattu perhetila. (Ulkoiset verkkosivustot, YouTube ja peliportaalit voivat edelleen näyttää omia kolmansien osapuolien mainoksiaan).
-7. **Äänihaku ja älykäs sumea haku**: Hakee samanaikaisesti asennetuista sovelluksista, IPTV-kanavista, sovelluskaupan kohteista sekä verkko- ja YouTube-hauista 32 kielellä sietäen kirjoitusvirheitä.
+7. **Äänihaku ja älykäs sumea haku**: Hakee samanaikaisesti asennetuista sovelluksista, IPTV-kanavista, sovelluskaupan kohteista sekä verkko- ja YouTube-hauista 33 kielellä sietäen kirjoitusvirheitä.
 8. **Ilmoitus-, muistutus- & Google-kalenterikeskus**: Avaa yläpalkin kellokuvakkeesta nähdäksesi **Koko kuukausi**-, **Koko päivä (24h)**- ja **Tulevat muistutukset** -näkymät. Luo tai muokkaa tapahtumia **Linkitetty hälytys**- tai **Vain tapahtuma** -tilassa, synkronoi kunkin profiilin oma Google-kalenteri (laitteen kalenteri tai `.ics`-syöte), lisää Googlen uskonnolliset ja kansalliset pyhäpäivät automaattisesti ja piilota poistamatta.
 
-> Katso koko versiohistoria v3.1:stä v6.07:een tiedostossa [CHANGELOG.md](CHANGELOG.md) ja [GitHub-julkaisuissa](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Katso koko versiohistoria v3.1:stä v6.11:een tiedostossa [CHANGELOG.md](CHANGELOG.md) ja [GitHub-julkaisuissa](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
-### Uutta versiossa v6.07
+### Uutta versiossa v6.11
 
-* **GitHubissa isännöity osioiden intromusiikki**: Tarvittaessa ladattavat MP3-introt GitHubista (pitää APK:n koon ~7,8 Mt:ssa) HTTPS- ja MP3-tarkistuksella, paikallisella välimuistilla ja äänettömällä offline-varajärjestelmällä osioille **Sää**, **Uutiset**, **Talous** ja **Urheilu**.
-* **Äänikoordinointi etusivulla ja näytönsäästäjässä**: Introt toistuvat nyt **Mobiilietusivulla (Leading Page)** avattaessa tai palatessa ja pysähtyvät heti poistuttaessa. **Näytönsäästäjän tietopaneeleissa** taustamusiikin ollessa päällä osion intro soi **ensin** taustamusiikin odottaessa, minkä jälkeen taustamusiikki käynnistyy automaattisesti (uutisintro ohitetaan puheenlukijan ollessa käytössä).
-* **Nopeampi käynnistys ja sovellus-/kanavakuvakkeet**: Lyhennetyt aloitusruudun viiveet, 1,5 s viivästetty IPTV-esilataus, suuremmat Coil-muisti- ja levyvälimuistit sekä kaksivaiheinen TV-kuvakkeiden priorisointi.
+Uusin vakaa versio: **v6.11** (Build 86 • kompakti APK `8,25 MB` • SHA-256 varmistettu)
+
+* **Live UI -korjaus & välitön kaukosäädin (v6.11)**: Korjattu D-pad Live UI Settings -näkymässä, poistettu päällekkäiset aurora-silmukat, estetty lapsitilan sulkeminen ja vapautettu kohdistus poistuttaessa.
+* **Kohdistuksen palautus koko sovelluksessa (v6.09 & v6.11)**: Poistuttaessa Asetuksista, Säästä, Taloudesta, Urheilusta, Uutisista, Hälytyksistä, Verkosta, IPTV:stä, Hausta, Profiileista tai Live UI:sta kohdistus palaa suoraan lähtökuvakkeeseen; sisäänrakennetut työkaluvihjeet ilman `PopupWindow`:ta sekä korjattu näppäinjärjestys IPTV-soittimessa ja hälytyksissä.
+* **Lyhyet valikkonimet & Cairo-fontti (v6.11)**: Lyhyemmät ylävalikon nimet **33 kielellä** tiiviisti kuvakkeen alla, arabiaksi **Cairo**-fontilla.
+* **Ohjattu käyttöönotto (v6.08–v6.11)**: Dynaaminen tausta himmennetty **50 %**, läpikuultavat lohkot **80 % näkyvyydellä** (`alpha = 0.80f`), kompakti kielivalitsin, Launcher Manager tarvittaessa vaakasuunnassa ja 2-sarakkeinen suosikkivalinta.
+* **4K-diaesitys, RSS & synkronointi (v6.08–v6.10)**: 4K-diaesitys 15 min välein pehmeillä siirtymillä, **80 %** taustan näkyvyys, mustat reunattomat kortit (`0dp`, `50 %`), **RSS/Atom-lähteiden hallinta**, `12H`-kynttilät, automaattinen Google Calendar -synkronointi 15 min välein, offline-käynnistysääni ja Play Protect -yhteensopivuus.
 
 ---
 
@@ -51,7 +56,7 @@ Useimmat äly-TV:n aloitusnäytöt ovat täynnä mainosbannereita, automaattises
 * **Puhdas aloitusnäyttö**: Alaruudukossa ei ole häiritsevää muokkauspainiketta. Järjestä sovellukset painamalla pitkään OK-painiketta televisiossa tai vetämällä mobiilitilassa. TV-osoitin pysäköityy huomaamattomasti, ja keskikello kutistuu kompaktiksi yläpalkiksi rullattaessa yli 240dp.
 * **Litteä visuaalinen muotoilu**: Täysin litteät reunat ja tarkennuskehykset jokaisessa näytössä, kortissa, valintaikkunassa ja painikkeessa ilman varjoja tai sumeita hehkuja.
 * **Asettelun, lasin ja värien hallinta**: Valitse yläpalkin kuvakkeet (Ohjauskeskus, Suorat asetukset tai Molemmat) ja mahdollisuus näyttää tai piilottaa ylävalikon tekstit (oletuksena piilotettu). Määritä sovellusten aloituskohta (6 tasoa, oletus 450), 3–7 kuvaketta riville ja lasin läpikuultavuus 10–100 %. Lisäksi: dynaamiset Material You -värit, 8 korostusväripalettia profiilia kohti ja Live UI -asetuspalkki suoraan aloitusnäytössä.
-* **Monikielinen kello, päivämäärä ja tervehdykset**: Koko käyttöliittymä ja typografia tukevat täysin 32 kieltä. 12 tai 24 tunnin kellovaihtoehdot valinnaisilla sekunneilla ja 3 koolla. Yhdysvaltalaiset tai kansainväliset päivämäärämuodot ja kuukausivaihtoehdot. Tervehdykset ovat joko mukautettavia tai runollisia ja vaihtuvat tunneittain.
+* **Monikielinen kello, päivämäärä ja tervehdykset**: Koko käyttöliittymä ja typografia tukevat täysin 33 kieltä. 12 tai 24 tunnin kellovaihtoehdot valinnaisilla sekunneilla ja 3 koolla. Yhdysvaltalaiset tai kansainväliset päivämäärämuodot ja kuukausivaihtoehdot. Tervehdykset ovat joko mukautettavia tai runollisia ja vaihtuvat tunneittain.
 * **Mobiilitila ja pikakäyttöpalkki**: Suunniteltu Android-puhelimille ja -tableteille televisioiden lisäksi. Pyyhkäise esiin pystysuora pikakäyttöpalkki vaakasuunnassa tai käytä kiinteää alatelaketta pystysuunnassa. Sivulta asennetut sovellukset ja puhelinsovellukset näkyvät kehyksettömillä kuvakkeilla kosketusjärjestelytuella.
 * **Vierivä uutis- ja tietopalkki (valinnainen)**: Oletuksena poistettu käytöstä ja piilotettu lapsitilassa. Ota käyttöön Live UI -asetuksissa näyttääksesi tasaisen reunasta reunaan kulkevan palkin aloitusnäytön alareunassa. Se vaihtelee värikoodattujen tuoreiden uutisten, talouden (pörssi-indeksit, 4 valuuttaa, 4 kryptoa tai metallia vihreillä ja punaisilla nuolilla sekä talouskalenterin tapahtumat lippuineen), urheilun (jalkapallo-otsikot ja jokaisen liigan 3 viimeisintä ottelua seuralogoineen) ja sään (yhteenveto ja 5 päivän ennuste minikuvakkeilla) välillä. Navigointi kaukosäätimellä tai kosketuksella säilyy täysin sujuvana.
 
@@ -93,7 +98,7 @@ Useimmat äly-TV:n aloitusnäytöt ovat täynnä mainosbannereita, automaattises
 Avaa nämä tietotaulut yläpalkista tai näytönsäästäjästä:
 
 * **Reaaliaikainen sää**: 4-vaiheinen vaakasuuntainen näkymä, joka alkaa animoidulla taivaalla; pyyhkäise ylös ennustekortteihin. Sisältää pystysuuntaisen tilan, 7 päivän ennusteen, tuntitiedot, suoran kaupunkihaun ja GPS-paikannuksen Celsiuksina tai Fahrenheiteina.
-* **Reaaliaikainen uutiskeskus**: Toimituksellinen kokokorttiasettelu 5 kuratoidulla osiolla 32 kielellä, valinnaisella tekstistä puheeksi -lukijalla (TTS).
+* **Reaaliaikainen uutiskeskus**: Toimituksellinen kokokorttiasettelu 5 kuratoidulla osiolla 33 kielellä, valinnaisella tekstistä puheeksi -lukijalla (TTS).
 * **Talous- ja markkinatietotaulu**: Reaaliaikaiset markkinaindeksit, valuutat ja taloudelliset indikaattorit selkeässä TV-asettelussa.
 * **Reaaliaikainen urheilukeskus 9 lajille (365Scores)**: Reaaliaikaiset tulokset, voittotodennäköisyydet, sarjataulukot, parhaat maalintekijät, otsikot ja dynaamiset stadiontaustat jalkapallolle, koripallolle, tennikselle, käsipallolle, lentopallolle, amerikkalaiselle jalkapallolle, jääkiekolle, baseballille ja rugbylle.
 * **Ilmoitukset & Google-kalenteri**: Kuukausi-, 24h-päivä- ja muistutussuunnittelija yläpalkissa hälytyksillä, profiilikohtaisella synkronoinnilla, Google-pyhäpäivillä ja piilotuksella ilman poistoa.
@@ -179,6 +184,8 @@ Lataa uusin APK-tiedosto Android TV:hen tai mobiililaitteeseen:
 
 👉 **Lyhytlinkki Downloader-sovellukselle (AFTVnews-koodi 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(ulkoinen pikavalinta Downloaderille)*
 
+**SHA-256-tarkistussumma (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+
 ### Vaihtoehto 2: Asennus ADB:n kautta
 
 ```bash
@@ -235,6 +242,22 @@ Salsa TV -käynnistin on täysin ilmainen. Tukea, kysymyksiä tai ehdotuksia var
 
 Suunnitellut ja kehittänyt © Osama Salsa. Tämä arkisto sisältää virallisen käännetyn APK-tiedoston, monikielisen dokumentaation, muutoslokin, kuvankaappaukset ja allekirjoitetut automaattisen päivityksen tiedot (version.json).
 
+## Usein kysytyt kysymykset
+
+### Mikä on Salsa TV Launcherin uusin versio?
+Uusin versio on **v6.11** (Build 86, `8,25 MB`).
+
+### Miten asennan Downloader-sovelluksella?
+Syötä koodi **`8829018`** (tai `https://aftv.news/8829018`) Downloaderiin asentaaksesi **v6.11**.
+
+### Onko se ilmainen, mainokseton ja IPTV-yhteensopiva?
+Kyllä, ilmainen, ilman omia mainoksia tai seurantaa, M3U/XMLTV EPG ja **33 kieltä**.
+
+**Avainsanat**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
+
+*Mainokseton Android TV, Google TV & IPTV Launcher — Uusin versio: v6.11 (8,25 MB).*
+
+---
 <div align="center">
   <sub>Rakennettu tarjoamaan puhdas, nopea ja mainokseton aloitusnäyttökokemus maailmanlaajuisesti.</sub>
 </div>
