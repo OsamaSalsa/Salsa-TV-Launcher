@@ -1,9 +1,9 @@
 {
-  "versionCode": 87,
-  "versionName": "6.12",
+  "versionCode": 88,
+  "versionName": "6.13",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "acd0c59656819cdabe59d6c031949377e93e8241e2b45d8a5e0f9e3caec12927",
-  "size": 9256777,
+  "sha256": "c109da613ea758dd36090e5efd8e55437b7efbc34c8e502d6db2d86939785f00",
+  "size": 8341169,
   "chunks": [
     "chunk_01.txt",
     "chunk_02.txt",
@@ -11,10 +11,9 @@
     "chunk_04.txt"
   ],
   "changelog": [
-    "Fixed Live UI Settings D-pad handling (moved key listener ahead of focusable target), prevented Kids Mode profile-state re-emissions from closing Live UI Settings, removed duplicate animated aurora loops inside the HUD windows, and prevented exit focus theft so remote arrows work immediately after closing Live UI Settings.",
-    "Made TV remote navigation smoother across all pages by restoring D-pad focus to the originating top-bar icon when exiting Settings, Weather, Economy, Sports, News, Alerts, Prayer, Network, IPTV, or Search, adding an immediate arrow-key recovery guard on Home, tightening page exit transitions, and fixing key-listener ordering in IPTV player, Alarm, and Adhan overlays.",
-    "Shortened Home top bar labels and tooltips across all supported languages (e.g. Weather, Economy, Sports, News, Alerts, Prayer, TV, Live UI, Settings), anchored tooltips tightly beneath each focused icon, and applied the Cairo font for Arabic tooltip labels.",
-    "Updated the Setup Wizard background to use the active dynamic main background dimmed by 50% with translucent window and inner control blocks at 80% visibility.",
+    "Updated app branding to the new Salsa TV 3D play ribbon logo: transparent mobile launcher icons, a new dynamic aurora TV banner with bold Salsa TV typography, refreshed splash screen, and updated logos inside the Setup Wizard and About page.",
+    "Eliminated idle and off-state 60 FPS infinite animation loops across Sports, News, Economy, Weather, Search, Install Badges, and Screensavers, and moved chevron animations to graphicsLayer to remove per-frame layout work.",
+    "Fixed D-pad key-listener ordering across Home/Kids startup anchors, Mini Downloader, Custom Web Portal, and all screensavers so TV remote navigation and dismissal respond immediately.",
     "if the update fails, enter this Downloader code: 8829018."
   ]
 }
