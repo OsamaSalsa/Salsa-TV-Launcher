@@ -2,8 +2,8 @@
   "versionCode": 89,
   "versionName": "6.14",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "e289615a04b5b8fbf120d9a07f8418da3ca7d8d1ec9ac59862feee7ffd2c2734",
-  "size": 8341773,
+  "sha256": "3cf26bda71597fa268a6617a9190a091e2947e133b8dbb9a9baac85b85bb8c4c",
+  "size": 8532117,
   "chunks": [
     "chunk_01.txt",
     "chunk_02.txt",
@@ -11,9 +11,10 @@
     "chunk_04.txt"
   ],
   "changelog": [
-    "Updated app branding to the new Salsa TV 3D play ribbon logo: transparent mobile launcher icons, a new dynamic aurora TV banner with bold Salsa TV typography, refreshed splash screen, and updated logos inside the Setup Wizard and About page.",
-    "Eliminated idle and off-state 60 FPS infinite animation loops across Sports, News, Economy, Weather, Search, Install Badges, and Screensavers, and moved chevron animations to graphicsLayer to remove per-frame layout work.",
-    "Fixed D-pad key-listener ordering across Home/Kids startup anchors, Mini Downloader, Custom Web Portal, and all screensavers so TV remote navigation and dismissal respond immediately.",
+    "Updated mobile app launcher icon to the new transparent Salsa TV 3D play ribbon logo and updated the logo inside the Help/Setup Wizard and About pages.",
+    "Completed full translations of the Help/Setup Wizard and About pages across all 33 supported languages including Polish.",
+    "Moved TV Inputs into a floating two-pane Home top bar menu with the standard Android TV Inputs icon, live details & preview, and profile hide/show/PIN lock controls.",
+    "Added Christian 4K wallpaper & slideshow category for non-Islamic languages and thin neon focus borders on apps and games.",
     "if the update fails, enter this Downloader code: 8829018."
   ]
 }
