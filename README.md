@@ -2,25 +2,25 @@
 
 <div align="center">
 
-# Salsa TV Launcher (v6.11) — Ad-Free Android TV, Google TV & IPTV Launcher
+# Salsa TV Launcher (v6.15) — Ad-Free Android TV, Google TV & IPTV Launcher
 
 **Fast, lightweight, ad-free Android TV & Google TV home screen launcher with a built-in M3U/XMLTV IPTV player, 4K slideshow wallpapers, live dashboards, Google Calendar sync, and 33 languages. Also works on Android phones, tablets, and TV boxes.**
 
-Latest version: **v6.11** (Build 86 • `8.25 MB` compact APK) • Built with Kotlin and Jetpack Compose for Android 8.0+ • Downloader Code: **`8829018`**
+Latest version: **v6.15** (Build 90 • `8.17 MB` compact APK) • Built with Kotlin and Jetpack Compose for Android 8.0+ • Downloader Code: **`8829018`**
 
-![Salsa TV Launcher v6.11 home screen on Android TV](docs/screenshots/home.jpg)
+![Salsa TV Launcher v6.15 home screen on Android TV](docs/screenshots/home.jpg)
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
-[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
+[![Version](https://img.shields.io/badge/Version-6.15-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.17%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4.svg?style=for-the-badge&logo=jetpackcompose)](https://developer.android.com/jetpack/compose)
 
-[Download APK v6.11](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk) • [Features](#features) • [What's New in v6.11](#whats-new-in-v611) • [Installation](#installation) • [Screenshots](#screenshots) • [FAQ](#frequently-asked-questions) • [Changelog](CHANGELOG.md)
+[Download APK v6.15](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk) • [Features](#features) • [What's New in v6.15](#whats-new-in-v615) • [Installation](#installation) • [Screenshots](#screenshots) • [FAQ](#frequently-asked-questions) • [Changelog](CHANGELOG.md)
 
 </div>
 
@@ -28,7 +28,7 @@ Latest version: **v6.11** (Build 86 • `8.25 MB` compact APK) • Built with Ko
 
 ## Features
 
-Most smart TV home screens are crowded with promotional banners, video auto-previews, and sponsored rows. **Salsa TV Launcher** is a clean, **ad-free Android TV and Google TV launcher** with zero analytics or tracking SDKs. It combines everyday TV, IPTV, streaming, gaming, and mobile tools in one fast, lightweight hub (**`8.25 MB`**).
+Most smart TV home screens are crowded with promotional banners, video auto-previews, and sponsored rows. **Salsa TV Launcher** is a clean, **ad-free Android TV and Google TV launcher** with zero analytics or tracking SDKs. It combines everyday TV, IPTV, streaming, gaming, and mobile tools in one fast, lightweight hub (**`8.17 MB`**).
 
 1. **IPTV Player with Favorites & EPG**: Multi-playlist M3U and XMLTV EPG player with one-click favorites on Home, numeric `0–9` channel zapping, and smart error recovery (`Next Channel` plus 15-second auto-retry). Pressing `OK` three times on the empty IPTV card unlocks a hidden gift.
 2. **YouTube TV (TV and Mobile)**: Full YouTube TV Leanback experience in both TV Mode and Mobile Mode, with `SurfaceView` and H.264 stability, transparent overlays, and localized labels across **33 languages**. In Mobile Mode, a transparent bottom-right D-Pad and Back overlay hides during playback and leaves the bottom 15% clear for **Skip Ad** and player controls.
@@ -41,14 +41,16 @@ Most smart TV home screens are crowded with promotional banners, video auto-prev
 9. **Custom News Sources Manager (RSS / Atom)**: Manage per-language news feeds directly from the News Center—toggle or rename defaults, add one-tap curated suggestions, localize regional feeds, or add/edit/delete custom RSS/Atom sources with URL validation and one-tap reset.
 10. **First-Install Setup Wizard (33 Languages)**: Guided onboarding on fresh installs (and re-openable anytime from **Settings > Essentials**) displaying the active dynamic main background dimmed by **50%** with translucent window and inner control blocks at **80% visibility**, collapsed system-default language picker, Default Launcher step with landscape-only **Launcher Manager** reveal fallback, inline 2-column Favorite Channels picker, and Google Calendar/holiday defaults.
 
-> See the full release history from v3.1 to **v6.11** in [CHANGELOG.md](CHANGELOG.md) and on [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> See the full release history from v3.1 to **v6.15** in [CHANGELOG.md](CHANGELOG.md) and on [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
 ---
 
-### What's New in v6.11
+### What's New in v6.15
 
-**Latest release: v6.11 (versionCode 86 • `8.25 MB` compact APK • SHA-256 verified)**
+**Latest release: v6.15 (versionCode 90 • `8.17 MB` compact APK • SHA-256 verified)**
 
+* **Mobile Dock Drag-and-Drop Reordering (v6.15)**: Long-press any icon on the Mobile Mode bottom dock and drag it left or right with your finger to reorder directly—with haptic feedback, smooth edge auto-scroll, persistent per-profile order, RTL/LTR accuracy, and **no popup menu**.
+* **GitHub Wallpapers Catalog, Larger Mobile Icons & TV Inputs (v6.15)**: Moved all **202 wallpapers** (including Islamic & Prayer backgrounds) to GitHub (`wallpapers_media/`) with thumbnails and `catalog.json` metadata showing photo title and author beneath the clock during slideshow screensavers; removed bundled wallpapers from the APK; enlarged Mobile Mode icons responsively with 2-line labels and exact multi-density mobile launcher icons; moved **TV Inputs** into a floating two-pane Home top bar menu using the standard Android TV Inputs icon; and added a Christian 4K wallpaper category.
 * **Live UI Settings D-Pad Fix & Exit Focus Release (v6.11)**: Fixed D-pad routing inside `LiveUiSettingsOverlay` so UP/DOWN/LEFT/RIGHT/OK respond immediately, removed duplicate animated aurora loops inside the HUD windows, prevented Kids Mode profile-state re-emissions from closing the overlay, and disabled focus retention during exit animations so remote arrows work immediately after closing Live UI Settings.
 * **Full-App TV Remote Focus Recovery & Smooth Navigation (v6.09 & v6.11)**: Returning to Home from **Settings, Weather, Economy, Sports, News, Alerts, Network, IPTV, Universal Search, Profile Switcher, or Live UI Settings** now restores D-pad focus straight to the originating top-bar icon, backed by an instant arrow-key recovery guard on Home. Added RTL-aware Left/Right jumps in Settings, eliminated `FocusRequester` churn, tightened exit transitions, replaced native `PopupWindow` tooltips with a single RTL/LTR-accurate in-tree tooltip, and fixed key-listener ordering in **IPTV Player** and **Alarm** overlays.
 * **Concise Top Menu Labels & Cairo Arabic Tooltips (v6.11)**: Shortened Home top menu labels and tooltips across all **33 languages** (e.g., *Weather*, *Economy*, *Sports*, *News*, *Alerts*, *TV*, *Live UI*, *Settings*), anchored tooltips tightly directly beneath each focused icon regardless of header height, and applied the **Cairo** font for Arabic tooltip labels.
@@ -74,7 +76,7 @@ Most smart TV home screens are crowded with promotional banners, video auto-prev
 
 * **Fast Parallel Preloading**: App packages, icons, and banners are decoded concurrently across multi-core CPUs at startup, prioritizing Leanback TV icons/banners in Wave 1 while deferring initial IPTV preload for instant Home responsiveness.
 * **Smooth 60fps Transitions**: Hardware `graphicsLayer` focus transitions, tightened page exits, in-tree Top Bar tooltips, and lightweight radial ambient gradients keep scrolling fluid even on budget TV boxes.
-* **Compact Build (`8.25 MB`)**: R8 code shrinking, WebP banner optimization, and zero unused assets keep the APK tiny with no background analytics or tracking services.
+* **Compact Build (`8.17 MB`)**: R8 code shrinking, WebP banner optimization, and zero unused assets keep the APK tiny with no background analytics or tracking services.
 
 ---
 
@@ -142,7 +144,7 @@ Salsa TV Launcher contains **no analytics or tracking SDKs**, is hardened for Go
 
 | Home Screen and Ambient Glow | 4K Wallpaper and Custom Photos |
 | :---: | :---: |
-| ![Salsa TV Launcher v6.11 home screen with ambient glow](docs/screenshots/home_screen.png) | ![4K wallpaper grid in Salsa TV Launcher](docs/screenshots/wallpaper_grid.png) |
+| ![Salsa TV Launcher v6.15 home screen with ambient glow](docs/screenshots/home_screen.png) | ![4K wallpaper grid in Salsa TV Launcher](docs/screenshots/wallpaper_grid.png) |
 
 | Integrated IPTV Player | App Store |
 | :---: | :---: |
@@ -184,15 +186,15 @@ Salsa TV Launcher contains **no analytics or tracking SDKs**, is hardened for Go
 
 > **Platform note**: Salsa TV Launcher runs natively on **Android TV, Google TV, and TV boxes** with smooth D-pad remote navigation. It also supports **Android phones and tablets** through Mobile Mode (touch drag-to-reorder, Portrait/Landscape/Auto orientation, frameless icons, bottom dock, and swipe-in Quick Access Dock).
 
-### Option 1: Direct APK download (v6.11)
+### Option 1: Direct APK download (v6.15)
 
-Download the latest compact release APK (**`v6.11`**, `8.25 MB`):
+Download the latest compact release APK (**`v6.15`**, `8.17 MB`):
 
-👉 **[Download Salsa TV Launcher v6.11 APK](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**
+👉 **[Download Salsa TV Launcher v6.15 APK](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)**
 
 👉 **Downloader short link (AFTVnews code `8829018`)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(third-party Downloader URL shortener)*
 
-**SHA-256 Checksum (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+**SHA-256 Checksum (`v6.15`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
 
 ### Option 2: Install via ADB
 
@@ -233,7 +235,7 @@ The app shows a safety warning before disabling the stock launcher, and you can 
 ## Frequently Asked Questions
 
 ### What is the latest version of Salsa TV Launcher?
-The latest stable release is **v6.11** (Build 86, `8.25 MB` compact APK), featuring full-app remote focus recovery, Live UI Settings D-pad fixes, concise top menu labels with Cairo Arabic tooltips, a 50%-dimmed Setup Wizard with 80%-visible blocks, and 4K Slideshow backgrounds.
+The latest stable release is **v6.15** (Build 90, `8.17 MB` compact APK), featuring full-app remote focus recovery, Live UI Settings D-pad fixes, concise top menu labels with Cairo Arabic tooltips, a 50%-dimmed Setup Wizard with 80%-visible blocks, and 4K Slideshow backgrounds.
 
 ### Is Salsa TV Launcher completely free and ad-free?
 Yes. Salsa TV Launcher is free, shows no ads of its own, and includes zero analytics or tracking SDKs. It also offers an optional local **AdGuard DNS Shield** for system-wide ad/tracker blocking and Family Mode.
@@ -242,7 +244,7 @@ Yes. Salsa TV Launcher is free, shows no ads of its own, and includes zero analy
 Yes. It includes a built-in multi-playlist M3U player with XMLTV EPG, one-click Home favorites, `0–9` numeric channel zapping, and smart 15-second auto-retry error recovery.
 
 ### How do I install Salsa TV Launcher on Android TV or Google TV using Downloader?
-Install the Downloader app on your TV, enter code **`8829018`** (or open `https://aftv.news/8829018`), and install **Salsa TV Launcher v6.11**. You can also download the APK directly from [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest) or install it via ADB.
+Install the Downloader app on your TV, enter code **`8829018`** (or open `https://aftv.news/8829018`), and install **Salsa TV Launcher v6.15**. You can also download the APK directly from [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest) or install it via ADB.
 
 ### Does it work on Android phones and tablets as well as TV boxes?
 Yes. **Mobile Mode** adapts the layout with touch drag-to-reorder, Portrait/Landscape/Auto orientation, frameless icons, a bottom dock in portrait, and a swipe-in Quick Access Dock in landscape.
@@ -270,10 +272,10 @@ Salsa TV Launcher is free. For support, questions, or suggestions, email [osamas
 
 ## License and Copyright
 
-Designed and developed by **© Osama Salsa**. This repository hosts the official compiled release APK (`v6.11`), multilingual documentation across 33 languages, changelog, screenshots, and verified OTA auto-update manifests (`version.json`).
+Designed and developed by **© Osama Salsa**. This repository hosts the official compiled release APK (`v6.15`), multilingual documentation across 33 languages, changelog, screenshots, and verified OTA auto-update manifests (`version.json`).
 
 **Keywords**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `android-tv-box`, `downloader-8829018`, `4k-slideshow-wallpaper`, `kotlin`, `jetpack-compose`, `kids-mode`, `adguard-dns`, `salsa-tv-launcher`
 
 <div align="center">
-  <sub>Made for a clean, fast, ad-free Android TV & mobile launcher experience worldwide — Latest release: v6.11.</sub>
+  <sub>Made for a clean, fast, ad-free Android TV & mobile launcher experience worldwide — Latest release: v6.15.</sub>
 </div>

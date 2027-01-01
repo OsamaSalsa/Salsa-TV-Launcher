@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – TV-launcher (v6.11)
+# Salsa – TV-launcher (v6.15)
 
 **Reclamevrije Android TV-launcher en startscherm met ingebouwde IPTV-speler, mediacenter en Google TV-ondersteuning. Werkt eveneens op Android-smartphones en -tablets.**
 
@@ -12,8 +12,8 @@ Gebouwd met Kotlin en Jetpack Compose. Compatibel met Android 8.0+ (Android TV, 
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
-[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
+[![Version](https://img.shields.io/badge/Version-6.15-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.17%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,12 +37,13 @@ De meeste smart-tv-startschermen staan vol met reclamebanners, automatische vide
 7. **Spraakgestuurd en fuzzy zoeken**: Zoekt tegelijkertijd in geïnstalleerde apps, IPTV-kanalen, Store-items en web- of YouTube-zoekopdrachten in 33 talen met typfouttolerantie.
 8. **Meldingen-, Herinneringen- & Google Agenda-centrum**: Open via het belpictogram in de bovenbalk voor **Maandoverzicht**, **Dagoverzicht (24u)** en **Aankomende herinneringen**. Maak of bewerk afspraken met **Gekoppeld alarm** of **Alleen afspraak**, synchroniseer per profiel een eigen Google Agenda (apparaatagenda of `.ics`-link), voeg automatisch religieuze en nationale feestdagen van Google toe en verberg items zonder te verwijderen.
 
-> Bekijk de volledige releasegeschiedenis van v3.1 tot v6.11 in [CHANGELOG.md](CHANGELOG.md) en op [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Bekijk de volledige releasegeschiedenis van v3.1 tot v6.15 in [CHANGELOG.md](CHANGELOG.md) en op [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
-### Nieuw in v6.11
+### Nieuw in v6.15
 
-Nieuwste stabiele versie: **v6.11** (Build 86 • compacte APK `8,25 MB` • SHA-256 geverifieerd)
+Nieuwste stabiele versie: **v6.15** (Build 90 • compacte APK `8,17 MB` • SHA-256 geverifieerd)
 
+* **Mobiel dock slepen, GitHub-achtergronden & Inputs (v6.15)**: Lang indrukken en direct slepen van iconen in het onderste mobiele dock **zonder menu** (per profiel opgeslagen, RTL/LTR); alle **202 achtergronden** verplaatst naar GitHub met miniaturen en titel-/auteurcredits in de diavoorstelling; grotere mobiele iconen met 2-regelige labels en nieuw logo; zwevend **Inputs**-menu met standaard Android TV-icoon en christelijke 4K-categorie.
 * **Live UI-fix & directe afstandsbediening (v6.11)**: D-pad-navigatie in Live UI Settings hersteld, dubbele aurora-lussen verwijderd, onbedoeld sluiten in Kindermodus voorkomen en focus bij sluiten vrijgegeven.
 * **Volledig focusherstel in alle schermen (v6.09 & v6.11)**: Bij terugkeer vanuit Instellingen, Weer, Economie, Sport, Nieuws, Meldingen, Netwerk, IPTV, Zoeken, Profielen of Live UI keert de focus direct terug naar het juiste icoon; interne tooltips zonder `PopupWindow` en herstelde toetsvolgorde in IPTV-speler en alarmen.
 * **Korte menunamen & Cairo-lettertype (v6.11)**: Kortere labels in **33 talen**, strak onder elk gefocust icoon met **Cairo** voor Arabisch.
@@ -66,7 +67,7 @@ Nieuwste stabiele versie: **v6.11** (Build 86 • compacte APK `8,25 MB` • SHA
 
 * **Snel parallel vooraf laden**: App-pakketten, pictogrammen en banners worden bij het opstarten gelijktijdig op meerdere CPU-kernen gedecodeerd, waardoor het starten responsief blijft.
 * **Vloeiende overgangen met 60 fps**: Hardwarematige focusovergangen via graphicsLayer duren slechts 110 ms en lichte radiale verlopen zorgen voor soepel scrollen, zelfs op budget tv-boxen.
-* **Compacte build (ongeveer ~8.25 MB)**: R8-codeverkleining, WebP-banneroptimalisatie en het weglaten van ongebruikte bestanden houden de installatie uiterst compact. De app voert op de achtergrond geen analyse- of trackingservices uit.
+* **Compacte build (ongeveer ~8.17 MB)**: R8-codeverkleining, WebP-banneroptimalisatie en het weglaten van ongebruikte bestanden houden de installatie uiterst compact. De app voert op de achtergrond geen analyse- of trackingservices uit.
 
 ---
 
@@ -184,7 +185,7 @@ Download de nieuwste APK naar uw Android TV of mobiele apparaat:
 
 👉 **Korte link voor Downloader (AFTVnews-code 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(externe URL-verkorter voor Downloader)*
 
-**SHA-256-controlesom (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+**SHA-256-controlesom (`v6.15`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
 
 ### Optie 2: Installeren via ADB
 
@@ -245,17 +246,17 @@ Ontworpen en ontwikkeld door © Osama Salsa. Deze repository bevat de officiële
 ## Veelgestelde vragen
 
 ### Wat is de nieuwste versie van Salsa TV Launcher?
-De nieuwste versie is **v6.11** (Build 86, `8,25 MB` APK).
+De nieuwste versie is **v6.15** (Build 90, `8,17 MB` APK).
 
 ### Hoe installeer ik via Downloader?
-Voer code **`8829018`** (of `https://aftv.news/8829018`) in bij Downloader om **v6.11** te installeren.
+Voer code **`8829018`** (of `https://aftv.news/8829018`) in bij Downloader om **v6.15** te installeren.
 
 ### Is het gratis, reclamevrij en geschikt voor IPTV?
 Ja, gratis, zonder eigen advertenties of trackers, met M3U/XMLTV EPG en **33 talen**.
 
 **Trefwoorden**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
 
-*Reclamevrije Android TV, Google TV & IPTV Launcher — Nieuwste versie: v6.11 (8,25 MB).*
+*Reclamevrije Android TV, Google TV & IPTV Launcher — Nieuwste versie: v6.15 (8,17 MB).*
 
 ---
 <div align="center">

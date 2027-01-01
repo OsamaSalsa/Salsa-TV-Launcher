@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – ลอนเชอร์สำหรับทีวี (v6.11)
+# Salsa – ลอนเชอร์สำหรับทีวี (v6.15)
 
 **ลอนเชอร์และหน้าจอหลัก Android TV แบบไม่มีโฆษณา พร้อมเครื่องเล่น IPTV ในตัว ศูนย์รวมสื่อ และรองรับ Google TV ใช้งานได้ทั้งบนโทรศัพท์และแท็บเล็ต Android**
 
@@ -12,8 +12,8 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
-[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
+[![Version](https://img.shields.io/badge/Version-6.15-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.17%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,12 +37,13 @@
 7. **ค้นหาด้วยเสียงและการค้นหาแบบคลุมเครืออัจฉริยะ**: ค้นหาแอปที่ติดตั้ง ช่อง IPTV รายการในสโตร์ และการค้นหาบนเว็บหรือ YouTube พร้อมกันใน 33 ภาษา พร้อมรองรับการพิมพ์ผิด
 8. **ศูนย์การแจ้งเตือน เตือนความจำ และ Google Calendar**: เปิดจากไอคอนกระดิ่งบนแถบด้านบนเพื่อดูมุมมอง **รายเดือน**, **รายวัน (24 ชั่วโมง)** และ **รายการเตือนความจำถัดไป** สร้างหรือแก้ไขกิจกรรมพร้อม **ตั้งปลุกเชื่อมโยง** หรือ **เฉพาะกิจกรรม** ซิงค์บัญชี Google Calendar แยกตามโปรไฟล์ (ปฏิทินในเครื่องหรือลิงก์ `.ics`) เพิ่มวันหยุดทางศาสนาและวันหยุดประจำชาติจาก Google อัตโนมัติ และซ่อนรายการโดยไม่ลบ
 
-> ดูประวัติการเปิดตัวฉบับเต็มตั้งแต่ v3.1 ถึง v6.11 ใน [CHANGELOG.md](CHANGELOG.md) และบน [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
+> ดูประวัติการเปิดตัวฉบับเต็มตั้งแต่ v3.1 ถึง v6.15 ใน [CHANGELOG.md](CHANGELOG.md) และบน [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 
-### มีอะไรใหม่ใน v6.11
+### มีอะไรใหม่ใน v6.15
 
-เวอร์ชันเสถียรล่าสุด: **v6.11** (Build 86 • APK ขนาดเล็ก `8.25 MB` • ตรวจสอบ SHA-256 แล้ว)
+เวอร์ชันเสถียรล่าสุด: **v6.15** (Build 90 • APK ขนาดเล็ก `8.17 MB` • ตรวจสอบ SHA-256 แล้ว)
 
+* **ลากจัดเรียงไอคอน Dock มือถือ วอลเปเปอร์ GitHub และ Inputs (v6.15)**: กดค้างแล้วลากไอคอนบน dock ด้านล่างในโหมดมือถือเพื่อจัดเรียงได้ทันที **โดยไม่แสดงเมนู** (บันทึกแยกโปรไฟล์ รองรับ RTL/LTR); ย้ายวอลเปเปอร์ทั้งหมด **202 ภาพ** ไปยัง GitHub พร้อมภาพย่อและชื่อภาพ/เจ้าของภาพใต้เวลาในสไลด์โชว์; ไอคอนมือถือใหญ่ขึ้นพร้อมชื่อ 2 บรรทัดและโลโก้ใหม่; เมนูลอย **Inputs** พร้อมไอคอน Android TV และหมวดหมู่คริสเตียน 4K
 * **แก้ไข Live UI และรีโมตตอบสนองทันที (v6.11)**: แก้ไขการควบคุม D-pad ใน Live UI Settings ลบแอนิเมชัน aurora ซ้ำ ป้องกันการปิดในโหมดเด็ก และปลดล็อกโฟกัสเมื่อปิดหน้าต่าง
 * **คืนค่าโฟกัสทั่วทั้งแอป (v6.09 & v6.11)**: เมื่อออกจากตั้งค่า อากาศ เศรษฐกิจ กีฬา ข่าว การแจ้งเตือน เครือข่าย IPTV ค้นหา โปรไฟล์ หรือ Live UI โฟกัสจะกลับไปยังไอคอนเดิมทันที พร้อม tooltip ในตัวและแก้ลำดับปุ่มในตัวเล่น IPTV และนาฬิกาปลุก
 * **ชื่อเมนูสั้นลงและฟอนต์ Cairo (v6.11)**: ย่อชื่อเมนูด้านบนทั้ง **33 ภาษา** วางชิดใต้ไอคอน และใช้ฟอนต์ **Cairo** สำหรับภาษาอาหรับ
@@ -66,7 +67,7 @@
 
 * **การโหลดล่วงหน้าแบบขนานที่รวดเร็ว**: แพ็กเกจแอป ไอคอน และแบนเนอร์จะถูกถอดรหัสพร้อมกันบนซีพียูหลายคอร์เมื่อเริ่มต้นระบบ ทำให้การเปิดแอปตอบสนองได้อย่างรวดเร็วทันใจ
 * **การเปลี่ยนภาพราบรื่น 60fps**: การเปลี่ยนโฟกัสด้วยฮาร์ดแวร์ graphicsLayer ใช้เวลาเพียง 110 มิลลิวินาที และการไล่ระดับสีแบบเรเดียลที่บางเบาช่วยให้การเลื่อนดูราบรื่นแม้ในกล่องทีวีระดับเริ่มต้น
-* **ขนาดกะทัดรัด (ประมาณ ~8.25 MB)**: การย่อขนาดโค้ด R8 การปรับแต่งแบนเนอร์ WebP และการไม่มีไฟล์ที่ไม่จำเป็นช่วยให้การติดตั้งมีขนาดเล็กมาก แอปไม่มีบริการวิเคราะห์หรือติดตามทำงานอยู่เบื้องหลัง
+* **ขนาดกะทัดรัด (ประมาณ ~8.17 MB)**: การย่อขนาดโค้ด R8 การปรับแต่งแบนเนอร์ WebP และการไม่มีไฟล์ที่ไม่จำเป็นช่วยให้การติดตั้งมีขนาดเล็กมาก แอปไม่มีบริการวิเคราะห์หรือติดตามทำงานอยู่เบื้องหลัง
 
 ---
 
@@ -184,7 +185,7 @@ Salsa TV Launcher ไม่มี SDK วิเคราะห์หรือต
 
 👉 **ลิงก์สั้น Downloader (รหัส AFTVnews 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(บริการย่อลิงก์ Downloader ของบุคคลที่สาม)*
 
-**ค่าแฮช SHA-256 (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+**ค่าแฮช SHA-256 (`v6.15`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
 
 ### ตัวเลือกที่ 2: ติดตั้งผ่าน ADB
 
@@ -245,17 +246,17 @@ Salsa TV Launcher ใช้งานได้ฟรีอย่างสมบ�
 ## คำถามที่พบบ่อย
 
 ### Salsa TV Launcher เวอร์ชันล่าสุดคืออะไร?
-เวอร์ชันล่าสุดคือ **v6.11** (Build 86, `8.25 MB`).
+เวอร์ชันล่าสุดคือ **v6.15** (Build 90, `8.17 MB`).
 
 ### ติดตั้งผ่านแอป Downloader ได้อย่างไร?
-ใส่โค้ด **`8829018`** (หรือ `https://aftv.news/8829018`) ในแอป Downloader เพื่อติดตั้ง **v6.11**.
+ใส่โค้ด **`8829018`** (หรือ `https://aftv.news/8829018`) ในแอป Downloader เพื่อติดตั้ง **v6.15**.
 
 ### ฟรี ไม่มีโฆษณา และรองรับ IPTV หรือไม่?
 ใช่ ฟรี ไม่มีโฆษณาหรือตัวติดตาม รองรับ M3U/XMLTV EPG และ **33 ภาษา**.
 
 **คำค้นหา**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
 
-*ลอนเชอร์ Android TV, Google TV และ IPTV ไร้โฆษณา — เวอร์ชันล่าสุด: v6.11 (8.25 MB).*
+*ลอนเชอร์ Android TV, Google TV และ IPTV ไร้โฆษณา — เวอร์ชันล่าสุด: v6.15 (8.17 MB).*
 
 ---
 <div align="center">

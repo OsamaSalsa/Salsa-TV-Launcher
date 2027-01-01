@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – Pelancar TV (v6.11)
+# Salsa – Pelancar TV (v6.15)
 
 **Pelancar dan skrin utama Android TV bebas iklan dengan pemain IPTV terbina dalam, pusat media dan sokongan Google TV. Boleh digunakan juga pada telefon pintar dan tablet Android.**
 
@@ -12,8 +12,8 @@ Dibina dengan Kotlin dan Jetpack Compose. Serasi dengan Android 8.0+ (Android TV
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
-[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
+[![Version](https://img.shields.io/badge/Version-6.15-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.17%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,12 +37,13 @@ Kebanyakan skrin utama smart TV dipenuhi sepanduk promosi, pratonton video autom
 7. **Carian Suara dan Carian Samar Pintar**: Mencari aplikasi terpasang, saluran IPTV, entri Gedung dan carian web atau YouTube serentak dalam 33 bahasa dengan toleransi kesilapan ejaan.
 8. **Pusat Pemberitahuan, Peringatan & Google Calendar**: Buka daripada ikon loceng di bar atas untuk paparan **Bulan Penuh**, **Hari Penuh (24 jam)** dan **Peringatan Akan Datang**. Cipta atau sunting acara dengan **Penggera Dipautkan** atau **Acara Sahaja**, segerakkan akaun Google Calendar berasingan bagi setiap profil (kalendar peranti atau pautan `.ics`), tambah cuti keagamaan dan kebangsaan Google secara automatik serta sembunyikan tanpa memadam.
 
-> Lihat sejarah keluaran penuh dari v3.1 hingga v6.11 dalam [CHANGELOG.md](CHANGELOG.md) dan di [Keluaran GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Lihat sejarah keluaran penuh dari v3.1 hingga v6.15 dalam [CHANGELOG.md](CHANGELOG.md) dan di [Keluaran GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
-### Baharu dalam v6.11
+### Baharu dalam v6.15
 
-Versi stabil terkini: **v6.11** (Build 86 • APK padat `8.25 MB` • SHA-256 disahkan)
+Versi stabil terkini: **v6.15** (Build 90 • APK padat `8.17 MB` • SHA-256 disahkan)
 
+* **Susun semula dock mudah alih, wallpaper GitHub & Inputs (v6.15)**: Tekan lama dan seret terus ikon dock bawah dalam Mod Mudah Alih **tanpa menu** (disimpan ikut profil, RTL/LTR); kesemua **202 wallpaper** dipindahkan ke GitHub bersama lakaran kecil dan kredit tajuk/pencipta dalam tayangan slaid; ikon mudah alih lebih besar dengan label 2 baris dan logo baharu; menu terapung **Inputs** dengan ikon Android TV serta kategori Kristian 4K.
 * **Pembaikan Live UI & alat kawalan jauh segera (v6.11)**: Navigasi D-pad dalam Live UI Settings dibaiki, gelung aurora berganda dibuang, penutupan Mod Kanak-kanak dielakkan, dan fokus dilepaskan semasa keluar.
 * **Pemulihan fokus di seluruh aplikasi (v6.09 & v6.11)**: Keluar dari Tetapan, Cuaca, Ekonomi, Sukan, Berita, Pemberitahuan, Rangkaian, IPTV, Carian, Profil atau Live UI mengembalikan fokus ke ikon asal; tooltip dalaman tanpa `PopupWindow` dan susunan kekunci pemain IPTV/penggera dibaiki.
 * **Label menu ringkas & fon Cairo (v6.11)**: Nama menu atas lebih pendek dalam **33 bahasa** rapat di bawah ikon dengan fon **Cairo** untuk bahasa Arab.
@@ -66,7 +67,7 @@ Versi stabil terkini: **v6.11** (Build 86 • APK padat `8.25 MB` • SHA-256 di
 
 * **Pramuat Selari Pantas**: Pakej aplikasi, ikon dan sepanduk dinyahkod serentak pada pemproses berbilang teras semasa permulaan, memastikan kelancaran tindak balas.
 * **Peralihan Lancar 60fps**: Peralihan fokus perkakasan graphicsLayer hanya mengambil masa 110 ms, dan kecerunan ambient ringan mengekalkan penatalan yang lancar walaupun pada kotak TV asas.
-* **Binaan Kompak (kira-kira ~8.25 MB)**: Pengurangan kod R8, pengoptimuman sepanduk WebP dan ketiadaan fail tidak terpakai mengekalkan saiz pemasangan yang amat kecil. Aplikasi tidak menjalankan sebarang perkhidmatan analitik atau penjejakan di latar belakang.
+* **Binaan Kompak (kira-kira ~8.17 MB)**: Pengurangan kod R8, pengoptimuman sepanduk WebP dan ketiadaan fail tidak terpakai mengekalkan saiz pemasangan yang amat kecil. Aplikasi tidak menjalankan sebarang perkhidmatan analitik atau penjejakan di latar belakang.
 
 ---
 
@@ -184,7 +185,7 @@ Muat turun APK terkini ke Android TV atau peranti mudah alih anda:
 
 👉 **Pautan pendek Downloader (kod AFTVnews 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(pemendek URL pihak ketiga Downloader)*
 
-**Checksum SHA-256 (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+**Checksum SHA-256 (`v6.15`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
 
 ### Pilihan 2: Pasang melalui ADB
 
@@ -245,17 +246,17 @@ Direka dan dibangunkan oleh © Osama Salsa. Repositori ini mengandungi APK kelua
 ## Soalan Lazim
 
 ### Apakah versi terkini Salsa TV Launcher?
-Versi terkini ialah **v6.11** (Build 86, `8.25 MB`).
+Versi terkini ialah **v6.15** (Build 90, `8.17 MB`).
 
 ### Bagaimana memasang melalui Downloader?
-Masukkan kod **`8829018`** (atau `https://aftv.news/8829018`) dalam Downloader untuk memasang **v6.11**.
+Masukkan kod **`8829018`** (atau `https://aftv.news/8829018`) dalam Downloader untuk memasang **v6.15**.
 
 ### Adakah percuma, bebas iklan dan sokong IPTV?
 Ya, percuma, tanpa iklan atau penjejak, menyokong M3U/XMLTV EPG dan **33 bahasa**.
 
 **Kata kunci**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
 
-*Pelancar Android TV, Google TV & IPTV bebas iklan — Versi terkini: v6.11 (8.25 MB).*
+*Pelancar Android TV, Google TV & IPTV bebas iklan — Versi terkini: v6.15 (8.17 MB).*
 
 ---
 <div align="center">

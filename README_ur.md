@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – ٹی وی لانچر (v6.11)
+# Salsa – ٹی وی لانچر (v6.15)
 
 **Android TV کے لیے اشتہارات سے پاک ہوم اسکرین اور لانچر جس میں انٹیگریٹڈ IPTV پلیئر، میڈیا سینٹر اور Google TV سپورٹ شامل ہے۔ یہ اینڈرائیڈ فونز اور ٹیبلیٹس پر بھی کام کرتا ہے۔**
 
@@ -12,8 +12,8 @@ Kotlin اور Jetpack Compose کے ساتھ تیار کردہ۔ Android 8.0+ (An
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
-[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
+[![Version](https://img.shields.io/badge/Version-6.15-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.17%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -39,12 +39,13 @@ Kotlin اور Jetpack Compose کے ساتھ تیار کردہ۔ Android 8.0+ (An
 7. **وائس سرچ اور اسمارٹ فزی سرچ**: انسٹال شدہ ایپس، IPTV چینلز، اسٹور آئٹمز، اور ویب/یوٹیوب سوالات کو املا کی غلطیوں کی گنجائش کے ساتھ 33 زبانوں میں بیک وقت تلاش کرتا ہے۔
 8. **اطلاعات، یاددہانیاں اور Google کیلنڈر مرکز**: اوپری بار میں گھنٹی کے آئیکن سے کھول کر **پورا مہینہ**، **پورا دن (24 گھنٹے)** اور **آنے والی یاددہانیاں** دیکھیں۔ **الارم کے ساتھ** یا **صرف ایونٹ** کے طور پر ایونٹس بنائیں یا ترمیم کریں، ہر پروفائل کے لیے علیحدہ Google کیلنڈر (ڈیوائس کیلنڈر یا `.ics` لنک) سنک کریں، ملک کے مطابق Google کی مذہبی و قومی تعطیلات خودکار شامل کریں اور حذف کیے بغیر چھپائیں۔
 
-> v3.1 سے v6.11 تک کی مکمل ریلیز ہسٹری [CHANGELOG.md](CHANGELOG.md) اور [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) پر دیکھیں۔
+> v3.1 سے v6.15 تک کی مکمل ریلیز ہسٹری [CHANGELOG.md](CHANGELOG.md) اور [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) پر دیکھیں۔
 
-### v6.11 میں نیا کیا ہے
+### v6.15 میں نیا کیا ہے
 
-تازہ ترین مستحکم ورژن: **v6.11** (Build 86 • کمپیکٹ APK `8.25 MB` • SHA-256 تصدیق شدہ)
+تازہ ترین مستحکم ورژن: **v6.15** (Build 90 • کمپیکٹ APK `8.17 MB` • SHA-256 تصدیق شدہ)
 
+* **موبائل ڈوک ڈریگ ترتیب، GitHub وال پیپرز اور Inputs (v6.15)**: موبائل موڈ کے نچلے ڈوک آئیکنز کو دیر تک دبا کر **بغیر کسی مینو کے** انگلی سے گھسیٹ کر دوبارہ ترتیب دیں (پروفائل کے مطابق محفوظ، RTL/LTR)؛ تمام **202 وال پیپرز** تھمب نیلز اور سلائیڈ شو میں عنوان/مصنف کی تفصیل کے ساتھ GitHub پر منتقل؛ بڑے موبائل آئیکنز، 2 سطری لیبلز اور نیا لوگو؛ Android TV آئیکن کے ساتھ فلوٹنگ **Inputs** مینو اور کرسچین 4K زمرہ شامل۔
 * **Live UI فکس اور فوری ریموٹ ردعمل (v6.11)**: Live UI سیٹنگز میں D-pad نیویگیشن درست کر دی گئی، دہرائے گئے آرورا لوپس ہٹا دیے گئے، کڈز موڈ میں بند ہونے کا مسئلہ حل ہوا اور باہر نکلنے پر فوکس فوراً آزاد کیا جاتا ہے۔
 * **پوری ایپ میں ریموٹ فوکس کی بحالی (v6.09 اور v6.11)**: سیٹنگز، موسم، معیشت، کھیل، خبریں، الرٹس، اوقاتِ نماز، نیٹ ورک، IPTV، تلاش، پروفائلز یا Live UI سے نکلنے پر فوکس سیدھا اسی آئیکن پر واپس آتا ہے؛ `PopupWindow` کے بغیر اندرونی ٹول ٹپ اور IPTV پلیئر، الارم اور اذان اسکرین میں بٹن آرڈر ٹھیک کیا گیا۔
 * **مختصر مینو نام اور Cairo فونٹ (v6.11)**: **33 زبانوں** میں مختصر اوپری مینو نام ہر آئیکن کے بالکل نیچے رکھے گئے اور عربی ناموں کے لیے **Cairo** فونٹ لگایا گیا۔
@@ -68,7 +69,7 @@ Kotlin اور Jetpack Compose کے ساتھ تیار کردہ۔ Android 8.0+ (An
 
 * **تیز ترین متوازی پری لوڈنگ**: بوٹ کے وقت ملٹی کور پروسیسرز پر ایپ پیکجز، آئیکنز اور بینرز متوازی طور پر ڈی کوڈ ہوتے ہیں، جس سے لانچر فوراً رسپانس دیتا ہے۔
 * **60 فریم فی سیکنڈ ہموار اینیمیشنز**: graphicsLayer کے ذریعے ہارڈ ویئر ایکسلریٹڈ فوکس ٹرانزیشن صرف 110ms لیتا ہے، اور ہلکے ریڈیل گریڈینٹس سستے ٹی وی باکسز پر بھی اسکرولنگ کو انتہائی ہموار رکھتے ہیں۔
-* **چھوٹا ایپ سائز (تقریباً ~8.25 MB)**: R8 کوڈ کی اصلاح، WebP بینر کمپریشن اور غیر ضروری فائلوں کے خاتمے سے انسٹال سائز بہت کم رہتا ہے۔ بیک گراؤنڈ میں کوئی ٹریکنگ یا اینالیٹکس سروس نہیں چلتی۔
+* **چھوٹا ایپ سائز (تقریباً ~8.17 MB)**: R8 کوڈ کی اصلاح، WebP بینر کمپریشن اور غیر ضروری فائلوں کے خاتمے سے انسٹال سائز بہت کم رہتا ہے۔ بیک گراؤنڈ میں کوئی ٹریکنگ یا اینالیٹکس سروس نہیں چلتی۔
 
 ---
 
@@ -215,7 +216,7 @@ Salsa TV لانچر میں کوئی اینالیٹکس یا ٹریکنگ لائ�
 
 👉 **Downloader ایپ کے لیے شارٹ لنک (AFTVnews کوڈ 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(Downloader کے لیے بیرونی لنک)*
 
-**SHA-256 چیک سم (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+**SHA-256 چیک سم (`v6.15`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
 
 ### طریقہ 2: ADB کے ذریعے انسٹالیشن
 
@@ -276,17 +277,17 @@ Salsa TV لانچر مکمل طور پر مفت ہے۔ مدد، سوالات ی�
 ## اکثر پوچھے گئے سوالات
 
 ### Salsa TV Launcher کا تازہ ترین ورژن کون سا ہے؟
-تازہ ترین ورژن **v6.11** (Build 86، `8.25 MB`) ہے۔
+تازہ ترین ورژن **v6.15** (Build 90، `8.17 MB`) ہے۔
 
 ### Downloader ایپ سے کیسے انسٹال کریں؟
-Downloader میں کوڈ **`8829018`** (یا `https://aftv.news/8829018`) درج کریں اور **v6.11** انسٹال کریں۔
+Downloader میں کوڈ **`8829018`** (یا `https://aftv.news/8829018`) درج کریں اور **v6.15** انسٹال کریں۔
 
 ### کیا یہ مفت، بغیر اشتہارات اور IPTV و اوقاتِ نماز کے ساتھ ہے؟
 جی ہاں، بالکل مفت، بغیر اشتہارات، M3U/XMLTV EPG، **33 زبانوں** اور مکمل اوقاتِ نماز و اذان کے ساتھ۔
 
 **مطلوبہ الفاظ**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
 
-*بغیر اشتہارات Android TV، Google TV اور IPTV لانچر — تازہ ترین ورژن: v6.11 (8.25 MB).*
+*بغیر اشتہارات Android TV، Google TV اور IPTV لانچر — تازہ ترین ورژن: v6.15 (8.17 MB).*
 
 ---
 <div align="center">

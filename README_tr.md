@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – TV Başlatıcı (v6.11)
+# Salsa – TV Başlatıcı (v6.15)
 
 **Dahili IPTV oynatıcı, medya merkezi ve Google TV desteği sunan, Android TV için reklamsız başlatıcı ve ana ekran. Android telefonlarda ve tabletlerde de çalışır.**
 
@@ -12,8 +12,8 @@ Kotlin ve Jetpack Compose ile geliştirildi. Android 8.0+ (Android TV, Google TV
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
-[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
+[![Version](https://img.shields.io/badge/Version-6.15-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.17%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,12 +37,13 @@ Kotlin ve Jetpack Compose ile geliştirildi. Android 8.0+ (Android TV, Google TV
 7. **Sesli Arama ve Akıllı Yaklaşık Arama**: Yüklü uygulamalar, IPTV kanalları, Mağaza kayıtları ve web/YouTube sorgularını 33 dilde yazım hatalarına toleranslı olarak aynı anda arar.
 8. **Bildirimler, Hatırlatıcılar ve Google Takvim Merkezi**: Üst çubuktaki zil simgesinden açarak **Tam Ay**, **Tam Gün (24 saat)** ve **Yaklaşan Hatırlatıcılar** görünümlerine ulaşın. **Bağlı Alarm** veya **Yalnızca Etkinlik** seçeneğiyle etkinlik ekleyin/düzenleyin, her profil için ayrı Google Takvim hesabı (cihaz takvimi veya `.ics` akışı) eşitleyin, Google dini ve ulusal bayramlarını otomatik ekleyin ve silmeden gizleyin.
 
-> v3.1'den v6.11'e kadar olan tüm sürüm geçmişini [CHANGELOG.md](CHANGELOG.md) dosyasında ve [GitHub Sürümleri](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) sayfasında bulabilirsiniz.
+> v3.1'den v6.15'e kadar olan tüm sürüm geçmişini [CHANGELOG.md](CHANGELOG.md) dosyasında ve [GitHub Sürümleri](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) sayfasında bulabilirsiniz.
 
-### v6.11 Yenilikleri
+### v6.15 Yenilikleri
 
-En güncel kararlı sürüm: **v6.11** (Build 86 • `8,25 MB` kompakt APK • SHA-256 doğrulandı)
+En güncel kararlı sürüm: **v6.15** (Build 90 • `8,17 MB` kompakt APK • SHA-256 doğrulandı)
 
+* **Mobil dock sürükle-bırak, GitHub duvar kağıtları ve Inputs (v6.15)**: Mobil Mod alt dock simgelerini **menü açmadan** uzun basıp sürükleyerek yeniden sıralama (profil bazlı kayıt, RTL/LTR); **202 duvar kağıdının** tamamı küçük resimler ve slayt gösterisinde başlık/yazar bilgisiyle GitHub'a taşındı; daha büyük mobil simgeler, 2 satırlı başlıklar ve yeni logo; Android TV simgeli yüzer **Inputs** menüsü ve Hristiyan 4K kategorisi eklendi.
 * **Live UI ve anında kumanda tepkisi (v6.11)**: Live UI ayarlarında D-pad yönlendirmesi düzeltildi, yinelenen aurora döngüleri kaldırıldı, Çocuk Modu kapanma hatası giderildi ve çıkışta odak kilidi serbest bırakıldı.
 * **Tüm uygulamada odak kurtarma (v6.09 & v6.11)**: Ayarlar, Hava Durumu, Ekonomi, Spor, Haberler, Uyarılar, Ağ, IPTV, Arama, Profiller veya Live UI'dan çıkınca odak doğrudan açılan simgeye döner; `PopupWindow` yerine dahili ipucu ve IPTV oynatıcı/alarm tuş sırası düzeltmesi eklendi.
 * **Kısa menü adları ve Cairo fontu (v6.11)**: **33 dilde** daha kısa üst menü adları simgelerin hemen altına taşındı; Arapça ipuçları için **Cairo** yazı tipi kullanılıyor.
@@ -66,7 +67,7 @@ En güncel kararlı sürüm: **v6.11** (Build 86 • `8,25 MB` kompakt APK • S
 
 * **Hızlı Paralel Ön Yükleme**: Uygulama paketleri, simgeler ve afişler açılışta çok çekirdekli işlemcilerde eşzamanlı olarak çözülür, böylece başlatma gecikmesiz kalır.
 * **60 fps Akıcı Geçişler**: Donanım tabanlı graphicsLayer odak geçişleri yalnızca 110 ms sürer ve hafif radyal gradyanlar temel seviye TV kutularında bile kaydırmayı pürüzsüz tutar.
-* **Kompakt Boyut (yaklaşık ~8.25 MB)**: R8 kod küçültme, WebP afiş optimizasyonu ve kullanılmayan varlıkların kaldırılması kurulum boyutunu son derece küçük tutar. Uygulama arka planda hiçbir analiz veya takip hizmeti çalıştırmaz.
+* **Kompakt Boyut (yaklaşık ~8.17 MB)**: R8 kod küçültme, WebP afiş optimizasyonu ve kullanılmayan varlıkların kaldırılması kurulum boyutunu son derece küçük tutar. Uygulama arka planda hiçbir analiz veya takip hizmeti çalıştırmaz.
 
 ---
 
@@ -184,7 +185,7 @@ Android TV'nize veya mobil cihazınıza en son APK'yı indirin:
 
 👉 **Downloader kısa bağlantısı (AFTVnews kodu 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(üçüncü taraf Downloader bağlantı kısaltıcısı)*
 
-**SHA-256 Sağlama Toplamı (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+**SHA-256 Sağlama Toplamı (`v6.15`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
 
 ### Seçenek 2: ADB ile Kurulum
 
@@ -245,17 +246,17 @@ Tasarım ve geliştirme: © Osama Salsa. Bu depo resmi derlenmiş yayın APK'sı
 ## Sık Sorulan Sorular
 
 ### Salsa TV Launcher'ın en son sürümü nedir?
-En son sürüm **v6.11** (Build 86, `8,25 MB` kompakt APK).
+En son sürüm **v6.15** (Build 90, `8,17 MB` kompakt APK).
 
 ### Downloader ile nasıl kurulur?
-Downloader uygulamasında **`8829018`** kodunu (veya `https://aftv.news/8829018`) girerek **v6.11** sürümünü kurabilirsiniz.
+Downloader uygulamasında **`8829018`** kodunu (veya `https://aftv.news/8829018`) girerek **v6.15** sürümünü kurabilirsiniz.
 
 ### Ücretsiz, reklamsız ve IPTV destekli mi?
 Evet, ücretsiz ve reklamsızdır; M3U/XMLTV EPG ve **33 dil** destekler.
 
 **Anahtar kelimeler**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
 
-*Reklamsız Android TV, Google TV ve IPTV Başlatıcı — Son sürüm: v6.11 (8,25 MB).*
+*Reklamsız Android TV, Google TV ve IPTV Başlatıcı — Son sürüm: v6.15 (8,17 MB).*
 
 ---
 <div align="center">

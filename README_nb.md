@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – TV-starter (v6.11)
+# Salsa – TV-starter (v6.15)
 
 **Annonsefri startskjerm og appstarter for Android TV med integrert IPTV-spiller, mediesenter og støtte for Google TV. Fungerer også på Android-telefoner og -nettbrett.**
 
@@ -12,8 +12,8 @@ Bygget med Kotlin og Jetpack Compose. Kompatibel med Android 8.0+ (Android TV, G
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
-[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
+[![Version](https://img.shields.io/badge/Version-6.15-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.17%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,12 +37,13 @@ De fleste startskjermer på Smart-TV er overfylt med reklamebannere, videoer som
 7. **Stemmesøk og smart fuzzy-søk**: Søker samtidig blant installerte apper, IPTV-kanaler, butikkelementer samt nett- og YouTube-forespørsler på tvers av 33 språk med toleranse for skrivefeil.
 8. **Senter for Varsler, Påminnelser & Google Kalender**: Åpne fra bjelleikonet i topplinjen for å se **Hel måned**, **Hel dag (24t)** og **Kommende påminnelser**. Opprett eller rediger hendelser med **Tilknyttet alarm** eller **Kun hendelse**, synkroniser hver profils egen Google Kalender (enhetskalender eller `.ics`-lenke), legg automatisk til religiøse og nasjonale helligdager fra Google og skjul uten å slette.
 
-> Se full versjonshistorikk fra v3.1 til v6.11 i [CHANGELOG.md](CHANGELOG.md) og på [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Se full versjonshistorikk fra v3.1 til v6.15 i [CHANGELOG.md](CHANGELOG.md) og på [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
-### Nytt i v6.11
+### Nytt i v6.15
 
-Siste stabile versjon: **v6.11** (Build 86 • kompakt APK `8,25 MB` • SHA-256 bekreftet)
+Siste stabile versjon: **v6.15** (Build 90 • kompakt APK `8,17 MB` • SHA-256 bekreftet)
 
+* **Dra-og-slipp i mobil-dock, GitHub-bakgrunner og Inputs (v6.15)**: Trykk lenge og dra ikoner i den nederste docken i Mobilmodus **uten meny** (lagres per profil, RTL/LTR); alle **202 bakgrunner** flyttet til GitHub med miniatyrbilder og tittel/forfatter i lysbildevisningen; større mobilikoner med 2-linjers navn og ny logo; flytende **Inputs**-meny med Android TV-ikon og kristen 4K-kategori.
 * **Live UI-fiks & umiddelbar fjernkontroll (v6.11)**: Rettet D-pad i Live UI Settings, fjernet dupliserte nordlysløkker, hindret utilsiktet lukking i barnemodus og slapp fokus ved lukking.
 * **Fokusgjenoppretting i hele appen (v6.09 & v6.11)**: Når du forlater Innstillinger, Vær, Økonomi, Sport, Nyheter, Varsler, Nettverk, IPTV, Søk, Profiler eller Live UI, går fokus rett tilbake til opprinnelig ikon; innebygde verktøytips uten `PopupWindow` og rettet tastereplikk i IPTV-spiller og alarmer.
 * **Korte menynavn & Cairo-skrift (v6.11)**: Kortere toppmenynavn på **33 språk**, tett under ikonet med **Cairo** for arabisk.
@@ -66,7 +67,7 @@ Siste stabile versjon: **v6.11** (Build 86 • kompakt APK `8,25 MB` • SHA-256
 
 * **Rask parallell forhåndslasting**: App-pakker, ikoner og bannere dekodes parallelt på flerkjernede prosessorer ved oppstart, noe som holder starttiden lynrask.
 * **Myke overganger i 60 bilder/sek**: Maskinvareakselererte fokusoverganger via graphicsLayer tar bare 110 ms, og lette radielle gradienter holder rullingen silkemyk selv på enkle TV-bokser.
-* **Kompakt installasjonsstørrelse (ca. 8,25 MB)**: R8-kodeoptimalisering, WebP-bannerkomprimering og null ubrukte ressurser holder installasjonen svært lett. Ingen sporings- eller analyseprosesser kjører i bakgrunnen.
+* **Kompakt installasjonsstørrelse (ca. 8,17 MB)**: R8-kodeoptimalisering, WebP-bannerkomprimering og null ubrukte ressurser holder installasjonen svært lett. Ingen sporings- eller analyseprosesser kjører i bakgrunnen.
 
 ---
 
@@ -184,7 +185,7 @@ Last ned den nyeste APK-filen til din Android TV eller mobile enhet:
 
 👉 **Kortkobling for Downloader-appen (AFTVnews-kode 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(ekstern snarvei for Downloader)*
 
-**SHA-256 sjekksum (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+**SHA-256 sjekksum (`v6.15`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
 
 ### Alternativ 2: Installer via ADB
 
@@ -245,17 +246,17 @@ Designet og utviklet av © Osama Salsa. Dette repositoriet inneholder den offisi
 ## Ofte stilte spørsmål
 
 ### Hva er siste versjon av Salsa TV Launcher?
-Siste versjon er **v6.11** (Build 86, `8,25 MB`).
+Siste versjon er **v6.15** (Build 90, `8,17 MB`).
 
 ### Hvordan installere via Downloader?
-Bruk koden **`8829018`** (eller `https://aftv.news/8829018`) i Downloader for å installere **v6.11**.
+Bruk koden **`8829018`** (eller `https://aftv.news/8829018`) i Downloader for å installere **v6.15**.
 
 ### Er den gratis, reklamefri og med IPTV?
 Ja, gratis, uten reklame eller sporing, med M3U/XMLTV EPG og **33 språk**.
 
 **Nøkkelord**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
 
-*Reklamefri Android TV, Google TV & IPTV Launcher — Siste versjon: v6.11 (8,25 MB).*
+*Reklamefri Android TV, Google TV & IPTV Launcher — Siste versjon: v6.15 (8,17 MB).*
 
 ---
 <div align="center">

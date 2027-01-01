@@ -4,6 +4,17 @@
 
 ---
 
+## Version 6.15
+> **Note**: if the update fails, enter this Downloader code: 8829018.
+
+- 🛠️ **Launch Crash & Size Fix**: Fixed `ClassFormatError` on startup caused by exceeding the JVM 255-parameter lambda slot limit in `HomeScreen` (bundled mobile state into `MobileHomeBundle`), compressed the adaptive foreground image from 414 KB PNG (1024px) to 19 KB WebP (432px), and removed 10 legacy pre-Android-8 mipmap PNGs (~480 KB APK reduction).
+- ✋ **Mobile Bottom Dock Drag-and-Drop Reordering**: Long-press any category icon on the Mobile Mode bottom dock and drag it left or right with your finger to reorder directly—with haptic feedback, smooth horizontal edge auto-scroll, persistent per-profile order, RTL/LTR accuracy, and **zero popup menus**.
+- 🖼️ **GitHub-Hosted Wallpapers Catalog & Slideshow Credits**: Moved all **202 wallpapers** (including Islamic artworks and Prayer screen backgrounds) to GitHub (`wallpapers_media/`) with thumbnails and `catalog.json` metadata, removed bundled wallpaper files from the APK, and added subtle photo title and author captions beneath the clock during slideshow screensavers.
+- 📱 **Larger Mobile Icons & Multi-Line Labels**: Responsively enlarged Mobile Mode app icons across phones and tablets, enabled 2-line wrapping for longer app titles, and switched exclusively to Android 8+ adaptive launcher icons (`mipmap-anydpi-v26`) with a compact 432px WebP foreground layer and monochrome notification icon (removing all legacy pre-API-26 mipmap PNGs).
+- 📺 **Floating TV Inputs Menu, Christian 4K Category & Focus Polish**: Moved TV Inputs into a floating two-pane Home top bar menu using the standard Android TV Inputs icon with live preview and per-profile visibility/PIN controls, added a Christian 4K wallpaper & slideshow category for non-Islamic languages, and added crisp neon focus borders on apps and games.
+- 🌍 **Full 33-Language Setup Wizard & About Translations**: Completed translations for Help/Setup Wizard and About pages across all 33 supported languages including Polish.
+- 📦 **Compact Release APK (`8.17 MB`)**: Signed with the identical compact key for in-place updates, with verified SHA-256 checksum (`0fe7fbaf8943130d9f69b074d1e6a573fd8ebdfedc546e609d057c07ce2aa144`) and 4-part base64 `update_apk` chunks.
+
 ## Version 6.11
 > **Note**: if the update fails, enter this Downloader code: 8829018.
 

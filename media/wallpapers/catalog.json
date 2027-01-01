@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updatedAt": "2027-01-01",
-  "baseUrl": "https://raw.githubusercontent.com/OsamaSalsa/Salsa-TV-Launcher/main/wallpapers_media/",
+  "baseUrl": "https://raw.githubusercontent.com/OsamaSalsa/Salsa-TV-Launcher/main/media/wallpapers/",
   "wallpapers": [
     {
       "id": "anim_1",

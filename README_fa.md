@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – لانچر تلویزیون (v6.11)
+# Salsa – لانچر تلویزیون (v6.15)
 
 **لانچر و صفحه اصلی بدون تبلیغات برای Android TV با پخش‌کننده یکپارچه IPTV، مرکز رسانه و پشتیبانی از Google TV. همچنین روی تلفن‌ها و تبلت‌های اندرویدی کار می‌کند.**
 
@@ -12,8 +12,8 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
-[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
+[![Version](https://img.shields.io/badge/Version-6.15-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.17%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -39,12 +39,13 @@
 7. **جستجوی صوتی و جستجوی فازی هوشمند**: جستجوی همزمان میان برنامه‌های نصب‌شده، کانال‌های IPTV، موارد فروشگاه و درخواست‌های وب و یوتیوب در 33 زبان با تحمل خطاهای املایی.
 8. **مرکز اعلان‌ها، یادآورها و Google Calendar**: از نماد زنگ در نوار بالا باز کنید تا نمای **ماه کامل**، **روز کامل (۲۴ ساعت)** و **یادآورهای پیش‌رو** را ببینید. رویدادها را با **زنگ هشدار متصل** یا **فقط رویداد** بسازید و ویرایش کنید، حساب Google Calendar هر پروفایل را به‌طور جداگانه همگام‌سازی کنید (تقویم دستگاه یا لینک `.ics`)، تعطیلات مذهبی و ملی Google را بر اساس کشور خودکار اضافه کنید و بدون حذف کردن پنهان نمایید.
 
-> تاریخچه کامل نسخه‌ها از v3.1 تا v6.11 را در [CHANGELOG.md](CHANGELOG.md) و در [انتشارهای GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) مشاهده کنید.
+> تاریخچه کامل نسخه‌ها از v3.1 تا v6.15 را در [CHANGELOG.md](CHANGELOG.md) و در [انتشارهای GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) مشاهده کنید.
 
-### تازه‌های نسخه v6.11
+### تازه‌های نسخه v6.15
 
-آخرین نسخه پایدار: **v6.11** (ساخت 86 • حجم فشرده `8.25 MB` • تأیید شده با SHA-256)
+آخرین نسخه پایدار: **v6.15** (ساخت 86 • حجم فشرده `8.17 MB` • تأیید شده با SHA-256)
 
+* **مرتب‌سازی داک موبایل با کشیدن، والپیپرهای GitHub و Inputs (v6.15)**: نگه داشتن و کشیدن مستقیم آیکون‌های داک پایین در حالت موبایل **بدون نمایش منو** (ذخیره برای هر پروفایل، RTL/LTR)؛ انتقال هر **۲۰۲ والپیپر** با تصویر بندانگشتی و نمایش عنوان/عکاس در اسلایدشو به GitHub؛ آیکون‌های بزرگ‌تر موبایل با برچسب ۲ خطی و لوگوی جدید؛ منوی شناور **Inputs** با آیکون Android TV و دسته‌بندی مسیحی 4K.
 * **رفع مشکل Live UI و پاسخ فوری ریموت (v6.11)**: ناوبری D-pad در تنظیمات زنده اصلاح شد، حلقه‌های تکراری شفق حذف گردید، بسته شدن در حالت کودک متوقف شد و فوکوس هنگام خروج آزاد می‌شود تا جهت‌ها فوراً کار کنند.
 * **بازیابی کامل فوکوس در همه صفحات (v6.09 و v6.11)**: با خروج از تنظیمات، هواشناسی، اقتصاد، ورزش، اخبار، اعلان‌ها، اوقات شرعی، شبکه، IPTV، جستجو، پروفایل یا تنظیمات زنده، فوکوس دقیقاً به آیکون مبدأ بازمی‌گردد؛ تولتیپ داخلی بدون `PopupWindow` و اصلاح ترتیب کلیدها در پخش‌کننده IPTV، آلارم و صفحه اذان.
 * **برچسب‌های کوتاه منو و فونت Cairo (v6.11)**: نام‌های کوتاه‌تر در منوی بالا برای **۳۳ زبان**، چسبیده به زیر هر آیکون و استفاده از فونت **Cairo** برای برچسب‌های عربی.
@@ -68,7 +69,7 @@
 
 * **پیش‌بارگذاری موازی و سریع**: بسته‌های برنامه‌ها، آیکون‌ها و بنرها هنگام بوت روی پردازنده‌های چند هسته‌ای به‌طور همزمان رمزگشایی می‌شوند و سرعت پاسخگویی را حفظ می‌کنند.
 * **انتقال‌های نرم با نرخ 60 فریم در ثانیه**: انتقال‌های فوکوس شتاب‌یافته سخت‌افزاری از طریق graphicsLayer تنها 110 میلی‌ثانیه طول می‌کشد و گرادیان‌های سبک شعاعی حتی روی تی‌وی باکس‌های اقتصادی پیمایش را فوق‌العاده نرم نگه می‌دارند.
-* **حجم بسیار کم برنامه (حدود ~8.25 مگابایت)**: بهینه‌سازی کد R8، فشرده‌سازی بنرها با فرمت WebP و حذف تمام فایل‌های بلااستفاده باعث شده حجم برنامه بسیار اندک باشد. هیچ پردازش ردیابی در پس‌زمینه اجرا نمی‌شود.
+* **حجم بسیار کم برنامه (حدود ~8.17 مگابایت)**: بهینه‌سازی کد R8، فشرده‌سازی بنرها با فرمت WebP و حذف تمام فایل‌های بلااستفاده باعث شده حجم برنامه بسیار اندک باشد. هیچ پردازش ردیابی در پس‌زمینه اجرا نمی‌شود.
 
 ---
 
@@ -215,7 +216,7 @@
 
 👉 **کد کوتاه برنامه Downloader (کد AFTVnews 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(میانبر خارجی برای برنامه Downloader)*
 
-**هش SHA-256 (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+**هش SHA-256 (`v6.15`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
 
 ### روش 2: نصب از طریق ADB
 
@@ -276,17 +277,17 @@ adb install -r salsa-tv-launcher.apk
 ## سؤالات متداول
 
 ### آخرین نسخه Salsa TV Launcher کدام است؟
-آخرین نسخه پایدار **v6.11** (ساخت 86، `8.25 MB`) است.
+آخرین نسخه پایدار **v6.15** (ساخت 86، `8.17 MB`) است.
 
 ### چگونه با Downloader نصب کنم؟
-کد **`8829018`** (یا `https://aftv.news/8829018`) را در برنامه Downloader وارد کرده و نسخه **v6.11** را نصب کنید.
+کد **`8829018`** (یا `https://aftv.news/8829018`) را در برنامه Downloader وارد کرده و نسخه **v6.15** را نصب کنید.
 
 ### آیا رایگان، بدون تبلیغ و دارای IPTV و اوقات شرعی است؟
 بله، رایگان و بدون تبلیغات، با پشتیبانی از M3U/XMLTV EPG، **۳۳ زبان** و بخش کامل اوقات شرعی و اذان.
 
 **کلیدواژه‌ها**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
 
-*لانچر بدون تبلیغ Android TV، Google TV و IPTV — آخرین نسخه: v6.11 (8.25 MB).*
+*لانچر بدون تبلیغ Android TV، Google TV و IPTV — آخرین نسخه: v6.15 (8.17 MB).*
 
 ---
 <div align="center">

@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – TV-käynnistin (v6.11)
+# Salsa – TV-käynnistin (v6.15)
 
 **Mainokseton aloitusnäyttö ja sovelluskäynnistin Android TV:lle integroidulla IPTV-soittimella, mediakeskuksella ja Google TV -tuella. Toimii myös Android-puhelimilla ja -tableteilla.**
 
@@ -12,8 +12,8 @@ Rakennettu Kotlinilla ja Jetpack Composella. Yhteensopiva Android 8.0+:n kanssa 
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
-[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
+[![Version](https://img.shields.io/badge/Version-6.15-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.17%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,12 +37,13 @@ Useimmat äly-TV:n aloitusnäytöt ovat täynnä mainosbannereita, automaattises
 7. **Äänihaku ja älykäs sumea haku**: Hakee samanaikaisesti asennetuista sovelluksista, IPTV-kanavista, sovelluskaupan kohteista sekä verkko- ja YouTube-hauista 33 kielellä sietäen kirjoitusvirheitä.
 8. **Ilmoitus-, muistutus- & Google-kalenterikeskus**: Avaa yläpalkin kellokuvakkeesta nähdäksesi **Koko kuukausi**-, **Koko päivä (24h)**- ja **Tulevat muistutukset** -näkymät. Luo tai muokkaa tapahtumia **Linkitetty hälytys**- tai **Vain tapahtuma** -tilassa, synkronoi kunkin profiilin oma Google-kalenteri (laitteen kalenteri tai `.ics`-syöte), lisää Googlen uskonnolliset ja kansalliset pyhäpäivät automaattisesti ja piilota poistamatta.
 
-> Katso koko versiohistoria v3.1:stä v6.11:een tiedostossa [CHANGELOG.md](CHANGELOG.md) ja [GitHub-julkaisuissa](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Katso koko versiohistoria v3.1:stä v6.15:een tiedostossa [CHANGELOG.md](CHANGELOG.md) ja [GitHub-julkaisuissa](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
-### Uutta versiossa v6.11
+### Uutta versiossa v6.15
 
-Uusin vakaa versio: **v6.11** (Build 86 • kompakti APK `8,25 MB` • SHA-256 varmistettu)
+Uusin vakaa versio: **v6.15** (Build 90 • kompakti APK `8,17 MB` • SHA-256 varmistettu)
 
+* **Mobiilitelakan järjestäminen, GitHub-taustat & Inputs (v6.15)**: Järjestä mobiilitilan alatelakan kuvakkeet pitkällä painalluksella ja vedolla **ilman valikkoa** (profiilikohtainen, RTL/LTR); kaikki **202 taustakuvaa** siirretty GitHubiin pikkukuvineen ja otsikko-/tekijätietoineen diaesityksessä; suuremmat mobiilikuvakkeet 2 rivin nimillä ja uusi logo; kelluva **Inputs**-valikko Android TV -kuvakkeella ja kristillinen 4K-kategoria.
 * **Live UI -korjaus & välitön kaukosäädin (v6.11)**: Korjattu D-pad Live UI Settings -näkymässä, poistettu päällekkäiset aurora-silmukat, estetty lapsitilan sulkeminen ja vapautettu kohdistus poistuttaessa.
 * **Kohdistuksen palautus koko sovelluksessa (v6.09 & v6.11)**: Poistuttaessa Asetuksista, Säästä, Taloudesta, Urheilusta, Uutisista, Hälytyksistä, Verkosta, IPTV:stä, Hausta, Profiileista tai Live UI:sta kohdistus palaa suoraan lähtökuvakkeeseen; sisäänrakennetut työkaluvihjeet ilman `PopupWindow`:ta sekä korjattu näppäinjärjestys IPTV-soittimessa ja hälytyksissä.
 * **Lyhyet valikkonimet & Cairo-fontti (v6.11)**: Lyhyemmät ylävalikon nimet **33 kielellä** tiiviisti kuvakkeen alla, arabiaksi **Cairo**-fontilla.
@@ -184,7 +185,7 @@ Lataa uusin APK-tiedosto Android TV:hen tai mobiililaitteeseen:
 
 👉 **Lyhytlinkki Downloader-sovellukselle (AFTVnews-koodi 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(ulkoinen pikavalinta Downloaderille)*
 
-**SHA-256-tarkistussumma (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+**SHA-256-tarkistussumma (`v6.15`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
 
 ### Vaihtoehto 2: Asennus ADB:n kautta
 
@@ -245,17 +246,17 @@ Suunnitellut ja kehittänyt © Osama Salsa. Tämä arkisto sisältää virallise
 ## Usein kysytyt kysymykset
 
 ### Mikä on Salsa TV Launcherin uusin versio?
-Uusin versio on **v6.11** (Build 86, `8,25 MB`).
+Uusin versio on **v6.15** (Build 90, `8,17 MB`).
 
 ### Miten asennan Downloader-sovelluksella?
-Syötä koodi **`8829018`** (tai `https://aftv.news/8829018`) Downloaderiin asentaaksesi **v6.11**.
+Syötä koodi **`8829018`** (tai `https://aftv.news/8829018`) Downloaderiin asentaaksesi **v6.15**.
 
 ### Onko se ilmainen, mainokseton ja IPTV-yhteensopiva?
 Kyllä, ilmainen, ilman omia mainoksia tai seurantaa, M3U/XMLTV EPG ja **33 kieltä**.
 
 **Avainsanat**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
 
-*Mainokseton Android TV, Google TV & IPTV Launcher — Uusin versio: v6.11 (8,25 MB).*
+*Mainokseton Android TV, Google TV & IPTV Launcher — Uusin versio: v6.15 (8,17 MB).*
 
 ---
 <div align="center">

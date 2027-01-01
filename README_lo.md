@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – ຕົວເປີດໂທລະພາບ (v6.11)
+# Salsa – ຕົວເປີດໂທລະພາບ (v6.15)
 
 **ໜ້າຈໍຫຼັກ ແລະ ຕົວເປີດໃຊ້ແບບບໍ່ມີໂຄສະນາສຳລັບ Android TV ພ້ອມເຄື່ອງຫຼິ້ນ IPTV ໃນຕົວ, ສູນສື່ ແລະ ການຮອງຮັບ Google TV. ສາມາດໃຊ້ໄດ້ທັງໃນໂທລະສັບ ແລະ ແທັບເລັດ Android.**
 
@@ -12,8 +12,8 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
-[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
+[![Version](https://img.shields.io/badge/Version-6.15-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.17%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,12 +37,13 @@
 7. **ຄົ້ນຫາດ້ວຍສຽງ ແລະ ຄົ້ນຫາແບບຄຸມເຄືອອັດສະລິຍະ**: ຄົ້ນຫາແອັບທີ່ຕິດຕັ້ງ, ຊ່ອງ IPTV, ລາຍການໃນຮ້ານຄ້າ ແລະ ຄຳຖາມເວັບ/YouTube ພ້ອມກັນໃນ 33 ພາສາ ໂດຍຮອງຮັບການພິມຜິດ.
 8. **ສູນການແຈ້ງເຕືອນ, ການເຕືອນຄວາມຈຳ ແລະ Google Calendar**: ເປີດຈາກໄອຄອນກະດິ່ງໃນແຖບດ້ານເທິງເພື່ອເບິ່ງ **ເດືອນເຕັມ**, **ມື້ເຕັມ (24 ຊົ່ວໂມງ)** ແລະ **ລາຍການເຕືອນທີ່ຈະມາເຖິງ**. ສ້າງ ຫຼື ແກ້ໄຂເຫດການພ້ອມ **ໂມງປຸກເຊື່ອມໂຍງ** ຫຼື **ສະເພາະເຫດການ**, ຊິງຄ໌ບັນຊີ Google Calendar ແຍກຕາມໂປຣໄຟລ໌, ເພີ່ມວັນພັກສາສະໜາ ແລະ ວັນຊາດຈາກ Google ອັດຕະໂນມັດ ແລະ ເຊື່ອງໂດຍບໍ່ລຶບ.
 
-> ເບິ່ງປະຫວັດການອັບເດດທັງໝົດແຕ່ v3.1 ເຖິງ v6.11 ໃນ [CHANGELOG.md](CHANGELOG.md) ແລະ ໃນ [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> ເບິ່ງປະຫວັດການອັບເດດທັງໝົດແຕ່ v3.1 ເຖິງ v6.15 ໃນ [CHANGELOG.md](CHANGELOG.md) ແລະ ໃນ [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
-### ສິ່ງໃໝ່ໃນເວີຊັນ v6.11
+### ສິ່ງໃໝ່ໃນເວີຊັນ v6.15
 
-ເວີຊັນລ່າສຸດ: **v6.11** (Build 86 • APK `8.25 MB` • ກວດສອບ SHA-256 ແລ້ວ)
+ເວີຊັນລ່າສຸດ: **v6.15** (Build 90 • APK `8.17 MB` • ກວດສອບ SHA-256 ແລ້ວ)
 
+* **ລາກຈັດລຽງ Dock ມືຖື, ພາບພື້ນຫຼັງ GitHub ແລະ Inputs (v6.15)**: ກົດຄ້າງແລ້ວລາກໄອຄອນຢູ່ dock ລຸ່ມໃນໂໝດມືຖື **ໂດຍບໍ່ສະແດງເມນູ** (ບັນທຶກຕາມໂປຣໄຟລ໌, RTL/LTR); ຍ້າຍພາບພື້ນຫຼັງທັງໝົດ **202 ພາບ** ໄປ GitHub ພ້ອມຮູບຫຍໍ້ ແລະ ຊື່ພາບ/ຜູ້ຖ່າຍໃນສະໄລດ໌ໂຊ; ໄອຄອນມືຖືໃຫຍ່ຂຶ້ນພ້ອມຊື່ 2 ແຖວ ແລະ ໂລໂກ້ໃໝ່; ເມນູລອຍ **Inputs** ພ້ອມໄອຄອນ Android TV ແລະ ໝວດຄຣິສຕຽນ 4K.
 * **ແກ້ໄຂ Live UI ແລະ ຣີໂມດຕອບສະໜອງທັນທີ (v6.11)**: ແກ້ໄຂການໃຊ້ D-pad ໃນ Live UI Settings ແລະ ປົດລັອກໂຟກັສເມື່ອປິດ ເພື່ອໃຫ້ປຸ່ມລູກສອນໃຊ້ໄດ້ທັນທີ.
 * **ກູ້ຄືນໂຟກັສທົ່ວທັງແອັບ (v6.09 & v6.11)**: ເມື່ອອອກຈາກ Settings, Weather, Economy, Sports, News, Alerts, Network, IPTV, Search, Profiles ຫຼື Live UI ໂຟກັສຈະກັບໄປຫາໄອຄອນຕົ້ນກຳເນີດທັນທີ.
 * **ຊື່ເມນູສັ້ນລົງ ແລະ ຟອນ Cairo (v6.11)**: ຫຍໍ້ຊື່ເມນູດ້ານເທິງໃນ **33 ພາສາ** ວາງໃກ້ໃຕ້ໄອຄອນ ແລະ ໃຊ້ຟອນ **Cairo** ສຳລັບພາສາອາຣັບ.
@@ -66,7 +67,7 @@
 
 * **ການໂຫຼດລ່ວງໜ້າແບບຂະໜານໄວ**: ຊຸດແອັບ, ໄອຄອນ ແລະ ປ້າຍໂຄສະນາຈະຖືກຖອດລະຫັດພ້ອມກັນເທິງໂປຣເຊສເຊີຫຼາຍແກນເມື່ອເປີດເຄື່ອງ ເຮັດໃຫ້ການເລີ່ມຕົ້ນຕອບສະໜອງໄດ້ທັນທີ.
 * **ການເຄື່ອນໄຫວລຽບນຽນ 60fps**: ການປ່ຽນຈຸດໂຟກັດດ້ວຍຮາດແວຜ່ານ graphicsLayer ໃຊ້ເວລາພຽງ 110ms, ແລະ ການໄລ່ສີແບບລັດສະໝີເບົາໆ ຊ່ວຍໃຫ້ການເລື່ອນລຽບນຽນເຖິງແມ່ນວ່າຈະຢູ່ໃນກ່ອງ TV ລາຄາປະຢັດ.
-* **ຂະໜາດຕິດຕັ້ງກະທັດຮັດ (ປະມານ ~8.25 MB)**: ການບີບອັດໂຄ້ດ R8, ການບີບອັດປ້າຍ WebP ແລະ ການຕັດໄຟລ໌ທີ່ບໍ່ໄດ້ໃຊ້ອອກທັງໝົດ ເຮັດໃຫ້ຂະໜາດຕິດຕັ້ງເບົາທີ່ສຸດ. ບໍ່ມີການຕິດຕາມ ຫຼື ວິເຄາະຂໍ້ມູນໃນພື້ນຫຼັງ.
+* **ຂະໜາດຕິດຕັ້ງກະທັດຮັດ (ປະມານ ~8.17 MB)**: ການບີບອັດໂຄ້ດ R8, ການບີບອັດປ້າຍ WebP ແລະ ການຕັດໄຟລ໌ທີ່ບໍ່ໄດ້ໃຊ້ອອກທັງໝົດ ເຮັດໃຫ້ຂະໜາດຕິດຕັ້ງເບົາທີ່ສຸດ. ບໍ່ມີການຕິດຕາມ ຫຼື ວິເຄາະຂໍ້ມູນໃນພື້ນຫຼັງ.
 
 ---
 
@@ -184,7 +185,7 @@ Salsa TV launcher ບໍ່ມີໄລບຣາຣີວິເຄາະ ຫຼ�
 
 👉 **ລິ້ງສັ້ນສຳລັບແອັບ Downloader (ລະຫັດ AFTVnews 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(ທາງລັດພາຍນອກສຳລັບ Downloader)*
 
-**SHA-256 (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+**SHA-256 (`v6.15`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
 
 ### ທາງເລືອກທີ 2: ຕິດຕັ້ງຜ່ານ ADB
 
@@ -245,17 +246,17 @@ Salsa TV launcher ແມ່ນຟຣີທັງໝົດ. ສຳລັບກາ
 ## ຄຳຖາມທີ່ພົບເລື້ອຍ
 
 ### ເວີຊັນລ່າສຸດຂອງ Salsa TV Launcher ແມ່ນຫຍັງ?
-ເວີຊັນລ່າສຸດແມ່ນ **v6.11** (Build 86, `8.25 MB`).
+ເວີຊັນລ່າສຸດແມ່ນ **v6.15** (Build 90, `8.17 MB`).
 
 ### ຕິດຕັ້ງຜ່ານ Downloader ແນວໃດ?
-ໃສ່ລະຫັດ **`8829018`** (ຫຼື `https://aftv.news/8829018`) ໃນ Downloader ເພື່ອຕິດຕັ້ງ **v6.11**.
+ໃສ່ລະຫັດ **`8829018`** (ຫຼື `https://aftv.news/8829018`) ໃນ Downloader ເພື່ອຕິດຕັ້ງ **v6.15**.
 
 ### ຟຣີ, ບໍ່ມີໂຄສະນາ ແລະ ຮອງຮັບ IPTV ບໍ?
 ແມ່ນແລ້ວ, ຟຣີ, ບໍ່ມີໂຄສະນາ ຮອງຮັບ M3U/XMLTV EPG ແລະ **33 ພາສາ**.
 
 **ຄຳຄົ້ນຫາ**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
 
-*Launcher Android TV, Google TV & IPTV ບໍ່ມີໂຄສະນາ — ເວີຊັນລ່າສຸດ: v6.11 (8.25 MB).*
+*Launcher Android TV, Google TV & IPTV ບໍ່ມີໂຄສະນາ — ເວີຊັນລ່າສຸດ: v6.15 (8.17 MB).*
 
 ---
 <div align="center">

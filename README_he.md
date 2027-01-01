@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – לאנצ'ר לטלוויזיה (v6.11)
+# Salsa – לאנצ'ר לטלוויזיה (v6.15)
 
 **לאנצ'ר ומסך בית ללא פרסומות עבור Android TV עם נגן IPTV מובנה, מרכז מדיה ותמיכה ב-Google TV. עובד גם על טלפונים וטאבלטים של אנדרואיד.**
 
@@ -12,8 +12,8 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
-[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
+[![Version](https://img.shields.io/badge/Version-6.15-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.17%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -39,12 +39,13 @@
 7. **חיפוש קולי וחיפוש חכם עמום**: מחפש בו-זמנית באפליקציות מותקנות, ערוצי IPTV, רשומות בחנות ושאילתות באינטרנט או ביוטיוב ב-33 שפות עם סובלנות לשגיאות כתיב.
 8. **מרכז התראות, תזכורות ויומן Google Calendar**: פתחו מסמל הפעמון בסרגל העליון לתצוגת **חודש מלא**, **יום מלא (24 שעות)** ו**תזכורות קרובות**. צרו או ערכו אירועים עם **שעון מעורר מקושר** או כ**אירוע בלבד**, סנכרנו חשבון Google Calendar נפרד לכל פרופיל (יומן המכשיר או קישור `.ics`), הוסיפו אוטומטית חגים דתיים ולאומיים מ-Google לפי מדינה והסתירו פריטים בלי למחוק.
 
-> ראו את היסטוריית הגרסאות המלאה מ-v3.1 עד v6.11 ב-[CHANGELOG.md](CHANGELOG.md) וב[מהדורות GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> ראו את היסטוריית הגרסאות המלאה מ-v3.1 עד v6.15 ב-[CHANGELOG.md](CHANGELOG.md) וב[מהדורות GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
-### מה חדש בגרסה v6.11
+### מה חדש בגרסה v6.15
 
-הגרסה היציבה האחרונה: **v6.11** (Build 86 • קובץ APK קומפקטי `8.25 MB` • מאומת SHA-256)
+הגרסה היציבה האחרונה: **v6.15** (Build 90 • קובץ APK קומפקטי `8.17 MB` • מאומת SHA-256)
 
+* **סידור אייקוני ה-Dock בגרירה, רקעים ב-GitHub ו-Inputs (v6.15)**: לחיצה ארוכה וגרירה ישירה של אייקוני ה-Dock התחתון במצב נייד **ללא תפריט** (נשמר לכל פרופיל, RTL/LTR); כל **202 הרקעים** הועברו ל-GitHub עם תמונות ממוזערות ושם תמונה/יוצר במצגת; אייקונים מוגדלים לנייד עם תוויות של 2 שורות ולוגו חדש; תפריט **Inputs** צף עם אייקון Android TV וקטגוריה נוצרית 4K.
 * **תיקון Live UI ותגובת שלט מיידית (v6.11)**: תוקנה ניווט ה-D-pad ב-Live UI Settings, הוסרו לולאות זוהר כפולות, נמנעה סגירה במצב ילדים ושוחרר הפוקוס ביציאה כך שהחיצים עובדים מיד.
 * **שחזור פוקוס מלא בכל האפליקציה (v6.09 ו-v6.11)**: ביציאה מהגדרות, מזג אוויר, כלכלה, ספורט, חדשות, התראות, רשת, IPTV, חיפוש, פרופילים או Live UI הפוקוס חוזר מיד לאייקון המקור; טיפים מובנים ללא `PopupWindow` וסדר מקשים מתוקן בנגן IPTV והתראות.
 * **שמות תפריט קצרים וגופן Cairo לערבית (v6.11)**: תוויות קצרות יותר ב-**33 שפות** ממוקמות צמוד מתחת לכל אייקון עם גופן **Cairo** לתוויות בערבית.
@@ -186,7 +187,7 @@ Salsa TV Launcher אינו מכיל שום ספריות מעקב או אנליט
 
 👉 **קישור קצר לאפליקציית Downloader (קוד AFTVnews 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(שירות קיצור קישורים חיצוני של Downloader)*
 
-**בדיקת SHA-256 (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+**בדיקת SHA-256 (`v6.15`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
 
 ### אפשרות 2: התקנה באמצעות ADB
 
@@ -247,17 +248,17 @@ Salsa TV Launcher ניתן לשימוש בחינם לחלוטין. לתמיכה,
 ## שאלות נפוצות
 
 ### מהי הגרסה העדכנית של Salsa TV Launcher?
-הגרסה העדכנית היא **v6.11** (Build 86, `8.25 MB`).
+הגרסה העדכנית היא **v6.15** (Build 90, `8.17 MB`).
 
 ### איך מתקינים דרך Downloader?
-הזינו את הקוד **`8829018`** (או `https://aftv.news/8829018`) באפליקציית Downloader להתקנת **v6.11**.
+הזינו את הקוד **`8829018`** (או `https://aftv.news/8829018`) באפליקציית Downloader להתקנת **v6.15**.
 
 ### האם האפליקציה חינמית, ללא פרסומות ועם IPTV?
 כן, חינמית לחלוטין, ללא פרסומות או מעקב, עם M3U/XMLTV EPG ו-**33 שפות**.
 
 **מילות מפתח**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
 
-*לאנצ'ר Android TV, Google TV ו-IPTV ללא פרסומות — גרסה אחרונה: v6.11 (8.25 MB).*
+*לאנצ'ר Android TV, Google TV ו-IPTV ללא פרסומות — גרסה אחרונה: v6.15 (8.17 MB).*
 
 ---
 <div align="center">

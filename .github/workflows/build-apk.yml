@@ -8,12 +8,8 @@ on:
     paths-ignore:
       - 'README*.md'
       - 'docs/**'
-      - 'kids_themes/**'
-      - 'prayer_media/**'
-      - 'news_media/**'
-      - 'sports_media/**'
-      - 'economic_media/**'
-      - 'weather_media/**'
+      - 'media/**'
+      - 'themes/**'
   release:
     types: [ published, edited, released ]
   workflow_dispatch:

@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – Εκκινητής τηλεόρασης (v6.11)
+# Salsa – Εκκινητής τηλεόρασης (v6.15)
 
 **Εκκινητής και αρχική οθόνη χωρίς διαφημίσεις για Android TV με ενσωματωμένο πρόγραμμα αναπαραγωγής IPTV, κέντρο πολυμέσων και υποστήριξη Google TV. Λειτουργεί επίσης σε τηλέφωνα και tablet Android.**
 
@@ -12,8 +12,8 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
-[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
+[![Version](https://img.shields.io/badge/Version-6.15-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.17%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,12 +37,13 @@
 7. **Φωνητική και έξυπνη ασαφής αναζήτηση**: Αναζητά ταυτόχρονα σε εγκατεστημένες εφαρμογές, κανάλια IPTV, καταχωρήσεις Καταστήματος και ερωτήματα ιστού ή YouTube σε 33 γλώσσες με ανοχή σε τυπογραφικά λάθη.
 8. **Κέντρο Ειδοποιήσεων, Υπενθυμίσεων & Google Calendar**: Ανοίξτε το από το εικονίδιο καμπάνας στην επάνω μπάρα για προβολή **Πλήρους Μήνα**, **Ημέρας (24 ώρες)** και **Επερχόμενων Υπενθυμίσεων**. Δημιουργήστε ή επεξεργαστείτε συμβάντα με **Συνδεδεμένο Ξυπνητήρι** ή **Μόνο Συμβάν**, συγχρονίστε ξεχωριστό λογαριασμό Google Calendar ανά προφίλ (ημερολόγιο συσκευής ή σύνδεσμος `.ics`), προσθέστε αυτόματα θρησκευτικές και εθνικές εορτές Google και αποκρύψτε στοιχεία χωρίς διαγραφή.
 
-> Δείτε το πλήρες ιστορικό εκδόσεων από v3.1 έως v6.11 στο [CHANGELOG.md](CHANGELOG.md) και στις [Κυκλοφορίες GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Δείτε το πλήρες ιστορικό εκδόσεων από v3.1 έως v6.15 στο [CHANGELOG.md](CHANGELOG.md) και στις [Κυκλοφορίες GitHub](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
-### Τι νέο υπάρχει στην έκδοση v6.11
+### Τι νέο υπάρχει στην έκδοση v6.15
 
-Τελευταία σταθερή έκδοση: **v6.11** (Build 86 • συμπαγές APK `8,25 MB` • επιβεβαιωμένο SHA-256)
+Τελευταία σταθερή έκδοση: **v6.15** (Build 90 • συμπαγές APK `8,17 MB` • επιβεβαιωμένο SHA-256)
 
+* **Αναδιάταξη dock κινητού, ταπετσαρίες στο GitHub & Inputs (v6.15)**: Παρατεταμένο πάτημα και σύρσιμο εικονιδίων στο κάτω dock κινητού **χωρίς μενού** (ανά προφίλ, RTL/LTR)· όλες οι **202 ταπετσαρίες** μεταφέρθηκαν στο GitHub με μικρογραφίες και τίτλο/δημιουργό στην προβολή διαφανειών· μεγαλύτερα εικονίδια με ετικέτες 2 γραμμών και νέο λογότυπο· αιωρούμενο μενού **Inputs** με εικονίδιο Android TV και χριστιανική κατηγορία 4K.
 * **Διόρθωση Live UI & άμεσο τηλεχειριστήριο (v6.11)**: Διορθώθηκε το D-pad στο Live UI Settings, αφαιρέθηκαν διπλοί βρόχοι aurora, αποτράπηκε το κλείσιμο στη λειτουργία παιδιών και απελευθερώθηκε η εστίαση κατά την έξοδο.
 * **Επαναφορά εστίασης σε όλη την εφαρμογή (v6.09 & v6.11)**: Κατά την έξοδο από Ρυθμίσεις, Καιρό, Οικονομία, Αθλητικά, Ειδήσεις, Ειδοποιήσεις, Δίκτυο, IPTV, Αναζήτηση, Προφίλ ή Live UI η εστίαση επιστρέφει στο αρχικό εικονίδιο με ενσωματωμένα tooltips και διορθωμένα πλήκτρα σε IPTV player και ειδοποιήσεις.
 * **Σύντομες ετικέτες & γραμματοσειρά Cairo (v6.11)**: Συντομότερα ονόματα μενού σε **33 γλώσσες**, ακριβώς κάτω από κάθε εικονίδιο, με **Cairo** για τα αραβικά.
@@ -66,7 +67,7 @@
 
 * **Γρήγορη παράλληλη προφόρτωση**: Τα πακέτα εφαρμογών, τα εικονίδια και τα banner αποκωδικοποιούνται ταυτόχρονα σε επεξεργαστές πολλαπλών πυρήνων κατά την εκκίνηση, διατηρώντας άμεση την απόκριση.
 * **Ομαλές μεταβάσεις στα 60 fps**: Οι μεταβάσεις εστίασης υλικού με graphicsLayer διαρκούν μόλις 110 ms, και οι ελαφριές ακτινικές διαβαθμίσεις διατηρούν την κύλιση ομαλή ακόμη και σε οικονομικά TV box.
-* **Συμπαγές μέγεθος (περίπου ~8.25 MB)**: Η μείωση κώδικα R8, η βελτιστοποίηση banner σε WebP και η απουσία περιττών στοιχείων διατηρούν την εγκατάσταση εξαιρετικά ελαφριά. Η εφαρμογή δεν εκτελεί υπηρεσίες ανάλυσης ή παρακολούθησης στο παρασκήνιο.
+* **Συμπαγές μέγεθος (περίπου ~8.17 MB)**: Η μείωση κώδικα R8, η βελτιστοποίηση banner σε WebP και η απουσία περιττών στοιχείων διατηρούν την εγκατάσταση εξαιρετικά ελαφριά. Η εφαρμογή δεν εκτελεί υπηρεσίες ανάλυσης ή παρακολούθησης στο παρασκήνιο.
 
 ---
 
@@ -184,7 +185,7 @@
 
 👉 **Σύντομος σύνδεσμος Downloader (κωδικός AFTVnews 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(υπηρεσία συντόμευσης συνδέσμων Downloader τρίτων)*
 
-**SHA-256 Checksum (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+**SHA-256 Checksum (`v6.15`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
 
 ### Επιλογή 2: Εγκατάσταση μέσω ADB
 
@@ -245,17 +246,17 @@ adb install -r salsa-tv-launcher.apk
 ## Συχνές ερωτήσεις
 
 ### Ποια είναι η τελευταία έκδοση του Salsa TV Launcher;
-Η τελευταία έκδοση είναι η **v6.11** (Build 86, `8,25 MB`).
+Η τελευταία έκδοση είναι η **v6.15** (Build 90, `8,17 MB`).
 
 ### Πώς γίνεται η εγκατάσταση με Downloader;
-Εισαγάγετε τον κωδικό **`8829018`** (ή `https://aftv.news/8829018`) στο Downloader για την έκδοση **v6.11**.
+Εισαγάγετε τον κωδικό **`8829018`** (ή `https://aftv.news/8829018`) στο Downloader για την έκδοση **v6.15**.
 
 ### Είναι δωρεάν, χωρίς διαφημίσεις και με IPTV;
 Ναι, δωρεάν, χωρίς διαφημίσεις ή trackers, με M3U/XMLTV EPG και **33 γλώσσες**.
 
 **Λέξεις-κλειδιά**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
 
-*Android TV, Google TV & IPTV Launcher χωρίς διαφημίσεις — Τελευταία έκδοση: v6.11 (8,25 MB).*
+*Android TV, Google TV & IPTV Launcher χωρίς διαφημίσεις — Τελευταία έκδοση: v6.15 (8,17 MB).*
 
 ---
 <div align="center">

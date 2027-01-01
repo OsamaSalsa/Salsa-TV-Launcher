@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – တီဗွီ လောင်ချာ (v6.11)
+# Salsa – တီဗွီ လောင်ချာ (v6.15)
 
 **Android TV အတွက် ကြော်ငြာမပါသော ပင်မမျက်နှာပြင်နှင့် လောင်ချာဖြစ်ပြီး IPTV ပလေယာ၊ မီဒီယာစင်တာနှင့် Google TV ထောက်ပံ့မှုတို့ ပါဝင်သည်။ Android ဖုန်းများနှင့် တက်ဘလက်များတွင်လည်း အသုံးပြုနိုင်ပါသည်။**
 
@@ -12,8 +12,8 @@ Kotlin နှင့် Jetpack Compose ဖြင့် တည်ဆောက်�
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
-[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
+[![Version](https://img.shields.io/badge/Version-6.15-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.17%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,12 +37,13 @@ Smart TV ပင်မမျက်နှာပြင် အများစုသ�
 7. **အသံဖြင့်ရှာဖွေမှုနှင့် စမတ် အနီးစပ်ဆုံးရှာဖွေမှု**: စက်ထဲသွင်းထားသော အက်ပ်များ၊ IPTV လိုင်းများ၊ စတိုးပစ္စည်းများနှင့် ဝဘ်/YouTube မေးခွန်းများကို စာလုံးပေါင်းအမှားခံနိုင်ရည်ဖြင့် ဘာသာစကား ၃၂ မျိုးလုံးတွင် တစ်ပြိုင်နက် ရှာဖွေပေးပါသည်။
 8. **အသိပေးချက်များ၊ သတိပေးချက်များနှင့် Google Calendar စင်တာ**: အပေါ်ဘားရှိ ခေါင်းလောင်းအိုင်ကွန်မှ ဖွင့်၍ **တစ်လလုံး**, **တစ်နေ့လုံး (၂၄ နာရီ)** နှင့် **လာမည့် သတိပေးချက်များ** ကို ကြည့်နိုင်သည်။ **နှိုးစက်တွဲချိတ်ခြင်း** သို့မဟုတ် **ပွဲသက်သက်** ဖြင့် ဖန်တီး/ပြင်ဆင်နိုင်ပြီး ပရိုဖိုင်တစ်ခုချင်းစီအတွက် Google Calendar သီးခြားချိတ်ဆက်ခြင်း၊ ဘာသာရေးနှင့် နိုင်ငံတော်အားလပ်ရက်များ အလိုအလျောက်ထည့်သွင်းခြင်းနှင့် မဖျက်ဘဲ ဝှက်ထားခြင်းတို့ ပြုလုပ်နိုင်သည်။
 
-> v3.1 မှ v6.11 အထိ ဗားရှင်းမှတ်တမ်း အပြည့်အစုံကို [CHANGELOG.md](CHANGELOG.md) နှင့် [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) တွင် ကြည့်ရှုပါ။
+> v3.1 မှ v6.15 အထိ ဗားရှင်းမှတ်တမ်း အပြည့်အစုံကို [CHANGELOG.md](CHANGELOG.md) နှင့် [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases) တွင် ကြည့်ရှုပါ။
 
-### v6.11 တွင် အသစ်ပါဝင်လာသည်များ
+### v6.15 တွင် အသစ်ပါဝင်လာသည်များ
 
-နောက်ဆုံးတည်ငြိမ်ဗားရှင်း: **v6.11** (Build 86 • APK `8.25 MB` • SHA-256 စစ်ဆေးပြီး)
+နောက်ဆုံးတည်ငြိမ်ဗားရှင်း: **v6.15** (Build 90 • APK `8.17 MB` • SHA-256 စစ်ဆေးပြီး)
 
+* **မိုဘိုင်း dock ဆွဲရွှေ့ခြင်း၊ GitHub နောက်ခံပုံများနှင့် Inputs (v6.15)**: မိုဘိုင်းမုဒ်အောက်ခြေ dock အိုင်ကွန်များကို **မီနူးမပေါ်ဘဲ** ဖိဆွဲ၍ စီနိုင်ခြင်း (ပရိုဖိုင်အလိုက်သိမ်း၊ RTL/LTR); နောက်ခံပုံ **၂၀၂ ပုံ** လုံးကို thumbnail နှင့် ပုံအမည်/ဖန်တီးသူအမည်များဖြင့် GitHub သို့ပြောင်းရွှေ့ခြင်း; မိုဘိုင်းအိုင်ကွန်များ ပိုကြီးပြီး စာတန်း ၂ ကြောင်းနှင့် လိုဂိုအသစ်; Android TV အိုင်ကွန်ပါ **Inputs** မီနူးအသစ်နှင့် ခရစ်ယာန် 4K ကဏ္ဍထည့်သွင်းခြင်း။
 * **Live UI ပြင်ဆင်ချက်နှင့် ရီမုတ်တုံ့ပြန်မှု (v6.11)**: Live UI Settings အတွင်း D-pad အလုပ်လုပ်ပုံကို ပြင်ဆင်ပြီး ထွက်ချိန်တွင် မြှားခလုတ်များ ချက်ချင်းပြန်သုံးနိုင်စေပါသည်။
 * **အက်ပ်တစ်ခုလုံး focus ပြန်လည်ရယူခြင်း (v6.09 & v6.11)**: Settings၊ Weather၊ Economy၊ Sports၊ News၊ Alerts၊ Network၊ IPTV၊ Search၊ Profiles သို့မဟုတ် Live UI မှထွက်သည့်အခါ မူလအိုင်ကွန်သို့ focus တိုက်ရိုက်ပြန်ရောက်စေပြီး IPTV player နှင့် alarm key အစီအစဉ်ကို ပြင်ဆင်ထားပါသည်။
 * **တိုတောင်းသော မီနူးအမည်များနှင့် Cairo ဖောင့် (v6.11)**: **33 ဘာသာစကား**တွင် မီနူးအမည်များကို အတိုချုံ့၍ အိုင်ကွန်အောက်တည့်တည့်တွင် ထားပြီး အာရဗီအတွက် **Cairo** ဖောင့်ကို သုံးထားပါသည်။
@@ -184,7 +185,7 @@ Salsa TV လောင်ချာတွင် မည်သည့် ခြေရ
 
 👉 **Downloader အက်ပ်အတွက် လင့်ခ်တို (AFTVnews ကုဒ် 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(Downloader အတွက် ပြင်ပလင့်ခ်တို)*
 
-**SHA-256 စစ်ဆေးကုဒ် (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+**SHA-256 စစ်ဆေးကုဒ် (`v6.15`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
 
 ### နည်းလမ်း ၂: ADB မှတစ်ဆင့် ထည့်သွင်းခြင်း
 
@@ -245,17 +246,17 @@ Salsa TV လောင်ချာသည် လုံးဝအခမဲ့ဖြ�
 ## မေးလေ့ရှိသောမေးခွန်းများ
 
 ### Salsa TV Launcher ၏ နောက်ဆုံးဗားရှင်းက ဘာလဲ?
-နောက်ဆုံးဗားရှင်းမှာ **v6.11** (Build 86, `8.25 MB`) ဖြစ်ပါသည်။
+နောက်ဆုံးဗားရှင်းမှာ **v6.15** (Build 90, `8.17 MB`) ဖြစ်ပါသည်။
 
 ### Downloader ဖြင့် ဘယ်လိုသွင်းမလဲ?
-Downloader အက်ပ်တွင် ကုဒ် **`8829018`** (သို့) `https://aftv.news/8829018` ရိုက်ထည့်၍ **v6.11** ကို သွင်းနိုင်ပါသည်။
+Downloader အက်ပ်တွင် ကုဒ် **`8829018`** (သို့) `https://aftv.news/8829018` ရိုက်ထည့်၍ **v6.15** ကို သွင်းနိုင်ပါသည်။
 
 ### အခမဲ့လား၊ ကြော်ငြာမပါဘူးလား၊ IPTV ရလား?
 ဟုတ်ကဲ့၊ အခမဲ့၊ ကြော်ငြာမပါဘဲ M3U/XMLTV EPG နှင့် **33 ဘာသာစကား** ပံ့ပိုးပါသည်။
 
 **သော့ချက်စကားလုံးများ**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
 
-*ကြော်ငြာမပါ Android TV၊ Google TV နှင့် IPTV Launcher — နောက်ဆုံးဗားရှင်း: v6.11 (8.25 MB).*
+*ကြော်ငြာမပါ Android TV၊ Google TV နှင့် IPTV Launcher — နောက်ဆုံးဗားရှင်း: v6.15 (8.17 MB).*
 
 ---
 <div align="center">

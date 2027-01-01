@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – 电视启动器 (v6.11)
+# Salsa – 电视启动器 (v6.15)
 
 **专为 Android TV 打造的无广告桌面与启动器，集成 IPTV 播放器、媒体中心及 Google TV 支持。同样适用于 Android 手机与平板电脑。**
 
@@ -12,8 +12,8 @@
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
-[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
+[![Version](https://img.shields.io/badge/Version-6.15-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.17%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,12 +37,13 @@
 7. **语音搜索与智能模糊搜索**: 同时跨 33 种语言搜索已安装应用、IPTV 频道、商店条目以及网页和 YouTube 查询，具备强大的拼写容错能力。
 8. **通知、提醒与 Google 日历中心**：从顶部栏铃铛图标直接打开，可浏览**整月视图**、**全天视图（24小时）**和**即将到来的提醒**。创建或编辑日程时可选择**关联闹钟**或**仅作为日程**，为每个用户配置文件独立同步 Google 日历（设备日历或私有 `.ics` 订阅），自动按国家添加 Google 宗教及法定节假日，并支持在不删除的情况下隐藏条目。
 
-> 查看从 v3.1 到 v6.11 的完整版本历史，请参阅 [CHANGELOG.md](CHANGELOG.md) 和 [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)。
+> 查看从 v3.1 到 v6.15 的完整版本历史，请参阅 [CHANGELOG.md](CHANGELOG.md) 和 [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)。
 
-### v6.11 更新内容
+### v6.15 更新内容
 
-最新稳定版本：**v6.11**（Build 86 • 精简 APK `8.25 MB` • 已通过 SHA-256 校验）
+最新稳定版本：**v6.15**（Build 90 • 精简 APK `8.17 MB` • 已通过 SHA-256 校验）
 
+* **手机底部栏拖拽排序、GitHub 壁纸库与 Inputs (v6.15)**：在手机模式下长按底部栏图标并直接用手指拖动即可重新排序，**不弹出任何菜单**（按账户保存、支持 RTL/LTR）；全部 **202 张壁纸**连同缩略图及幻灯片标题/作者信息迁至 GitHub；放大手机图标并支持双行标题与新图标；新增标准 Android TV 图标的浮动 **Inputs** 菜单及基督教 4K 壁纸分类。
 * **Live UI 修复与遥控器即时响应 (v6.11)**：修复了 Live UI Settings 内的方向键响应，移除了重复的极光循环动画，防止儿童模式误关闭，并在退出时释放焦点，使方向键立即恢复可用。
 * **全应用遥控器焦点恢复 (v6.09 & v6.11)**：从设置、天气、财经、体育、新闻、提醒、网络、IPTV、搜索、账户或 Live UI 返回首页时，焦点自动回到原图标；改用无 `PopupWindow` 的内置悬浮提示，并修复 IPTV 播放器与闹钟界面的按键响应顺序。
 * **精简顶部菜单标签与 Cairo 字体 (v6.11)**：在全部 **33 种语言**中缩短顶部菜单名称，紧贴图标正下方显示，并为阿拉伯语标签启用 **Cairo** 字体。
@@ -66,7 +67,7 @@
 
 * **多核并行极速预加载**: 启动时利用多核处理器并行解码应用包、图标和横幅，确保开机与启动始终秒级响应。
 * **60 帧丝滑顺畅动画**: 基于 graphicsLayer 的硬件加速聚焦动效仅耗时 110ms，轻量级径向渐变即使在低配电视盒上也能保持极致丝滑的滚动体验。
-* **精巧安装包（仅约 ~8.25 MB）**: 经过 R8 代码缩减、WebP 横幅深度压缩并彻底清理未引用资源，安装包轻巧玲珑。后台绝无任何跟踪或数据收集任务运行。
+* **精巧安装包（仅约 ~8.17 MB）**: 经过 R8 代码缩减、WebP 横幅深度压缩并彻底清理未引用资源，安装包轻巧玲珑。后台绝无任何跟踪或数据收集任务运行。
 
 ---
 
@@ -184,7 +185,7 @@ Salsa 电视启动器不含任何数据统计或追踪插件，在设备本地�
 
 👉 **Downloader 电视下载短码（AFTVnews 代码 8829018）**: [https://aftv.news/8829018](https://aftv.news/8829018) *(Downloader 外部直连短链)*
 
-**SHA-256 校验和 (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+**SHA-256 校验和 (`v6.15`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
 
 ### 方式二：通过电脑 ADB 命令无线安装
 
@@ -245,17 +246,17 @@ Salsa 电视启动器完全免费开源。如需技术支持、咨询疑问或�
 ## 常见问题
 
 ### Salsa TV Launcher 的最新版本是什么？
-最新稳定版是 **v6.11**（Build 86，`8.25 MB`）。
+最新稳定版是 **v6.15**（Build 90，`8.17 MB`）。
 
 ### 如何通过 Downloader 安装？
-在 Downloader 中输入代码 **`8829018`**（或 `https://aftv.news/8829018`）即可下载安装 **v6.11**。
+在 Downloader 中输入代码 **`8829018`**（或 `https://aftv.news/8829018`）即可下载安装 **v6.15**。
 
 ### 是否免费、无广告且支持 IPTV？
 是的，完全免费、无内置广告或追踪，支持 M3U/XMLTV EPG 和 **33 种语言**。
 
 **关键词**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
 
-*无广告 Android TV / Google TV / IPTV 启动器 — 最新版本：v6.11 (8.25 MB).*
+*无广告 Android TV / Google TV / IPTV 启动器 — 最新版本：v6.15 (8.17 MB).*
 
 ---
 <div align="center">

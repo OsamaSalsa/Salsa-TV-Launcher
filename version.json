@@ -1,9 +1,9 @@
 {
-  "versionCode": 89,
-  "versionName": "6.14",
+  "versionCode": 90,
+  "versionName": "6.15",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "3cf26bda71597fa268a6617a9190a091e2947e133b8dbb9a9baac85b85bb8c4c",
-  "size": 8532117,
+  "sha256": "2e7bd5fe2c825528276212cc8e3291b3732db26a69bb56b947b48aa78947589a",
+  "size": 8617082,
   "chunks": [
     "chunk_01.txt",
     "chunk_02.txt",
@@ -11,10 +11,11 @@
     "chunk_04.txt"
   ],
   "changelog": [
-    "Updated mobile app launcher icon to the new transparent Salsa TV 3D play ribbon logo and updated the logo inside the Help/Setup Wizard and About pages.",
-    "Completed full translations of the Help/Setup Wizard and About pages across all 33 supported languages including Polish.",
-    "Moved TV Inputs into a floating two-pane Home top bar menu with the standard Android TV Inputs icon, live details & preview, and profile hide/show/PIN lock controls.",
-    "Added Christian 4K wallpaper & slideshow category for non-Islamic languages and thin neon focus borders on apps and games.",
+    "Added a built-in TV-remote-friendly in-app file manager for choosing wallpapers, videos, audio tracks, folders, and backups directly inside Salsa TV.",
+    "Updated the 12-color profile accent grid (with Light Orange as the default #1 accent, 4 dual-tone gradients, gradient text/button support, and locked dedicated colors for Weather, Sports, Economy, and News), preloaded slideshow images off-screen, and added © photographer/source credits beneath the slideshow clock.",
+    "Mobile Mode bottom dock icons can now be reordered directly by long-pressing an icon and dragging it with your finger, with no popup menu.",
+    "Moved all 202 wallpapers (including Islamic & Prayer backgrounds) to GitHub wallpapers_media/ with thumbnails and a metadata catalog.",
+    "Enlarged Mobile Mode app icons responsively with multi-line labels for long titles, and installed exact multi-density mobile launcher icons.",
     "if the update fails, enter this Downloader code: 8829018."
   ]
 }

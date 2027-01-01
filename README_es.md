@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Salsa – Lanzador para TV (v6.11)
+# Salsa – Lanzador para TV (v6.15)
 
 **Lanzador y pantalla de inicio sin publicidad para Android TV con reproductor IPTV integrado, centro multimedia y compatibilidad con Google TV. También funciona en teléfonos y tabletas Android.**
 
@@ -12,8 +12,8 @@ Creado con Kotlin y Jetpack Compose. Compatible con Android 8.0+ (Android TV, Go
 
 [![Android](https://img.shields.io/badge/Platform-Android%20TV%20%26%20Mobile-green.svg?style=for-the-badge&logo=android)](https://developer.android.com/tv)
 [![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/tv)
-[![Version](https://img.shields.io/badge/Version-6.11-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
-[![APK Size](https://img.shields.io/badge/APK-8.25%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
+[![Version](https://img.shields.io/badge/Version-6.15-0EA5E9.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest)
+[![APK Size](https://img.shields.io/badge/APK-8.17%20MB-0284C7.svg?style=for-the-badge)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk)
 [![Downloads](https://img.shields.io/github/downloads/OsamaSalsa/Salsa-TV-Launcher/total?style=for-the-badge&logo=github&label=Downloads&color=FF0055)](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases)
 [![Clean & Fast](https://img.shields.io/badge/Performance-Fast%20%26%20Lightweight-FFD700.svg?style=for-the-badge&logo=speedtest)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
 [![Ad-Free](https://img.shields.io/badge/Launcher-Ad--Free-10B981.svg?style=for-the-badge&logo=adguard)](https://github.com/OsamaSalsa/Salsa-TV-Launcher)
@@ -37,12 +37,13 @@ La mayoría de las pantallas de inicio de smart TV están saturadas de banners p
 7. **Búsqueda por voz y búsqueda difusa**: Busca simultáneamente en aplicaciones instaladas, canales IPTV, entradas de la Tienda y consultas en la web o YouTube en 33 idiomas con tolerancia a erratas.
 8. **Centro de Notificaciones, Recordatorios y Google Calendar**: Ábrelo desde el icono de campana en la barra superior para ver el **Mes completo**, el **Día completo (24 h)** y los **Próximos recordatorios**. Crea o edita eventos con **Alarma vinculada** (notificación exacta y aviso en pantalla) o **Solo evento**, sincroniza la cuenta de Google Calendar propia de cada perfil (mediante el calendario del dispositivo o enlace `.ics`), añade automáticamente festivos religiosos y nacionales de Google por país y oculta elementos sin borrarlos.
 
-> Consulta el historial completo de versiones de v3.1 a v6.11 en [CHANGELOG.md](CHANGELOG.md) y en [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
+> Consulta el historial completo de versiones de v3.1 a v6.15 en [CHANGELOG.md](CHANGELOG.md) y en [GitHub Releases](https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases).
 
-### Novedades en la v6.11
+### Novedades en la v6.15
 
-Última versión estable: **v6.11** (Build 86 • APK compacto de `8,25 MB` • SHA-256 verificado)
+Última versión estable: **v6.15** (Build 90 • APK compacto de `8,17 MB` • SHA-256 verificado)
 
+* **Reordenar el dock móvil, fondos en GitHub e Inputs (v6.15)**: Pulsación larga y arrastre directo de los iconos del dock inferior en Modo Móvil **sin mostrar menú** (orden guardado por perfil, RTL/LTR); los **202 fondos** (con miniaturas y créditos de título/autor en la presentación) se trasladaron a GitHub; iconos móviles más grandes con etiquetas de 2 líneas y nuevo logo; **Inputs** en menú flotante con el icono estándar de Android TV y categoría cristiana 4K.
 * **Ajustes Live UI y recuperación instantánea del control remoto (v6.11)**: Se corrigió la navegación D-pad dentro de Live UI Settings, se eliminaron bucles duplicados de aurora, se evitó que el modo infantil cerrara la ventana y se desactivó la retención de foco al salir para que las flechas funcionen al instante.
 * **Recuperación total del foco en toda la app (v6.09 y v6.11)**: Al salir de Ajustes, Clima, Economía, Deportes, Noticias, Alertas, Red, IPTV, Búsqueda, Perfiles o Live UI, el foco vuelve directamente al icono de origen con protección automática para las flechas, saltos RTL/LTR fluidos en Ajustes, tooltips integrados sin `PopupWindow` y corrección de teclas en el reproductor IPTV y alarmas.
 * **Etiquetas cortas y fuente Cairo en tooltips árabes (v6.11)**: Nombres del menú superior más concisos en **33 idiomas** situados justo debajo de cada icono enfocado, usando la fuente **Cairo** para etiquetas árabes.
@@ -66,7 +67,7 @@ La mayoría de las pantallas de inicio de smart TV están saturadas de banners p
 
 * **Precarga paralela rápida**: Los paquetes de apps, iconos y banners se decodifican de forma concurrente en procesadores multinúcleo al inicio, garantizando una respuesta inmediata.
 * **Transiciones fluidas a 60 fps**: Las transiciones de foco por hardware con graphicsLayer tardan solo 110 ms, y los degradados ambientales ligeros mantienen el desplazamiento fluido incluso en TV boxes básicos.
-* **Compilación compacta (alrededor de ~8.25 MB)**: La reducción de código con R8, la optimización de banners en WebP y la ausencia de recursos innecesarios mantienen la instalación muy ligera. No se ejecutan servicios en segundo plano de análisis ni rastreo.
+* **Compilación compacta (alrededor de ~8.17 MB)**: La reducción de código con R8, la optimización de banners en WebP y la ausencia de recursos innecesarios mantienen la instalación muy ligera. No se ejecutan servicios en segundo plano de análisis ni rastreo.
 
 ---
 
@@ -184,7 +185,7 @@ Descarga el APK más reciente en tu Android TV o dispositivo móvil:
 
 👉 **Enlace corto de Downloader (código AFTVnews 8829018)**: [https://aftv.news/8829018](https://aftv.news/8829018) *(acortador de URLs externo de Downloader)*
 
-**Suma de comprobación SHA-256 (`v6.11`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
+**Suma de comprobación SHA-256 (`v6.15`)**: `e0de91b1187adab7609856cd7014814aad25f8245aea3a65dcc519fde1627293`
 
 ### Opción 2: Instalar mediante ADB
 
@@ -245,17 +246,17 @@ Diseñado y desarrollado por © Osama Salsa. Este repositorio aloja el APK ofici
 ## Preguntas frecuentes
 
 ### ¿Cuál es la última versión de Salsa TV Launcher?
-La última versión es **v6.11** (Build 86, APK compacto de `8,25 MB`) con recuperación completa de foco para mando TV, corrección de Live UI, etiquetas cortas y presentación 4K.
+La última versión es **v6.15** (Build 90, APK compacto de `8,17 MB`) con recuperación completa de foco para mando TV, corrección de Live UI, etiquetas cortas y presentación 4K.
 
 ### ¿Cómo instalar Salsa TV Launcher con Downloader?
-Abre la app Downloader en Android TV o Google TV, introduce el código **`8829018`** (o `https://aftv.news/8829018`) e instala la versión **v6.11**.
+Abre la app Downloader en Android TV o Google TV, introduce el código **`8829018`** (o `https://aftv.news/8829018`) e instala la versión **v6.15**.
 
 ### ¿Es gratis, sin anuncios y compatible con IPTV?
 Sí. Es gratis, sin anuncios propios ni rastreo, con reproductor M3U/XMLTV EPG, favoritos, cambio numérico `0–9` y **33 idiomas**.
 
 **Palabras clave**: `android-tv-launcher`, `google-tv-launcher`, `ad-free-tv-launcher`, `iptv-player`, `m3u-player`, `xmltv-epg`, `downloader-8829018`, `4k-slideshow-wallpaper`, `salsa-tv-launcher`
 
-*Lanzador Android TV, Google TV e IPTV sin anuncios — Última versión: v6.11 (8,25 MB).*
+*Lanzador Android TV, Google TV e IPTV sin anuncios — Última versión: v6.15 (8,17 MB).*
 
 ---
 <div align="center">
