@@ -1,9 +1,9 @@
 {
-  "versionCode": 90,
-  "versionName": "6.15",
+  "versionCode": 91,
+  "versionName": "6.16",
   "apkUrl": "https://github.com/OsamaSalsa/Salsa-TV-Launcher/releases/latest/download/salsa-tv-launcher.apk",
-  "sha256": "2e7bd5fe2c825528276212cc8e3291b3732db26a69bb56b947b48aa78947589a",
-  "size": 8617082,
+  "sha256": "7846a7ea1f54b2ee099d0d2d901e64cb9427ea246b3dce4d603c61a7b4ed3fd4",
+  "size": 8634858,
   "chunks": [
     "chunk_01.txt",
     "chunk_02.txt",
@@ -11,6 +11,7 @@
     "chunk_04.txt"
   ],
   "changelog": [
+    "In-app file manager now supports linking device folders directly (Pictures, Downloads, USB) and keeps system-picked media browsable inside App Media Library, while Mobile Mode Live UI now exposes 15-minute 4K Slideshow and Device Photo/Video wallpaper modes.",
     "Added a built-in TV-remote-friendly in-app file manager for choosing wallpapers, videos, audio tracks, folders, and backups directly inside Salsa TV.",
     "Updated the 12-color profile accent grid (with Light Orange as the default #1 accent, 4 dual-tone gradients, gradient text/button support, and locked dedicated colors for Weather, Sports, Economy, and News), preloaded slideshow images off-screen, and added © photographer/source credits beneath the slideshow clock.",
     "Mobile Mode bottom dock icons can now be reordered directly by long-pressing an icon and dragging it with your finger, with no popup menu.",
